@@ -1,0 +1,17 @@
+---
+// A large "ask a question" field on the home page that opens Starlight's own search (Pagefind), so there is one search.
+const { label = 'Type your question, for example “Bluetooth does not connect”' } = Astro.props;
+---
+<button type="button" class="mt-ask" data-mt-ask aria-label="Search the support site">
+  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+  <span>{label}</span>
+  <kbd>/</kbd>
+</button>
+<script>
+  document.querySelectorAll('[data-mt-ask]').forEach((el) =>
+    el.addEventListener('click', () => {
+      const open = document.querySelector<HTMLButtonElement>('site-search button[data-open-modal]');
+      open?.click();
+    })
+  );
+</script>

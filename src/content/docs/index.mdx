@@ -1,0 +1,64 @@
+---
+title: How can we help?
+description: Help for Movetrics force plates, the FDT, the Movetrics app, Movetrics Studio and Movetrics Cloud. Set up, measure, fix a problem, or reach a person.
+template: splash
+hero:
+  tagline: Answers for coaches, physiotherapists, clinicians, researchers and gym owners who use Movetrics force plates. Set up, measure, fix a problem, or talk to the people who build it.
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import AskButton from '../../components/AskButton.astro';
+
+<AskButton />
+
+## I want to…
+
+<CardGrid>
+  <Card title="Set up a new system" icon="rocket">
+    Unpack, place the plates, connect the FDT and see your first force curve. [Set up in 15 minutes](/start/set-up/)
+  </Card>
+  <Card title="Connect a phone, tablet or computer" icon="laptop">
+    USB-C or Bluetooth, and which app to use on which device. [Which app do I use?](/start/which-app/)
+  </Card>
+  <Card title="Run a test" icon="seti:pipeline">
+    Jumps, sit to stand, balance, gait, lifting and free recordings, step by step. [Measurements](/measure/before-every-measurement/)
+  </Card>
+  <Card title="Understand a result" icon="document">
+    What each value means, how it is calculated, and what it cannot tell you. [Results and reports](/results/what-results-can-and-cannot-tell-you/)
+  </Card>
+  <Card title="Fix a problem" icon="warning">
+    Bluetooth, no data, a weight that looks wrong, a report that does not open. [Troubleshooting](/troubleshooting/start-here/)
+  </Card>
+  <Card title="Guarantee and TRU Check" icon="approve-check">
+    Up to 10 years of guarantee on the plates, renewed by the TRU Check every two years. [How it works](/service/guarantee/)
+  </Card>
+  <Card title="Movetrics Cloud" icon="external">
+    Sign in, record in the browser, import files, invite your team, connect your AI. [Movetrics Cloud](/apps/cloud/)
+  </Card>
+  <Card title="Talk to a person" icon="comment-alt">
+    Email, phone or WhatsApp, in English, German, Italian or Arabic. [Contact support](/contact/)
+  </Card>
+</CardGrid>
+
+## Asked most often
+
+<ul class="mt-popular">
+  <li><a href="/troubleshooting/bluetooth-does-not-connect/">Bluetooth does not connect</a></li>
+  <li><a href="/troubleshooting/displayed-weight-looks-wrong/">The weight looks wrong</a></li>
+  <li><a href="/hardware/zero-the-plates/">When and how do I zero (tare) the plates?</a></li>
+  <li><a href="/hardware/battery-and-charging/">How do I charge the FDT, and how long does it last?</a></li>
+  <li><a href="/hardware/floor-and-levelling/">What floor do the plates need? Do I level them?</a></li>
+  <li><a href="/service/tru-check/">What is the TRU Check and when is it due?</a></li>
+  <li><a href="/results/export-your-data/">How do I get my raw data out?</a></li>
+  <li><a href="/results/privacy-and-where-data-is-stored/">Where is my data stored?</a></li>
+  <li><a href="/start/faq/">All questions on one page</a></li>
+</ul>
+
+## Before you measure anyone
+
+Movetrics systems measure forces and moments, calculate metrics and display them, for sport, research, education, and practitioner-led training and rehabilitation. They are not medical devices. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement. Read [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/) once before you share a result with anyone.
+
+<CardGrid>
+  <LinkCard title="Contact support" description="support@movetrics.com · +49 15678 616 529 · we answer within one working day" href="/contact/" />
+  <LinkCard title="For developers" description="Open protocol, SDK, API and MCP connector at developers.movetrics.com" href="https://developers.movetrics.com/" />
+</CardGrid>
