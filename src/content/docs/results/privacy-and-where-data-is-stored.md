@@ -1,0 +1,30 @@
+---
+title: "Privacy and where your data is stored"
+description: "Where recordings live, who can see them, and what you are responsible for when you measure other people."
+sidebar:
+  order: 8
+---
+
+## On your own devices
+
+The Movetrics app and Movetrics Studio keep recordings on the device or computer they were made on. Nothing leaves it unless you export it or upload it to Movetrics Cloud. Video recorded in the app stays on the device unless you export it.
+
+## In Movetrics Cloud
+
+- Your data is stored in EU data centres, with encrypted nightly backups in the EU.
+- AI explanations are optional and processed in the US only with your consent.
+- Each workspace is separate: colleagues and partners see your data only when you invite them.
+- Sign-in uses a one-time code by email instead of a password.
+
+The details are in the [Movetrics privacy policy](https://movetrics.com/privacy-policy/).
+
+## Your responsibility
+
+When you measure other people, you decide what is recorded and why, so in data-protection terms you are usually the FDT of their data, and we process Cloud data on your behalf. In practice:
+
+- Tell people what you record and why, and get their agreement, especially for video.
+- Record only what you need. Codes instead of names work everywhere.
+- Protect devices with a passcode, and do not leave exported files in shared folders or chats.
+- Delete what you no longer need. [Delete your data](/results/delete-your-data/)
+
+Need a data processing agreement for Movetrics Cloud? Write to [support@movetrics.com](mailto:support@movetrics.com).

@@ -1,0 +1,29 @@
+# CLAUDE.md: Movetrics support site
+
+Help site for Movetrics users at support.movetrics.com. Readers are coaches, physiotherapists, clinicians, researchers and gym owners, not developers
+(developers go to developers.movetrics.com, built from movetrics/sdk). Owner: Marius Schober. Team: Saad Jabir and Marius Schober only.
+
+## How it is built and published
+
+- Astro 7 + Starlight 0.42, identity copied from movetrics/sdk `site/` (Movetrics Vector: navy/citron/petrol, Manrope + IBM Plex). Keep the two sites' CSS in step.
+- Cloudflare Pages project `movetrics-support` (Movetrics account) builds `main` with `npm run build` into `dist/`. DNS: OVH CNAME support -> movetrics-support.pages.dev.
+- One article per Markdown file under `src/content/docs/<section>/`; the sidebar autogenerates per folder, ordered by `sidebar.order`. See README.md.
+- Old WordPress URLs (until 22 Nov 2026) redirect in `public/_redirects`. Never delete a line there.
+- Before every push: `npm run build && npm run check` (0 broken links).
+
+## Content rules (these override anything else)
+
+1. **Not a medical device.** We measure, calculate and display. Never diagnose, treat, monitor, predict, prescribe or interpret; no injury, fall-risk, recovery or "normal/deficit" language; no "validated", "medical-grade", "accurate to". Use the intended-use sentence verbatim where it is needed:
+   "Movetrics systems measure forces and moments, calculate metrics and display them, for sport, research, education, and practitioner-led training and rehabilitation. They are not medical devices. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement."
+2. **Legal texts win.** Nothing may contradict https://movetrics.com/terms/ or https://movetrics.com/guarantee/ (German versions prevail). Summaries link to them and say the linked text is binding.
+3. **Facts only from confirmed sources:** the live movetrics.com product pages and product sheets, the terms and guarantee, and what Marius or Saad confirmed. If a fact is not confirmed, write the safe general answer and add the question to TODO.md; never invent a number.
+4. **Wording:** "multiple" plates per FDT, never a maximum count; iPhone, iPad, Mac and Android apps described as existing; no dates or "coming soon"; no version numbers in prose; no competitor names; plate, never board; FDT (Force Data Terminal) at first mention; support in English, German, Italian and Arabic; answer within one working day.
+5. **Style:** plain English, short sentences, steps as numbered lists, what to do before why. Sentence-case titles. Confident, never salesy.
+6. **Privacy:** examples use codes (A-07), never real names; no screenshots with real people's data.
+
+## Weekly update routine
+
+1. Read TODO.md and the project's new decisions (memory, threads, movetrics.com changes, app and firmware releases).
+2. Update affected articles; answer TODO items that now have confirmed facts and remove them from TODO.md.
+3. Add articles for new questions customers asked support (one file each) and list new problems in `troubleshooting/start-here.md`.
+4. `npm run build && npm run check`, then a branch + draft PR (Cloudflare posts a preview link); merge to `main` only with Marius's OK.

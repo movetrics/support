@@ -188,3 +188,14 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 
 /* Numbered steps read as steps. */
 .sl-markdown-content ol > li { margin-top: 0.4rem; }
+
+/* Phones: long article titles stay on two or three lines. */
+@media (max-width: 50rem) {
+  h1#_top { font-size: 2rem; line-height: 2.5rem; }
+  .sl-markdown-content h2 { font-size: 1.5rem; line-height: 2rem; }
+  .hero { padding-block: 1.5rem 1rem; }
+  .hero .tagline { font-size: 1.0625rem; line-height: 1.6rem; }
+  .mt-ask { font-size: 1rem; }
+  .mt-ask .mt-ask-long { display: none; }
+}
+@media (min-width: 50.01rem) { .mt-ask .mt-ask-short { display: none; } }

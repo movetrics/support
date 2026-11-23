@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://support.movetrics.com/sitemap-index.xml

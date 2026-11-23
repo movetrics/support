@@ -1,0 +1,63 @@
+# To do and open questions
+
+This is the working list for support.movetrics.com. The weekly update reads it first.
+When an item is answered, change the article(s) it names and move the item to "Done" at the bottom with the date.
+
+Where the site had to answer before we knew the fact, it gives a safe answer ("ask us", "check the label") rather than a guess.
+Each question below says which article waits on the answer.
+
+## A. Questions for Marius and Saad
+
+### Hardware and the FDT
+
+1. **Battery.** How long does the FDT run on one charge while streaming, and how long does a full charge take?
+   May it measure while it charges? *(hardware/battery-and-charging, troubleshooting/fdt-does-not-switch-on-or-charge)*
+2. **Power button.** Is there one press to switch on and a long press to switch off? Is there a sleep mode, and how does it wake? *(hardware/start-up-and-shut-down)*
+3. **LEDs.** What does each LED colour and blink pattern mean (on, charging, Bluetooth paired, streaming, error)?
+   A small table would answer a large share of real calls. *(hardware/fdt, troubleshooting/start-here)*
+4. **Zero at start-up.** Does the FDT zero the plates when it starts (the reason we say "keep the plates empty when you switch on")? *(hardware/zero-the-plates, troubleshooting/empty-plates-show-force)*
+5. **Serial numbers.** Where exactly is the label on a plate and on the FDT, and what does the number look like? A photo of each would help. *(hardware/serial-numbers)*
+6. **Cables.** How do multiple plates connect: each plate to the FDT, or plate to plate? Which cable lengths ship, and are longer ones available? *(hardware/connect-plates-and-fdt, hardware/multiple-plates)*
+7. **Bluetooth pairing.** Do customer FDTs have the bridge 1.4.1 behaviour (pairing open for 2 minutes after one press of the reset button, 3 remembered devices, two presses within 10 s forget all)?
+   Where is the reset button, and does pressing it interrupt a recording? The article already tells customers to press it once to pair. *(hardware/bluetooth, troubleshooting/bluetooth-does-not-connect)*
+8. **Floor.** What floor tilt and unevenness can the plates tolerate before readings suffer (Saad)? *(hardware/floor-and-levelling)*
+9. **Sync and analog outputs.** What is the pin assignment of the sync / analog connector, and the voltage range? *(hardware/sync-and-analog-outputs)*
+10. **Sensor limit.** Is it accurate that a plate keeps recording when a sensor reaches its limit, with the clipped values marked? Or do the values simply flatten? *(hardware/load-limits)*
+11. **Cleaning.** Which cleaning agents and disinfectants are allowed on the steel top, the FDT and the cables? *(hardware/care-cleaning-storage-transport)*
+12. **Movetrics Gait.** Do the magnetic foot cups ship as standard with Gait, or are they an option? *(hardware/movetrics-gait)*
+
+### Apps and Cloud
+
+13. **App install.** Where do customers get the Movetrics app on each platform (App Store, Google Play, a direct link)? Are the iPhone, iPad and Mac versions public yet, and under which name? *(apps/movetrics-app, start/which-app)*
+14. **Button names.** What are the exact labels in the app for zero, change plate, export and delete? The articles use "Zero", "Change", "Export" until confirmed. *(measure/guided-tests-in-the-app, results/export-your-data)*
+15. **Movetrics Play.** Who decides which games appear and in what order? Is Play included with every system? *(apps/play)*
+16. **Studio.** Which installer and USB driver does Studio need today, and how does a customer move a licence to a new PC? *(apps/studio/install)*
+17. **Cloud names.** Exact labels in Cloud for invite, trash, restore, download and delete account. *(apps/cloud-team-and-people, results/delete-your-data)*
+18. **Cloud plans and prices.** Confirm Free / Pro EUR 29 / Class EUR 290 per month (or year?) and what each includes before the site names numbers. Today the page lists the plans without prices. *(buying/cloud-plans)*
+19. **Data processing agreement.** Do we offer a DPA (Auftragsverarbeitungsvertrag) for Cloud? Clinics and universities ask for it first. *(results/privacy-and-where-data-is-stored)*
+
+### Service and contact
+
+20. **Support hours.** The old site said Mon to Sun 8 to 18 CET. Do we want to promise hours? The new site promises "a reply within one working day" only. *(contact/index)*
+21. **WhatsApp and phone.** The old site showed +49 15678 616 529 and WhatsApp publicly. The new one does too. Keep it? *(contact/index)*
+22. **Languages.** The site says support answers in English, German, Italian and Arabic. Do we also want the site itself in German first, then Italian and Arabic? (Starlight supports this; each language is a folder.) *(all)*
+23. **Repairs.** Where do customers ship a plate or FDT for repair, who pays shipping inside and outside the EU, and is there a loan unit? *(service/repairs-and-returns)*
+24. **Spare parts.** Which parts can a customer order alone (cables, feet, charger, foot cups), and at what price? *(service/spare-and-wear-parts)*
+25. **End of life.** Do we take old systems back for recycling (WEEE registration number)? *(service/end-of-life)*
+
+## B. Work for us
+
+1. **Photos.** Real photos of the FDT (front, back, ports, LED), a plate (top, underside label, feet), cables and the box contents. The site uses the old WordPress images and text where it has none.
+2. **Diagrams.** Redraw the old blue Studio screenshots and diagrams in the Movetrics colours (navy, citron, petrol). List: everything in `public/img/old/`.
+3. **Studio wording.** The migrated Studio articles still speak of "approved configuration" and "customer administrator" in places. Rewrite them in plain words once Studio's current roles are confirmed.
+4. **movetrics.com link.** Point the "Support" link in the movetrics.com header/footer to https://support.movetrics.com/ (it may already point to the same domain; check the target).
+5. **Old WordPress support install.** It still runs on the OVH host but nothing points to it now. Keep it about four weeks as a backup, then delete that WordPress install.
+6. **www.support.movetrics.com.** Still has A/AAAA records to the old WordPress host. Either point it to the new site (CNAME to movetrics-support.pages.dev and add it as a second custom domain in Cloudflare Pages) or delete it. Recommendation: point it to the new site.
+7. **Tally form dWp68y.** The old contact form. Decide: keep it as a form on the contact page, or retire it in favour of email and WhatsApp (today's site).
+8. **Translations.** German first (question A22).
+9. **Search console.** Add support.movetrics.com to Google Search Console and submit `/sitemap-index.xml`.
+10. **Weekly routine.** Create the scheduled task that runs the weekly update described in CLAUDE.md.
+
+## Done
+
+- 22 Nov 2026: site moved from WordPress to Cloudflare Pages (repo movetrics/support), DNS switched at OVH, 43 old articles migrated with redirects, about 50 new articles written.

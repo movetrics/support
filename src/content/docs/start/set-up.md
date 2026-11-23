@@ -1,0 +1,37 @@
+---
+title: "Set up in 15 minutes"
+description: "From unpacked cartons to your first live force curve, on any device."
+sidebar:
+  order: 3
+---
+
+You need the plates, the FDT, the cables, and one device: a Windows computer with Movetrics Studio, a phone, tablet or Mac with the Movetrics app, or any computer with Chrome, Edge or Firefox for Movetrics Cloud. Not sure which? See [Which app do I use?](/start/which-app/)
+
+## 1. Place the plates
+
+1. Choose a flat, hard, dry floor indoors: concrete, tiles, a sports floor or a rigid platform. Avoid carpet, gym mats and wobbly wooden floors. [Why the floor matters](/hardware/floor-and-levelling/).
+2. Put the plates down side by side with a small gap, so they do not touch each other or anything else. The Movetrics symbol on each plate shows its orientation; point them the same way.
+3. Press each corner. A plate must not rock. If it rocks, move it to a flatter spot.
+
+## 2. Connect the cables
+
+1. Connect the first plate to the FDT's plate port (RJ45) with a plate cable. Connect further plates as shown in [Connect the plates and the FDT](/hardware/connect-plates-and-fdt/).
+2. Push each plug in until it clicks. Route the cables where nobody walks.
+3. If the FDT's battery is low, connect the 12 V adapter.
+
+## 3. Switch on with the plates empty
+
+Press the FDT's power button **with nobody and nothing on the plates**. The plates take their zero when they start; anything standing on them then counts as zero. [More about zero](/hardware/zero-the-plates/).
+
+## 4. Connect your device
+
+- **Windows computer:** connect the USB-C cable, then open Movetrics Studio. [Movetrics Studio](/apps/studio/start-here/)
+- **Phone or tablet:** open the Movetrics app and choose Bluetooth, or USB-C on Android devices that support it. The first Bluetooth connection asks you to pair. [Connect over Bluetooth](/hardware/bluetooth/)
+- **Mac:** connect the USB-C cable and open the Movetrics app.
+- **Browser:** connect the USB-C cable, open Movetrics Cloud in Chrome, Edge or Firefox and start a live recording. [Record in the browser](/apps/cloud-live-capture/)
+
+## 5. Check it works
+
+Stand on the plates, one foot on each. The live view shows your weight split between the plates, and the total should match your body weight. Step off: every value returns to about zero. If not, see [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/).
+
+Now run your [first measurement](/start/first-measurement/).
