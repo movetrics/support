@@ -1,57 +1,43 @@
 ---
-title: "AI-Assisted text: mandatory review and limitations"
-description: "Review automatically generated AI text safely and remove any statement that is incorrect, unsupported, or unsuitable for the recorded context."
+title: "Check the AI text before you share"
+description: "Check the AI-written text in a report, and remove anything wrong, unsupported or out of place."
 sidebar:
   order: 5
 ---
 
-Review automatically generated AI text safely and remove any statement that is incorrect, unsupported, or unsuitable for the recorded context.
+Studio adds AI-written text to the report automatically. It can be wrong. A qualified practitioner must check it before anyone uses or shares the report.
 
-## Applies to
-
-In the current workflow, AI-assisted text is generated automatically as part of the report. It can be wrong. A qualified practitioner must review it before the report is used or shared.
+This page does not cover how the report service sends, stores, keeps, deletes or anonymises data.
 
 ![Warning that automatically generated AI text must be checked against the measured trial](/img/old/movetrics-support-v2-ai-review-warning.webp)
 
-Mandatory AI text review
+## Before you start
 
-![Sanitized report pages used to compare AI-assisted text with tables, graphs, and examination context](/img/old/movetrics-support-v2-studio-report-details-d2bd25adedc5.webp)
-
-Report evidence for human review
-
-## Before you begin
-
-- Confirm the trial itself is usable.
-- Open the saved examination, metrics table, graphs, notes, and generated report together.
-- Make sure the reviewer understands the protocol and the person’s relevant context.
-- Do not infer the report service’s transfer, hosting, storage, retention, deletion, or anonymisation behaviour from this guide; those details are excluded until separately verified.
+- The trial itself is usable. [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
+- Open the saved examination, metrics table, graphs, notes and the report side by side.
+- The person checking knows the protocol and the measured person's relevant context.
 
 ## Steps
 
-1. Review the measured values, units, graphs, and task notes before reading the AI text.
-2. Check every value mentioned in the AI text against the metrics table.
-3. Check every statement about timing, side, phase, or movement against the selected configuration and saved trace.
-4. Remove any formula, reference range, threshold, or comparison that is not present in approved documentation for that report.
-5. Remove causal claims, clinical conclusions, treatment instructions, risk classifications, and unsupported recommendations.
-6. Add necessary context about protocol quality, setup, deviations, and repeat-trial variation.
-7. If the text cannot be verified, exclude it rather than rewriting it as a fact.
-8. The qualified reviewer makes and records the final decision about what may be communicated.
+1. Look at the measured values, units, graphs and task notes before you read the AI text.
+2. Check every value the text mentions against the metrics table.
+3. Check every statement about timing, side, phase or movement against the selected configuration and the saved trace.
+4. Remove any formula, reference range, threshold or comparison that Movetrics' documentation for that report does not contain.
+5. Remove claims about causes, clinical conclusions, treatment instructions, risk ratings and unsupported advice.
+6. Add what the reader needs to know: how well the protocol was followed, the setup, anything that went differently, and how much repeat trials varied.
+7. If you cannot check a statement, leave it out. Do not rewrite it as a fact.
+8. The qualified practitioner decides what may be shared, and notes that decision.
 
-## You should now see
+![Sanitized report pages used to compare AI-assisted text with tables, graphs, and examination context](/img/old/movetrics-support-v2-studio-report-details-d2bd25adedc5.webp)
 
-Any retained AI-assisted text agrees with the measured values, trace, protocol, configuration, and reviewer judgment, with unsupported content removed.
+You should now have AI text, if you keep any, that agrees with the measured values, trace, protocol, configuration and the practitioner's judgement.
 
-## Stop or repeat when
+## Stop and check if
 
-- The AI text conflicts with a value, unit, graph, event sequence, note, or observed task.
-- The reviewer cannot verify a statement from the available evidence.
-- The report would be shared before qualified review is complete.
+- The AI text contradicts a value, unit, graph, order of events, note, or what the person did.
+- The person checking cannot confirm a statement from what is in front of them.
+- Someone wants to share the report before the practitioner has checked it.
 
-## If it does not work
+Then do not rely on the AI wording. Use only the checked measurements and factual notes. If you report an error to support, keep the original report unchanged.
 
-Do not rely on the AI wording. Use the reviewed measured content and factual protocol notes only, and preserve the original generated report when investigating an error.
-
-## Related guides
-
-- [Understand the report layout, tables and graphs](/results/report-layout/)
-- [What Movetrics results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/)
+Related: [Understand the report layout](/results/report-layout/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/)

@@ -1,62 +1,37 @@
 ---
 title: "The report does not generate or open"
-description: "Retry report generation from the saved examination without repeating the physical task or losing the original data."
+description: "Try the report again from the saved examination, without repeating the measurement or losing data."
 sidebar:
   order: 10
 ---
 
-Retry report generation from the saved examination without repeating the physical task or losing the original data.
-
-## Applies to
-
-Use this guide when **Generate report** remains busy, shows an error, or does not open the completed report.
-
-Report generation requires internet access. The saved examination and all other documented Studio functions remain available offline.
+Use this page when **Generate report** stays busy, shows an error, or the report does not open. Making a report needs internet access. The saved examination and everything else in Studio stay available offline. Make reports only from examinations you have checked.
 
 ![Saved examination retained while network and report generation are checked](/img/old/movetrics-support-v2-troubleshoot-report.webp)
 
-Report generation recovery
+## Steps
 
-![Offline Studio work separated from the internet-dependent report-generation step](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
-
-Report-generation connectivity boundary
+1. Wait for the current report attempt to end. Do not start another examination, and do not close Studio unless it has clearly stopped working.
+2. Note the exact message and the time. Cover any Subject details if you take a screenshot.
+3. Check that you can still select the saved examination in **View**.
+4. Check that the computer is online as usual.
+5. When the attempt has ended, go back to **View** and select the same examination again.
+6. Select **Generate report** once, and wait without changing screens or closing Studio.
+7. If **Report** opens, check that it belongs to the selected examination, and save it as usual.
+8. If it fails again, keep the examination and stop trying.
 
 ![Report generation waiting state shown at the bottom of Movetrics Studio](/img/old/movetrics-support-v2-studio-report-progress-0e9f7a2c5883.webp)
 
-Report generation in progress
+You should now see the report for the saved examination, or at least the examination still safe in **View** for a later try.
 
-## Before you begin
+## Contact support if
 
-- Confirm the examination is saved in **View** and has passed the quality review.
-- Do not close Movetrics Studio while a report operation is still active unless the application has clearly failed.
-- Protect any visible Subject information when recording the issue.
+- The wrong report opens, or the report does not match the selected examination.
+- Generation fails a second time, or the same error comes back.
+- You are not sure the internet connection or the report service is working.
 
-## Steps
+Do not repeat the measurement just because the report failed. Send the Studio version, the protocol, the time of the examination, the exact message, and whether the saved examination still opens.
 
-1. Wait for the current report operation to finish; do not start another examination.
-2. Record the exact visible message and the time the problem occurred.
-3. Confirm the saved examination can still be selected in **View**.
-4. Confirm the Windows computer has its normal network connection.
-5. If the current operation has ended, return to **View** and reselect the same examination.
-6. Select **Generate report** once and wait without changing screens or closing the application.
-7. If **Report** opens, verify it belongs to the selected examination and save it normally.
-8. If generation fails again, keep the examination and stop retrying.
+![Offline Studio work separated from the internet-dependent report-generation step](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
 
-## You should now see
-
-The report opens for the saved examination, or the intact examination remains available for later generation.
-
-## Stop or repeat when
-
-- The wrong report opens or report content conflicts with the selected examination.
-- Generation fails a second time or shows a repeated error.
-- The network route or service status is uncertain.
-
-## If it does not work
-
-Do not repeat the physical measurement solely because reporting failed. Record the software version, protocol, examination time, exact message, and whether the saved examination still opens.
-
-## Related guides
-
-- [Generate and save a report](/results/generate-and-save-a-report/)
-- [Prepare a useful support request](/contact/prepare-a-support-request/)
+Related: [Generate and save a report](/results/generate-and-save-a-report/) · [Prepare a useful support request](/contact/prepare-a-support-request/)

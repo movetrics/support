@@ -1,60 +1,45 @@
 ---
-title: "Review and annotate a saved examination"
-description: "Confirm that a saved examination belongs to the intended task and record the context needed to review it later."
+title: "Review and add notes to a saved examination"
+description: "Check that a saved examination is the one you meant, and note what someone needs to understand it later."
 sidebar:
   order: 9
 ---
 
-Confirm that a saved examination belongs to the intended task and record the context needed to review it later.
-
-## Applies to
-
-Use **View** immediately after recording and before generating a report or exporting data.
+Do this in **View** straight after recording, before you make a report or export data.
 
 ![View area with saved examination selection, playback controls, traces, examiner, and notes](/img/old/movetrics-support-v2-review-ad25d226349a.webp)
 
-Saved examination review
+## Before you start
 
-![Saved examination playback with time position, exact channel values, and platform controls](/img/old/movetrics-support-v2-studio-review-playback-39f113db33b6.webp)
-
-Playback and value inspection
-
-![Sanitized saved-examination details used to verify context before reporting](/img/old/movetrics-support-v2-studio-saved-examination-2f27d3364024.webp)
-
-Saved-examination details
-
-## Before you begin
-
-- Recall what happened during the task, including any coaching, hesitation, missed contact, assistance, or interruption.
-- Know the planned protocol conditions and your organisation’s rules for free-text notes.
+- Remember what happened during the task: coaching, hesitation, a missed plate, help from someone, an interruption.
+- Know the planned test conditions and your organisation's rules for free-text notes.
 
 ## Steps
 
 1. Open **View**.
-2. Select the intended examination and verify its date, time, duration, protocol, project, Subject, and configuration.
-3. Enter or confirm the examiner.
-4. Add concise notes describing the setup and instructions that affect later review.
-5. Record any deviation, unexpected support, equipment change, or reason a trial will be repeated.
-6. Use playback, the time slider, and zoom controls to inspect the saved signals.
-7. Compare the available **Platform 1**, **Platform 2**, and **Combined** traces where relevant.
-8. Check that visible contact and movement events match what you observed.
-9. Save the notes before selecting another examination.
+2. Select the examination and check its date, time, duration, protocol, project, Subject and configuration.
+3. Enter or check the examiner.
+4. Add short notes on the setup and instructions that matter for later review.
+5. Note anything that went differently: unexpected support, a change of equipment, or why you will repeat the trial.
+6. Use play, the time slider and zoom to go through the saved signals.
+7. Compare **Platform 1**, **Platform 2** and **Combined** where it helps.
+8. Check that the contacts and movements in the trace match what you saw.
+9. Save the notes before you select another examination.
 
-## You should now see
+![Saved examination playback with time position, exact channel values, and platform controls](/img/old/movetrics-support-v2-studio-review-playback-39f113db33b6.webp)
 
-The intended examination is selected, the trace represents the observed task, and its examiner and notes make the setup and any deviation understandable.
+![Sanitized saved-examination details used to verify context before reporting](/img/old/movetrics-support-v2-studio-saved-examination-2f27d3364024.webp)
 
-## Stop or repeat when
+You should now see the right examination selected, a trace that shows the task the person did, and notes that explain the setup and anything that went differently.
 
-- The wrong Subject, protocol, configuration, or examination is selected.
-- The trace, platform assignment, standing weight, or event sequence looks implausible.
-- Notes would include unnecessary sensitive information.
+## Stop and check if
+
+- The wrong Subject, protocol, configuration or examination is selected.
+- The trace, which plate took which foot, the standing weight or the order of events does not make sense.
+- The notes would include personal details nobody needs.
 
 ## If it does not work
 
-Do not generate a report from an uncertain trial. Preserve the examination, write down the discrepancy outside the Subject free-text fields if needed, and repeat the physical task only when it is safe and necessary.
+Do not make a report from a trial you are unsure of. Keep the examination. If you need to note the problem, write it outside the Subject's free-text fields. Repeat the task only when it is safe and needed.
 
-## Related guides
-
-- [Decide whether a recorded trial is usable](/results/decide-whether-a-trial-is-usable/)
-- [Generate and save a report](/results/generate-and-save-a-report/)
+Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [Generate and save a report](/results/generate-and-save-a-report/)

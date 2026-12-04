@@ -1,53 +1,40 @@
 ---
 title: "What Movetrics results can and cannot tell you"
-description: "Describe a Movetrics result at the level supported by the recorded task, trace, and approved documentation."
+description: "Describe a result at the level the task and the trace support, and leave the judgement to a professional."
 sidebar:
   order: 1
 ---
 
-Describe a Movetrics result at the level supported by the recorded task, trace, and approved documentation.
+A Movetrics result describes what the plates measured during one task. It does not say why, or what it means for the person. That judgement stays with you and your professional context.
 
-## Applies to
-
-Use these boundaries when reviewing, teaching from, comparing, or communicating any Movetrics result.
+Movetrics systems measure forces and moments, calculate metrics and display them, for sport, research, education, and practitioner-led training and rehabilitation. They are not medical devices. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement.
 
 ![Three review layers showing recorded task, measured output, and professional interpretation](/img/old/movetrics-support-v2-interpretation-boundaries.webp)
 
-Result interpretation boundaries
+## Before you describe a result
 
-## Before you begin
+- The trial is usable, and the setup, protocol and notes are complete. [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
+- You looked at the trace, table, graph, units and configuration before reading any generated text.
+- For a comparison, the conditions were the same.
 
-- Confirm the trial is usable and the setup, protocol, and notes are complete.
-- Review the trace, table, graph, units, and configuration before reading generated text.
-- Check whether the intended comparison uses equivalent conditions.
+## How to describe it
 
-## Steps
+1. Start with what happened: the task, the configuration, the instructions to the person, and the conditions.
+2. Describe only the values and patterns in the output you checked, with their names and units as shown.
+3. Name the plates as the selected configuration does. Do not assume left and right.
+4. To compare trials, check that the protocol, setup, instructions, footwear, equipment and your checks were the same.
+5. Keep a difference you see apart from what might explain it. The measurement alone does not show a cause.
+6. Colours and ranges on screen help you compare recordings. They are not norms or reference values for a person.
+7. Do not turn a result into a clinical conclusion, a treatment decision or a prediction of risk for the person.
+8. Do not claim a regulatory status, an accuracy, or agreement with another system.
+9. For decisions beyond the measurement, rely on a qualified practitioner's judgement and other relevant information.
 
-1. Begin with what happened: name the task, configuration, person instructions, and relevant conditions.
-2. Describe only values and patterns shown in the reviewed output, using their displayed names and units.
-3. State the platform assignment from the selected configuration rather than assuming left and right.
-4. When comparing trials, confirm protocol, setup, instructions, footwear, equipment, and review criteria are equivalent.
-5. Separate an observed difference from its possible explanation. The measurement alone does not establish a cause.
-6. Do not read displayed colours or ranges as reference values for a person. They help you compare recordings; they are not norms.
-7. Do not turn a result into a clinical conclusion, treatment decision, or personal risk prediction.
-8. Do not claim regulatory status, system accuracy, or agreement with another system unless current approved evidence supports the exact statement.
-9. Use qualified practitioner judgment and other relevant information for decisions beyond the recorded measurement.
+## Stop and check if
 
-## You should now see
+- A conclusion depends on a formula, range, threshold or comparison that nobody has checked.
+- A table, graph, unit, trace or text contradicts another part of the same examination.
+- You are not sure about the setup or the quality of the trial.
 
-A factual description that states the task and measured output, separates observation from interpretation, and makes its limitations clear.
+Then say less: describe only the task and the measured values, or leave the result unexplained until you have what is missing. Never fill a gap with generated text.
 
-## Stop or repeat when
-
-- A conclusion depends on an unverified formula, reference range, threshold, or comparison.
-- A table, graph, unit, trace, or text statement conflicts with another part of the same examination.
-- The trial setup or quality is uncertain.
-
-## If it does not work
-
-Reduce the statement to the verified task and displayed measurement, or leave the result uninterpreted until the missing evidence is available. Never fill an evidence gap with generated text.
-
-## Related guides
-
-- [Decide whether a recorded trial is usable](/results/decide-whether-a-trial-is-usable/)
-- [AI-Assisted text: mandatory review and limitations](/results/ai-text-review/)
+Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [Check the AI text before you share](/results/ai-text-review/)

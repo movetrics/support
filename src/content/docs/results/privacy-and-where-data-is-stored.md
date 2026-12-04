@@ -7,7 +7,7 @@ sidebar:
 
 ## On your own devices
 
-The Movetrics app and Movetrics Studio keep recordings on the device or computer they were made on. Nothing leaves it unless you export it or upload it to Movetrics Cloud. Video recorded in the app stays on the device unless you export it.
+The Movetrics app and Movetrics Studio keep recordings on the device or computer they were made on. Nothing leaves it unless you export it, upload it to Movetrics Cloud, or make a report in Studio: report making uses an online service, so the data for that report goes to it. Video recorded in the app stays on the device unless you export it.
 
 ## In Movetrics Cloud
 

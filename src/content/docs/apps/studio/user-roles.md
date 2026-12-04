@@ -1,49 +1,29 @@
 ---
-title: "User roles and what each role may change"
-description: "Know which routine tasks you may complete and which changes require an authorised specialist."
+title: "Who does what in Studio"
+description: "Which everyday tasks you do yourself, and which changes only Movetrics makes."
 sidebar:
   order: 20
 ---
 
-Know which routine tasks you may complete and which changes require an authorised specialist.
+Your organisation decides who does which job. Follow its rules for access to Subject records and exports.
 
-## Applies to
+![Responsibilities of the person who runs the test, the person who manages Studio, the practitioner, and Movetrics, shown separately](/img/old/movetrics-support-v2-user-roles.webp)
 
-Use these boundaries whenever you operate Movetrics Studio, manage records, interpret a report, or troubleshoot the installed system.
+## The roles
 
-![Operator, customer administrator, qualified practitioner, and Movetrics responsibilities shown separately](/img/old/movetrics-support-v2-user-roles.webp)
+1. **The person who runs the test** prepares the area and the person, selects the project and protocol, follows the wizard, checks the trial, and writes the notes.
+2. **The person who manages Studio at your site** creates and links projects and Subjects, selects the plate configurations for your room, edits examiner notes, saves reports, exports data, and notes the installed versions.
+3. **The practitioner** reviews the protocol, trace, results, context and the AI text in the report before explaining a result to anyone.
+4. **Movetrics** calibrates the plates, at delivery and at every TRU Check. No user calibrates them.
+5. **Movetrics** also handles installation, licensing, firmware, database migration or recovery, service settings, data-service settings, and any update or rollback beyond the normal steps on this site.
 
-Movetrics user roles
+Display options in **Preferences** may be changed when your site allows it. They change the screen only, never the stored measurements.
 
-## Before you begin
+## Stop and check if
 
-- Confirm which role your organisation has assigned to you.
-- Follow your organisation’s rules for access to Subject records and exports.
+- You are asked to change calibration, firmware, licensing, the database, data-service or service settings without written permission.
+- You are not sure whether a task is part of your role.
 
-## Steps
+Stop before you change anything. Leave the configuration as it is and note what needs doing, on which system, and why, so it can be checked safely. Contact support if the change is one only Movetrics makes.
 
-1. An **operator** prepares the area and person, selects the correct project and protocol, follows the wizard, reviews trial quality, and records notes.
-2. A **customer administrator** may create and link projects and Subjects, select approved configurations, edit examiner notes, save reports, export data, and record installed version information.
-3. A **qualified practitioner** reviews the protocol, trace, results, context, and automatically generated AI text before communicating an interpretation.
-4. Calibration is done by Movetrics, at delivery and at every TRU Check. No user role calibrates the plates.
-5. Movetrics handles installation, licensing, firmware, database migration or recovery, calibration, service interfaces, data-service settings, and any update or rollback outside an approved customer procedure.
-6. Normal display preferences may be changed when your customer policy allows them. Display changes must not be treated as changes to stored measurements.
-7. If a requested action falls outside your role, stop before making the change and record what needs to be done.
-
-## You should now see
-
-Each requested task has one clear owner, and routine users can work without entering protected service areas.
-
-## Stop or repeat when
-
-- You are asked to change calibration, firmware, licensing, database, data-service, or service-interface settings without written authorisation.
-- Your role or the approved procedure is unclear.
-
-## If it does not work
-
-Leave the current configuration unchanged. Record the request, the affected system, and the reason the change is needed so it can be reviewed safely.
-
-## Related guides
-
-- [Find the installed versions](/apps/studio/find-installed-versions/)
-- [Zero and calibration, what is different](/hardware/tare-and-calibration/)
+Related: [Find the installed versions](/apps/studio/find-installed-versions/) · [Zero and calibration, what is different](/hardware/tare-and-calibration/)

@@ -1,53 +1,40 @@
 ---
 title: "Before every measurement"
-description: "Confirm that the equipment, room, software selection, and person are ready before recording begins."
+description: "Check the equipment, the room, the software and the person before you record."
 sidebar:
   order: 1
 ---
 
-Confirm that the equipment, room, software selection, and person are ready before recording begins.
-
-## Applies to
-
-Complete this check before every structured examination and every Free Recording.
+Run this check before every guided examination and every free recording. It takes a minute.
 
 ![Operator checking plates, cables, configuration, test area, and person readiness](/img/old/movetrics-support-v2-pre-measurement-check.webp)
 
-Pre-measurement safety and quality check
+## Before you start
 
-## Before you begin
-
-- Read the full protocol and prepare its required space, chair, box, visual target, or spotter.
-- Ask the person being measured to wait off the force plates.
+- Read the test page and set up what it needs: space, a chair, a box, a target to look at, or someone to spot.
+- Ask the person you measure to wait off the plates.
 
 ## Steps
 
-1. Inspect the F1-3D force plates, Force Data Terminal, cables, and connectors. Check for damage, looseness, moisture, or contamination.
-2. Press gently at the plate corners to confirm that no plate rocks or slides.
-3. Remove obstacles and trip hazards from the task, landing, approach, and exit areas.
-4. Confirm the plate position, order, and marked orientation match the configuration selected in Movetrics Studio.
-5. Confirm the correct project, Subject, configuration, and examination on **Home**.
-6. Explain the complete task in plain language and ask the person to repeat the key instruction back to you.
-7. Decide whether the person can perform the task safely and whether a spotter or additional safeguard is needed.
-8. Confirm footwear, stance, equipment, and environmental conditions match the planned protocol.
-9. Make sure nothing touches any force plate before starting tare.
+1. Look over the F1-3D plates, the FDT (Force Data Terminal), the cables and the plugs. Check for damage, loose parts, moisture or dirt.
+2. Press gently on each plate corner. No plate may rock or slide.
+3. Clear obstacles and trip hazards from where the person starts, moves, lands and leaves.
+4. Check that the plates' position, order and orientation marks match the configuration selected in Movetrics Studio.
+5. On **Home**, check the project, Subject, configuration and examination.
+6. Explain the whole task in plain words and ask the person to repeat the key instruction back to you.
+7. Decide whether the person can do the task safely, and whether they need someone to spot them or another safeguard.
+8. Check that footwear, stance, equipment and room match what you planned.
+9. Make sure nothing touches any plate before tare starts.
 
-## You should now see
+You should now have a clear test area, steady and empty plates, software that matches the plates on the floor, and a person who understands the task.
 
-The test area is clear, every plate is stable and unloaded, the software selections match the physical setup, and the person understands the task.
+## Do not start if
 
-## Stop or repeat when
-
-- The person feels unsafe, unwell, or cannot follow the task.
+- The person feels unsafe or unwell, or cannot follow the task.
 - A plate rocks, slides, or does not match the selected configuration.
-- Any component is damaged, wet, or loose.
-- Tare or the displayed standing weight remains implausible after a clean repeat.
+- Any part is damaged, wet or loose.
+- Tare or the standing weight still looks wrong after a clean repeat. [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/)
 
-## If it does not work
+If a check fails, do not work around it. Do not measure with that setup, and note which check failed.
 
-Do not improvise a setup or bypass a failed check. Remove the system from use for that measurement and record the exact failed check.
-
-## Related guides
-
-- [Position and orient the plates](/hardware/position-and-orient-the-plates/)
-- [Select and verify a force-plate configuration](/apps/studio/plate-configuration/)
+Related: [Position and orient the plates](/hardware/position-and-orient-the-plates/) · [Select and check the plate configuration](/apps/studio/plate-configuration/)

@@ -1,61 +1,46 @@
 ---
-title: "Select and verify a force-plate configuration"
-description: "Match Movetrics Studio to the physical force-plate layout before recording."
+title: "Select and check the plate configuration"
+description: "Make sure Studio's plate layout matches the plates on the floor before you record."
 sidebar:
   order: 6
 ---
 
-Match Movetrics Studio to the physical force-plate layout before recording.
-
-## Applies to
-
-Use an existing right configuration. Platform numbers do not have a fixed universal left/right assignment; the selected configuration defines their positions and orientation.
+The plate configuration tells Studio where each plate lies and which way it points. Plate numbers have no fixed left or right: the configuration you select decides. Use a configuration that already exists for your room.
 
 ![Configuration view matched to the physical platform numbers, positions, and orientations](/img/old/movetrics-support-v2-configuration-2c053cf954d6.webp)
 
-Force-plate configuration check
+## Before you start
 
-![Saved force-plate configurations available for selection and project linking](/img/old/movetrics-support-v2-studio-configuration-list-0defb6b1b453.webp)
-
-Saved configuration list
-
-![Configuration editor showing platform positions and orientation in the saved layout](/img/old/movetrics-support-v2-studio-configuration-editor-1d18fc6af39e.webp)
-
-Force-plate layout editor
-
-## Before you begin
-
-- Place the F1-3D force plates on a stable surface in the intended approved layout.
-- Identify each physical platform number and marked orientation.
-- Know the walking direction for gait or the stance arrangement for the selected task.
+- Place the F1-3D plates on a steady floor, in the layout for your room. [Position and orient the plates](/hardware/position-and-orient-the-plates/)
+- Find each plate's number and its orientation mark.
+- Know the walking direction for gait, or where each foot goes for the test.
 
 ## Steps
 
-1. Open **Home** and locate the configuration selection.
-2. Select the right configuration intended for the task.
-3. Open its layout view in **Database** if you need to inspect the geometry.
-4. Compare each displayed platform number with the corresponding physical plate.
-5. Compare the displayed orientation with the marked orientation on each plate.
-6. For adjacent tasks, verify which configured platform receives each foot. Do not assume a platform-to-side mapping.
-7. For gait, verify the approach direction and the sequence in which the person will contact the plates.
-8. If Movetrics Studio asks for a restart after a configuration change, save work, restart, and select the configuration again before measuring.
-9. Return to **Home** and confirm the final selection.
+1. On **Home**, find the configuration selection.
+2. Select the configuration for the test.
+3. To see its layout, open it in **Database**.
+4. Compare each plate number on screen with the plate on the floor.
+5. Compare the orientation on screen with the mark on each plate.
+6. For tests with one foot on each plate, check which plate takes which foot. Do not assume which number is left or right.
+7. For gait, check the walking direction and the order in which the person will step on the plates.
+8. If Studio asks for a restart after a configuration change, save your work, restart, and select the configuration again before you measure.
+9. Go back to **Home** and check the final selection.
 
-## You should now see
+![Saved force-plate configurations available for selection and project linking](/img/old/movetrics-support-v2-studio-configuration-list-0defb6b1b453.webp)
 
-The selected software layout and the physical plate arrangement match in number, position, orientation, and task direction.
+![Configuration editor showing platform positions and orientation in the saved layout](/img/old/movetrics-support-v2-studio-configuration-editor-1d18fc6af39e.webp)
 
-## Stop or repeat when
+You should now see the same plate numbers, positions, orientation and direction on screen as on the floor.
 
-- A platform number, position, orientation, or direction does not match.
-- The required right configuration is missing.
-- A restart is requested but has not been completed.
+## Stop and check if
+
+- A plate number, position, orientation or direction does not match.
+- The configuration you need is missing.
+- Studio asked for a restart and you have not restarted yet.
 
 ## If it does not work
 
-Do not edit calibration or create an improvised layout. Keep the plates unloaded and ask an authorised administrator to select or verify the right configuration.
+Do not change the calibration or make up a new layout. Keep the plates empty and ask the person who manages Studio at your site to select or check the configuration. Contact support if it still does not match.
 
-## Related guides
-
-- [Position and orient the plates](/hardware/position-and-orient-the-plates/)
-- [The measurement wizard does not advance](/troubleshooting/measurement-wizard-does-not-advance/)
+Related: [Position and orient the plates](/hardware/position-and-orient-the-plates/) · [The measurement wizard does not advance](/troubleshooting/measurement-wizard-does-not-advance/)

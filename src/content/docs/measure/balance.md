@@ -1,57 +1,47 @@
 ---
 title: "Balance (quiet standing)"
-description: "Record quiet standing under one clearly documented stance, visual, footwear, and duration condition."
+description: "Record quiet standing with one stance, eyes condition, footwear and duration, noted every time."
 sidebar:
   order: 6
 ---
 
-Record quiet standing under one clearly documented stance, visual, footwear, and duration condition.
+The person stands as still as they comfortably can, in one agreed position. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
 
-## Applies to
-
-These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again. Use the **Static Balance** examination tile and the right configuration. Compare only trials with equivalent conditions.
+Use the **Static Balance** tile and the configuration for your room. Compare only trials made under the same conditions.
 
 ![Person standing quietly in a documented stance with a spotter positioned safely nearby](/img/old/movetrics-support-v2-protocol-static-balance.webp)
 
-Static Balance setup
+## Before you start
 
-## Before you begin
+- Decide the stance, foot position, footwear, eyes open or closed, duration, and what support is allowed.
+- For eyes open, give the person a clear target to look at.
+- Place a spotter where they can help without touching a plate.
+- The plates are steady, empty and match the selected configuration.
+- On **Home**, the project, Subject, configuration and **Static Balance** examination are selected.
 
-- Decide the stance, foot position, footwear, visual condition, duration, and permitted support before starting.
-- Provide a clear visual target for an eyes-open condition.
-- Position a spotter so support can be given without touching a force plate.
-- Confirm the plates are stable, unloaded, and matched to the selected configuration.
-- Select the correct project, Subject, configuration, and **Static Balance** examination.
-- Cue the person: “Stand as still as you comfortably can in the agreed position. Keep your head level and follow the eyes-open or eyes-closed instruction until I tell you the trial is finished.”
+**Cue:** "Stand as still as you comfortably can in the agreed position. Keep your head level and follow the eyes-open or eyes-closed instruction until I tell you the trial is finished."
 
 ## Steps
 
-1. Record the full condition in the examination notes before measurement.
+1. Write the full condition in the examination notes before you measure.
 2. Select the **Static Balance** tile to open **Measure**.
-3. Keep every plate completely unloaded during tare.
-4. When prompted, help the person place each foot in the agreed position without disturbing the plates.
-5. Allow the person to settle and confirm the stance is correct.
-6. Start the documented visual condition and avoid extra coaching during recording.
-7. Observe the person continuously and end the condition safely when prompted.
-8. Wait until the wizard permits movement, then assist the person off if needed.
-9. In **View**, confirm the recorded interval matches the stable part of the documented condition.
-10. Record stance, footwear, visual condition, duration, support, interruption, and any reason for repetition.
+3. Keep every plate empty during tare.
+4. When the wizard asks, help the person place each foot in the agreed position without bumping the plates.
+5. Let the person settle, and check the stance.
+6. Start the agreed eyes condition. Do not coach during the recording.
+7. Watch the person the whole time, and end the condition safely when the wizard says so.
+8. Wait until the wizard says the person can move, then help them off if needed.
+9. In **View**, check that the recording covers the steady part of the agreed condition.
+10. In the notes, record stance, footwear, eyes condition, duration, support, any interruption, and why you repeated a trial.
 
-## You should now see
+You should now see one saved balance trial with its condition noted and no unplanned change of stance, eyes or support.
 
-One saved balance trial with the exact condition documented and no unplanned change in stance, vision, or support.
+## Repeat the trial if
 
-## Stop or repeat when
+- The person felt unsafe, stepped, changed stance, talked, or could not hold the condition.
+- The eyes opened during an eyes-closed condition, or the person used support you did not plan.
+- The trial was interrupted, or the recording does not match what you saw.
 
-- The person feels unsafe, steps, changes stance, talks, or cannot maintain the condition.
-- Eyes open during an eyes-closed condition or unexpected support is used.
-- The trial is interrupted or the recorded interval does not match the observed condition.
+If any of this happens, end the condition at once and steady the person. Safety comes before finishing the recording. Repeat only when the practitioner confirms a safe, clearly defined condition.
 
-## If it does not work
-
-End the condition immediately and stabilise the person. Do not prioritise completing the recording over safety. Repeat only after the practitioner confirms a safe, clearly defined condition.
-
-## Related guides
-
-- [Before every measurement](/measure/before-every-measurement/)
-- [Decide whether a recorded trial is usable](/results/decide-whether-a-trial-is-usable/)
+Related: [Before every measurement](/measure/before-every-measurement/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
