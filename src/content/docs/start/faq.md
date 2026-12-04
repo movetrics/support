@@ -87,19 +87,19 @@ On the label on each plate and on the FDT. [Find the serial number](/hardware/se
 ## FDT, battery and connections
 
 ### How do I switch the FDT on?
-Press the power button, with the plates empty. [Switch on and off](/hardware/start-up-and-shut-down/)
+Set its power switch to on, with the plates empty. [Switch on and off](/hardware/start-up-and-shut-down/)
 
 ### Why must the plates be empty when I switch on?
 The plates take their zero when they start. Weight on them then counts as zero. [Zero the plates](/hardware/zero-the-plates/)
 
 ### How do I charge the FDT, and how long does it last?
-With the 12 V adapter, or over USB-C from the computer. A charge lasts a typical session of several hours with two plates. [Battery and charging](/hardware/battery-and-charging/)
+With the 12 V adapter, or over USB-C from the computer (1 to 5 hours for a full charge, depending on the computer's port). A full charge lasts about 4 hours of streaming. Charge for at least 30 minutes before a session. [Battery and charging](/hardware/battery-and-charging/)
 
 ### Can I measure while it charges?
-Yes, keep the 12 V adapter connected for long sessions. [Battery and charging](/hardware/battery-and-charging/)
+Yes, over the 12 V adapter or USB-C. Keep the adapter connected for sessions longer than about 4 hours. [Battery and charging](/hardware/battery-and-charging/)
 
 ### The FDT switched itself off.
-It sleeps after a few minutes without a connected app, or the battery is low. Press the power button; charge it. [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/)
+It sleeps after 10 minutes without a connected app, or the battery is low. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty. If it stays dark, charge it. [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/)
 
 ### How do I connect my phone?
 Bluetooth: open the Movetrics app, pick Movetrics-BLE, accept the pairing. [Connect over Bluetooth](/hardware/bluetooth/)
@@ -134,7 +134,7 @@ One press restarts the FDT and opens Bluetooth pairing for two minutes. Two pres
 Countermovement jump, squat jump, drop jump, balance, sit to stand, gait, free recording, and Lift for squats and deadlifts. [Measurements](/measure/before-every-measurement/)
 
 ### When do I zero?
-When the FDT starts, before each test or session, and after moving a plate. [Zero the plates](/hardware/zero-the-plates/)
+The FDT zeroes when it starts and before each test; keep the plates empty at those moments. Zero again after moving a plate. [Zero the plates](/hardware/zero-the-plates/)
 
 ### What is the difference between zero and calibration?
 You zero before you measure; we calibrate at delivery and every TRU Check. [Zero and calibration](/hardware/tare-and-calibration/)

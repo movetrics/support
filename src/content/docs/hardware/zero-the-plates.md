@@ -9,8 +9,8 @@ Zeroing, also called tare, tells the plates "this is nothing". Everything the pl
 
 ## When to zero
 
-- The FDT zeroes the plates when it starts, so **switch it on with the plates empty**.
-- **Before each test or session**, because temperature, a moved cable or a bumped plate shifts the zero slightly over time. Guided tests in Movetrics Studio and the Movetrics app ask for it as their first step.
+- **When the FDT starts.** It zeroes the plates itself, so **switch it on with the plates empty**.
+- **Before each test.** Every test starts with a zero, because temperature, a moved cable or a bumped plate shifts the zero slightly over time. Keep the plates empty until the software says the zero is done.
 - **After you moved a plate**, changed a cable, or put something on a plate and took it off again.
 
 ## How to zero

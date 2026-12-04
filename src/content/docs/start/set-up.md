@@ -15,13 +15,13 @@ You need the plates, the FDT, the cables, and one device: a Windows computer wit
 
 ## 2. Connect the cables
 
-1. Connect the first plate to the FDT's plate port (RJ45) with a plate cable. Connect further plates as shown in [Connect the plates and the FDT](/hardware/connect-plates-and-fdt/).
+1. Connect plate 1 to the FDT's plate port (RJ45) with a plate cable, then plate 2 to plate 1. Only plate 1 connects to the FDT. More plates: see [Connect the plates and the FDT](/hardware/connect-plates-and-fdt/).
 2. Push each plug in until it clicks. Route the cables where nobody walks.
-3. If the FDT's battery is low, connect the 12 V adapter.
+3. If the FDT's battery is low, connect the 12 V adapter and let it charge for at least 30 minutes before you measure. You can measure while it charges.
 
 ## 3. Switch on with the plates empty
 
-Press the FDT's power button **with nobody and nothing on the plates**. The plates take their zero when they start; anything standing on them then counts as zero. [More about zero](/hardware/zero-the-plates/).
+Set the FDT's power switch to on **with nobody and nothing on the plates**. The plates take their zero when they start; anything standing on them then counts as zero. [More about zero](/hardware/zero-the-plates/).
 
 ## 4. Connect your device
 

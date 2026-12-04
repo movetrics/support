@@ -10,14 +10,14 @@ Each question below says which article waits on the answer.
 
 ### Hardware and the FDT
 
-1. **Battery.** How long does the FDT run on one charge while streaming, and how long does a full charge take?
-   May it measure while it charges? *(hardware/battery-and-charging, troubleshooting/fdt-does-not-switch-on-or-charge)*
-2. **Power button.** Is there one press to switch on and a long press to switch off? Is there a sleep mode, and how does it wake? *(hardware/start-up-and-shut-down)*
+1. ~~**Battery.**~~ Answered by Marius 4 Dec 2026; see Done.
+2. ~~**Power button.**~~ Answered by Marius 4 Dec 2026; see Done.
 3. **LEDs.** What does each LED colour and blink pattern mean (on, charging, Bluetooth paired, streaming, error)?
    A small table would answer a large share of real calls. *(hardware/fdt, troubleshooting/start-here)*
-4. **Zero at start-up.** Does the FDT zero the plates when it starts (the reason we say "keep the plates empty when you switch on")? *(hardware/zero-the-plates, troubleshooting/empty-plates-show-force)*
+   Checked 4 Dec 2026: the firmware and SDK do not say. The FDT firmware drives no status light in normal use (it only blinks a board LED while waiting for a firmware install), so any light on the case comes from the hardware itself. **Saad.**
+4. ~~**Zero at start-up.**~~ Answered by Marius 4 Dec 2026; see Done.
 5. **Serial numbers.** Where exactly is the label on a plate and on the FDT, and what does the number look like? A photo of each would help. *(hardware/serial-numbers)*
-6. **Cables.** How do multiple plates connect: each plate to the FDT, or plate to plate? Which cable lengths ship, and are longer ones available? *(hardware/connect-plates-and-fdt, hardware/multiple-plates)*
+6. **Cables.** Answered 4 Dec 2026: daisy chain, only plate 1 connects to the FDT. Still open for **Saad**: which cable lengths ship, and are longer ones available? *(hardware/connect-plates-and-fdt)*
 7. **Bluetooth pairing.** Do customer FDTs have the bridge 1.4.1 behaviour (pairing open for 2 minutes after one press of the reset button, 3 remembered devices, two presses within 10 s forget all)?
    Where is the reset button, and does pressing it interrupt a recording? The article already tells customers to press it once to pair. *(hardware/bluetooth, troubleshooting/bluetooth-does-not-connect)*
 8. **Floor.** What floor tilt and unevenness can the plates tolerate before readings suffer (Saad)? *(hardware/floor-and-levelling)*
@@ -59,5 +59,7 @@ Each question below says which article waits on the answer.
 10. **Weekly routine.** Create the scheduled task that runs the weekly update described in CLAUDE.md.
 
 ## Done
+
+- 4 Dec 2026 (Marius): **Battery** about 4 h of streaming per charge; measuring while charging is fine; full charge over USB-C takes 1 to 5 h depending on the computer's port; the 12 V adapter charges directly; charge at least 30 min before a session; a very low battery makes streaming unreliable. **Power** is an on/off switch, no long press. **Sleep** after 10 min without a host command while not streaming (firmware analysis; any command wakes it, Bluetooth is off while asleep). **Zero** at start-up and before each test. **Cables** daisy chain, only plate 1 to the FDT, FDT to the computer by USB-C.
 
 - 22 Nov 2026: site moved from WordPress to Cloudflare Pages (repo movetrics/support), DNS switched at OVH, 43 old articles migrated with redirects, about 50 new articles written.

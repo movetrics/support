@@ -9,11 +9,11 @@ sidebar:
 
 ## The plate cables
 
-Every plate gets its data and its power through a shielded network cable with RJ45 plugs. All plates of a system share one cable path from the FDT's single plate port: the first plate connects to the FDT, and each further plate connects to the plate before it, as shown in the drawing and on your quick-start card.
+Every plate gets its data and its power through a shielded network cable with RJ45 plugs. The plates are connected to each other in a chain (a daisy chain). **Only plate 1 connects to the FDT**; plate 2 connects to plate 1, plate 3 to plate 2, and so on. The FDT then connects to your computer with the USB-C cable, or to a phone or tablet over Bluetooth.
 
 1. Switch the FDT off.
-2. Connect the plate cable from the FDT's RJ45 port to the first plate.
-3. Connect each further plate to the one before it.
+2. Connect a plate cable from the FDT's RJ45 port to plate 1.
+3. Connect plate 2 to plate 1, then each further plate to the one before it. No other plate connects to the FDT.
 4. Push each plug in until it clicks. Pull gently on the plug body, not the cable, to check it holds.
 5. Lay the cables flat, without tension and without sharp bends, out of walkways and landing areas. Use only the supplied shielded cables; the total length may be up to 25 m.
 
