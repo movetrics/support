@@ -43,7 +43,7 @@ F1-3D 20 kg, F1-3D S 10 kg. Lift an F1-3D with two people. [F1-3D](/hardware/f1-
 Flat, hard and dry: concrete, tiles, a hard sports floor. Not carpet or mats. [Floor and levelling](/hardware/floor-and-levelling/)
 
 ### Do I have to level the plates?
-No adjustable feet, no spirit level needed on a normal flat floor. They must not rock, and you zero them where they stand. [Floor and levelling](/hardware/floor-and-levelling/)
+No adjustable feet, no spirit level needed on a normal flat floor. Slight unevenness is compensated. They must sit firmly and not rock: if a sheet of paper slides under an edge, move the plate. Then zero them where they stand. [Floor and levelling](/hardware/floor-and-levelling/)
 
 ### Can I use them outdoors?
 No. Indoors only, dry, between 10 and 35 °C. [Safe use](/start/safety/)
