@@ -31,8 +31,8 @@ Each question below says which article waits on the answer.
 14. ~~**Button names.**~~ Answered 4 Dec 2026 from the Android app's labels and Marius: Home > Use USB-C / Use Bluetooth; zero automatic before streaming, Lab > Zero plates > Zero now; Share recording > Data as CSV / Chart as image (PNG) / Everything as ZIP; Team > Share as CSV; Studio exports with the CSV and C3D icons. "Change" in the app changes the session context, not the FDT (site fixed). Check again when the Apple apps ship. Cloud's labels still unchecked.
 15. ~~**Movetrics Play.**~~ Answered 4 Dec 2026 (Marius): a separate product, not included; games depend on the application and can be custom.
 16. **Studio.** Licence answered 4 Dec 2026 (Marius): activated or moved with an activation key we provide; customers ask support to move it. Still open for **Saad**: which installer and USB driver Studio needs today. *(apps/studio/install)*
-17. **Cloud names.** Exact labels in Cloud for invite, trash, restore, download and delete account. *(apps/cloud-team-and-people, results/delete-your-data)*
-18. **Cloud plans and prices.** Confirm Free / Pro EUR 29 / Class EUR 290 per month (or year?) and what each includes before the site names numbers. Today the page lists the plans without prices. *(buying/cloud-plans)*
+17. ~~**Cloud names.**~~ Answered 4 Dec 2026 from movetrics/cloud main: Account > Members > Invite; Move to trash; Trash (30 days) > Put back / Delete now…; Download; Account > Delete your account > Delete… (typed confirmation + password); Download my account records. Workspace deletion only via support.
+18. ~~**Cloud plans and prices.**~~ Answered 4 Dec 2026 (Marius): no prices defined; Cloud is free in the beta. The site names no plans or prices. Update when prices exist.
 19. **Data processing agreement.** Do we offer a DPA (Auftragsverarbeitungsvertrag) for Cloud? Clinics and universities ask for it first. *(results/privacy-and-where-data-is-stored)*
 
 ### Service and contact

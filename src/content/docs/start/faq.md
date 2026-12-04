@@ -29,7 +29,7 @@ Phone, tablet or Mac: the Movetrics app. Windows PC: Movetrics Studio. Any compu
 No, for measuring with the app or Studio. Yes, for Movetrics Cloud, Studio's PDF reports and AI, setup and updates.
 
 ### Do I need a subscription?
-No. Measuring, core calculations and exporting raw data never need one. Movetrics Cloud is free to start, with paid plans for more. [Software licence](/buying/software-licence-and-updates/)
+No. Measuring, core calculations and exporting raw data never need one. Movetrics Cloud is free during the beta. [Software licence](/buying/software-licence-and-updates/)
 
 ### Is it a medical device?
 No. Movetrics systems measure forces and moments, calculate metrics and display them. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement. [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/)
