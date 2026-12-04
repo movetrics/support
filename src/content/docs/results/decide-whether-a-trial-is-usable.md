@@ -1,55 +1,42 @@
 ---
-title: "Decide whether a recorded trial is usable"
-description: "Accept, repeat, or exclude a trial using the observed task, setup, trace, and notes rather than the report alone."
+title: "Decide whether a trial is usable"
+description: "Keep, repeat or exclude a trial by comparing what you saw with the trace and notes, not by the report alone."
 sidebar:
   order: 2
 ---
 
-Accept, repeat, or exclude a trial using the observed task, setup, trace, and notes rather than the report alone.
+Check every recording in **View** before you make a report, export it, compare it, or talk about it.
 
-## Applies to
+![Operator comparing a saved force trace with what the person did and the notes](/img/old/movetrics-support-v2-trial-quality-review-c8e2f100098c.webp)
 
-Complete this review in **View** after every recording and before report generation, export, comparison, or communication.
+## Before you start
 
-![Operator comparing a saved force trace with the observed task and recorded notes](/img/old/movetrics-support-v2-trial-quality-review-c8e2f100098c.webp)
-
-Trial quality review
-
-## Before you begin
-
-- Know the planned protocol, setup, cue, and repeat criteria.
-- Recall any hesitation, missed contact, assistance, equipment movement, or interruption.
-- Select the intended examination in **View**.
+- Know the planned protocol, setup, cue, and when a trial must be repeated.
+- Remember any hesitation, missed plate, help from someone, equipment that moved, or interruption.
+- Select the examination in **View**.
 
 ## Steps
 
-1. Verify the project, Subject, date and time, protocol, and configuration.
-2. Confirm the physical plate arrangement and platform assignment used for the trial.
-3. Check whether tare completed with all plates unloaded.
-4. Compare the observed task with the protocol: starting position, cue, movement sequence, contacts, and finish must agree.
-5. Use playback, zoom, and the time slider to inspect the full trace.
-6. Confirm the trace changes correspond to the observed contacts and movement events.
-7. Check that no obvious activity is missing and no unrelated activity is included.
-8. Read and complete the examiner notes, including any deviation or reason for repetition.
-9. Mark the trial usable only when the setup, observed task, trace, and notes are consistent.
-10. If one element is uncertain, exclude the trial from interpretation and repeat only when safe and necessary.
+1. Check the project, Subject, date and time, protocol and configuration.
+2. Check the plate layout on the floor and which plate took which foot.
+3. Check that tare finished with all plates empty.
+4. Compare what the person did with the protocol: start position, cue, movement, contacts and finish must agree.
+5. Go through the whole trace with play, zoom and the time slider.
+6. Check that the changes in the trace line up with the contacts and movements you saw.
+7. Check that nothing you saw is missing and nothing unrelated is included.
+8. Read and complete the examiner notes, including anything that went differently and why you repeat.
+9. Keep the trial only when the setup, what you saw, the trace and the notes all agree.
+10. If anything is uncertain, leave the trial out, and repeat only when it is safe and needed.
 
-## You should now see
+You should now have a clear, written decision: the trial is usable for its purpose, or it is left out with the reason noted.
 
-A clearly documented decision: the trial is usable for its stated purpose, or it is excluded with the reason recorded.
+## Stop and check if
 
-## Stop or repeat when
+- The wrong project, Subject, protocol or configuration is attached.
+- Tare, the standing weight, which plate took which foot, the trace or the order of events does not make sense.
+- The person did not complete the agreed task, or something unsafe happened.
+- The notes do not explain what went differently.
 
-- The wrong project, Subject, protocol, or configuration is attached.
-- Tare, standing state, platform assignment, trace, or event sequence appears implausible.
-- The person did not complete the agreed task or a safety event occurred.
-- Notes are insufficient to explain a deviation.
+Do not use report colours or generated text to decide whether a trial is good. Keep the examination, note what is unclear, and contact support if you cannot match the trace to what you saw.
 
-## If it does not work
-
-Do not use report colours or automatically generated text to decide trial quality. Preserve the examination, record the uncertainty, and request review when the trace cannot be reconciled with the observed task.
-
-## Related guides
-
-- [Review and annotate a saved examination](/apps/studio/review-and-annotate/)
-- [A result looks implausible](/troubleshooting/result-looks-implausible/)
+Related: [Review and add notes to a saved examination](/apps/studio/review-and-annotate/) · [A result looks implausible](/troubleshooting/result-looks-implausible/)

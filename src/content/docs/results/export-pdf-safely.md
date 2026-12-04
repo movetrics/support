@@ -1,59 +1,43 @@
 ---
 title: "Share reports and files safely"
-description: "Save a reviewed PDF report to an approved location and avoid unsupported or uncontrolled measurement-data exports."
+description: "Save a checked PDF report in the right place and share it only with the people who need it."
 sidebar:
   order: 7
 ---
 
-Save a reviewed PDF report to an approved location and avoid unsupported or uncontrolled measurement-data exports.
-
-## Applies to
-
-The supplied walkthrough shows a save control for the generated PDF in **Report**. It does not establish a general CSV or raw measurement-data export control. If another export is present in your installed build, use it only under a separately approved data workflow or request current instructions from Movetrics Support.
+A report holds personal information. Save it where your organisation keeps reports, and share it only with the people who need it. For raw data as CSV or C3D, see [Export your data](/results/export-your-data/).
 
 ![Operator checking the file, destination, recipient, and permission before saving or transferring data](/img/old/movetrics-support-v2-safe-data-export-bff702c9caf6.webp)
 
-Safe file handling check
+## Before you start
 
-![Generated report open in Movetrics Studio with the PDF save control](/img/old/movetrics-support-v2-studio-report-view-0232c07d4f92.webp)
-
-PDF report ready to save
-
-## Before you begin
-
-- Confirm that the saved examination and report have passed human review.
-- Know the approved storage location, recipient, transfer method, retention rule, and deletion rule.
-- Check whether the report contains a name, identifier, date, notes, or other personal information that the recipient does not need.
-- Do not assume that a raw-data or CSV export is supported because a PDF can be saved.
+- The examination and the report have been checked by a person.
+- You know where the file goes, who receives it, how to send it, and how long to keep it.
+- Check whether the report shows a name, code, date, notes or other personal details the recipient does not need.
 
 ## Steps
 
-1. Open the intended report and confirm its project, Subject, examination type, and date and time.
-2. Review its tables, graphs, labels, and any AI-assisted text before saving.
-3. Select the report **Save** control.
-4. Choose the approved local or controlled network location.
-5. Use the organisation’s approved file name without unnecessary personal details.
-6. Open the saved PDF and confirm that it is readable, complete, and belongs to the intended examination.
-7. Check the recipient and access permission immediately before sharing.
-8. Apply the organisation’s access, retention, deletion, and incident procedures.
-9. If measurement data rather than a PDF is required, stop and obtain the approved export instruction for the installed build.
+1. Open the report and check its project, Subject, examination type, and date and time.
+2. Look over the tables, graphs, labels and any AI text before you save.
+3. Select the report's **Save** control.
+4. Choose your organisation's folder, on the computer or a protected network drive.
+5. Use your organisation's file naming, without extra personal details.
+6. Open the saved PDF and check that it is readable, complete and belongs to the right examination.
+7. Just before you share, check the recipient and who can open the file.
+8. Follow your organisation's rules for access, keeping, deleting and data incidents.
 
-## You should now see
+![Generated report open in Movetrics Studio with the PDF save control](/img/old/movetrics-support-v2-studio-report-view-0232c07d4f92.webp)
 
-One readable PDF in the approved location, accessible only to the intended people. No raw measurement-data file is created unless a separately verified and authorised workflow exists.
+You should now have one readable PDF in your organisation's folder that only the intended people can open.
 
-## Stop or repeat when
+## Stop and check if
 
-- The report, Subject, recipient, destination, permission, or purpose is uncertain.
-- The PDF contains information the recipient should not receive.
+- You are not sure about the report, the Subject, the recipient, the folder, who may open it, or why it is shared.
+- The PDF contains information the recipient should not see.
 - The saved file is incomplete or belongs to another examination.
-- A raw-data or CSV export control, format, content, or approval cannot be verified.
 
 ## If it does not work
 
-Cancel the transfer and keep the file in the approved local location. Do not use personal email, public links, unapproved storage, or an undocumented export method as a workaround. Record the installed version and contact Movetrics Support for the exact supported workflow.
+Cancel the transfer and keep the file in your organisation's folder on the computer. Do not use personal email, public links or storage your organisation does not use. Note the installed version and [contact support](/contact/prepare-a-support-request/).
 
-## Related guides
-
-- [Generate and save a report](/results/generate-and-save-a-report/)
-- [Prepare a useful support request](/contact/prepare-a-support-request/)
+Related: [Generate and save a report](/results/generate-and-save-a-report/) · [Export your data](/results/export-your-data/)

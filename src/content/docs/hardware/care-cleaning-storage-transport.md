@@ -9,12 +9,27 @@ sidebar:
 
 ## Cleaning
 
-1. Switch the FDT off.
-2. Wipe the plate tops with a soft cloth, lightly damp with water and a little mild detergent. Wipe dry.
-3. For disinfection, use a wipe-on disinfectant on the cloth, never sprayed onto the plate. Let the surface dry before use.
-4. Wipe the FDT with a dry or barely damp cloth only. Keep liquids away from its ports.
+The plate top is steel with a textile-based anti-slip covering stuck on top. The covering takes up liquid like fabric does, so clean it with a cloth that is barely damp, never wet.
 
-Never pour or spray liquid onto a plate or the FDT, never use solvents, scouring pads or high-pressure cleaners, and never let liquid run under a plate.
+**Plates**
+
+1. Switch the FDT off.
+2. Remove dust and grit with a soft brush or a vacuum cleaner with a brush head.
+3. Wipe the covering with a soft cloth, wrung out until it is almost dry, with water and a little mild soap. Wipe again with a dry cloth.
+4. To disinfect, put a surface disinfectant on the cloth and wipe; never spray it onto the plate. Use one that is safe on textiles and steel and contains no chlorine. Let the plate dry fully before anyone steps on it.
+5. Wipe any bare steel edges dry, so they do not corrode.
+
+**FDT and cables**
+
+1. Switch the FDT off and unplug its cables.
+2. Wipe the housing and cables with a dry or barely damp cloth. A cloth with a little isopropyl alcohol is fine on the housing, away from the ports.
+3. Let everything dry before you plug it in again.
+
+**Never**
+
+- Pour or spray liquid onto a plate or the FDT, or let liquid run under a plate or into a port.
+- Use bleach or chlorine, solvents such as acetone, scouring pads, steam or high-pressure cleaners. They damage the covering and its adhesive, and can corrode the steel.
+- Soak the covering. Liquid that reaches its edges loosens the adhesive.
 
 ## Storage
 

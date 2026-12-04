@@ -7,11 +7,11 @@ sidebar:
 
 The FDT connects your plates, powers them, puts every sample on one clock and sends the data to your computer, phone or tablet. It measures 27 × 21 × 14 cm, weighs 1.75 kg and runs on its rechargeable battery or the 12 V adapter.
 
-## Ports and buttons
+## Ports, switch and button
 
-| Port or button | What it is for |
+| Part | What it is for |
 |---|---|
-| **Power button** | Switches the FDT on and off. |
+| **Power switch** | A switch with two positions, on and off. |
 | **RJ45 (plates)** | The plate cable. One port for all plates: data and power on one shielded cable, up to 25 m. |
 | **USB-C** | Your computer, Mac or Android device: data, and charging from the connected device. |
 | **12 V jack** | The supplied 12 V adapter, for charging and long sessions. |
@@ -31,7 +31,7 @@ The FDT connects your plates, powers them, puts every sample on one clock and se
 
 - The FDT samples every plate on one clock, with timestamps in 0.1 ms steps, so left and right line up exactly.
 - With one or two plates the FDT streams 2,000 samples per second per plate; with three or more, 1,000.
-- After a few minutes without a connected app, the FDT goes to sleep to save its battery. Press the power button to wake it, or connect USB-C.
+- After 5 minutes without a connected app, and when it is not recording, the FDT goes to sleep: it switches the plates off to save its battery. An open, connected Movetrics app keeps it awake. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty.
 - Firmware updates are signed and start in a trial mode: if a new version does not start properly, the FDT returns to the previous one by itself. [Updates](/service/software-and-firmware-updates/)
 
 Related: [Battery and charging](/hardware/battery-and-charging/) · [Connect the plates](/hardware/connect-plates-and-fdt/)

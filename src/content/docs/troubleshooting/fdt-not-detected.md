@@ -9,7 +9,7 @@ sidebar:
 
 Work through these in order and test after each step.
 
-1. **Is the FDT on?** Press the power button. If it went to sleep after a few minutes without a connection, it needs to be woken. If it does not switch on, charge it: [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/).
+1. **Is the FDT on and awake?** Check its power switch is on. After 5 minutes without a connection it goes to sleep; switch it off and on with the plates empty to wake it. If it does not switch on, charge it: [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/).
 2. **Is another device connected?** Close the Movetrics app on phones and tablets, close Studio, and close any other browser tab with Movetrics Cloud. Only one device can use the FDT at a time.
 3. **Is it the cable?** Use the supplied USB-C cable, plugged straight into the computer, not through a hub. Many USB-C cables carry power only. Try another USB port.
 4. **Restart in the right order.** Close the software, switch the FDT off, wait five seconds, switch it on with the plates empty, then open the software.
@@ -20,4 +20,4 @@ Work through these in order and test after each step.
 
 ## Still not found
 
-Note the computer, its operating system, the software and version, what the FDT does when you press the power button, and whether the Device Manager (Windows) shows it. Then [contact support](/contact/).
+Note the computer, its operating system, the software and version, what the FDT does when you switch it on, and whether the Device Manager (Windows) shows it. Then [contact support](/contact/).

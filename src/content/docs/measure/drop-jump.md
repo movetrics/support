@@ -1,58 +1,48 @@
 ---
 title: "Drop jump"
-description: "Record one step from a documented box height, one landing, an immediate vertical rebound, and a controlled final landing."
+description: "Step off a box, land, rebound straight up at once, and land again."
 sidebar:
   order: 5
 ---
 
-Record one step from a documented box height, one landing, an immediate vertical rebound, and a controlled final landing.
+The person steps off a box, lands on the plates, rebounds straight up at once, and lands again. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
 
-## Applies to
-
-These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again. Use the **Drop Jump** examination tile with an approved adjacent-plate configuration and a stable box suitable for the planned task.
+Use the **Drop Jump** tile, a configuration with the two plates side by side, and a steady box that suits the planned task.
 
 ![Person stepping from a box, landing on both force plates, rebounding, and landing again](/img/old/movetrics-support-v2-protocol-drop-jump.webp)
 
-Drop Jump sequence
+## Before you start
 
-## Before you begin
+- This is a demanding task. A qualified practitioner decides whether it suits the person and who spots them.
+- Place a steady box beside the plates, not touching them. Clear the landing and rebound area.
+- The plates are steady, empty and match the selected configuration.
+- On **Home**, the project, Subject, configuration and **Drop Jump** examination are selected.
+- Note the box height, box position, footwear and arm instruction.
 
-- A qualified practitioner must decide whether this demanding task is suitable and what spotting is required.
-- Place a stable box beside the plates without touching them. Clear the landing and rebound area.
-- Confirm the plates are stable, unloaded, and matched to the selected configuration.
-- Select the correct project, Subject, configuration, and **Drop Jump** examination.
-- Record the box height, box position, footwear, and arm instruction.
-- Cue the person: “Step off the box; do not jump upward from it. Land with one foot on each plate, rebound upward immediately, land again, and then stand still.”
+**Cue:** "Step off the box; do not jump upward from it. Land with one foot on each plate, rebound upward immediately, land again, and then stand still."
 
 ## Steps
 
 1. Select the **Drop Jump** tile to open **Measure**.
-2. Keep the plates completely unloaded during tare. The box must not touch either plate.
-3. Complete any prompted standing stage with the person still and correctly positioned.
-4. Ask the person to move onto the box using a safe route that does not disturb the plates.
-5. Confirm the person and spotter are ready and the area remains clear.
-6. On the cue, the person steps from the box without jumping upward from it.
-7. The person lands with one foot on each plate, rebounds immediately, lands again, and remains still.
-8. Wait for the wizard to finish before allowing the person to step away.
-9. In **View**, confirm the observed step, first contact, rebound, airborne period, final landing, and stillness are represented in order.
-10. Record box height, arm instruction, footwear, contact quality, assistance, and any reason for repetition.
+2. Keep the plates empty during tare. The box must not touch either plate.
+3. If the wizard asks the person to stand on the plates first, they stand still in the right position.
+4. The person climbs onto the box by a safe route that does not touch the plates.
+5. Check that the person and the spotter are ready and the area is still clear.
+6. On the cue, the person steps off the box without jumping up from it.
+7. The person lands with one foot on each plate, rebounds at once, lands again and stands still.
+8. Wait for the wizard to finish before the person steps away.
+9. In **View**, check that the step, first landing, rebound, time in the air, final landing and standing still appear in that order.
+10. In the notes, record box height, arm instruction, footwear, how the feet landed, any help, and why you repeated a trial.
 
-## You should now see
+You should now see one saved Drop Jump trial with its setup noted and one unbroken step, land, rebound, land.
 
-One saved Drop Jump trial with the documented setup and one uninterrupted step-land-rebound-land sequence.
+## Repeat the trial if
 
-## Stop or repeat when
+- The box or anything else touched a plate during tare or recording.
+- The person jumped up from the box, missed a plate, paused after landing, or touched down more than planned.
+- The box height changed, the person needed help you did not plan, or the task became unsafe.
+- The saved trace does not match what you saw.
 
-- The box or another object touches a plate during tare or recording.
-- The person jumps upward from the box, misses a plate, pauses after first contact, or takes extra contacts.
-- The box height changes, unplanned assistance is required, or the task becomes unsafe.
-- The saved trace does not match the observed sequence.
+Stop the attempt safely and let the person recover fully. Check the box, plate layout, cue and spotting again, then start a new examination from tare.
 
-## If it does not work
-
-End the attempt safely and allow full recovery. Recheck box stability and position, plate layout, cue, and spotting before beginning a new examination from tare.
-
-## Related guides
-
-- [Decide whether a recorded trial is usable](/results/decide-whether-a-trial-is-usable/)
-- [Before every measurement](/measure/before-every-measurement/)
+Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [Before every measurement](/measure/before-every-measurement/)

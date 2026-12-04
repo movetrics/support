@@ -16,7 +16,7 @@ Movetrics Gait measures walking on a treadmill: vertical force per side, steps, 
 
 ## Set up
 
-1. Switch the treadmill off and unplug it. With two people, lift one corner at a time and set each treadmill foot centrally on a plate. Use the foot cups if your system has them. No drilling, in the treadmill or the plates.
+1. Switch the treadmill off and unplug it. With two people, lift one corner at a time and set each treadmill foot centrally on a plate. If your treadmill came from us, it comes with magnetic foot cups: put one under each treadmill foot. No drilling, in the treadmill or the plates.
 2. Check that each plate stands flat on the floor and touches nothing but the floor and its treadmill foot. No plate may rock.
 3. Connect the plates to the FDT. Note which plate sits under which corner: front left, front right, rear left, rear right.
 4. **With the belt empty**, switch the FDT on and connect the Movetrics app. Open **Gait**.

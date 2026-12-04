@@ -5,15 +5,15 @@ sidebar:
   order: 4
 ---
 
-1. **Charge with the adapter.** Connect the supplied 12 V adapter to a working socket and to the FDT's 12 V jack. Leave it for at least 30 minutes, then press the power button. A deeply empty battery needs a while before the FDT starts.
-2. **Press, do not tap.** Press the power button firmly and hold it for a second.
+1. **Charge with the adapter.** Connect the supplied 12 V adapter to a working socket and to the FDT's 12 V jack. Leave it for at least 30 minutes. A deeply empty battery needs a while before the FDT starts.
+2. **Switch off and on.** Set the power switch to off, wait five seconds, then set it to on.
 3. **Try USB-C.** Connect the FDT to a computer with the USB-C cable. If it starts on USB-C but not on the adapter, the adapter or socket is the problem.
-4. **Asleep, not off.** After a few minutes without a connected app the FDT goes to sleep to save its battery. Press the power button or connect USB-C to wake it.
+4. **Asleep, not off.** After 5 minutes without a connected app the FDT goes to sleep to save its battery. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty.
 5. **Restart.** Press the reset button once. (One press also opens Bluetooth pairing for two minutes; that does no harm.)
 
-## It switches off during a session
+## It switches off, or the data stutters, during a session
 
-The battery is running low. Connect the 12 V adapter and keep it connected for long sessions. If a full charge now lasts much shorter than it used to, the battery is wearing out; we replace it. [Battery and charging](/hardware/battery-and-charging/)
+The battery is running low. When it is very low, streaming is no longer reliable before the FDT switches off. Connect the 12 V adapter; you can keep measuring while it charges. A full charge lasts about 4 hours of streaming, so keep the adapter connected for longer sessions. If a full charge now lasts much shorter than it used to, the battery is wearing out; we replace it. [Battery and charging](/hardware/battery-and-charging/)
 
 ## Still dark
 

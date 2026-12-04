@@ -8,7 +8,7 @@ sidebar:
 ## At the start of the day
 
 1. **Look.** Plates flat and not rocking, nothing touching them, cables undamaged, plugged in fully and out of walkways, floor dry.
-2. **Charge.** The FDT's battery is charged, or the 12 V adapter is connected for a long session.
+2. **Charge.** The FDT has charged for at least 30 minutes, or the 12 V adapter is connected. A very low battery makes streaming unreliable.
 3. **Start empty.** Switch the FDT on with nobody and nothing on the plates.
 4. **Connect one device.** Studio, the app or Cloud; close the others, so only one device talks to the FDT.
 5. **Check zero.** With the plates empty, every force reads about zero.
@@ -18,7 +18,7 @@ sidebar:
 ## At the end of the day
 
 1. Finish and save every recording. Let any export, upload or report finish.
-2. Close the app or Studio, then switch the FDT off with its power button.
+2. Close the app or Studio, then set the FDT's power switch to off.
 3. Wipe the plate tops if needed ([Care and cleaning](/hardware/care-cleaning-storage-transport/)).
 4. Charge the FDT for the next day.
 5. If plates stay in place, leave them where they are. If they move, unplug the cables by their plugs and store them coiled loosely.

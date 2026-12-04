@@ -1,53 +1,39 @@
 ---
 title: "A result looks implausible"
-description: "Stop use of the questionable output, preserve its source examination, and document the exact inconsistency for review."
+description: "Stop using the result, keep the examination it came from, and note exactly what does not fit."
 sidebar:
   order: 8
 ---
 
-Stop use of the questionable output, preserve its source examination, and document the exact inconsistency for review.
-
-## Applies to
-
-Use this guide whenever a value, unit, phase, graph, platform assignment, description, or AI-assisted statement does not fit the recorded task or contradicts another part of the output.
+Use this page when a value, unit, phase, graph, plate label, description or AI statement does not fit the task, or contradicts another part of the report.
 
 ![Questionable report compared with its saved examination, configuration, and notes](/img/old/movetrics-support-v2-troubleshoot-implausible-result.webp)
 
-Implausible result review
+## First
 
-## Before you begin
-
-- Do not communicate or make a decision from the questionable output.
-- Keep the original examination, report, and export unchanged.
-- Open the examination in **View** and the matching report together.
+- Do not share the result or base a decision on it.
+- Keep the examination, report and any export unchanged.
+- Open the examination in **View** and its report side by side.
 
 ## Steps
 
-1. Confirm the report belongs to the intended project, Subject, protocol, and examination time.
-2. Confirm the selected configuration matches the physical plate arrangement used during recording.
-3. Review tare, standing state, task execution, contacts, and event order from the operator notes and trace.
-4. Identify the exact questionable item: its label, value, unit, graph location, phase, side, or sentence.
-5. Check whether the table, graph, and text agree with each other.
-6. Check whether AI-assisted text repeats the measured values correctly and avoids unsupported conclusions.
-7. Record what you expected only as an observation or question, not as a corrected result.
-8. Save the original examination, raw export when authorised, report, configuration name, examiner notes, and installed version information.
-9. Exclude the output from use until the discrepancy is resolved.
+1. Check that the report belongs to the right project, Subject, protocol and examination time.
+2. Check that the selected configuration matches the plates on the floor during the recording.
+3. Go through tare, the standing weight, how the task was done, the contacts and the order of events, using the trace and your notes.
+4. Pin down exactly what looks wrong: its label, value, unit, place in the graph, phase, side, or sentence.
+5. Check whether the table, graph and text agree with each other.
+6. Check whether the AI text repeats the measured values correctly and avoids conclusions the data do not support.
+7. Write down what you expected as a question or observation, not as a corrected result.
+8. Keep the original examination, a raw export if your role allows it, the report, the configuration name, the examiner notes and the installed versions.
+9. Do not use the result until the question is resolved.
 
-## You should now see
+You should now have everything kept together, a precise description of what does not fit, and the result set aside.
 
-A preserved evidence set and a precise description of one or more inconsistencies, with the affected output clearly excluded from use.
+## Contact support if
 
-## Stop or repeat when
+- A value, unit, graph, phase, side or statement contradicts the trace or another part of the report.
+- You are not sure about the task, tare, configuration or order of events.
 
-- Any metric, unit, graph, phase, side assignment, or statement conflicts with the trace or another report section.
-- The task quality, tare, configuration, or event sequence is uncertain.
-- Repeating the physical task would create unnecessary burden or risk.
+Do not repeat the measurement if it would put unnecessary load or risk on the person. Do not edit the PDF, recalculate values your own way, or pick a different value because it looks more likely. Keep the original files and send a [support request](/contact/prepare-a-support-request/) that names the problem exactly.
 
-## If it does not work
-
-Do not edit the PDF, recalculate values without an approved method, or select a different value because it looks more plausible. Keep the original files and prepare a support request with the discrepancy stated exactly.
-
-## Related guides
-
-- [Decide whether a recorded trial is usable](/results/decide-whether-a-trial-is-usable/)
-- [Prepare a useful support request](/contact/prepare-a-support-request/)
+Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/)

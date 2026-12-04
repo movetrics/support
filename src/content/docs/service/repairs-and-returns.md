@@ -11,6 +11,8 @@ sidebar:
 4. **Ship it.** Within the EU, under guarantee, we pay shipping both ways. From outside the EU, you send it at your cost and we pay the return. An FDT contains a rechargeable battery: follow our shipping instructions for it.
 5. **We repair, calibrate and test** what we repaired, and aim to send it back within 10 working days after it reaches us.
 
+**An FDT within its two-year guarantee** is replaced. After the guarantee, ask us: we offer a repair or a new FDT.
+
 Outside the guarantee, we send you a quote first and repair only with your agreement.
 
 Damage from transport without suitable packaging is not covered. Keep the original cartons for TRU Checks and repairs.

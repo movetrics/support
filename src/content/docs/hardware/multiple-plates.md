@@ -5,7 +5,7 @@ sidebar:
   order: 14
 ---
 
-One FDT runs multiple F1-3D or F1-3D S plates on one clock: two side by side for left and right, a walkway in a line, or four under a treadmill for Movetrics Gait. All plates share the FDT's plate cable path and its clock, so their data line up to the tenth of a millisecond.
+One FDT runs multiple F1-3D or F1-3D S plates on one clock: two side by side for left and right, a walkway in a line, or four under a treadmill for Movetrics Gait. The plates are connected in a chain, with only plate 1 cabled to the FDT, and they share the FDT's clock, so their data line up to the tenth of a millisecond.
 
 ## What changes with more plates
 

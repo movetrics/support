@@ -10,54 +10,59 @@ Each question below says which article waits on the answer.
 
 ### Hardware and the FDT
 
-1. **Battery.** How long does the FDT run on one charge while streaming, and how long does a full charge take?
-   May it measure while it charges? *(hardware/battery-and-charging, troubleshooting/fdt-does-not-switch-on-or-charge)*
-2. **Power button.** Is there one press to switch on and a long press to switch off? Is there a sleep mode, and how does it wake? *(hardware/start-up-and-shut-down)*
+1. ~~**Battery.**~~ Answered by Marius 4 Dec 2026; see Done.
+2. ~~**Power button.**~~ Answered by Marius 4 Dec 2026; see Done.
 3. **LEDs.** What does each LED colour and blink pattern mean (on, charging, Bluetooth paired, streaming, error)?
    A small table would answer a large share of real calls. *(hardware/fdt, troubleshooting/start-here)*
-4. **Zero at start-up.** Does the FDT zero the plates when it starts (the reason we say "keep the plates empty when you switch on")? *(hardware/zero-the-plates, troubleshooting/empty-plates-show-force)*
+   Checked 4 Dec 2026: the firmware and SDK do not say. The FDT firmware drives no status light in normal use (it only blinks a board LED while waiting for a firmware install), so any light on the case comes from the hardware itself. **Saad.**
+4. ~~**Zero at start-up.**~~ Answered by Marius 4 Dec 2026; see Done.
 5. **Serial numbers.** Where exactly is the label on a plate and on the FDT, and what does the number look like? A photo of each would help. *(hardware/serial-numbers)*
-6. **Cables.** How do multiple plates connect: each plate to the FDT, or plate to plate? Which cable lengths ship, and are longer ones available? *(hardware/connect-plates-and-fdt, hardware/multiple-plates)*
-7. **Bluetooth pairing.** Do customer FDTs have the bridge 1.4.1 behaviour (pairing open for 2 minutes after one press of the reset button, 3 remembered devices, two presses within 10 s forget all)?
-   Where is the reset button, and does pressing it interrupt a recording? The article already tells customers to press it once to pair. *(hardware/bluetooth, troubleshooting/bluetooth-does-not-connect)*
-8. **Floor.** What floor tilt and unevenness can the plates tolerate before readings suffer (Saad)? *(hardware/floor-and-levelling)*
-9. **Sync and analog outputs.** What is the pin assignment of the sync / analog connector, and the voltage range? *(hardware/sync-and-analog-outputs)*
-10. **Sensor limit.** Is it accurate that a plate keeps recording when a sensor reaches its limit, with the clipped values marked? Or do the values simply flatten? *(hardware/load-limits)*
-11. **Cleaning.** Which cleaning agents and disinfectants are allowed on the steel top, the FDT and the cables? *(hardware/care-cleaning-storage-transport)*
-12. **Movetrics Gait.** Do the magnetic foot cups ship as standard with Gait, or are they an option? *(hardware/movetrics-gait)*
+6. **Cables.** Answered 4 Dec 2026: daisy chain, only plate 1 connects to the FDT. Still open for **Saad**: which cable lengths ship, and are longer ones available? *(hardware/connect-plates-and-fdt)*
+7. **Bluetooth pairing.** Answered 4 Dec 2026: every FDT ships with the latest firmware, so the pairing behaviour applies. Still open for **Saad**: where is the reset button on the case (a photo)? *(hardware/bluetooth)*
+8. ~~**Floor.**~~ Answered by Marius 4 Dec 2026; see Done.
+9. **Sync and analog outputs.** Answered 4 Dec 2026 from the SDK: channel map A1-A16, scale, signs, offset; on the site. Still open for **Saad**: which DB-25 pin carries which channel and ground, and the Sync In / Sync Out jack wiring (tip, sleeve) and input threshold; may Sync In take 5 V? *(hardware/sync-and-analog-outputs)*
+10. ~~**Sensor limit.**~~ Answered 4 Dec 2026; see Done. Revisit when the clip-flag fix (FDT 1.2.8.26 + pad 2.9.0.0) ships: then the apps could mark clipped samples.
+11. ~~**Cleaning.**~~ Answered by Marius 4 Dec 2026; see Done.
+12. ~~**Movetrics Gait.**~~ Answered by Marius 4 Dec 2026; see Done.
 
 ### Apps and Cloud
 
-13. **App install.** Where do customers get the Movetrics app on each platform (App Store, Google Play, a direct link)? Are the iPhone, iPad and Mac versions public yet, and under which name? *(apps/movetrics-app, start/which-app)*
-14. **Button names.** What are the exact labels in the app for zero, change plate, export and delete? The articles use "Zero", "Change", "Export" until confirmed. *(measure/guided-tests-in-the-app, results/export-your-data)*
-15. **Movetrics Play.** Who decides which games appear and in what order? Is Play included with every system? *(apps/play)*
-16. **Studio.** Which installer and USB driver does Studio need today, and how does a customer move a licence to a new PC? *(apps/studio/install)*
-17. **Cloud names.** Exact labels in Cloud for invite, trash, restore, download and delete account. *(apps/cloud-team-and-people, results/delete-your-data)*
-18. **Cloud plans and prices.** Confirm Free / Pro EUR 29 / Class EUR 290 per month (or year?) and what each includes before the site names numbers. Today the page lists the plans without prices. *(buying/cloud-plans)*
-19. **Data processing agreement.** Do we offer a DPA (Auftragsverarbeitungsvertrag) for Cloud? Clinics and universities ask for it first. *(results/privacy-and-where-data-is-stored)*
+13. **App install.** Answered 4 Dec 2026 (Marius): by invitation only (Android beta now, Apple TestFlight next, app stores after). The site says "available by invitation, ask support", with no dates. **Change the install steps to the app stores when the apps are listed there.** *(apps/movetrics-app)*
+14. ~~**Button names.**~~ Answered 4 Dec 2026 from the Android app's labels and Marius: Home > Use USB-C / Use Bluetooth; zero automatic before streaming, Lab > Zero plates > Zero now; Share recording > Data as CSV / Chart as image (PNG) / Everything as ZIP; Team > Share as CSV; Studio exports with the CSV and C3D icons. "Change" in the app changes the session context, not the FDT (site fixed). Check again when the Apple apps ship. Cloud's labels still unchecked.
+15. ~~**Movetrics Play.**~~ Answered 4 Dec 2026 (Marius): a separate product, not included; games depend on the application and can be custom.
+16a. **Studio report service.** Which data does Studio send when it makes a report, to which service, and where is it processed? *(results/privacy-and-where-data-is-stored)* **Saad.**
+16b. **Sit to stand.** The app's guided test is five times up and down; the Studio protocol is one rise. Confirm both are right. *(measure/guided-tests-in-the-app, measure/sit-to-stand)* **Saad.**
+16. **Studio.** Licence answered 4 Dec 2026 (Marius): activated or moved with an activation key we provide; customers ask support to move it. Still open for **Saad**: which installer and USB driver Studio needs today. *(apps/studio/install)*
+17. ~~**Cloud names.**~~ Answered 4 Dec 2026 from movetrics/cloud main: Account > Members > Invite; Move to trash; Trash (30 days) > Put back / Delete now…; Download; Account > Delete your account > Delete… (typed confirmation + password); Download my account records. Workspace deletion only via support.
+18. ~~**Cloud plans and prices.**~~ Answered 4 Dec 2026 (Marius): no prices defined; Cloud is free in the beta. The site names no plans or prices. Update when prices exist.
+19. ~~**Data processing agreement.**~~ Answered 4 Dec 2026 (Marius): yes, we offer a DPA for Cloud; on request from support. **We still need the DPA document itself** (see B).
 
 ### Service and contact
 
-20. **Support hours.** The old site said Mon to Sun 8 to 18 CET. Do we want to promise hours? The new site promises "a reply within one working day" only. *(contact/index)*
-21. **WhatsApp and phone.** The old site showed +49 15678 616 529 and WhatsApp publicly. The new one does too. Keep it? *(contact/index)*
-22. **Languages.** The site says support answers in English, German, Italian and Arabic. Do we also want the site itself in German first, then Italian and Arabic? (Starlight supports this; each language is a folder.) *(all)*
-23. **Repairs.** Where do customers ship a plate or FDT for repair, who pays shipping inside and outside the EU, and is there a loan unit? *(service/repairs-and-returns)*
-24. **Spare parts.** Which parts can a customer order alone (cables, feet, charger, foot cups), and at what price? *(service/spare-and-wear-parts)*
-25. **End of life.** Do we take old systems back for recycling (WEEE registration number)? *(service/end-of-life)*
+20. ~~**Support hours.**~~ Answered 4 Dec 2026 (Marius: 'Yes it is ok'): every day 8:00 to 18:00 German time, reply within one working day.
+21. ~~**WhatsApp and phone.**~~ Answered 4 Dec 2026 (Marius): keep both public.
+22. ~~**Languages.**~~ Answered 4 Dec 2026 (Marius): German now (in progress, separate PR), Italian and Arabic later.
+23. ~~**Repairs.**~~ Answered in part 4 Dec 2026 (Marius): an FDT under its 2-year guarantee is replaced; after that, repair or a new one via support. Shipping follows guarantee section 4. No loan unit is promised. Still open: the return address to print, or keep 'we tell you how' as now.
+24. ~~**Spare parts.**~~ Answered 4 Dec 2026 (Marius): cables are standard and can be bought anywhere; network cables must be shielded; USB-C must be a data cable. Other parts via support; prices not on the site.
+25. ~~**End of life.**~~ Answered 4 Dec 2026 (Marius): yes, we take systems back (legal duty); the page already says so. Add the WEEE registration number to the page once we have it to hand.
 
 ## B. Work for us
 
-1. **Photos.** Real photos of the FDT (front, back, ports, LED), a plate (top, underside label, feet), cables and the box contents. The site uses the old WordPress images and text where it has none.
-2. **Diagrams.** Redraw the old blue Studio screenshots and diagrams in the Movetrics colours (navy, citron, petrol). List: everything in `public/img/old/`.
-3. **Studio wording.** The migrated Studio articles still speak of "approved configuration" and "customer administrator" in places. Rewrite them in plain words once Studio's current roles are confirmed.
-4. **movetrics.com link.** Point the "Support" link in the movetrics.com header/footer to https://support.movetrics.com/ (it may already point to the same domain; check the target).
-5. **Old WordPress support install.** It still runs on the OVH host but nothing points to it now. Keep it about four weeks as a backup, then delete that WordPress install.
-6. **www.support.movetrics.com.** Still has A/AAAA records to the old WordPress host. Either point it to the new site (CNAME to movetrics-support.pages.dev and add it as a second custom domain in Cloudflare Pages) or delete it. Recommendation: point it to the new site.
-7. **Tally form dWp68y.** The old contact form. Decide: keep it as a form on the contact page, or retire it in favour of email and WhatsApp (today's site).
+1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label, feet), cables, the box contents.
+2. ~~**Diagrams.**~~ Done 4 Dec 2026 (PR #2): 13 diagrams redrawn as English and German SVGs in `public/img/diagrams/`, generator and mapping in `scripts/diagrams/`; 15 text-only cards dropped. Still open: new screenshots of the app and Cloud from Marius (list in the thread).
+3. ~~**Studio wording.**~~ Done 4 Dec 2026: 29 Studio, measurement, results and troubleshooting articles rewritten in plain words; roles now described as tasks (who runs the test, who manages Studio, the practitioner, Movetrics). The old role diagram is redrawn with the diagrams.
+4. ~~**movetrics.com link.**~~ Done (Marius 4 Dec 2026).
+5. ~~**Old WordPress support install.**~~ Deleted 4 Dec 2026 (Marius's go): OVH hosting mariusg.cluster027, module supportmov, database mariusg185, and the support / www.support domain attachments. movetrics.com (folder move) untouched.
+6. ~~**www.support.movetrics.com.**~~ Done 4 Dec 2026: OVH CNAME www.support -> movetrics-support.pages.dev, active as a second custom domain in Cloudflare Pages.
+7. **Tally form dWp68y.** Retire it (Marius 4 Dec 2026); the site does not use it. Close or delete the form in Tally (Marius's account).
 8. **Translations.** German first (question A22).
 9. **Search console.** Add support.movetrics.com to Google Search Console and submit `/sitemap-index.xml`.
-10. **Weekly routine.** Create the scheduled task that runs the weekly update described in CLAUDE.md.
+10. ~~**Weekly routine.**~~ Done 4 Dec 2026: scheduled task "Weekly support site update", Mondays 04:23 German time; each run opens a draft PR and posts a summary, nothing merged without Marius's OK.
+
+- **DPA document.** In progress 4 Dec 2026 (own thread, German and English drafts in /mnt/project-files/support-site/dpa/). Draft the Movetrics Cloud data processing agreement (Auftragsverarbeitungsvertrag), so support can send it when asked.
 
 ## Done
+
+- 4 Dec 2026 (Marius): **Battery** about 4 h of streaming per charge; measuring while charging is fine; full charge over USB-C takes 1 to 5 h depending on the computer's port; the 12 V adapter charges directly; charge at least 30 min before a session; a very low battery makes streaming unreliable. **Power** is an on/off switch, no long press. **Sleep** after 5 min (300 s, firmware 1.2.8.33 `KEEP_ALIVE_INTERVAL`; was 600 s in older firmware) without a host command while not streaming ( any command wakes it, Bluetooth is off while asleep). **Zero** at start-up and before each test. **Bluetooth**: FDTs ship with the latest firmware, so pairing as in bridge 1.4.1 (2 min after one reset press or at first power-on, 3 devices, a fourth drops the oldest, two presses in 10 s forget all; reset restarts the FDT and ends a recording). **Floor**: no measured tolerance; slight unevenness is compensated; check the plate sits firm and a sheet of paper does not slide under it. **Sensor limit**: recording continues, values flatten at the sensor's limit; the clip flag is not reliable in shipped firmware, so the site does not promise marked clips. **Cleaning**: not defined by us; the site gives general best practice for electronics, steel and the textile-based anti-slip sticker on top. **Gait foot cups**: only with a treadmill we supply. **Cables** daisy chain, only plate 1 to the FDT, FDT to the computer by USB-C.
 
 - 22 Nov 2026: site moved from WordPress to Cloudflare Pages (repo movetrics/support), DNS switched at OVH, 43 old articles migrated with redirects, about 50 new articles written.

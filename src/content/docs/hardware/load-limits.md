@@ -23,6 +23,13 @@ For comparison: a person of 80 kg standing still puts about 785 N on the plates;
 
 For weightlifting, let the lifter stand on the plates and keep the barbell and weights off them. Use lifting platforms or mats beside the plates for setting the bar down.
 
+## When a sensor reaches its limit
+
+The plate keeps recording, but the curve **flattens at the top**: values above a sensor's range are not measured. Each plate has several sensors, and a load near a corner or an end puts most of the force on one of them, so it reaches its limit well below the plate's total.
+
+- Keep the load near the middle of the plate, with the feet spread over it.
+- If a curve has a flat top during a jump, landing or lift, do not use that trial. Repeat it with the load more central.
+
 ## Overload and the guarantee
 
-Damage from loads above the product sheet, impacts, dropped objects or falls of the equipment is not covered by the [guarantee](/service/guarantee/). The plates record when a sensor reaches its limit, which helps us find the cause of a problem. After an overload, a drop or a fall, **let us check the plate**: write to [support@movetrics.com](mailto:support@movetrics.com) with its serial number.
+Damage from loads above the product sheet, impacts, dropped objects or falls of the equipment is not covered by the [guarantee](/service/guarantee/). After an overload, a drop or a fall, **let us check the plate**: write to [support@movetrics.com](mailto:support@movetrics.com) with its serial number.

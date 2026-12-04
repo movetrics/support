@@ -13,7 +13,7 @@ All three read the same plates through the same FDT, and you can use more than o
 | Connects by | Bluetooth LE, or USB-C (Mac, Android with OTG) | USB-C | USB-C (live capture); any file for import |
 | Best for | Live view, guided tests, Lift, video beside the force curve, Movetrics Gait | Every guided workflow, PDF reports, CSV and C3D | All recordings and results in one place, your team, your AI |
 | Works offline | Yes | Yes, except PDF reports and Movetrics AI | No, it is a web service |
-| Cost | Included with every system | Included with every system | Free to start, paid plans for more |
+| Cost | Included with every system | Included with every system | Free during the beta |
 
 **Short version:** on a phone or tablet, the Movetrics app. On a Windows PC that stays in the lab, Movetrics Studio. To keep everything together, share with colleagues, or work from any computer, Movetrics Cloud, alone or next to the others.
 

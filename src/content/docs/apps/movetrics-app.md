@@ -17,14 +17,14 @@ The Movetrics app shows the plates live on a phone, tablet or Mac, runs guided t
 
 ## Install
 
-Install the Movetrics app from the link we send with your system, or ask [support@movetrics.com](mailto:support@movetrics.com) for it. Allow Bluetooth when the app asks; on Android, also allow "Nearby devices" (on older Android versions this is called location), which Android needs for any Bluetooth device.
+The Movetrics app is available by invitation. We send you an invitation with your system: open it on your phone, tablet or Mac and follow the steps to install the app. No invitation yet, or a new device? Write to [support@movetrics.com](mailto:support@movetrics.com) and we send one. Allow Bluetooth when the app asks; on Android, also allow "Nearby devices" (on older Android versions this is called location), which Android needs for any Bluetooth device.
 
 ## Connect
 
 1. Switch the FDT on with the plates empty.
-2. Open the app and choose **Bluetooth** or **USB**.
+2. Open the app. On **Home**, choose **Use USB-C** or **Use Bluetooth**.
 3. The first Bluetooth connection asks you to pair. [Connect over Bluetooth](/hardware/bluetooth/)
-4. The live view shows each plate. **Change** picks a different FDT.
+4. The live view shows each plate. The app zeroes the plates automatically before the data starts, so keep them empty until then.
 
 ## What it does
 

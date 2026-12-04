@@ -29,7 +29,7 @@ Phone, tablet or Mac: the Movetrics app. Windows PC: Movetrics Studio. Any compu
 No, for measuring with the app or Studio. Yes, for Movetrics Cloud, Studio's PDF reports and AI, setup and updates.
 
 ### Do I need a subscription?
-No. Measuring, core calculations and exporting raw data never need one. Movetrics Cloud is free to start, with paid plans for more. [Software licence](/buying/software-licence-and-updates/)
+No. Measuring, core calculations and exporting raw data never need one. Movetrics Cloud is free during the beta. [Software licence](/buying/software-licence-and-updates/)
 
 ### Is it a medical device?
 No. Movetrics systems measure forces and moments, calculate metrics and display them. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement. [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/)
@@ -43,7 +43,7 @@ F1-3D 20 kg, F1-3D S 10 kg. Lift an F1-3D with two people. [F1-3D](/hardware/f1-
 Flat, hard and dry: concrete, tiles, a hard sports floor. Not carpet or mats. [Floor and levelling](/hardware/floor-and-levelling/)
 
 ### Do I have to level the plates?
-No adjustable feet, no spirit level needed on a normal flat floor. They must not rock, and you zero them where they stand. [Floor and levelling](/hardware/floor-and-levelling/)
+No adjustable feet, no spirit level needed on a normal flat floor. Slight unevenness is compensated. They must sit firmly and not rock: if a sheet of paper slides under an edge, move the plate. Then zero them where they stand. [Floor and levelling](/hardware/floor-and-levelling/)
 
 ### Can I use them outdoors?
 No. Indoors only, dry, between 10 and 35 °C. [Safe use](/start/safety/)
@@ -76,7 +76,7 @@ Multiple plates on one clock: 2,000 samples per second each with one or two plat
 Yes. [More than two plates](/hardware/multiple-plates/)
 
 ### How do I clean them?
-A soft, damp cloth with mild detergent; disinfectant on the cloth, never sprayed. [Care and cleaning](/hardware/care-cleaning-storage-transport/)
+Brush or vacuum the dust off, then a cloth that is barely damp with mild soap; the top has a textile covering, so never wet it. Disinfectant goes on the cloth, never sprayed; no bleach or solvents. [Care and cleaning](/hardware/care-cleaning-storage-transport/)
 
 ### How do I transport them?
 In the original cartons or a padded case, flat and secured. [Transport](/hardware/care-cleaning-storage-transport/)
@@ -87,19 +87,19 @@ On the label on each plate and on the FDT. [Find the serial number](/hardware/se
 ## FDT, battery and connections
 
 ### How do I switch the FDT on?
-Press the power button, with the plates empty. [Switch on and off](/hardware/start-up-and-shut-down/)
+Set its power switch to on, with the plates empty. [Switch on and off](/hardware/start-up-and-shut-down/)
 
 ### Why must the plates be empty when I switch on?
 The plates take their zero when they start. Weight on them then counts as zero. [Zero the plates](/hardware/zero-the-plates/)
 
 ### How do I charge the FDT, and how long does it last?
-With the 12 V adapter, or over USB-C from the computer. A charge lasts a typical session of several hours with two plates. [Battery and charging](/hardware/battery-and-charging/)
+With the 12 V adapter, or over USB-C from the computer (1 to 5 hours for a full charge, depending on the computer's port). A full charge lasts about 4 hours of streaming. Charge for at least 30 minutes before a session. [Battery and charging](/hardware/battery-and-charging/)
 
 ### Can I measure while it charges?
-Yes, keep the 12 V adapter connected for long sessions. [Battery and charging](/hardware/battery-and-charging/)
+Yes, over the 12 V adapter or USB-C. Keep the adapter connected for sessions longer than about 4 hours. [Battery and charging](/hardware/battery-and-charging/)
 
 ### The FDT switched itself off.
-It sleeps after a few minutes without a connected app, or the battery is low. Press the power button; charge it. [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/)
+It sleeps after 5 minutes without a connected app, or the battery is low. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty. If it stays dark, charge it. [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/)
 
 ### How do I connect my phone?
 Bluetooth: open the Movetrics app, pick Movetrics-BLE, accept the pairing. [Connect over Bluetooth](/hardware/bluetooth/)
@@ -134,7 +134,7 @@ One press restarts the FDT and opens Bluetooth pairing for two minutes. Two pres
 Countermovement jump, squat jump, drop jump, balance, sit to stand, gait, free recording, and Lift for squats and deadlifts. [Measurements](/measure/before-every-measurement/)
 
 ### When do I zero?
-When the FDT starts, before each test or session, and after moving a plate. [Zero the plates](/hardware/zero-the-plates/)
+The FDT zeroes when it starts and before each test; keep the plates empty at those moments. Zero again after moving a plate. [Zero the plates](/hardware/zero-the-plates/)
 
 ### What is the difference between zero and calibration?
 You zero before you measure; we calibrate at delivery and every TRU Check. [Zero and calibration](/hardware/tare-and-calibration/)

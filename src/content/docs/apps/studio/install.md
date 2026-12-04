@@ -21,11 +21,11 @@ Movetrics Studio is the Windows software for guided tests, PDF reports and CSV a
 
 ## Installation
 
-We install Movetrics Studio with you during the remote setup that comes with every system, or send you the installer and your licence. Run the installer as a user with administrator rights, connect the FDT with the USB-C cable, and let Windows finish installing the FDT's USB driver before you start Studio for the first time.
+We install Movetrics Studio with you during the remote setup that comes with every system, or send you the installer and your activation key. Run the installer as a user with administrator rights, connect the FDT with the USB-C cable, and let Windows finish installing the FDT's USB driver before you start Studio for the first time.
 
 ## New computer
 
-Your licence belongs to the system, not to one computer. To move Studio to a new computer, [write to us](/contact/): we send the installer and help you move your local records. Export your data from the old computer first. [Export your data](/results/export-your-data/)
+Your licence belongs to the system, not to one computer. Studio is activated with an activation key that we provide. To move Studio to a new computer, [write to us](/contact/): we send the installer and move your licence to the new computer, and help you move your local records. Export your data from the old computer first. [Export your data](/results/export-your-data/)
 
 ## Does it run on a Mac?
 

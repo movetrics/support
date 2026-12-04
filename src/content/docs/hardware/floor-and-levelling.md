@@ -13,15 +13,17 @@ Concrete, screed, tiles, stone, a hard sports or lab floor, or a stiff platform 
 
 ## Floors to avoid
 
-Carpet, gym mats, foam, rubber tiles, raised wooden floors that bounce, and anything outdoors. If you only have a soft floor, put a stiff board (thick plywood or an aluminium sheet) under the plates, larger than the plates themselves, so the board rather than the plate rests on the soft layer.
+Carpet, gym mats, foam, rubber tiles, raised wooden floors that bounce, and anything outdoors. If you only have a soft floor, put a stiff sheet (thick plywood or aluminium) under the plates, larger than the plates themselves, so the sheet rather than the plate rests on the soft layer.
 
 ## Do I need to level the plates?
 
 The plates have no adjustable feet and need no spirit level on a normal flat floor: **zero them where they stand** and the empty reading is taken care of. What matters is that:
 
-- the plate **does not rock** (press each corner),
+- the plate **sits firmly** on the floor and **does not rock** (press each corner),
 - the floor is **flat**, not sloping visibly, and
 - every plate **touches only the floor**.
+
+Slight unevenness in the floor is compensated. To check a plate, press each corner, then try to slide a sheet of paper under its edge, all the way round. If the plate rocks, or the paper slides in somewhere, move the plate to a flatter spot.
 
 A strong slope tilts the measuring axes: part of the body weight then appears as a horizontal force. On a visibly sloping floor, move the plates or use a level platform.
 

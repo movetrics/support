@@ -7,7 +7,7 @@ sidebar:
 
 Movetrics Cloud keeps your recordings and results in one place, in any modern browser, with nothing to install. It records live from the FDT over USB, reads files from most force plates, and shows for every result the method and version that computed it.
 
-Movetrics Cloud runs as a beta at [beta.movetrics.com](https://beta.movetrics.com). It is free to start, with paid plans for more; most AI features are part of the paid plans. Measuring and exporting your raw data never need a subscription.
+Movetrics Cloud runs as a beta at [beta.movetrics.com](https://beta.movetrics.com). It is free during the beta. Measuring and exporting your raw data never need a subscription.
 
 ## In this section
 

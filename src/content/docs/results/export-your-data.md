@@ -9,8 +9,8 @@ Your data is yours. Measuring, core calculations and exporting raw data never ne
 
 | From | Formats | How |
 |---|---|---|
-| Movetrics Studio | CSV, C3D, PDF report | In **View** or the report, choose export. Files go to the folder you pick. |
-| The Movetrics app | CSV; video as MP4 | Open the recording and choose **Export** or **Share**. |
+| Movetrics Studio | CSV, C3D, PDF report | In **View**, click the **CSV** or **C3D** icon; the report has its own PDF export. Files go to the folder you pick. |
+| The Movetrics app | CSV, chart as PNG, everything as ZIP | Open the recording, choose **Share recording**, then **Data as CSV**, **Chart as image (PNG)** or **Everything as ZIP**. In **Team**, **Share as CSV** shares the table. |
 | Movetrics Cloud | Raw data and results, CSV and more | Open the recording and choose **Download**. |
 
 ## Which format for what
