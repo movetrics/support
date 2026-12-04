@@ -27,7 +27,7 @@ A full charge lasts about **4 hours** of streaming. For a longer day of testing,
 - Charge it fully before the first use and before storing the FDT.
 - For storage longer than a month, charge to about half, switch the FDT off, and recharge every few months.
 - Keep the FDT between 10 and 35 °C in use; never leave it in a hot car.
-- The FDT goes to sleep after 10 minutes without a connected app, when it is not recording, to save the battery. [Switch on and off](/hardware/start-up-and-shut-down/)
+- The FDT goes to sleep after 5 minutes without a connected app, when it is not recording, to save the battery. [Switch on and off](/hardware/start-up-and-shut-down/)
 
 The battery is covered by our guarantee for 12 months; after that it is a wear part, and we replace it at list price. [Guarantee](/service/guarantee/)
 

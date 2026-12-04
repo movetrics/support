@@ -31,7 +31,7 @@ The FDT connects your plates, powers them, puts every sample on one clock and se
 
 - The FDT samples every plate on one clock, with timestamps in 0.1 ms steps, so left and right line up exactly.
 - With one or two plates the FDT streams 2,000 samples per second per plate; with three or more, 1,000.
-- After 10 minutes without a connected app, and when it is not recording, the FDT goes to sleep: it switches the plates off to save its battery. An open Movetrics app or Studio keeps it awake. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty.
+- After 5 minutes without a connected app, and when it is not recording, the FDT goes to sleep: it switches the plates off to save its battery. An open, connected Movetrics app keeps it awake. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty.
 - Firmware updates are signed and start in a trial mode: if a new version does not start properly, the FDT returns to the previous one by itself. [Updates](/service/software-and-firmware-updates/)
 
 Related: [Battery and charging](/hardware/battery-and-charging/) · [Connect the plates](/hardware/connect-plates-and-fdt/)

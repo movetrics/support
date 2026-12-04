@@ -99,7 +99,7 @@ With the 12 V adapter, or over USB-C from the computer (1 to 5 hours for a full 
 Yes, over the 12 V adapter or USB-C. Keep the adapter connected for sessions longer than about 4 hours. [Battery and charging](/hardware/battery-and-charging/)
 
 ### The FDT switched itself off.
-It sleeps after 10 minutes without a connected app, or the battery is low. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty. If it stays dark, charge it. [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/)
+It sleeps after 5 minutes without a connected app, or the battery is low. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty. If it stays dark, charge it. [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/)
 
 ### How do I connect my phone?
 Bluetooth: open the Movetrics app, pick Movetrics-BLE, accept the pairing. [Connect over Bluetooth](/hardware/bluetooth/)

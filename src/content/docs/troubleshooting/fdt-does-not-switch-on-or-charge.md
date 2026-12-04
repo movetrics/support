@@ -8,7 +8,7 @@ sidebar:
 1. **Charge with the adapter.** Connect the supplied 12 V adapter to a working socket and to the FDT's 12 V jack. Leave it for at least 30 minutes. A deeply empty battery needs a while before the FDT starts.
 2. **Switch off and on.** Set the power switch to off, wait five seconds, then set it to on.
 3. **Try USB-C.** Connect the FDT to a computer with the USB-C cable. If it starts on USB-C but not on the adapter, the adapter or socket is the problem.
-4. **Asleep, not off.** After 10 minutes without a connected app the FDT goes to sleep to save its battery. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty.
+4. **Asleep, not off.** After 5 minutes without a connected app the FDT goes to sleep to save its battery. Over USB-C, connecting from your software wakes it. Over Bluetooth, or if it does not answer, switch it off and on with the plates empty.
 5. **Restart.** Press the reset button once. (One press also opens Bluetooth pairing for two minutes; that does no harm.)
 
 ## It switches off, or the data stutters, during a session

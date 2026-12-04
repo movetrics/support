@@ -25,7 +25,7 @@ The plates take their zero when they start. If someone stands on a plate while t
 
 ## Sleep
 
-After 10 minutes without a connected app, and when it is not recording, the FDT goes to sleep: it switches the plates off to save its battery. An open Movetrics app or Studio keeps it awake.
+After 5 minutes without a connected app, and when it is not recording, the FDT goes to sleep: it switches the plates off to save its battery. An open, connected Movetrics app keeps it awake.
 
 To wake it over USB-C, connect from your software. Over Bluetooth, or if it does not answer, set the power switch to off and on again, with the plates empty: the plates take a new zero when they start.
 
