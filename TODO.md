@@ -33,14 +33,14 @@ Each question below says which article waits on the answer.
 16. **Studio.** Licence answered 4 Dec 2026 (Marius): activated or moved with an activation key we provide; customers ask support to move it. Still open for **Saad**: which installer and USB driver Studio needs today. *(apps/studio/install)*
 17. ~~**Cloud names.**~~ Answered 4 Dec 2026 from movetrics/cloud main: Account > Members > Invite; Move to trash; Trash (30 days) > Put back / Delete now…; Download; Account > Delete your account > Delete… (typed confirmation + password); Download my account records. Workspace deletion only via support.
 18. ~~**Cloud plans and prices.**~~ Answered 4 Dec 2026 (Marius): no prices defined; Cloud is free in the beta. The site names no plans or prices. Update when prices exist.
-19. **Data processing agreement.** Do we offer a DPA (Auftragsverarbeitungsvertrag) for Cloud? Clinics and universities ask for it first. *(results/privacy-and-where-data-is-stored)*
+19. ~~**Data processing agreement.**~~ Answered 4 Dec 2026 (Marius): yes, we offer a DPA for Cloud; on request from support. **We still need the DPA document itself** (see B).
 
 ### Service and contact
 
-20. **Support hours.** The old site said Mon to Sun 8 to 18 CET. Do we want to promise hours? The new site promises "a reply within one working day" only. *(contact/index)*
-21. **WhatsApp and phone.** The old site showed +49 15678 616 529 and WhatsApp publicly. The new one does too. Keep it? *(contact/index)*
-22. **Languages.** The site says support answers in English, German, Italian and Arabic. Do we also want the site itself in German first, then Italian and Arabic? (Starlight supports this; each language is a folder.) *(all)*
-23. **Repairs.** Where do customers ship a plate or FDT for repair, who pays shipping inside and outside the EU, and is there a loan unit? *(service/repairs-and-returns)*
+20. ~~**Support hours.**~~ Answered 4 Dec 2026 (Marius: 'Yes it is ok'): every day 8:00 to 18:00 German time, reply within one working day.
+21. ~~**WhatsApp and phone.**~~ Answered 4 Dec 2026 (Marius): keep both public.
+22. ~~**Languages.**~~ Answered 4 Dec 2026 (Marius): German now (in progress, separate PR), Italian and Arabic later.
+23. ~~**Repairs.**~~ Answered in part 4 Dec 2026 (Marius): an FDT under its 2-year guarantee is replaced; after that, repair or a new one via support. Shipping follows guarantee section 4. No loan unit is promised. Still open: the return address to print, or keep 'we tell you how' as now.
 24. **Spare parts.** Which parts can a customer order alone (cables, feet, charger, foot cups), and at what price? *(service/spare-and-wear-parts)*
 25. **End of life.** Do we take old systems back for recycling (WEEE registration number)? *(service/end-of-life)*
 
@@ -56,6 +56,8 @@ Each question below says which article waits on the answer.
 8. **Translations.** German first (question A22).
 9. **Search console.** Add support.movetrics.com to Google Search Console and submit `/sitemap-index.xml`.
 10. **Weekly routine.** Create the scheduled task that runs the weekly update described in CLAUDE.md.
+
+- **DPA document.** Draft the Movetrics Cloud data processing agreement (Auftragsverarbeitungsvertrag), so support can send it when asked.
 
 ## Done
 

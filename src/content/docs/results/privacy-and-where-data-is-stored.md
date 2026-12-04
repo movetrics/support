@@ -20,11 +20,11 @@ The details are in the [Movetrics privacy policy](https://movetrics.com/privacy-
 
 ## Your responsibility
 
-When you measure other people, you decide what is recorded and why, so in data-protection terms you are usually the FDT of their data, and we process Cloud data on your behalf. In practice:
+When you measure other people, you decide what is recorded and why, so in data-protection terms you are usually the controller of their data, and we process Cloud data on your behalf. In practice:
 
 - Tell people what you record and why, and get their agreement, especially for video.
 - Record only what you need. Codes instead of names work everywhere.
 - Protect devices with a passcode, and do not leave exported files in shared folders or chats.
 - Delete what you no longer need. [Delete your data](/results/delete-your-data/)
 
-Need a data processing agreement for Movetrics Cloud? Write to [support@movetrics.com](mailto:support@movetrics.com).
+We offer a data processing agreement (DPA, in German Auftragsverarbeitungsvertrag) for Movetrics Cloud. Ask for it at [support@movetrics.com](mailto:support@movetrics.com).

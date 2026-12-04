@@ -6,7 +6,7 @@ sidebar:
   label: Contact support
 ---
 
-We answer within one working day, in **English, German, Italian or Arabic**. You talk to the people who design and build the system.
+We are there **every day from 8:00 to 18:00**, German time, and answer within one working day, in **English, German, Italian or Arabic**. You talk to the people who design and build the system.
 
 | | |
 |---|---|
