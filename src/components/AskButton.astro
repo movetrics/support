@@ -1,10 +1,13 @@
 ---
 // A large "ask a question" field on the home page that opens Starlight's own search (Pagefind), so there is one search.
-
+const de = Astro.locals.starlightRoute?.locale === 'de';
+const t = de
+  ? { aria: 'Support-Seite durchsuchen', long: 'Ihre Frage, zum Beispiel „Bluetooth verbindet nicht“', short: 'Antwort suchen' }
+  : { aria: 'Search the support site', long: 'Type your question, for example “Bluetooth does not connect”', short: 'Search for an answer' };
 ---
-<button type="button" class="mt-ask" data-mt-ask aria-label="Search the support site">
+<button type="button" class="mt-ask" data-mt-ask aria-label={t.aria}>
   <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-  <span class="mt-ask-long">Type your question, for example “Bluetooth does not connect”</span><span class="mt-ask-short">Search for an answer</span>
+  <span class="mt-ask-long">{t.long}</span><span class="mt-ask-short">{t.short}</span>
   <kbd>/</kbd>
 </button>
 <script>

@@ -2,19 +2,33 @@
 // Starlight's own footer, plus a help box on every page except the home page, and the legal links.
 import Default from '@astrojs/starlight/components/Footer.astro';
 const isHome = Astro.locals.starlightRoute.entry.data.template === 'splash';
+const de = Astro.locals.starlightRoute.locale === 'de';
+const t = de ? {
+  stuck: 'Noch nicht gelöst?',
+  write: 'Schreiben Sie uns mit der Seriennummer und dem, was Sie sehen. Wir antworten innerhalb eines Werktags, auf Deutsch, Englisch, Italienisch oder Arabisch.',
+  contact: 'Support kontaktieren', contactHref: '/de/contact/',
+  legal: 'Movetrics-Systeme messen Kräfte und Momente, berechnen Kennwerte und zeigen sie an. Sie sind keine Medizinprodukte.',
+  terms: 'Verkaufsbedingungen', termsHref: 'https://movetrics.com/terms/#de', guarantee: 'Garantie', guaranteeHref: 'https://movetrics.com/guarantee/#de', privacy: 'Datenschutz',
+} : {
+  stuck: 'Still stuck?',
+  write: 'Write to us with your serial number and what you see. We answer within one working day, in English, German, Italian or Arabic.',
+  contact: 'Contact support', contactHref: '/contact/',
+  legal: 'Movetrics systems measure forces and moments, calculate metrics and display them. They are not medical devices.',
+  terms: 'Terms of Sale', termsHref: 'https://movetrics.com/terms/', guarantee: 'Guarantee', guaranteeHref: 'https://movetrics.com/guarantee/', privacy: 'Privacy',
+};
 ---
 {!isHome && (
   <aside class="mt-help" aria-labelledby="mt-help-title">
-    <h2 id="mt-help-title">Still stuck?</h2>
-    <p>Write to us with your serial number and what you see. We answer within one working day, in English, German, Italian or Arabic.</p>
+    <h2 id="mt-help-title">{t.stuck}</h2>
+    <p>{t.write}</p>
     <div class="mt-help-links">
-      <a class="primary" href="/contact/">Contact support</a>
+      <a class="primary" href={t.contactHref}>{t.contact}</a>
       <a class="secondary" href="mailto:support@movetrics.com">support@movetrics.com</a>
     </div>
   </aside>
 )}
 <Default />
 <p class="mt-legal">
-  Movetrics systems measure forces and moments, calculate metrics and display them. They are not medical devices.
-  · <a href="https://movetrics.com/">movetrics.com</a> · <a href="https://movetrics.com/terms/">Terms of Sale</a> · <a href="https://movetrics.com/guarantee/">Guarantee</a> · <a href="https://movetrics.com/privacy-policy/">Privacy</a> · <a href="https://movetrics.com/impressum/">Impressum</a> · © Nur Engineering GmbH
+  {t.legal}
+  · <a href="https://movetrics.com/">movetrics.com</a> · <a href={t.termsHref}>{t.terms}</a> · <a href={t.guaranteeHref}>{t.guarantee}</a> · <a href="https://movetrics.com/privacy-policy/">{t.privacy}</a> · <a href="https://movetrics.com/impressum/">Impressum</a> · © Nur Engineering GmbH
 </p>
