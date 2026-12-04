@@ -26,4 +26,4 @@ Einige geführte Tests in der Movetrics-App beginnen mit einem kurzen Wiegen: Di
 
 Movetrics Studio hat ein Kalibrierfenster für den Service. Öffnen Sie es nicht und ändern Sie seine Werte nicht, es sei denn, wir bitten Sie darum und führen Sie durch. Wenn ein Messwert falsch aussieht, [sagen Sie es uns](/de/contact/); wir prüfen es zuerst aus der Ferne.
 
-Siehe auch: [Platten nullen](/de/hardware/zero-the-plates/) · [Das Gewicht scheint falsch](/de/troubleshooting/displayed-weight-looks-wrong/)
+Siehe auch: [Platten nullen](/de/hardware/zero-the-plates/) · [Das Gewicht sieht falsch aus](/de/troubleshooting/displayed-weight-looks-wrong/)

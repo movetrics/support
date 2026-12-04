@@ -1,0 +1,47 @@
+---
+title: "Squat-Jump"
+description: "Ein Sprung gerade nach oben aus einer gehaltenen Hocke, ohne zusätzliches Absenken vor dem Absprung."
+sidebar:
+  order: 4
+---
+
+Die Person hält eine ruhige Hocke und springt dann gerade nach oben, ohne vorher noch einmal tiefer zu gehen. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Die Movetrics-App und Movetrics Cloud verwenden dieselbe Reihenfolge: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
+
+Verwenden Sie die Kachel **Squat Jump** und eine Konfiguration mit den beiden Kraftmessplatten nebeneinander. Damit sich Versuche vergleichen lassen, behalten Sie dieselbe Hocktiefe und dieselben Anweisungen bei.
+
+![Person hält eine stabile Hocke und springt dann senkrecht ab, ohne erneut tiefer zu gehen](/img/old/movetrics-support-v2-protocol-squat-jump.webp)
+
+## Bevor Sie beginnen
+
+- Die Platten sind stabil, leer und passen zur gewählten Konfiguration.
+- Der Landebereich ist frei. Bei Bedarf steht jemand bereit, um die Person zu sichern.
+- Auf **Home** sind Projekt, Proband, Konfiguration und die Untersuchung **Squat Jump** ausgewählt.
+- Sie haben eine angenehme Hocktiefe, ein ruhiges Halten, Schuhe und Armhaltung vereinbart.
+
+**Anweisung:** „Gehen Sie in die vereinbarte Hockposition und halten Sie still. Springen Sie auf mein Zeichen gerade nach oben, ohne vorher noch einmal tiefer zu gehen. Landen Sie an derselben Stelle und bleiben Sie still stehen.“
+
+## Schritte
+
+1. Wählen Sie die Kachel **Squat Jump**, um **Measure** zu öffnen.
+2. Halten Sie beide Platten während des Nullabgleichs (Tara) leer.
+3. Wenn der Assistent dazu auffordert, steigt die Person mit einem Fuß auf jede Platte.
+4. Die Person geht auf die vereinbarte Hocktiefe und hält still.
+5. Prüfen Sie, ob die Füße an ihrem Platz bleiben, der Körper im Gleichgewicht ist und die Abwärtsbewegung aufgehört hat.
+6. Geben Sie das Startzeichen erst, wenn die Position ruhig gehalten wird.
+7. Die Person springt gerade nach oben, ohne vorher tiefer zu gehen, landet auf denselben Platten und steht still.
+8. Warten Sie, bis der Assistent sagt, dass die Person heruntersteigen kann.
+9. Prüfen Sie in **View**, ob die Kurve und das, was Sie gesehen haben, beide ein ruhiges Halten zeigen, auf das direkt der Abdruck nach oben und der Absprung folgen.
+10. Notieren Sie Hocktiefe, Anweisung zum Halten, Armhaltung, Schuhe, jedes sichtbare Absenken und warum Sie einen Versuch wiederholt haben.
+
+Sie sehen jetzt einen gespeicherten Squat-Jump-Versuch mit einem ruhigen Halten zu Beginn, ohne sichtbares zusätzliches Absenken, mit einem klaren Sprung und einer kontrollierten Landung.
+
+## Wiederholen Sie den Versuch, wenn
+
+- der Nullabgleich gestört wurde oder die Person die Startposition nicht halten konnte.
+- die Person die Tiefe verändert hat, vor dem Sprung noch einmal tiefer gegangen ist, einen Fuß bewegt oder die Arme anders eingesetzt hat.
+- die Person das Gleichgewicht verloren hat, neben einer Platte gelandet ist oder die Aufgabe unsicher wurde.
+- die gespeicherte Kurve nicht zu dem passt, was Sie gesehen haben.
+
+Machen Sie Starttiefe und Anweisung klar, lassen Sie die Person sich erholen und wiederholen Sie die ganze Untersuchung ab dem Nullabgleich. Bearbeiten oder deuten Sie einen Versuch nicht um, um ein sichtbares Absenken zu verbergen.
+
+Siehe auch: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Der Messassistent geht nicht weiter](/de/troubleshooting/measurement-wizard-does-not-advance/)

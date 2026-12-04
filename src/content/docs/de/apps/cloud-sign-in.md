@@ -24,4 +24,4 @@ Während der Beta erhalten Sie Zugang auf Einladung: Bewerben Sie sich auf beta.
 
 ## Abmelden, Adresse ändern, Konto löschen
 
-Melden Sie sich über das Kontomenü ab, besonders an gemeinsam genutzten Computern. Um Ihre E-Mail-Adresse zu ändern oder Ihr Konto mit seinen Daten zu löschen, verwenden Sie die Kontoeinstellungen oder schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com). [Ihre Daten löschen](/de/results/delete-your-data/)
+Melden Sie sich über das Kontomenü ab, besonders an gemeinsam genutzten Computern. Um Ihre E-Mail-Adresse zu ändern oder Ihr Konto mit seinen Daten zu löschen, verwenden Sie die Kontoeinstellungen oder schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com). [Daten löschen](/de/results/delete-your-data/)

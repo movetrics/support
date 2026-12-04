@@ -143,7 +143,7 @@ Sie nullen, bevor Sie messen; wir kalibrieren bei der Lieferung und bei jedem TR
 Beides geht; halten Sie es gleich, wann immer Sie vergleichen. Notieren Sie es bei der Aufnahme.
 
 ### Wie viele Versuche soll ich aufnehmen?
-Meist drei gute Versuche pro Test; wiederholen Sie jeden, der misslungen ist. [Entscheiden, ob ein Versuch verwertbar ist](/de/results/decide-whether-a-trial-is-usable/)
+Meist drei gute Versuche pro Test; wiederholen Sie jeden, der misslungen ist. [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)
 
 ### Kann ich den Test filmen?
 Ja, in der Movetrics-App, mit Einwilligung der Person. [Video neben der Kraftkurve aufnehmen](/de/measure/video/)
@@ -172,7 +172,7 @@ Ja, CSV öffnet sich in Excel. [Daten exportieren](/de/results/export-your-data/
 Ihnen. Wir erwerben keine Rechte an Ihren Messdaten.
 
 ### Wo werden meine Daten gespeichert?
-Bei der App und Studio auf Ihrem Gerät; bei Movetrics Cloud in Rechenzentren in der EU. [Datenschutz und Speicherort Ihrer Daten](/de/results/privacy-and-where-data-is-stored/)
+Bei der App und Studio auf Ihrem Gerät; bei Movetrics Cloud in Rechenzentren in der EU. [Datenschutz und wo Ihre Daten gespeichert sind](/de/results/privacy-and-where-data-is-stored/)
 
 ### Kann ich die Daten einer Person löschen?
 Ja, in jeder App und in Cloud. [Daten löschen](/de/results/delete-your-data/)

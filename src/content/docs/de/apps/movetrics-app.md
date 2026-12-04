@@ -37,6 +37,6 @@ Die Movetrics-App erhalten Sie auf Einladung. Mit Ihrem System senden wir Ihnen 
 
 ## Ihre Daten
 
-Aufnahmen bleiben auf dem Gerät. Exportieren Sie sie als CSV, speichern Sie Videos als MP4 oder laden Sie sie in Movetrics Cloud hoch, wann Sie möchten. Wenn Sie die App löschen, werden auch die Aufnahmen auf diesem Gerät gelöscht. Exportieren Sie sie oder laden Sie sie vorher hoch. [Ihre Daten exportieren](/de/results/export-your-data/)
+Aufnahmen bleiben auf dem Gerät. Exportieren Sie sie als CSV, speichern Sie Videos als MP4 oder laden Sie sie in Movetrics Cloud hoch, wann Sie möchten. Wenn Sie die App löschen, werden auch die Aufnahmen auf diesem Gerät gelöscht. Exportieren Sie sie oder laden Sie sie vorher hoch. [Daten exportieren](/de/results/export-your-data/)
 
 Keine Verbindung? [Bluetooth verbindet nicht](/de/troubleshooting/bluetooth-does-not-connect/).

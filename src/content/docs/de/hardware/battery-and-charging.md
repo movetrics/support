@@ -31,4 +31,4 @@ Eine volle Ladung reicht für etwa **4 Stunden** Datenübertragung. Für einen l
 
 Der Akku ist 12 Monate lang durch unsere Garantie abgedeckt; danach ist er ein Verschleißteil, und wir ersetzen ihn zum Listenpreis. [Garantie](/de/service/guarantee/)
 
-Wenn sich das FDT nicht einschalten oder laden lässt, lesen Sie [Das FDT lässt sich nicht einschalten oder laden](/de/troubleshooting/fdt-does-not-switch-on-or-charge/).
+Wenn sich das FDT nicht einschalten oder laden lässt, lesen Sie [Das FDT schaltet sich nicht ein oder lädt nicht](/de/troubleshooting/fdt-does-not-switch-on-or-charge/).

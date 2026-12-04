@@ -16,4 +16,4 @@ Die Software liest Platte 1, Platte 2 und so weiter. Welche Kraftmessplatte „l
 5. **Testen Sie es.** Stellen Sie sich mit Ihrem Gewicht auf den linken Fuß. Die Platte, die die Software links nennt, muss es tragen. Wenn nicht, tauschen Sie die Zuordnung in der Software, nicht die Kabel.
 6. **Drücken Sie auf jede Ecke.** Keine Platte darf kippeln oder rutschen.
 
-Siehe auch: [Boden und Nivellierung](/de/hardware/floor-and-levelling/) · [Studio: Plattenkonfiguration auswählen](/de/apps/studio/plate-configuration/)
+Siehe auch: [Boden und Nivellierung](/de/hardware/floor-and-levelling/) · [Plattenkonfiguration auswählen und prüfen](/de/apps/studio/plate-configuration/)

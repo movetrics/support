@@ -1,0 +1,29 @@
+---
+title: "Daten exportieren"
+description: "Rohdaten und Ergebnisse aus der App, aus Studio und aus Cloud herausholen, als CSV, C3D, PDF und MP4."
+sidebar:
+  order: 6
+---
+
+Ihre Daten gehören Ihnen. Messen, die Kernberechnungen und der Export von Rohdaten brauchen nie ein Abonnement, und jede Aufnahme behält ihre Rohdaten.
+
+| Aus | Formate | So geht's |
+|---|---|---|
+| Movetrics Studio | CSV, C3D, PDF-Bericht | Klicken Sie in **View** auf das Symbol **CSV** oder **C3D**; der Bericht hat einen eigenen PDF-Export. Die Dateien landen in dem Ordner, den Sie wählen. |
+| Die Movetrics-App | CSV, Diagramm als PNG, alles als ZIP | Öffnen Sie die Aufnahme, wählen Sie **Aufnahme teilen** und dann **Daten als CSV**, **Diagramm als Bild (PNG)** oder **Alles als ZIP**. Unter **Team** teilt **Als CSV teilen** die Tabelle. |
+| Movetrics Cloud | Rohdaten und Ergebnisse, CSV und mehr | Öffnen Sie die Aufnahme und wählen Sie **Download**. |
+
+## Welches Format wofür
+
+- **CSV** öffnet sich in Excel, Numbers, Google Sheets, Python, MATLAB und R. Eine Spalte pro Kanal, eine Zeile pro Messwert, mit der Zeit.
+- **C3D** ist das Standardformat von Bewegungsanalyse-Software wie OpenSim und Visual3D.
+- **PDF** ist ein Bericht, den Sie mit einer Person teilen. [Berichte und Dateien sicher teilen](/de/results/export-pdf-safely/)
+- **MP4** ist das Video, sofern Sie eines aufgenommen haben.
+
+## Einheiten und Achsen
+
+Kräfte in Newton (N), Momente in Newtonmetern (N·m), Druckmittelpunkt (CoP) in Metern ab der Plattenmitte, Zeit in Sekunden nach der eigenen Uhr des FDT (Force Data Terminal). Eine Lücke im Datenstrom bleibt sichtbar und wird nie aufgefüllt. Details für Analysten: [Namen, Einheiten und Achsen](https://developers.movetrics.com/concepts/units-and-axes/).
+
+## Excel, Python, MATLAB
+
+Für Tabellen, die sich mit einem Klick aktualisieren, oder für Skripte siehe [developers.movetrics.com](https://developers.movetrics.com/).
