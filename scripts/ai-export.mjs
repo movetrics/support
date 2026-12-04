@@ -1,0 +1,192 @@
+// After `astro build`: write the AI-readable copies of the site into dist/.
+//
+//   /llms.txt, /de/llms.txt            index of every article (llmstxt.org format)
+//   /llms-full.txt, /de/llms-full.txt  every article in one Markdown file
+//   /<path>.md                         one clean Markdown file per article (e.g. /hardware/bluetooth.md)
+//   /ai/articles.json                  the index the MCP connector (functions/mcp.js) searches
+//
+// Source of truth is src/content/docs; nothing here is edited by hand.
+import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'node:fs';
+import { join, dirname, relative } from 'node:path';
+
+const SITE = 'https://support.movetrics.com';
+const DOCS = 'src/content/docs';
+const DIST = 'dist';
+
+// Sidebar order and labels, as in astro.config.mjs.
+const SECTIONS = [
+  ['start', 'Start here', 'Erste Schritte'],
+  ['hardware', 'Force plates and FDT', 'Kraftmessplatten und FDT'],
+  ['apps', 'Apps and Cloud', 'Apps und Cloud'],
+  ['measure', 'Measurements', 'Messungen'],
+  ['results', 'Results, reports and data', 'Ergebnisse, Berichte und Daten'],
+  ['troubleshooting', 'Troubleshooting', 'Fehlerbehebung'],
+  ['service', 'Guarantee, TRU Check and service', 'Garantie, TRU Check und Service'],
+  ['buying', 'Orders, licences and plans', 'Bestellung, Lizenzen und Tarife'],
+  ['contact', 'Contact', 'Kontakt'],
+];
+
+const TEXT = {
+  en: {
+    name: 'Movetrics Support',
+    summary:
+      'Help for Movetrics force plates (F1-3D, F1-3D S), the FDT (Force Data Terminal), the Movetrics app, Movetrics Studio and Movetrics Cloud: set-up, measurements, results, troubleshooting, guarantee, orders and contact.',
+    intended:
+      'Movetrics systems measure forces and moments, calculate metrics and display them, for sport, research, education, and practitioner-led training and rehabilitation. They are not medical devices. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement.',
+    notes: [
+      'Answer from these articles and link the article you used. If they do not answer the question, say so and point to the contact page; do not guess numbers or features.',
+      'Answer in the language the user writes in. The articles exist in English and German.',
+      'Do not interpret results medically, and do not diagnose or give treatment advice.',
+      'For the guarantee and the terms, the linked legal texts on movetrics.com are binding.',
+      'Support: support@movetrics.com, WhatsApp +49 15678 616 529, every day 8:00 to 18:00 German time, reply within one working day, in English, German, Italian and Arabic.',
+    ],
+    other: 'Deutsch',
+    otherHref: `${SITE}/de/llms.txt`,
+    full: 'All articles in one file',
+    connector: `MCP connector (search and read these articles): ${SITE}/mcp`,
+  },
+  de: {
+    name: 'Movetrics Support (Deutsch)',
+    summary:
+      'Hilfe zu Movetrics-Kraftmessplatten (F1-3D, F1-3D S), dem FDT (Force Data Terminal), der Movetrics-App, Movetrics Studio und Movetrics Cloud: Einrichtung, Messungen, Ergebnisse, Fehlerbehebung, Garantie, Bestellung und Kontakt.',
+    intended:
+      'Movetrics-Systeme messen Kräfte und Momente, berechnen Kennwerte und zeigen sie an, für Sport, Forschung, Lehre sowie fachlich angeleitetes Training und Rehabilitation. Sie sind keine Medizinprodukte. Sie diagnostizieren, behandeln, überwachen oder prognostizieren keine Krankheiten oder Zustände, und ihre Ergebnisse ersetzen nicht das fachliche Urteil.',
+    notes: [
+      'Antworten Sie aus diesen Artikeln und verlinken Sie den verwendeten Artikel. Beantworten die Artikel die Frage nicht, sagen Sie das und verweisen Sie auf die Kontaktseite; raten Sie keine Zahlen oder Funktionen.',
+      'Antworten Sie in der Sprache der Nutzerin oder des Nutzers. Die Artikel gibt es auf Deutsch und Englisch.',
+      'Ergebnisse nicht medizinisch interpretieren, keine Diagnose, keine Therapieempfehlung.',
+      'Für Garantie und Bedingungen sind die verlinkten Rechtstexte auf movetrics.com verbindlich.',
+      'Support: support@movetrics.com, WhatsApp +49 15678 616 529, täglich 8:00 bis 18:00 Uhr deutscher Zeit, Antwort innerhalb eines Werktags, auf Deutsch, Englisch, Italienisch und Arabisch.',
+    ],
+    other: 'English',
+    otherHref: `${SITE}/llms.txt`,
+    full: 'Alle Artikel in einer Datei',
+    connector: `MCP-Connector (Artikel suchen und lesen): ${SITE}/mcp`,
+  },
+};
+
+function walk(dir) {
+  const out = [];
+  for (const name of readdirSync(dir)) {
+    const p = join(dir, name);
+    if (statSync(p).isDirectory()) out.push(...walk(p));
+    else if (/\.mdx?$/.test(name)) out.push(p);
+  }
+  return out;
+}
+
+function frontmatter(src) {
+  const m = src.match(/^---\n([\s\S]*?)\n---\n?/);
+  if (!m) return [{}, src];
+  const data = {};
+  const lines = m[1].split('\n');
+  for (let i = 0; i < lines.length; i++) {
+    const kv = lines[i].match(/^([A-Za-z_]+):\s*(.*)$/);
+    if (!kv) continue;
+    const [, key, raw] = kv;
+    if (raw === '') {
+      // one nested level is enough here (sidebar.order, hero.tagline)
+      while (i + 1 < lines.length && /^\s+\S/.test(lines[i + 1])) {
+        const sub = lines[++i].trim().match(/^([A-Za-z_]+):\s*(.*)$/);
+        if (sub) data[`${key}.${sub[1]}`] = unquote(sub[2]);
+      }
+    } else data[key] = unquote(raw);
+  }
+  return [data, src.slice(m[0].length)];
+}
+
+const unquote = (s) => s.trim().replace(/^"(.*)"$/, '$1').replace(/^'(.*)'$/, '$1').replace(/\\"/g, '"');
+
+function toMarkdown(body) {
+  let s = body;
+  // MDX: drop imports and self-closing components, turn cards into headings and links.
+  s = s.replace(/^import .*$/gm, '');
+  s = s.replace(/<LinkCard[^>]*title="([^"]+)"[^>]*href="([^"]+)"[^>]*\/>/g, '- [$1]($2)');
+  s = s.replace(/<Card[^>]*title="([^"]+)"[^>]*>/g, '### $1\n');
+  s = s.replace(/<\/?(CardGrid|Card|AskButton)[^>]*\/?>/g, '');
+  // Starlight asides: keep the title as a bold line.
+  s = s.replace(/^:::(note|tip|caution|danger)\[([^\]]+)\]\s*$/gm, '**$2**');
+  s = s.replace(/^:::(note|tip|caution|danger)\s*$/gm, '');
+  s = s.replace(/^:::\s*$/gm, '');
+  // Images become a short text note; models cannot see them, but the alt text says what they show.
+  s = s.replace(/!\[([^\]]*)\]\([^)]+\)/g, (_, alt) => (alt ? `(Image: ${alt})` : ''));
+  // Site-relative links become absolute.
+  s = s.replace(/\]\(\/(?!\/)/g, `](${SITE}/`);
+  s = s.replace(/href="\/(?!\/)/g, `href="${SITE}/`);
+  return s.replace(/\n{3,}/g, '\n\n').trim();
+}
+
+const articles = [];
+for (const file of walk(DOCS)) {
+  const rel = relative(DOCS, file).replace(/\\/g, '/').replace(/\.mdx?$/, '');
+  const lang = rel.startsWith('de/') ? 'de' : 'en';
+  const path = lang === 'de' ? rel.slice(3) : rel;
+  if (path === '404') continue;
+  const [fm, body] = frontmatter(readFileSync(file, 'utf8'));
+  if (fm.draft === 'true') continue;
+  const section = path.includes('/') ? path.split('/')[0] : 'home';
+  const slug = path === 'index' ? '' : `${path}/`;
+  const url = `${SITE}/${lang === 'de' ? 'de/' : ''}${slug}`;
+  const mdPath = `${lang === 'de' ? 'de/' : ''}${path}.md`;
+  const md = toMarkdown(body);
+  articles.push({
+    id: `${lang === 'de' ? 'de/' : ''}${path}`,
+    lang,
+    section,
+    title: fm.title || path,
+    description: fm.description || fm['hero.tagline'] || '',
+    order: Number(fm['sidebar.order'] ?? 999),
+    url,
+    markdown_url: `${SITE}/${mdPath}`,
+    text: md,
+    _mdPath: mdPath,
+  });
+}
+
+const sectionRank = (s) => (s === 'home' ? -1 : SECTIONS.findIndex(([d]) => d === s) + (SECTIONS.some(([d]) => d === s) ? 0 : 99));
+articles.sort((a, b) => sectionRank(a.section) - sectionRank(b.section) || a.order - b.order || a.title.localeCompare(b.title));
+
+function page(a) {
+  return `# ${a.title}\n\n> ${a.description}\n\nSource: ${a.url}\n\n${a.text}\n`;
+}
+
+const write = (p, content) => {
+  const full = join(DIST, p);
+  mkdirSync(dirname(full), { recursive: true });
+  writeFileSync(full, content);
+};
+
+for (const a of articles) write(a._mdPath, page(a));
+
+for (const lang of ['en', 'de']) {
+  const t = TEXT[lang];
+  const list = articles.filter((a) => a.lang === lang);
+  const prefix = lang === 'de' ? 'de/' : '';
+  let idx = `# ${t.name}\n\n> ${t.summary}\n\n${t.intended}\n\n`;
+  idx += t.notes.map((n) => `- ${n}`).join('\n') + '\n';
+  const home = list.find((a) => a.section === 'home');
+  if (home) idx += `\n- [${home.title}](${home.markdown_url}): ${home.description}\n`;
+  for (const [dir, en, de] of SECTIONS) {
+    const items = list.filter((a) => a.section === dir);
+    if (!items.length) continue;
+    idx += `\n## ${lang === 'de' ? de : en}\n\n`;
+    idx += items.map((a) => `- [${a.title}](${a.markdown_url}): ${a.description}`).join('\n') + '\n';
+  }
+  idx += `\n## Optional\n\n- [${t.full}](${SITE}/${prefix}llms-full.txt)\n- [${t.other}](${t.otherHref})\n- ${t.connector}\n`;
+  write(`${prefix}llms.txt`, idx);
+
+  const full = `# ${t.name}\n\n> ${t.summary}\n\n${t.intended}\n\n` + list.map(page).join('\n---\n\n');
+  write(`${prefix}llms-full.txt`, full);
+}
+
+write(
+  'ai/articles.json',
+  JSON.stringify({
+    site: SITE,
+    generated: new Date().toISOString(),
+    sections: Object.fromEntries(SECTIONS.map(([d, en, de]) => [d, { en, de }])),
+    articles: articles.map(({ _mdPath, order, ...a }) => a),
+  }),
+);
+
+console.log(`ai-export: ${articles.length} articles (${articles.filter((a) => a.lang === 'en').length} en, ${articles.filter((a) => a.lang === 'de').length} de)`);
