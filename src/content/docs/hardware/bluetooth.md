@@ -26,13 +26,15 @@ Switch the FDT on and open the app. It reconnects to the FDT it knows, without a
 
 ## Several phones or tablets
 
-An FDT remembers **three** devices. Pair each one separately: close the app on the others, press the reset button once, and pair the new device within two minutes. Pairing a fourth device makes the FDT forget one of the others.
+An FDT remembers **three** devices. Pair each one separately: close the app on the others, press the reset button once, and pair the new device within two minutes. Pairing a fourth device makes the FDT forget the oldest one, without a warning.
 
 ## Start again from scratch
 
 **Two presses of the reset button within ten seconds** make the FDT forget every paired device. Then, on each phone or tablet, open the Bluetooth settings, choose **Movetrics-BLE**, tap **Forget this device**, and pair it again as above.
 
 ## Good to know
+
+- **Never press the reset button during a test.** It restarts the FDT and ends the recording.
 
 - **Only one device at a time.** If the FDT already streams to Studio or Cloud over USB, the app cannot take over until that recording stops.
 - **Several FDTs in one room.** Every FDT shows up as Movetrics-BLE. Pair with only one FDT switched on, so you pair the right one. In the Movetrics app, use **Change** to choose a different FDT later.
