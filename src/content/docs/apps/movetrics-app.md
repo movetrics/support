@@ -22,9 +22,9 @@ The Movetrics app is available by invitation. We send you an invitation with you
 ## Connect
 
 1. Switch the FDT on with the plates empty.
-2. Open the app and choose **Bluetooth** or **USB**.
+2. Open the app. On **Home**, choose **Use USB-C** or **Use Bluetooth**.
 3. The first Bluetooth connection asks you to pair. [Connect over Bluetooth](/hardware/bluetooth/)
-4. The live view shows each plate. **Change** picks a different FDT.
+4. The live view shows each plate. The app zeroes the plates automatically before the data starts, so keep them empty until then.
 
 ## What it does
 

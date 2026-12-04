@@ -16,7 +16,7 @@ Zeroing, also called tare, tells the plates "this is nothing". Everything the pl
 ## How to zero
 
 1. Make sure nobody and nothing touches any plate: no feet, hands, bags, cables resting on the top, or a box leaning on the edge.
-2. Start the zero: in Studio it is the first step of every examination; in the Movetrics app, tap **Zero** (or follow the test's first step); in Cloud, use **Zero** before recording.
+2. Start the zero: in Studio it is the first step of every examination; in the Movetrics app it happens automatically before the data starts, and in **Lab** you can zero again with **Zero plates**, then **Zero now**; in Movetrics Cloud, follow the steps on screen before you record.
 3. Keep everything still until the software confirms it is done.
 4. Check: with the plates still empty, every force reads about zero.
 

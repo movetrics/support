@@ -28,8 +28,8 @@ Each question below says which article waits on the answer.
 ### Apps and Cloud
 
 13. **App install.** Answered 4 Dec 2026 (Marius): by invitation only (Android beta now, Apple TestFlight next, app stores after). The site says "available by invitation, ask support", with no dates. **Change the install steps to the app stores when the apps are listed there.** *(apps/movetrics-app)*
-14. **Button names.** What are the exact labels in the app for zero, change plate, export and delete? The articles use "Zero", "Change", "Export" until confirmed. *(measure/guided-tests-in-the-app, results/export-your-data)*
-15. **Movetrics Play.** Who decides which games appear and in what order? Is Play included with every system? *(apps/play)*
+14. ~~**Button names.**~~ Answered 4 Dec 2026 from the Android app's labels and Marius: Home > Use USB-C / Use Bluetooth; zero automatic before streaming, Lab > Zero plates > Zero now; Share recording > Data as CSV / Chart as image (PNG) / Everything as ZIP; Team > Share as CSV; Studio exports with the CSV and C3D icons. "Change" in the app changes the session context, not the FDT (site fixed). Check again when the Apple apps ship. Cloud's labels still unchecked.
+15. ~~**Movetrics Play.**~~ Answered 4 Dec 2026 (Marius): a separate product, not included; games depend on the application and can be custom.
 16. **Studio.** Which installer and USB driver does Studio need today, and how does a customer move a licence to a new PC? *(apps/studio/install)*
 17. **Cloud names.** Exact labels in Cloud for invite, trash, restore, download and delete account. *(apps/cloud-team-and-people, results/delete-your-data)*
 18. **Cloud plans and prices.** Confirm Free / Pro EUR 29 / Class EUR 290 per month (or year?) and what each includes before the site names numbers. Today the page lists the plans without prices. *(buying/cloud-plans)*

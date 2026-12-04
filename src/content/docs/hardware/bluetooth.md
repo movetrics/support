@@ -37,7 +37,7 @@ An FDT remembers **three** devices. Pair each one separately: close the app on t
 - **Never press the reset button during a test.** It restarts the FDT and ends the recording.
 
 - **Only one device at a time.** If the FDT already streams to Studio or Cloud over USB, the app cannot take over until that recording stops.
-- **Several FDTs in one room.** Every FDT shows up as Movetrics-BLE. Pair with only one FDT switched on, so you pair the right one. In the Movetrics app, use **Change** to choose a different FDT later.
+- **Several FDTs in one room.** Every FDT shows up as Movetrics-BLE. Pair with only one FDT switched on, so you pair the right one. To change to another FDT later, switch off the one you used, switch on the other, and connect again on **Home**.
 - **Range.** Keep the phone within a few metres of the FDT, with a clear line between them. Bodies, walls and metal shorten the range.
 - **Rate.** Bluetooth carries 2,000 samples per second with two plates.
 
