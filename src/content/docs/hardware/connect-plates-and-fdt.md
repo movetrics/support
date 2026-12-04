@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-![Plates connected by shielded network cable to the FDT, and one USB-C cable from the FDT to the computer](/img/old/movetrics-support-v2-connection-diagram-240df576a3a1-scaled.webp)
+![Plate 1 connects to the FDT (Force Data Terminal) with a shielded network cable; plate 2 connects to plate 1, and so on. The FDT connects to a computer by USB-C, or to a phone or tablet by Bluetooth.](/img/diagrams/connect-plates.svg)
 
 ## The plate cables
 

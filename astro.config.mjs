@@ -11,6 +11,13 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Movetrics Support',
+      // English stays at the root (no /en/ in links); German lives under /de/, one file per English file in src/content/docs/de/.
+      // A page without a German file falls back to the English one.
+      defaultLocale: 'root',
+      locales: {
+        root: { label: 'English', lang: 'en' },
+        de: { label: 'Deutsch', lang: 'de' },
+      },
       description: 'Help for Movetrics force plates, the FDT, the apps and Movetrics Cloud: set up, measure, fix and get in touch.',
       logo: { light: './src/assets/lockup-primary.svg', dark: './src/assets/lockup-inverse.svg', alt: 'Movetrics', replacesTitle: true },
       favicon: '/favicon.svg',
@@ -32,16 +39,16 @@ export default defineConfig({
       editLink: undefined,
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 2 },
       sidebar: [
-        { label: 'Start here', items: [{ autogenerate: { directory: 'start' } }] },
-        { label: 'Force plates and FDT', items: [{ autogenerate: { directory: 'hardware' } }] },
-        { label: 'Apps and Cloud', items: [{ autogenerate: { directory: 'apps' } }] },
-        { label: 'Measurements', items: [{ autogenerate: { directory: 'measure' } }] },
-        { label: 'Results, reports and data', items: [{ autogenerate: { directory: 'results' } }] },
-        { label: 'Troubleshooting', items: [{ autogenerate: { directory: 'troubleshooting' } }] },
-        { label: 'Guarantee, TRU Check and service', items: [{ autogenerate: { directory: 'service' } }] },
-        { label: 'Orders, licences and plans', items: [{ autogenerate: { directory: 'buying' } }] },
-        { label: 'Contact', items: [{ autogenerate: { directory: 'contact' } }] },
-        { label: 'For developers', link: 'https://developers.movetrics.com/', attrs: { target: '_self' } },
+        { label: 'Start here', translations: { de: 'Erste Schritte' }, items: [{ autogenerate: { directory: 'start' } }] },
+        { label: 'Force plates and FDT', translations: { de: 'Kraftmessplatten und FDT' }, items: [{ autogenerate: { directory: 'hardware' } }] },
+        { label: 'Apps and Cloud', translations: { de: 'Apps und Cloud' }, items: [{ autogenerate: { directory: 'apps' } }] },
+        { label: 'Measurements', translations: { de: 'Messungen' }, items: [{ autogenerate: { directory: 'measure' } }] },
+        { label: 'Results, reports and data', translations: { de: 'Ergebnisse, Berichte und Daten' }, items: [{ autogenerate: { directory: 'results' } }] },
+        { label: 'Troubleshooting', translations: { de: 'Fehlerbehebung' }, items: [{ autogenerate: { directory: 'troubleshooting' } }] },
+        { label: 'Guarantee, TRU Check and service', translations: { de: 'Garantie, TRU Check und Service' }, items: [{ autogenerate: { directory: 'service' } }] },
+        { label: 'Orders, licences and plans', translations: { de: 'Bestellung, Lizenzen und Tarife' }, items: [{ autogenerate: { directory: 'buying' } }] },
+        { label: 'Contact', translations: { de: 'Kontakt' }, items: [{ autogenerate: { directory: 'contact' } }] },
+        { label: 'For developers', translations: { de: 'Für Entwickler' }, link: 'https://developers.movetrics.com/', attrs: { target: '_self' } },
       ],
     }),
   ],

@@ -5,8 +5,6 @@ sidebar:
   order: 18
 ---
 
-![Clean, dry and protected storage and transport of the force plates](/img/old/movetrics-support-v2-care-and-cleaning-b8edc4fb5089.webp)
-
 ## Cleaning
 
 The plate top is steel with a textile-based anti-slip covering stuck on top. The covering takes up liquid like fabric does, so clean it with a cloth that is barely damp, never wet.

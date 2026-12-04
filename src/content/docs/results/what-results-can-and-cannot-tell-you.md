@@ -9,7 +9,7 @@ A Movetrics result describes what the plates measured during one task. It does n
 
 Movetrics systems measure forces and moments, calculate metrics and display them, for sport, research, education, and practitioner-led training and rehabilitation. They are not medical devices. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement.
 
-![Three review layers showing recorded task, measured output, and professional interpretation](/img/old/movetrics-support-v2-interpretation-boundaries.webp)
+![Movetrics measures forces, calculates metrics and displays them. You interpret them, with context and your professional judgement.](/img/diagrams/results-boundary.svg)
 
 ## Before you describe a result
 

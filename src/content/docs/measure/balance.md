@@ -9,7 +9,7 @@ The person stands as still as they comfortably can, in one agreed position. Thes
 
 Use the **Static Balance** tile and the configuration for your room. Compare only trials made under the same conditions.
 
-![Person standing quietly in a documented stance with a spotter positioned safely nearby](/img/old/movetrics-support-v2-protocol-static-balance.webp)
+![Balance setup: the person stands still with one foot on each plate and looks at a target at eye level; a spotter stands close by, off the plates.](/img/diagrams/protocol-balance.svg)
 
 ## Before you start
 

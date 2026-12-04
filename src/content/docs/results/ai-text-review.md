@@ -9,8 +9,6 @@ Studio adds AI-written text to the report automatically. It can be wrong. A qual
 
 This page does not cover how the report service sends, stores, keeps, deletes or anonymises data.
 
-![Warning that automatically generated AI text must be checked against the measured trial](/img/old/movetrics-support-v2-ai-review-warning.webp)
-
 ## Before you start
 
 - The trial itself is usable. [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)

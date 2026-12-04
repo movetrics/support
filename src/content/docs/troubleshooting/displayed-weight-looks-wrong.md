@@ -7,8 +7,6 @@ sidebar:
 
 Use this page when the standing weight on screen is clearly unexpected, keeps changing, or does not fit the person and setup. Until it is solved, do not rely on that trial or make a report from it.
 
-![Person standing still with each foot fully on the plates after a clean tare](/img/old/movetrics-support-v2-troubleshoot-weight.webp)
-
 ## Steps
 
 1. Note the value shown, and whether it is steady, drifting, or jumping.

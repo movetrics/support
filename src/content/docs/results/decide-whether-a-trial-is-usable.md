@@ -7,8 +7,6 @@ sidebar:
 
 Check every recording in **View** before you make a report, export it, compare it, or talk about it.
 
-![Operator comparing a saved force trace with what the person did and the notes](/img/old/movetrics-support-v2-trial-quality-review-c8e2f100098c.webp)
-
 ## Before you start
 
 - Know the planned protocol, setup, cue, and when a trial must be repeated.

@@ -7,8 +7,6 @@ sidebar:
 
 The sections of a report depend on the examination and your Studio version. This page shows how to check a report, not how each value is calculated.
 
-![Report review moving from examination details to tables, graphs, and AI-assisted text](/img/old/movetrics-support-v2-report-layout-daa6011dd77f.webp)
-
 ## Before you start
 
 - Open the saved examination in **View** and its report in **Report**.

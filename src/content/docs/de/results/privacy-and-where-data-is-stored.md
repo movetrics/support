@@ -1,0 +1,30 @@
+---
+title: "Datenschutz und wo Ihre Daten gespeichert sind"
+description: "Wo Aufnahmen liegen, wer sie sehen kann und wofür Sie verantwortlich sind, wenn Sie andere Personen messen."
+sidebar:
+  order: 8
+---
+
+## Auf Ihren eigenen Geräten
+
+Die Movetrics-App und Movetrics Studio speichern Aufnahmen auf dem Gerät oder Computer, auf dem sie entstanden sind. Nichts verlässt es, es sei denn, Sie exportieren es, laden es in Movetrics Cloud hoch oder erstellen in Studio einen Bericht: Die Berichterstellung nutzt einen Onlinedienst, daher gehen die Daten für diesen Bericht an diesen Dienst. In der App aufgenommene Videos bleiben auf dem Gerät, solange Sie sie nicht exportieren.
+
+## In Movetrics Cloud
+
+- Ihre Daten werden in Rechenzentren in der EU gespeichert, mit verschlüsselten nächtlichen Backups in der EU.
+- KI-Erklärungen sind optional und werden nur mit Ihrer Einwilligung in den USA verarbeitet.
+- Jeder Workspace ist getrennt: Kollegen und Partner sehen Ihre Daten nur, wenn Sie sie einladen.
+- Die Anmeldung erfolgt mit einem Einmalcode per E-Mail statt mit einem Passwort.
+
+Die Einzelheiten stehen in der [Datenschutzerklärung von Movetrics](https://movetrics.com/privacy-policy/).
+
+## Ihre Verantwortung
+
+Wenn Sie andere Personen messen, entscheiden Sie, was aufgenommen wird und warum. Datenschutzrechtlich sind Sie daher in der Regel der Verantwortliche für deren Daten, und wir verarbeiten Cloud-Daten in Ihrem Auftrag. In der Praxis heißt das:
+
+- Sagen Sie den Personen, was Sie aufnehmen und warum, und holen Sie ihr Einverständnis ein, besonders bei Video.
+- Nehmen Sie nur auf, was Sie brauchen. Codes statt Namen funktionieren überall.
+- Schützen Sie Geräte mit einem Gerätecode und lassen Sie exportierte Dateien nicht in geteilten Ordnern oder Chats liegen.
+- Löschen Sie, was Sie nicht mehr brauchen. [Daten löschen](/de/results/delete-your-data/)
+
+Für Movetrics Cloud bieten wir einen Auftragsverarbeitungsvertrag (AVV) an. Fordern Sie ihn unter [support@movetrics.com](mailto:support@movetrics.com) an.

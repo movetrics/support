@@ -5,8 +5,6 @@ sidebar:
   order: 2
 ---
 
-![Checklist for a useful support request](/img/old/movetrics-support-v2-support-request-checklist.webp)
-
 The fastest support requests contain enough to reproduce the problem without a round of questions.
 
 ## Send

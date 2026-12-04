@@ -7,8 +7,6 @@ sidebar:
 
 Use this page when the 3D view in **Measure** is blank or lags, or makes the screen feel slow. The 3D view is optional; the signal charts and the recording matter more.
 
-![Movetrics Studio with the 3D display hidden while signal charts remain visible](/img/old/movetrics-support-v2-troubleshoot-3d-view.webp)
-
 Keep your attention on the person. If the screen gets in the way of a safe test, stop the task. Do not assume the recording is fine just because the problem looks like a display problem.
 
 ## Steps

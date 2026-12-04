@@ -7,8 +7,6 @@ sidebar:
 
 Use this page when the wizard stays on one step longer than expected and shows no clear hardware error. Usually the plates or the person are not yet in the state the step waits for.
 
-![Wizard prompt checked against unloaded plates, person position, and required stillness](/img/old/movetrics-support-v2-troubleshoot-wizard.webp)
-
 Keep the person safe and still, or let them step away if the current step allows it. Do not press controls again and again to force the next step.
 
 ## Steps
