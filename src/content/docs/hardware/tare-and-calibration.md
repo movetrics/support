@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-![Routine zero with empty plates, separate from calibration](/img/old/movetrics-support-v2-tare-versus-calibration-2ee360de00c3.webp)
+![Zero: with the plates empty, you set the reading to 0 N before each session; it takes seconds. Calibration: Movetrics calibrates the plates with reference loads at delivery and at every TRU Check.](/img/diagrams/zero-and-calibration.svg)
 
 | | Zero (tare) | Calibration |
 |---|---|---|

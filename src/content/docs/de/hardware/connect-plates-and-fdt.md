@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-![Platten über geschirmtes Netzwerkkabel mit dem FDT verbunden, und ein USB-C-Kabel vom FDT zum Computer](/img/old/movetrics-support-v2-connection-diagram-240df576a3a1-scaled.webp)
+![Platte 1 ist mit einem geschirmten Netzwerkkabel mit dem FDT (Force Data Terminal) verbunden, Platte 2 mit Platte 1 und so weiter. Das FDT ist per USB-C mit einem Computer oder per Bluetooth mit einem Telefon oder Tablet verbunden.](/img/diagrams/connect-plates.de.svg)
 
 ## Die Plattenkabel
 

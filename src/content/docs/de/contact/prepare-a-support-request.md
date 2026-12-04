@@ -5,8 +5,6 @@ sidebar:
   order: 2
 ---
 
-![Checkliste für eine hilfreiche Support-Anfrage](/img/old/movetrics-support-v2-support-request-checklist.webp)
-
 Die Support-Anfragen, die am schnellsten gelöst werden, enthalten genug, um das Problem ohne Rückfragen nachzuvollziehen.
 
 ## Senden Sie

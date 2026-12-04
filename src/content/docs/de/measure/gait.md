@@ -9,7 +9,7 @@ Die Person geht in ihrem normalen Tempo über die Platten und geht danach weiter
 
 Verwenden Sie die Kachel **Gait** und eine versetzte Konfiguration, mit den Kraftmessplatten in Gehrichtung. Die Aufnahme erfasst nur die Schritte, die auf den Platten landen.
 
-![Person geht natürlich über eine Gehstrecke mit zwei versetzten Platten, ohne die Platten gezielt anzusteuern](/img/old/movetrics-support-v2-protocol-gait.webp)
+![Gang: vor den Platten starten, in normalem Tempo über die Platten gehen, ohne auf sie zu zielen, und hinter den Platten weitergehen.](/img/diagrams/protocol-gait.de.svg)
 
 ## Bevor Sie beginnen
 

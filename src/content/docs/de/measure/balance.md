@@ -9,7 +9,7 @@ Die Person steht in einer vereinbarten Position so still, wie es ihr gut möglic
 
 Verwenden Sie die Kachel **Static Balance** und die Konfiguration für Ihren Raum. Vergleichen Sie nur Versuche, die unter denselben Bedingungen entstanden sind.
 
-![Person steht ruhig in einer dokumentierten Standposition, eine sichernde Person steht in sicherem Abstand daneben](/img/old/movetrics-support-v2-protocol-static-balance.webp)
+![Aufbau für Gleichgewicht: Die Person steht ruhig, ein Fuß auf jeder Platte, und schaut auf einen Blickpunkt auf Augenhöhe; eine Sicherungsperson steht nahe, aber neben den Platten.](/img/diagrams/protocol-balance.de.svg)
 
 ## Bevor Sie beginnen
 

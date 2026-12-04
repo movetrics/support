@@ -7,7 +7,7 @@ sidebar:
 
 Movetrics Studio is the Windows software for the F1-3D plates and the FDT (Force Data Terminal). This page walks through every screen in the order you use them. It explains the screens and the order of work. It does not check the calculations, reference ranges, test definitions or AI text, or say what a result means for a person.
 
-![F1-3D force plates connected by shielded Ethernet to the FDT, with one USB-C cable from the FDT to the Windows PC](/img/old/movetrics-support-v2-connection-diagram-240df576a3a1-scaled.webp)
+![Plate 1 connects to the FDT (Force Data Terminal) with a shielded network cable; plate 2 connects to plate 1, and so on. The FDT connects to a computer by USB-C, or to a phone or tablet by Bluetooth.](/img/diagrams/connect-plates.svg)
 
 ## The six tabs
 
@@ -22,7 +22,7 @@ Movetrics Studio is the Windows software for the F1-3D plates and the FDT (Force
 
 Home, Database, Measure, View and Preferences work offline. **Only generating a report needs an internet connection.** This page does not cover how the report service sends, stores or deletes data.
 
-![Offline Studio functions separated from the internet-dependent report-generation step](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
+![Home, Database, Measure, View and Preferences work offline. Only Generate report needs an internet connection. Without a connection the examination stays saved; try again later.](/img/diagrams/studio-offline.svg)
 
 ## 1. Connect and start
 

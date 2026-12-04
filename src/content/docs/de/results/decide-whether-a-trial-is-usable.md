@@ -7,8 +7,6 @@ sidebar:
 
 Prüfen Sie jede Aufnahme in **View**, bevor Sie einen Bericht erstellen, sie exportieren, vergleichen oder darüber sprechen.
 
-![Bediener vergleicht eine gespeicherte Kraftkurve mit dem, was die Person getan hat, und mit den Notizen](/img/old/movetrics-support-v2-trial-quality-review-c8e2f100098c.webp)
-
 ## Bevor Sie beginnen
 
 - Sie kennen das geplante Protokoll, den Aufbau, die Anweisung und wann ein Versuch wiederholt werden muss.

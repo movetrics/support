@@ -9,7 +9,7 @@ Die Person steigt von einer Box herunter, landet auf den Platten, springt sofort
 
 Verwenden Sie die Kachel **Drop Jump**, eine Konfiguration mit den beiden Kraftmessplatten nebeneinander und eine stabile Box, die zur geplanten Aufgabe passt.
 
-![Person steigt von einer Box, landet auf beiden Kraftmessplatten, springt ab und landet erneut](/img/old/movetrics-support-v2-protocol-drop-jump.webp)
+![Drop Jump in vier Schritten: auf der Box neben den Platten stehen, absteigen, ohne hochzuspringen, landen und sofort wieder abspringen, landen und ruhig stehen.](/img/diagrams/protocol-drop-jump.de.svg)
 
 ## Bevor Sie beginnen
 

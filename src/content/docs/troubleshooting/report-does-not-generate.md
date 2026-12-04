@@ -7,8 +7,6 @@ sidebar:
 
 Use this page when **Generate report** stays busy, shows an error, or the report does not open. Making a report needs internet access. The saved examination and everything else in Studio stay available offline. Make reports only from examinations you have checked.
 
-![Saved examination retained while network and report generation are checked](/img/old/movetrics-support-v2-troubleshoot-report.webp)
-
 ## Steps
 
 1. Wait for the current report attempt to end. Do not start another examination, and do not close Studio unless it has clearly stopped working.
@@ -32,6 +30,6 @@ You should now see the report for the saved examination, or at least the examina
 
 Do not repeat the measurement just because the report failed. Send the Studio version, the protocol, the time of the examination, the exact message, and whether the saved examination still opens.
 
-![Offline Studio work separated from the internet-dependent report-generation step](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
+![Home, Database, Measure, View and Preferences work offline. Only Generate report needs an internet connection. Without a connection the examination stays saved; try again later.](/img/diagrams/studio-offline.svg)
 
 Related: [Generate and save a report](/results/generate-and-save-a-report/) · [Prepare a useful support request](/contact/prepare-a-support-request/)

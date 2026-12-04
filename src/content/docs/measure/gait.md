@@ -9,7 +9,7 @@ The person walks across the plates at their normal pace and keeps going past the
 
 Use the **Gait** tile and a staggered configuration, with the plates in walking direction. The recording covers only the steps that land on the plates.
 
-![Person walking naturally through a staggered two-plate walkway without targeting the plates](/img/old/movetrics-support-v2-protocol-gait.webp)
+![Gait: start before the plates, walk at a normal pace across the plates without aiming for them, and keep walking past them.](/img/diagrams/protocol-gait.svg)
 
 ## Before you start
 

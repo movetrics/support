@@ -9,7 +9,7 @@ The person steps off a box, lands on the plates, rebounds straight up at once, a
 
 Use the **Drop Jump** tile, a configuration with the two plates side by side, and a steady box that suits the planned task.
 
-![Person stepping from a box, landing on both force plates, rebounding, and landing again](/img/old/movetrics-support-v2-protocol-drop-jump.webp)
+![Drop jump in four steps: stand on the box beside the plates, step off without jumping up, land and jump again at once, land and stand still.](/img/diagrams/protocol-drop-jump.svg)
 
 ## Before you start
 

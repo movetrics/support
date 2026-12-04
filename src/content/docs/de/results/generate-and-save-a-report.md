@@ -7,8 +7,6 @@ sidebar:
 
 Einen Bericht erstellen Sie in Movetrics Studio aus einer gespeicherten Untersuchung in **View**. Nur dieser eine Schritt braucht eine Internetverbindung; alles andere in Studio funktioniert offline. Wenn der Bericht gerade nicht erstellt werden kann, wiederholen Sie nicht die Messung: Versuchen Sie es später mit derselben Untersuchung erneut.
 
-![Schaltfläche Generate report in View, danach der fertige Bereich Report](/img/old/movetrics-support-v2-report-generation-7da4cbf05dd9.webp)
-
 ## Bevor Sie beginnen
 
 - Der Versuch ist geprüft und verwendbar. [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)
@@ -46,6 +44,6 @@ Sie sehen jetzt den vollständigen Bericht in **Report** und ein lesbares PDF de
 
 Behalten Sie die Untersuchung. Prüfen Sie die Internetverbindung und wählen Sie dann noch einmal **Generate report** in derselben Untersuchung. Wiederholen Sie die Messung nicht, nur um ein Problem mit dem Bericht zu beheben. [Der Bericht wird nicht erstellt oder öffnet sich nicht](/de/troubleshooting/report-does-not-generate/)
 
-![Offline-Arbeit in Studio, getrennt von der Aktion Generate report, die das Internet braucht](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
+![Home, Database, Measure, View und Preferences funktionieren offline. Nur Generate report braucht eine Internetverbindung. Ohne Verbindung bleibt die Messung gespeichert; versuchen Sie es später erneut.](/img/diagrams/studio-offline.de.svg)
 
 Siehe auch: [Den Aufbau des Berichts verstehen](/de/results/report-layout/) · [KI-Text vor dem Teilen prüfen](/de/results/ai-text-review/)

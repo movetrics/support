@@ -9,8 +9,6 @@ Studio fügt dem Bericht automatisch KI-generierten Text hinzu. Er kann falsch s
 
 Diese Seite behandelt nicht, wie der Berichtsdienst Daten überträgt, speichert, aufbewahrt, löscht oder anonymisiert.
 
-![Hinweis, dass automatisch generierter KI-Text mit dem gemessenen Versuch abgeglichen werden muss](/img/old/movetrics-support-v2-ai-review-warning.webp)
-
 ## Bevor Sie beginnen
 
 - Der Versuch selbst ist verwendbar. [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)

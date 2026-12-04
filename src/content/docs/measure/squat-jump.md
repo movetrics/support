@@ -9,7 +9,7 @@ The person holds a still squat, then jumps straight up without dipping again. Th
 
 Use the **Squat Jump** tile and a configuration with the two plates side by side. To compare trials, keep the same squat depth and instructions.
 
-![Person holding a stable squat and then jumping vertically without dipping again](/img/old/movetrics-support-v2-protocol-squat-jump.webp)
+![Squat jump in four steps: stand still, squat and hold still, jump without dipping first, land and stand still.](/img/diagrams/protocol-squat-jump.svg)
 
 ## Before you start
 

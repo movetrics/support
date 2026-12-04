@@ -9,7 +9,7 @@ The person stands up from a chair in one continuous movement. These steps follow
 
 Use the **Sit-to-Stand** tile, a configuration with the two plates side by side, and the same setup for every trial you want to compare.
 
-![Person rising from a stable chair with one foot on each plate](/img/old/movetrics-support-v2-protocol-sit-to-stand.webp)
+![Sit to stand in four steps: sit still with the feet on the plates, lean forward, stand up in one go, stand still.](/img/diagrams/protocol-sit-to-stand.svg)
 
 ## Before you start
 

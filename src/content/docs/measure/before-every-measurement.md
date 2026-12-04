@@ -7,8 +7,6 @@ sidebar:
 
 Run this check before every guided examination and every free recording. It takes a minute.
 
-![Operator checking plates, cables, configuration, test area, and person readiness](/img/old/movetrics-support-v2-pre-measurement-check.webp)
-
 ## Before you start
 
 - Read the test page and set up what it needs: space, a chair, a box, a target to look at, or someone to spot.

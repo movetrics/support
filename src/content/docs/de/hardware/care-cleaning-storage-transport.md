@@ -5,8 +5,6 @@ sidebar:
   order: 18
 ---
 
-![Saubere, trockene und geschützte Lagerung und Transport der Kraftmessplatten](/img/old/movetrics-support-v2-care-and-cleaning-b8edc4fb5089.webp)
-
 ## Reinigung
 
 Die Oberseite der Kraftmessplatte besteht aus Stahl mit einem aufgeklebten Antirutschbelag auf Textilbasis. Der Belag nimmt Flüssigkeit auf wie Stoff. Reinigen Sie ihn deshalb mit einem kaum feuchten Tuch, nie nass.

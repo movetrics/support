@@ -7,8 +7,6 @@ sidebar:
 
 Use this page when a value, unit, phase, graph, plate label, description or AI statement does not fit the task, or contradicts another part of the report.
 
-![Questionable report compared with its saved examination, configuration, and notes](/img/old/movetrics-support-v2-troubleshoot-implausible-result.webp)
-
 ## First
 
 - Do not share the result or base a decision on it.

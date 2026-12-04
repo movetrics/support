@@ -9,7 +9,7 @@ The person makes one quick downward movement, jumps straight up, and lands back 
 
 Use the **CMJ** tile and a configuration with the two plates side by side. The configuration decides which plate is under which foot.
 
-![Person performing a countermovement jump from stable standing to landing on the same force plates](/img/old/movetrics-support-v2-protocol-countermovement-jump.webp)
+![Countermovement jump in four steps: stand still on the plates, dip down quickly, jump straight up, land and stand still.](/img/diagrams/protocol-countermovement-jump.svg)
 
 ## Before you start
 

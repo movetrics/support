@@ -7,8 +7,6 @@ sidebar:
 
 A report holds personal information. Save it where your organisation keeps reports, and share it only with the people who need it. For raw data as CSV or C3D, see [Export your data](/results/export-your-data/).
 
-![Operator checking the file, destination, recipient, and permission before saving or transferring data](/img/old/movetrics-support-v2-safe-data-export-bff702c9caf6.webp)
-
 ## Before you start
 
 - The examination and the report have been checked by a person.

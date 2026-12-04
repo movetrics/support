@@ -9,7 +9,7 @@ Ein Movetrics-Ergebnis beschreibt, was die Kraftmessplatten während einer Aufga
 
 Movetrics-Systeme messen Kräfte und Momente, berechnen Kennwerte und zeigen sie an, für Sport, Forschung, Lehre sowie fachlich angeleitetes Training und Rehabilitation. Sie sind keine Medizinprodukte. Sie diagnostizieren, behandeln, überwachen oder prognostizieren keine Krankheiten oder Zustände, und ihre Ergebnisse ersetzen nicht das fachliche Urteil.
 
-![Drei Prüfebenen: aufgenommene Aufgabe, gemessene Ausgabe und fachliche Beurteilung](/img/old/movetrics-support-v2-interpretation-boundaries.webp)
+![Movetrics misst Kräfte, berechnet Kennwerte und zeigt sie an. Sie bewerten sie, mit Kontext und Ihrem fachlichen Urteil.](/img/diagrams/results-boundary.de.svg)
 
 ## Bevor Sie ein Ergebnis beschreiben
 

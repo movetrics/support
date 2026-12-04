@@ -7,7 +7,7 @@ sidebar:
 
 Movetrics Studio is the Windows software for the F1-3D plates. This page shows the whole path once; each step has its own page. Screens can look slightly different between Studio versions, but the steps stay the same.
 
-![Overview of the Windows computer, Force Data Terminal, F1-3D force plates, and Movetrics Studio workflow](/img/old/movetrics-support-v2-system-overview-7ac840a4b8c3.webp)
+![The plates connect to the FDT, and the FDT to a Windows computer with Movetrics Studio. In Studio you choose on Home, record on Measure, check on View and save on Report.](/img/diagrams/studio-overview.svg)
 
 ## The parts
 

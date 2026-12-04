@@ -7,8 +7,6 @@ sidebar:
 
 Verwenden Sie diese Seite, wenn der Assistent länger als erwartet bei einem Schritt bleibt und keinen eindeutigen Hardwarefehler zeigt. Meist sind die Kraftmessplatten oder die Person noch nicht in dem Zustand, auf den der Schritt wartet.
 
-![Anweisung des Assistenten, abgeglichen mit unbelasteten Platten, der Position der Person und dem verlangten Stillstand](/img/old/movetrics-support-v2-troubleshoot-wizard.webp)
-
 Sorgen Sie dafür, dass die Person sicher und still bleibt, oder lassen Sie sie zurücktreten, wenn der aktuelle Schritt das erlaubt. Drücken Sie nicht wiederholt auf Steuerelemente, um den nächsten Schritt zu erzwingen.
 
 ## Schritte

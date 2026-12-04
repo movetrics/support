@@ -9,7 +9,7 @@ Die Person hält eine ruhige Hocke und springt dann gerade nach oben, ohne vorhe
 
 Verwenden Sie die Kachel **Squat Jump** und eine Konfiguration mit den beiden Kraftmessplatten nebeneinander. Damit sich Versuche vergleichen lassen, behalten Sie dieselbe Hocktiefe und dieselben Anweisungen bei.
 
-![Person hält eine stabile Hocke und springt dann senkrecht ab, ohne erneut tiefer zu gehen](/img/old/movetrics-support-v2-protocol-squat-jump.webp)
+![Squat Jump in vier Schritten: ruhig stehen, in die Hocke gehen und still halten, ohne Ausholen abspringen, landen und ruhig stehen.](/img/diagrams/protocol-squat-jump.de.svg)
 
 ## Bevor Sie beginnen
 

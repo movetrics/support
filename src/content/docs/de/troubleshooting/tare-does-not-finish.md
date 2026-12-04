@@ -7,8 +7,6 @@ sidebar:
 
 Verwenden Sie diese Seite, wenn der Assistent beim Schritt des Nullabgleichs (Tara) stehen bleibt oder meldet, dass der Nullabgleich nicht abgeschlossen werden konnte. Fast immer berührt etwas eine Kraftmessplatte oder eine Platte bewegt sich.
 
-![Unbelastete Kraftmessplatten, von denen Hände, Füße, Ausrüstung und Kabelzug während des Nullabgleichs ferngehalten werden](/img/old/movetrics-support-v2-troubleshoot-tare.webp)
-
 ## Schritte
 
 1. Notieren Sie die Anweisung des Assistenten oder die Meldung auf dem Bildschirm.

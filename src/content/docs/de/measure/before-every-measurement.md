@@ -7,8 +7,6 @@ sidebar:
 
 Führen Sie diese Prüfung vor jeder geführten Untersuchung und jeder freien Aufnahme durch. Sie dauert eine Minute.
 
-![Bediener prüft Platten, Kabel, Konfiguration, Testbereich und die Bereitschaft der Person](/img/old/movetrics-support-v2-pre-measurement-check.webp)
-
 ## Bevor Sie beginnen
 
 - Lesen Sie die Seite zum Test und richten Sie ein, was er braucht: Platz, einen Stuhl, eine Box, ein Blickziel oder jemanden, der sichert.

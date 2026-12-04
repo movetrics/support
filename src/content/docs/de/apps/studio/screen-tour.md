@@ -7,7 +7,7 @@ sidebar:
 
 Movetrics Studio ist die Windows-Software für die Kraftmessplatten F1-3D und das FDT (Force Data Terminal). Diese Seite führt durch jeden Bildschirm in der Reihenfolge, in der Sie ihn verwenden. Sie erklärt die Bildschirme und die Reihenfolge der Arbeit. Sie prüft nicht die Berechnungen, Referenzbereiche, Testdefinitionen oder KI-Texte und sagt nicht, was ein Ergebnis für eine Person bedeutet.
 
-![Kraftmessplatten F1-3D, über ein geschirmtes Ethernet-Kabel mit dem FDT verbunden, und ein USB-C-Kabel vom FDT zum Windows-PC](/img/old/movetrics-support-v2-connection-diagram-240df576a3a1-scaled.webp)
+![Platte 1 ist mit einem geschirmten Netzwerkkabel mit dem FDT (Force Data Terminal) verbunden, Platte 2 mit Platte 1 und so weiter. Das FDT ist per USB-C mit einem Computer oder per Bluetooth mit einem Telefon oder Tablet verbunden.](/img/diagrams/connect-plates.de.svg)
 
 ## Die sechs Reiter
 
@@ -22,7 +22,7 @@ Movetrics Studio ist die Windows-Software für die Kraftmessplatten F1-3D und da
 
 Home, Database, Measure, View und Preferences funktionieren offline. **Nur das Erstellen eines Berichts braucht eine Internetverbindung.** Diese Seite behandelt nicht, wie der Berichtsdienst Daten überträgt, speichert oder löscht.
 
-![Offline-Funktionen von Studio, getrennt vom Schritt der Berichterstellung, der Internet braucht](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
+![Home, Database, Measure, View und Preferences funktionieren offline. Nur Generate report braucht eine Internetverbindung. Ohne Verbindung bleibt die Messung gespeichert; versuchen Sie es später erneut.](/img/diagrams/studio-offline.de.svg)
 
 ## 1. Verbinden und starten
 

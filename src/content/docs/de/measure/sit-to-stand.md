@@ -9,7 +9,7 @@ Die Person steht in einer durchgehenden Bewegung von einem Stuhl auf. Diese Schr
 
 Verwenden Sie die Kachel **Sit-to-Stand**, eine Konfiguration mit den beiden Kraftmessplatten nebeneinander und denselben Aufbau für jeden Versuch, den Sie vergleichen möchten.
 
-![Person steht von einem stabilen Stuhl auf, mit einem Fuß auf jeder Platte](/img/old/movetrics-support-v2-protocol-sit-to-stand.webp)
+![Aufstehen vom Stuhl in vier Schritten: ruhig sitzen, die Füße auf den Platten, nach vorn lehnen, in einem Zug aufstehen, ruhig stehen.](/img/diagrams/protocol-sit-to-stand.de.svg)
 
 ## Bevor Sie beginnen
 

@@ -9,7 +9,7 @@ Die Person macht eine schnelle Abwärtsbewegung, springt gerade nach oben und la
 
 Verwenden Sie die Kachel **CMJ** und eine Konfiguration mit den beiden Kraftmessplatten nebeneinander. Die Konfiguration legt fest, welche Platte unter welchem Fuß liegt.
 
-![Person führt einen Countermovement-Jump aus, vom stabilen Stand bis zur Landung auf denselben Kraftmessplatten](/img/old/movetrics-support-v2-protocol-countermovement-jump.webp)
+![Countermovement Jump in vier Schritten: ruhig auf den Platten stehen, schnell in die Knie gehen, senkrecht abspringen, landen und ruhig stehen.](/img/diagrams/protocol-countermovement-jump.de.svg)
 
 ## Bevor Sie beginnen
 

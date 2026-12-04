@@ -7,7 +7,7 @@ sidebar:
 
 Ihre Organisation entscheidet, wer welche Aufgabe übernimmt. Befolgen Sie ihre Regeln für den Zugriff auf Probandendatensätze und Exporte.
 
-![Zuständigkeiten der Person, die den Test durchführt, der Person, die Studio betreut, der Fachperson und von Movetrics, getrennt dargestellt](/img/old/movetrics-support-v2-user-roles.webp)
+![Ihr Team: Wer den Test durchführt, bereitet vor, misst und prüft; wer Studio betreut, verwaltet Projekte, Subjects und Berichte; die Fachperson prüft Ergebnisse, bevor sie sie erklärt. Movetrics übernimmt Kalibrierung, Lizenzen und Firmware.](/img/diagrams/who-does-what.de.svg)
 
 ## Die Rollen
 

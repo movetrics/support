@@ -5,8 +5,6 @@ sidebar:
   order: 3
 ---
 
-![Checks when the computer does not find the FDT](/img/old/movetrics-support-v2-troubleshoot-controller.webp)
-
 Work through these in order and test after each step.
 
 1. **Is the FDT on and awake?** Check its power switch is on. After 5 minutes without a connection it goes to sleep; switch it off and on with the plates empty to wake it. If it does not switch on, charge it: [The FDT does not switch on or charge](/troubleshooting/fdt-does-not-switch-on-or-charge/).

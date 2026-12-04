@@ -7,8 +7,6 @@ sidebar:
 
 Verwenden Sie diese Seite, wenn ein Wert, eine Einheit, eine Phase, ein Diagramm, eine Plattenbezeichnung, eine Beschreibung oder eine KI-Aussage nicht zur Aufgabe passt oder einem anderen Teil des Berichts widerspricht.
 
-![Fraglicher Bericht im Vergleich mit seiner gespeicherten Untersuchung, Konfiguration und den Notizen](/img/old/movetrics-support-v2-troubleshoot-implausible-result.webp)
-
 ## Zuerst
 
 - Teilen Sie das Ergebnis nicht und stützen Sie keine Entscheidung darauf.

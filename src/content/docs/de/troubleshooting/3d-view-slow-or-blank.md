@@ -7,8 +7,6 @@ sidebar:
 
 Verwenden Sie diese Seite, wenn die 3D-Ansicht in **Measure** leer ist, verzögert reagiert oder den Bildschirm langsam wirken lässt. Die 3D-Ansicht ist optional; die Signaldiagramme und die Aufnahme sind wichtiger.
 
-![Movetrics Studio mit ausgeblendeter 3D-Anzeige, während die Signaldiagramme sichtbar bleiben](/img/old/movetrics-support-v2-troubleshoot-3d-view.webp)
-
 Behalten Sie die Person im Blick. Wenn der Bildschirm einen sicheren Test behindert, brechen Sie die Aufgabe ab. Gehen Sie nicht davon aus, dass die Aufnahme in Ordnung ist, nur weil das Problem wie ein Anzeigeproblem aussieht.
 
 ## Schritte

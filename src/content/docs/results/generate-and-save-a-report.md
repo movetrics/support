@@ -7,8 +7,6 @@ sidebar:
 
 You make a report in Movetrics Studio from a saved examination in **View**. This one step needs an internet connection; everything else in Studio works offline. If the report cannot be made right now, do not repeat the measurement: try again later from the same examination.
 
-![Generate report control in View followed by the completed Report area](/img/old/movetrics-support-v2-report-generation-7da4cbf05dd9.webp)
-
 ## Before you start
 
 - The trial is checked and usable. [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
@@ -46,6 +44,6 @@ You should now see the full report in **Report**, and a readable PDF of the righ
 
 Keep the examination. Check the internet connection, then select **Generate report** once more from the same examination. Do not repeat the measurement just to fix a report problem. [The report does not generate or open](/troubleshooting/report-does-not-generate/)
 
-![Offline Studio work separated from the internet-dependent Generate report action](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
+![Home, Database, Measure, View and Preferences work offline. Only Generate report needs an internet connection. Without a connection the examination stays saved; try again later.](/img/diagrams/studio-offline.svg)
 
 Related: [Understand the report layout](/results/report-layout/) · [Check the AI text before you share](/results/ai-text-review/)

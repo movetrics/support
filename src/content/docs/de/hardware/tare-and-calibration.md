@@ -5,7 +5,7 @@ sidebar:
   order: 13
 ---
 
-![Routinemäßiger Nullabgleich mit leeren Platten, getrennt von der Kalibrierung](/img/old/movetrics-support-v2-tare-versus-calibration-2ee360de00c3.webp)
+![Nullabgleich: Bei leeren Platten setzen Sie die Anzeige vor jeder Messung auf 0 N; das dauert Sekunden. Kalibrierung: Movetrics kalibriert die Platten mit Referenzgewichten bei Lieferung und bei jedem TRU Check.](/img/diagrams/zero-and-calibration.de.svg)
 
 | | Nullabgleich (Tara) | Kalibrierung |
 |---|---|---|

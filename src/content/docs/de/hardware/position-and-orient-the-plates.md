@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-![Anordnungen nebeneinander und versetzt, mit Plattennummern und Ausrichtungsmarken](/img/old/movetrics-support-v2-plate-positioning-9b2c61c7fa7a-scaled.webp)
+![Zwei Anordnungen von oben: zwei Platten nebeneinander, ein Fuß auf jeder Platte, für Sprünge, Gleichgewicht und Aufstehen; zwei Platten hintereinander in Gehrichtung. Die Symbole aller Platten zeigen in dieselbe Richtung. Links und rechts legen Sie in der Software fest.](/img/diagrams/plate-layouts.de.svg)
 
 Die Software liest Platte 1, Platte 2 und so weiter. Welche Kraftmessplatte „links“ ist und wo „vorn“ ist, ergibt sich daraus, wie Sie die Anordnung einrichten, nicht aus den Platten selbst. Eine Verwechslung beschädigt nichts, vertauscht aber links und rechts in jedem Ergebnis.
 

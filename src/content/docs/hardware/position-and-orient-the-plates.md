@@ -5,7 +5,7 @@ sidebar:
   order: 6
 ---
 
-![Side-by-side and staggered plate layouts with plate numbers and orientation marks](/img/old/movetrics-support-v2-plate-positioning-9b2c61c7fa7a-scaled.webp)
+![Two layouts seen from above: two plates side by side, one foot on each, for jumps, balance and sit to stand; two plates in a line in the walking direction. The symbols on all plates point the same way. Left and right are set in the software.](/img/diagrams/plate-layouts.svg)
 
 The software reads plate 1, plate 2 and so on. Which plate is "left" and which way is "forward" come from how you set the layout up, not from the plates themselves. A mix-up does not damage anything, but it swaps left and right in every result.
 

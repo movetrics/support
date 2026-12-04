@@ -7,8 +7,6 @@ sidebar:
 
 Welche Abschnitte ein Bericht hat, hängt von der Untersuchung und Ihrer Version von Studio ab. Diese Seite zeigt, wie Sie einen Bericht prüfen, nicht, wie jeder Wert berechnet wird.
 
-![Prüfung eines Berichts von den Angaben zur Untersuchung über Tabellen und Diagramme bis zum KI-gestützten Text](/img/old/movetrics-support-v2-report-layout-daa6011dd77f.webp)
-
 ## Bevor Sie beginnen
 
 - Öffnen Sie die gespeicherte Untersuchung in **View** und ihren Bericht in **Report**.

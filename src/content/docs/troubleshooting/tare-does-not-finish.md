@@ -7,8 +7,6 @@ sidebar:
 
 Use this page when the wizard stays on the tare step, or says tare could not be completed. Almost always, something touches a plate or a plate moves.
 
-![Unloaded force plates with hands, feet, equipment, and cable tension kept away during tare](/img/old/movetrics-support-v2-troubleshoot-tare.webp)
-
 ## Steps
 
 1. Note the wizard prompt or message on screen.

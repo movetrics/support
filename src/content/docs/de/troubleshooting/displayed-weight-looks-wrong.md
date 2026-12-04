@@ -7,8 +7,6 @@ sidebar:
 
 Verwenden Sie diese Seite, wenn das Standgewicht auf dem Bildschirm deutlich unerwartet ist, sich ständig ändert oder nicht zur Person und zum Aufbau passt. Bis das gelöst ist, verlassen Sie sich nicht auf diesen Versuch und erstellen Sie keinen Bericht daraus.
 
-![Person, die nach einem sauberen Nullabgleich still steht, mit jedem Fuß vollständig auf den Platten](/img/old/movetrics-support-v2-troubleshoot-weight.webp)
-
 ## Schritte
 
 1. Notieren Sie den angezeigten Wert und ob er stabil ist, driftet oder springt.

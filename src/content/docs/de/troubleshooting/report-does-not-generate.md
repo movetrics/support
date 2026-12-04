@@ -7,8 +7,6 @@ sidebar:
 
 Verwenden Sie diese Seite, wenn **Generate report** beschäftigt bleibt, einen Fehler zeigt oder sich der Bericht nicht öffnet. Für einen Bericht brauchen Sie Internetzugang. Die gespeicherte Untersuchung und alles andere in Studio bleiben offline verfügbar. Erstellen Sie Berichte nur aus Untersuchungen, die Sie geprüft haben.
 
-![Gespeicherte Untersuchung bleibt erhalten, während Netzwerk und Berichterstellung geprüft werden](/img/old/movetrics-support-v2-troubleshoot-report.webp)
-
 ## Schritte
 
 1. Warten Sie, bis der aktuelle Versuch, den Bericht zu erstellen, endet. Starten Sie keine weitere Untersuchung und schließen Sie Studio nicht, außer es funktioniert eindeutig nicht mehr.
@@ -32,6 +30,6 @@ Sie sehen jetzt den Bericht zur gespeicherten Untersuchung oder zumindest die Un
 
 Wiederholen Sie die Messung nicht, nur weil der Bericht fehlgeschlagen ist. Senden Sie die Studio-Version, das Protokoll, die Uhrzeit der Untersuchung, die genaue Meldung und ob sich die gespeicherte Untersuchung noch öffnen lässt.
 
-![Offline-Arbeit in Studio, getrennt vom Schritt der Berichterstellung, der Internet braucht](/img/old/movetrics-support-v2-studio-offline-boundary-a078f7ede600-scaled.webp)
+![Home, Database, Measure, View und Preferences funktionieren offline. Nur Generate report braucht eine Internetverbindung. Ohne Verbindung bleibt die Messung gespeichert; versuchen Sie es später erneut.](/img/diagrams/studio-offline.de.svg)
 
 Verwandt: [Bericht erstellen und speichern](/de/results/generate-and-save-a-report/) · [Eine hilfreiche Support-Anfrage vorbereiten](/de/contact/prepare-a-support-request/)

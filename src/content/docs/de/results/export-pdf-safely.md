@@ -7,8 +7,6 @@ sidebar:
 
 Ein Bericht enthält personenbezogene Daten. Speichern Sie ihn dort, wo Ihre Organisation Berichte ablegt, und teilen Sie ihn nur mit den Personen, die ihn brauchen. Für Rohdaten als CSV oder C3D siehe [Daten exportieren](/de/results/export-your-data/).
 
-![Bediener prüft Datei, Ziel, Empfänger und Berechtigung, bevor Daten gespeichert oder übertragen werden](/img/old/movetrics-support-v2-safe-data-export-bff702c9caf6.webp)
-
 ## Bevor Sie beginnen
 
 - Die Untersuchung und der Bericht wurden von einem Menschen geprüft.

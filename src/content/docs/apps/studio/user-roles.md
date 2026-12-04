@@ -7,7 +7,7 @@ sidebar:
 
 Your organisation decides who does which job. Follow its rules for access to Subject records and exports.
 
-![Responsibilities of the person who runs the test, the person who manages Studio, the practitioner, and Movetrics, shown separately](/img/old/movetrics-support-v2-user-roles.webp)
+![Your team: the person who runs the test prepares, records and checks; the person who manages Studio looks after projects, Subjects and reports; the practitioner reviews results before explaining them. Movetrics does calibration, licences and firmware.](/img/diagrams/who-does-what.svg)
 
 ## The roles
 

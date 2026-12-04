@@ -5,8 +5,6 @@ sidebar:
   order: 3
 ---
 
-![Was Sie prüfen, wenn der Computer das FDT nicht findet](/img/old/movetrics-support-v2-troubleshoot-controller.webp)
-
 Gehen Sie die Punkte der Reihe nach durch und testen Sie nach jedem Schritt.
 
 1. **Ist das FDT eingeschaltet und wach?** Prüfen Sie, ob sein Ein/Aus-Schalter auf Ein steht. Nach 5 Minuten ohne Verbindung wechselt das FDT (Force Data Terminal) in den Ruhezustand; schalten Sie es bei leeren Kraftmessplatten aus und wieder ein, um es zu wecken. Lässt es sich nicht einschalten, laden Sie es: [Das FDT schaltet sich nicht ein oder lädt nicht](/de/troubleshooting/fdt-does-not-switch-on-or-charge/).
