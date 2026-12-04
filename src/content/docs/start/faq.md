@@ -76,7 +76,7 @@ Multiple plates on one clock: 2,000 samples per second each with one or two plat
 Yes. [More than two plates](/hardware/multiple-plates/)
 
 ### How do I clean them?
-A soft, damp cloth with mild detergent; disinfectant on the cloth, never sprayed. [Care and cleaning](/hardware/care-cleaning-storage-transport/)
+Brush or vacuum the dust off, then a cloth that is barely damp with mild soap; the top has a textile covering, so never wet it. Disinfectant goes on the cloth, never sprayed; no bleach or solvents. [Care and cleaning](/hardware/care-cleaning-storage-transport/)
 
 ### How do I transport them?
 In the original cartons or a padded case, flat and secured. [Transport](/hardware/care-cleaning-storage-transport/)

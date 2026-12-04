@@ -20,10 +20,10 @@ Each question below says which article waits on the answer.
 6. **Cables.** Answered 4 Dec 2026: daisy chain, only plate 1 connects to the FDT. Still open for **Saad**: which cable lengths ship, and are longer ones available? *(hardware/connect-plates-and-fdt)*
 7. **Bluetooth pairing.** Answered 4 Dec 2026: every FDT ships with the latest firmware, so the pairing behaviour applies. Still open for **Saad**: where is the reset button on the case (a photo)? *(hardware/bluetooth)*
 8. ~~**Floor.**~~ Answered by Marius 4 Dec 2026; see Done.
-9. **Sync and analog outputs.** What is the pin assignment of the sync / analog connector, and the voltage range? *(hardware/sync-and-analog-outputs)*
-10. **Sensor limit.** Is it accurate that a plate keeps recording when a sensor reaches its limit, with the clipped values marked? Or do the values simply flatten? *(hardware/load-limits)*
-11. **Cleaning.** Which cleaning agents and disinfectants are allowed on the steel top, the FDT and the cables? *(hardware/care-cleaning-storage-transport)*
-12. **Movetrics Gait.** Do the magnetic foot cups ship as standard with Gait, or are they an option? *(hardware/movetrics-gait)*
+9. **Sync and analog outputs.** Answered 4 Dec 2026 from the SDK: channel map A1-A16, scale, signs, offset; on the site. Still open for **Saad**: which DB-25 pin carries which channel and ground, and the Sync In / Sync Out jack wiring (tip, sleeve) and input threshold; may Sync In take 5 V? *(hardware/sync-and-analog-outputs)*
+10. ~~**Sensor limit.**~~ Answered 4 Dec 2026; see Done. Revisit when the clip-flag fix (FDT 1.2.8.26 + pad 2.9.0.0) ships: then the apps could mark clipped samples.
+11. ~~**Cleaning.**~~ Answered by Marius 4 Dec 2026; see Done.
+12. ~~**Movetrics Gait.**~~ Answered by Marius 4 Dec 2026; see Done.
 
 ### Apps and Cloud
 
@@ -59,6 +59,6 @@ Each question below says which article waits on the answer.
 
 ## Done
 
-- 4 Dec 2026 (Marius): **Battery** about 4 h of streaming per charge; measuring while charging is fine; full charge over USB-C takes 1 to 5 h depending on the computer's port; the 12 V adapter charges directly; charge at least 30 min before a session; a very low battery makes streaming unreliable. **Power** is an on/off switch, no long press. **Sleep** after 10 min without a host command while not streaming (firmware analysis; any command wakes it, Bluetooth is off while asleep). **Zero** at start-up and before each test. **Bluetooth**: FDTs ship with the latest firmware, so pairing as in bridge 1.4.1 (2 min after one reset press or at first power-on, 3 devices, a fourth drops the oldest, two presses in 10 s forget all; reset restarts the FDT and ends a recording). **Floor**: no measured tolerance; slight unevenness is compensated; check the plate sits firm and a sheet of paper does not slide under it. **Cables** daisy chain, only plate 1 to the FDT, FDT to the computer by USB-C.
+- 4 Dec 2026 (Marius): **Battery** about 4 h of streaming per charge; measuring while charging is fine; full charge over USB-C takes 1 to 5 h depending on the computer's port; the 12 V adapter charges directly; charge at least 30 min before a session; a very low battery makes streaming unreliable. **Power** is an on/off switch, no long press. **Sleep** after 10 min without a host command while not streaming (firmware analysis; any command wakes it, Bluetooth is off while asleep). **Zero** at start-up and before each test. **Bluetooth**: FDTs ship with the latest firmware, so pairing as in bridge 1.4.1 (2 min after one reset press or at first power-on, 3 devices, a fourth drops the oldest, two presses in 10 s forget all; reset restarts the FDT and ends a recording). **Floor**: no measured tolerance; slight unevenness is compensated; check the plate sits firm and a sheet of paper does not slide under it. **Sensor limit**: recording continues, values flatten at the sensor's limit; the clip flag is not reliable in shipped firmware, so the site does not promise marked clips. **Cleaning**: not defined by us; the site gives general best practice for electronics, steel and the textile-based anti-slip sticker on top. **Gait foot cups**: only with a treadmill we supply. **Cables** daisy chain, only plate 1 to the FDT, FDT to the computer by USB-C.
 
 - 22 Nov 2026: site moved from WordPress to Cloudflare Pages (repo movetrics/support), DNS switched at OVH, 43 old articles migrated with redirects, about 50 new articles written.
