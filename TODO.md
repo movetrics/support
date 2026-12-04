@@ -46,7 +46,7 @@ Each question below says which article waits on the answer.
 
 ## B. Work for us
 
-1. **Photos.** Real photos of the FDT (front, back, ports, LED), a plate (top, underside label, feet), cables and the box contents. The site uses the old WordPress images and text where it has none.
+1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label, feet), cables, the box contents.
 2. **Diagrams.** Redraw the old blue Studio screenshots and diagrams in the Movetrics colours (navy, citron, petrol). List: everything in `public/img/old/`.
 3. **Studio wording.** The migrated Studio articles still speak of "approved configuration" and "customer administrator" in places. Rewrite them in plain words once Studio's current roles are confirmed.
 4. **movetrics.com link.** Point the "Support" link in the movetrics.com header/footer to https://support.movetrics.com/ (it may already point to the same domain; check the target).
