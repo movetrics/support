@@ -1,3 +1,7 @@
+# Everything on this site is public help content. Search engines and AI assistants are welcome.
+# AI-readable index: https://support.movetrics.com/llms.txt (German: /de/llms.txt)
+# MCP connector: https://support.movetrics.com/mcp
 User-agent: *
 Allow: /
+
 Sitemap: https://support.movetrics.com/sitemap-index.xml
