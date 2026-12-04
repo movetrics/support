@@ -15,7 +15,7 @@ Every plate gets its data and its power through a shielded network cable with RJ
 2. Connect a plate cable from the FDT's RJ45 port to plate 1.
 3. Connect plate 2 to plate 1, then each further plate to the one before it. No other plate connects to the FDT.
 4. Push each plug in until it clicks. Pull gently on the plug body, not the cable, to check it holds.
-5. Lay the cables flat, without tension and without sharp bends, out of walkways and landing areas. Use only the supplied shielded cables; the total length may be up to 25 m.
+5. Lay the cables flat, without tension and without sharp bends, out of walkways and landing areas. Replacement cables are standard network cables, but they must be **shielded** (marked STP, FTP or S/FTP); the total length may be up to 25 m.
 
 ## The device
 

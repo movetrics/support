@@ -41,8 +41,8 @@ Each question below says which article waits on the answer.
 21. ~~**WhatsApp and phone.**~~ Answered 4 Dec 2026 (Marius): keep both public.
 22. ~~**Languages.**~~ Answered 4 Dec 2026 (Marius): German now (in progress, separate PR), Italian and Arabic later.
 23. ~~**Repairs.**~~ Answered in part 4 Dec 2026 (Marius): an FDT under its 2-year guarantee is replaced; after that, repair or a new one via support. Shipping follows guarantee section 4. No loan unit is promised. Still open: the return address to print, or keep 'we tell you how' as now.
-24. **Spare parts.** Which parts can a customer order alone (cables, feet, charger, foot cups), and at what price? *(service/spare-and-wear-parts)*
-25. **End of life.** Do we take old systems back for recycling (WEEE registration number)? *(service/end-of-life)*
+24. ~~**Spare parts.**~~ Answered 4 Dec 2026 (Marius): cables are standard and can be bought anywhere; network cables must be shielded; USB-C must be a data cable. Other parts via support; prices not on the site.
+25. ~~**End of life.**~~ Answered 4 Dec 2026 (Marius): yes, we take systems back (legal duty); the page already says so. Add the WEEE registration number to the page once we have it to hand.
 
 ## B. Work for us
 
