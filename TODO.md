@@ -47,17 +47,17 @@ Each question below says which article waits on the answer.
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label, feet), cables, the box contents.
-2. **Diagrams.** Redraw the old blue Studio screenshots and diagrams in the Movetrics colours (navy, citron, petrol). List: everything in `public/img/old/`.
-3. **Studio wording.** The migrated Studio articles still speak of "approved configuration" and "customer administrator" in places. Rewrite them in plain words once Studio's current roles are confirmed.
-4. **movetrics.com link.** Point the "Support" link in the movetrics.com header/footer to https://support.movetrics.com/ (it may already point to the same domain; check the target).
-5. **Old WordPress support install.** It still runs on the OVH host but nothing points to it now. Keep it about four weeks as a backup, then delete that WordPress install.
-6. **www.support.movetrics.com.** Still has A/AAAA records to the old WordPress host. Either point it to the new site (CNAME to movetrics-support.pages.dev and add it as a second custom domain in Cloudflare Pages) or delete it. Recommendation: point it to the new site.
-7. **Tally form dWp68y.** The old contact form. Decide: keep it as a form on the contact page, or retire it in favour of email and WhatsApp (today's site).
+2. **Diagrams.** In progress 4 Dec 2026: all diagrams redrawn in the Movetrics design (English and German SVGs); text-only cards dropped. New screenshots of the app and Cloud: Marius (list in the thread).
+3. **Studio wording.** In progress 4 Dec 2026: the migrated Studio, measurement, results and troubleshooting articles rewritten in plain words (Marius: 'Yes rewrite it').
+4. ~~**movetrics.com link.**~~ Done (Marius 4 Dec 2026).
+5. **Old WordPress support install.** Delete it (Marius 4 Dec 2026). Needs the OVH login in Marius's browser; show him exactly what will be deleted first.
+6. **www.support.movetrics.com.** Point it to the new site (Marius 4 Dec 2026). Added to Cloudflare Pages 4 Dec; the OVH CNAME waits for Marius's OVH login.
+7. **Tally form dWp68y.** Retire it (Marius 4 Dec 2026); the site does not use it. Close or delete the form in Tally (Marius's account).
 8. **Translations.** German first (question A22).
 9. **Search console.** Add support.movetrics.com to Google Search Console and submit `/sitemap-index.xml`.
-10. **Weekly routine.** Create the scheduled task that runs the weekly update described in CLAUDE.md.
+10. ~~**Weekly routine.**~~ Done 4 Dec 2026: scheduled task "Weekly support site update", Mondays 04:23 German time; each run opens a draft PR and posts a summary, nothing merged without Marius's OK.
 
-- **DPA document.** Draft the Movetrics Cloud data processing agreement (Auftragsverarbeitungsvertrag), so support can send it when asked.
+- **DPA document.** In progress 4 Dec 2026 (own thread, German and English drafts in /mnt/project-files/support-site/dpa/). Draft the Movetrics Cloud data processing agreement (Auftragsverarbeitungsvertrag), so support can send it when asked.
 
 ## Done
 
