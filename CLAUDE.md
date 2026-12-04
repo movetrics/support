@@ -8,6 +8,7 @@ Help site for Movetrics users at support.movetrics.com. Readers are coaches, phy
 - Astro 7 + Starlight 0.42, identity copied from movetrics/sdk `site/` (Movetrics Vector: navy/citron/petrol, Manrope + IBM Plex). Keep the two sites' CSS in step.
 - Cloudflare Pages project `movetrics-support` (Movetrics account) builds `main` with `npm run build` into `dist/`. DNS: OVH CNAME support -> movetrics-support.pages.dev.
 - One article per Markdown file under `src/content/docs/<section>/`; the sidebar autogenerates per folder, ordered by `sidebar.order`. See README.md.
+- German pages live in `src/content/docs/de/<same path>` and follow TRANSLATION.md (glossary, labels, links). Every English change gets its German counterpart.
 - Old WordPress URLs (until 22 Nov 2026) redirect in `public/_redirects`. Never delete a line there.
 - Before every push: `npm run build && npm run check` (0 broken links).
 
