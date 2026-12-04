@@ -52,8 +52,8 @@ Each question below says which article waits on the answer.
 2. ~~**Diagrams.**~~ Done 4 Dec 2026 (PR #2): 13 diagrams redrawn as English and German SVGs in `public/img/diagrams/`, generator and mapping in `scripts/diagrams/`; 15 text-only cards dropped. Still open: new screenshots of the app and Cloud from Marius (list in the thread).
 3. ~~**Studio wording.**~~ Done 4 Dec 2026: 29 Studio, measurement, results and troubleshooting articles rewritten in plain words; roles now described as tasks (who runs the test, who manages Studio, the practitioner, Movetrics). The old role diagram is redrawn with the diagrams.
 4. ~~**movetrics.com link.**~~ Done (Marius 4 Dec 2026).
-5. **Old WordPress support install.** Delete it (Marius 4 Dec 2026). Needs the OVH login in Marius's browser; show him exactly what will be deleted first.
-6. **www.support.movetrics.com.** Point it to the new site (Marius 4 Dec 2026). Added to Cloudflare Pages 4 Dec; the OVH CNAME waits for Marius's OVH login.
+5. ~~**Old WordPress support install.**~~ Deleted 4 Dec 2026 (Marius's go): OVH hosting mariusg.cluster027, module supportmov, database mariusg185, and the support / www.support domain attachments. movetrics.com (folder move) untouched.
+6. ~~**www.support.movetrics.com.**~~ Done 4 Dec 2026: OVH CNAME www.support -> movetrics-support.pages.dev, active as a second custom domain in Cloudflare Pages.
 7. **Tally form dWp68y.** Retire it (Marius 4 Dec 2026); the site does not use it. Close or delete the form in Tally (Marius's account).
 8. **Translations.** German first (question A22).
 9. **Search console.** Add support.movetrics.com to Google Search Console and submit `/sitemap-index.xml`.
