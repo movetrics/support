@@ -30,6 +30,8 @@ Each question below says which article waits on the answer.
 13. **App install.** Answered 4 Dec 2026 (Marius): by invitation only (Android beta now, Apple TestFlight next, app stores after). The site says "available by invitation, ask support", with no dates. **Change the install steps to the app stores when the apps are listed there.** *(apps/movetrics-app)*
 14. ~~**Button names.**~~ Answered 4 Dec 2026 from the Android app's labels and Marius: Home > Use USB-C / Use Bluetooth; zero automatic before streaming, Lab > Zero plates > Zero now; Share recording > Data as CSV / Chart as image (PNG) / Everything as ZIP; Team > Share as CSV; Studio exports with the CSV and C3D icons. "Change" in the app changes the session context, not the FDT (site fixed). Check again when the Apple apps ship. Cloud's labels still unchecked.
 15. ~~**Movetrics Play.**~~ Answered 4 Dec 2026 (Marius): a separate product, not included; games depend on the application and can be custom.
+16a. **Studio report service.** Which data does Studio send when it makes a report, to which service, and where is it processed? *(results/privacy-and-where-data-is-stored)* **Saad.**
+16b. **Sit to stand.** The app's guided test is five times up and down; the Studio protocol is one rise. Confirm both are right. *(measure/guided-tests-in-the-app, measure/sit-to-stand)* **Saad.**
 16. **Studio.** Licence answered 4 Dec 2026 (Marius): activated or moved with an activation key we provide; customers ask support to move it. Still open for **Saad**: which installer and USB driver Studio needs today. *(apps/studio/install)*
 17. ~~**Cloud names.**~~ Answered 4 Dec 2026 from movetrics/cloud main: Account > Members > Invite; Move to trash; Trash (30 days) > Put back / Delete now…; Download; Account > Delete your account > Delete… (typed confirmation + password); Download my account records. Workspace deletion only via support.
 18. ~~**Cloud plans and prices.**~~ Answered 4 Dec 2026 (Marius): no prices defined; Cloud is free in the beta. The site names no plans or prices. Update when prices exist.
@@ -48,7 +50,7 @@ Each question below says which article waits on the answer.
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label, feet), cables, the box contents.
 2. **Diagrams.** In progress 4 Dec 2026: all diagrams redrawn in the Movetrics design (English and German SVGs); text-only cards dropped. New screenshots of the app and Cloud: Marius (list in the thread).
-3. **Studio wording.** In progress 4 Dec 2026: the migrated Studio, measurement, results and troubleshooting articles rewritten in plain words (Marius: 'Yes rewrite it').
+3. ~~**Studio wording.**~~ Done 4 Dec 2026: 29 Studio, measurement, results and troubleshooting articles rewritten in plain words; roles now described as tasks (who runs the test, who manages Studio, the practitioner, Movetrics). The old role diagram is redrawn with the diagrams.
 4. ~~**movetrics.com link.**~~ Done (Marius 4 Dec 2026).
 5. **Old WordPress support install.** Delete it (Marius 4 Dec 2026). Needs the OVH login in Marius's browser; show him exactly what will be deleted first.
 6. **www.support.movetrics.com.** Point it to the new site (Marius 4 Dec 2026). Added to Cloudflare Pages 4 Dec; the OVH CNAME waits for Marius's OVH login.

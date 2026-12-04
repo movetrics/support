@@ -1,53 +1,36 @@
 ---
 title: "The weight looks wrong"
-description: "Rule out setup, tare, stillness, and plate-contact problems before excluding the examination."
+description: "Rule out setup, tare, stillness and plate contact before you set the examination aside."
 sidebar:
   order: 6
 ---
 
-Rule out setup, tare, stillness, and plate-contact problems before excluding the examination.
+Use this page when the standing weight on screen is clearly unexpected, keeps changing, or does not fit the person and setup. Until it is solved, do not rely on that trial or make a report from it.
 
-## Applies to
-
-Use this guide when the displayed standing weight is clearly unexpected, unstable, or inconsistent with the observed person and setup.
-
-![Person standing still with each foot fully on the configured force plates after a clean tare](/img/old/movetrics-support-v2-troubleshoot-weight.webp)
-
-Standing weight check
-
-## Before you begin
-
-- Do not rely on the affected trial or generate its report.
-- Check that the correct Subject and force-plate configuration are selected.
-- Ask the person to step away from the plates.
+![Person standing still with each foot fully on the plates after a clean tare](/img/old/movetrics-support-v2-troubleshoot-weight.webp)
 
 ## Steps
 
-1. Record the displayed value and whether it is stable, drifting, or changing suddenly.
-2. Abort the examination normally.
-3. Check that both plates are stable, correctly oriented, and free from contact or cable tension.
-4. Confirm the selected configuration matches the physical platform assignment.
-5. Start a new examination and complete tare with every plate unloaded.
-6. When prompted, ask the person to place each foot fully on the configured plate without touching another object.
-7. Ask the person to stand still and wait for the displayed state to settle.
-8. Compare the repeated display with the expected general body mass known for session setup, without entering a replacement value to force agreement.
-9. If it remains implausible, preserve both attempts and stop measurement use of the affected setup.
+1. Note the value shown, and whether it is steady, drifting, or jumping.
+2. Stop the examination with the normal control, and ask the person to step off.
+3. Check that the right Subject and plate configuration are selected.
+4. Check that both plates are steady, point the right way, and nothing touches them or pulls on a cable.
+5. Check that the selected configuration matches which plate is where on the floor.
+6. Start a new examination and let tare finish with every plate empty.
+7. When the wizard asks, the person places each foot fully on its plate, touching nothing else.
+8. Ask the person to stand still, and wait for the reading to settle.
+9. Compare the reading with the person's approximate body weight. Do not type in a value to make them agree.
+10. If it still looks wrong, keep both attempts and stop measuring with that setup.
 
-## You should now see
+You should now see a steady standing weight that fits the person and stays the same in a clean repeat.
 
-A stable standing display that is plausible for the person and consistent across a clean repeated workflow.
+## Contact support if
 
-## Stop or repeat when
+- The repeated reading still looks clearly wrong or unsteady.
+- One plate seems not to respond, or reads very differently with no visible reason.
 
-- The repeated display remains clearly implausible or unstable.
-- One platform appears unresponsive or very different without a visible reason.
-- The person cannot stand still or keep both feet fully on the intended plates.
+Also stop if the person cannot stand still or keep both feet fully on the plates.
 
-## If it does not work
+Do not change the calibration, type in a weight by hand, or read anything into the report. Note the configuration, the plates, the values shown, how the person stood, and the steps you already repeated.
 
-Do not change calibration, substitute a manually entered value, or interpret the report. Record the configuration, platforms, displayed values, person position, and exact steps already repeated.
-
-## Related guides
-
-- [Zero (tare) does not finish](/troubleshooting/tare-does-not-finish/)
-- [A result looks implausible](/troubleshooting/result-looks-implausible/)
+Related: [Zero (tare) does not finish](/troubleshooting/tare-does-not-finish/) · [A result looks implausible](/troubleshooting/result-looks-implausible/)

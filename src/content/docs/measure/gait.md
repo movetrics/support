@@ -1,58 +1,48 @@
 ---
 title: "Gait (walking over plates)"
-description: "Record clean foot contacts as the person walks naturally across the configured force plates and continues through the exit area."
+description: "Record clean foot contacts while the person walks naturally across the plates and on past them."
 sidebar:
   order: 8
 ---
 
-Record clean foot contacts as the person walks naturally across the configured force plates and continues through the exit area.
+The person walks across the plates at their normal pace and keeps going past them. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
 
-## Applies to
-
-These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again. Use the **Gait** examination tile and an approved staggered configuration. The recording covers only contacts made on the force plates.
+Use the **Gait** tile and a staggered configuration, with the plates in walking direction. The recording covers only the steps that land on the plates.
 
 ![Person walking naturally through a staggered two-plate walkway without targeting the plates](/img/old/movetrics-support-v2-protocol-gait.webp)
 
-Gait measurement path
+## Before you start
 
-## Before you begin
+- The plate order, orientation and walking direction match the selected configuration.
+- The path before and after the plates is marked and clear, with no trip hazards, cables included.
+- Decide whether the person needs a spotter or a walking aid.
+- On **Home**, the project, Subject, configuration and **Gait** examination are selected.
+- Note footwear, any walking aid, walking direction and the pace instruction.
 
-- Confirm plate order, orientation, and walking direction match the selected configuration.
-- Mark a clear approach and exit path and remove trip hazards, including cables.
-- Decide whether a spotter or an approved assistive device is needed.
-- Select the correct project, Subject, configuration, and **Gait** examination.
-- Record footwear, assistive device, walking direction, and pace instruction.
-- Cue the person: “Walk through at your normal, steady pace. Look ahead, do not aim for the plates, and continue beyond them.”
+**Cue:** "Walk through at your normal, steady pace. Look ahead, do not aim for the plates, and continue beyond them."
 
 ## Steps
 
 1. Select the **Gait** tile to open **Measure**.
 2. Keep the walkway and every plate clear during tare.
-3. Ask the person to wait at the planned approach position, not on a force plate.
-4. Confirm the wizard is ready, the exit is clear, and the person understands the direction.
-5. Start the pass from the same approach position used for comparable trials.
-6. Let the person walk without mid-pass coaching or targeting the plates.
-7. Ask the person to continue beyond the final plate before slowing or turning.
-8. Finish the wizard and check that the person is safe before reviewing the recording.
-9. In **View**, confirm each intended foot contacted its configured plate cleanly and the trace order matches the observed pass.
-10. Record direction, footwear, device, pace instruction, partial contacts, support, and any reason for repetition.
+3. The person waits at the planned start point, not on a plate.
+4. Check that the wizard is ready, the exit is clear, and the person knows the direction.
+5. Start each pass from the same start point, so trials compare.
+6. Let the person walk. Do not coach during the pass or tell them to aim for the plates.
+7. The person keeps walking past the last plate before slowing down or turning.
+8. Finish the wizard and check that the person is safe before you look at the recording.
+9. In **View**, check that each intended foot landed cleanly on its plate, in the order you saw.
+10. In the notes, record direction, footwear, walking aid, pace instruction, any partial contact or support, and why you repeated a trial.
 
-## You should now see
+You should now see one saved gait pass with clean contacts in the planned order, and no turn or stop on a plate.
 
-One saved gait pass with clean intended contacts in the configured order and no turn or stop on a force plate.
+## Repeat the trial if
 
-## Stop or repeat when
+- Tare was disturbed, or the walking direction does not match the selected configuration.
+- A foot partly missed a plate, or the person aimed for the plates or changed their steps to reach them.
+- The person changed speed, turned on a plate, touched a cable, or needed support you did not plan.
+- The saved trace and the contacts you saw do not agree.
 
-- Tare is disturbed or the physical direction does not match the selected configuration.
-- A foot partly misses a plate or the person targets, shortens, or changes steps to reach it.
-- The person changes speed, turns on a plate, contacts a cable, or needs unexpected support.
-- The saved trace and observed contacts do not agree.
+Do not tell the person where to put each foot. Move the start point only as your protocol allows, let them walk naturally again, and repeat from a clean tare.
 
-## If it does not work
-
-Do not tell the person where to place each foot. Adjust the starting position only according to the agreed protocol, allow another natural pass, and repeat from a clean tare.
-
-## Related guides
-
-- [Position and orient the plates](/hardware/position-and-orient-the-plates/)
-- [Decide whether a recorded trial is usable](/results/decide-whether-a-trial-is-usable/)
+Related: [Position and orient the plates](/hardware/position-and-orient-the-plates/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
