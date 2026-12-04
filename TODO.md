@@ -27,7 +27,7 @@ Each question below says which article waits on the answer.
 
 ### Apps and Cloud
 
-13. **App install.** Where do customers get the Movetrics app on each platform (App Store, Google Play, a direct link)? Are the iPhone, iPad and Mac versions public yet, and under which name? *(apps/movetrics-app, start/which-app)*
+13. **App install.** Answered 4 Dec 2026 (Marius): by invitation only (Android beta now, Apple TestFlight next, app stores after). The site says "available by invitation, ask support", with no dates. **Change the install steps to the app stores when the apps are listed there.** *(apps/movetrics-app)*
 14. **Button names.** What are the exact labels in the app for zero, change plate, export and delete? The articles use "Zero", "Change", "Export" until confirmed. *(measure/guided-tests-in-the-app, results/export-your-data)*
 15. **Movetrics Play.** Who decides which games appear and in what order? Is Play included with every system? *(apps/play)*
 16. **Studio.** Which installer and USB driver does Studio need today, and how does a customer move a licence to a new PC? *(apps/studio/install)*

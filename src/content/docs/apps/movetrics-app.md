@@ -17,7 +17,7 @@ The Movetrics app shows the plates live on a phone, tablet or Mac, runs guided t
 
 ## Install
 
-Install the Movetrics app from the link we send with your system, or ask [support@movetrics.com](mailto:support@movetrics.com) for it. Allow Bluetooth when the app asks; on Android, also allow "Nearby devices" (on older Android versions this is called location), which Android needs for any Bluetooth device.
+The Movetrics app is available by invitation. We send you an invitation with your system: open it on your phone, tablet or Mac and follow the steps to install the app. No invitation yet, or a new device? Write to [support@movetrics.com](mailto:support@movetrics.com) and we send one. Allow Bluetooth when the app asks; on Android, also allow "Nearby devices" (on older Android versions this is called location), which Android needs for any Bluetooth device.
 
 ## Connect
 

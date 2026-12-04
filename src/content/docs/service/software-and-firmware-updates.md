@@ -7,7 +7,7 @@ sidebar:
 
 ## Apps and Studio
 
-- **The Movetrics app** updates through the app store or the link we send you. Keep it up to date.
+- **The Movetrics app** updates the same way you installed it, through your invitation. Keep it up to date.
 - **Movetrics Studio** gets 24 months of updates with every system. After that the software keeps working as it is; security updates stay free, and feature updates are available as an optional plan. Measuring and exporting raw data never need the plan. [Software licence and updates](/buying/software-licence-and-updates/)
 - **Movetrics Cloud** updates itself; there is nothing to install.
 
