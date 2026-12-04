@@ -49,7 +49,7 @@ Each question below says which article waits on the answer.
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label, feet), cables, the box contents.
-2. **Diagrams.** In progress 4 Dec 2026: all diagrams redrawn in the Movetrics design (English and German SVGs); text-only cards dropped. New screenshots of the app and Cloud: Marius (list in the thread).
+2. ~~**Diagrams.**~~ Done 4 Dec 2026 (PR #2): 13 diagrams redrawn as English and German SVGs in `public/img/diagrams/`, generator and mapping in `scripts/diagrams/`; 15 text-only cards dropped. Still open: new screenshots of the app and Cloud from Marius (list in the thread).
 3. ~~**Studio wording.**~~ Done 4 Dec 2026: 29 Studio, measurement, results and troubleshooting articles rewritten in plain words; roles now described as tasks (who runs the test, who manages Studio, the practitioner, Movetrics). The old role diagram is redrawn with the diagrams.
 4. ~~**movetrics.com link.**~~ Done (Marius 4 Dec 2026).
 5. **Old WordPress support install.** Delete it (Marius 4 Dec 2026). Needs the OVH login in Marius's browser; show him exactly what will be deleted first.
