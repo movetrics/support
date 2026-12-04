@@ -16,7 +16,7 @@ For security, the FDT accepts commands only from phones and tablets it has paire
 
 1. Switch the FDT on near your phone or tablet, with the plates empty.
 2. If another device was paired before, press the FDT's **reset button once**. The FDT restarts within a few seconds and opens pairing for two minutes.
-3. Turn Bluetooth on, open the Movetrics app and choose **Bluetooth**. Pick the FDT from the list (it appears as **Movetrics-BLE**).
+3. Turn Bluetooth on, open the Movetrics app and tap **Use Bluetooth** on **Home**. Pick the FDT from the list (it appears as **Movetrics-BLE**).
 4. When the phone asks **"Pair with Movetrics-BLE?"**, tap **Pair**.
 5. The live view starts. Pairing is done; the window closes.
 
