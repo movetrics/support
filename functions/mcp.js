@@ -195,7 +195,12 @@ function tokens(s) {
 function search(index, query, language) {
   const q = [...new Set(tokens(query))];
   if (!q.length) return { results: [] };
-  const pool = index.articles.filter((a) => !language || a.lang === language);
+  // The connector how-to quotes sample questions in several languages; keep it out of
+  // answers unless the user asks about AI assistants or the connector itself.
+  const aboutAi = q.some((t) => /^(ai|ki|claude|chatgpt|openai|anthropic|mcp|connector|llms?)$/.test(t));
+  const pool = index.articles.filter(
+    (a) => (!language || a.lang === language) && (aboutAi || !/(^|\/)start\/ask-ai$/.test(a.id)),
+  );
   const N = pool.length;
   const df = new Map(q.map((t) => [t, pool.filter((a) => a._tf.has(t) || a._flat.includes(t)).length]));
   const scored = [];
