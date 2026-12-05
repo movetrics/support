@@ -19,6 +19,10 @@ After you click **Generate report**, Studio shows the outcome in the status bar 
 | Any other "Backend error" | Studio reached the report service, and the service returned an error. | Try once more. If it repeats, contact support with the exact text. |
 | Nothing happens, or no **Report** opens | Studio did not reach the report service, most often because the computer is offline. | Check the internet connection, then try once more. |
 
+### The same message right after a test
+
+When a guided test ends, the status bar on **Measure** can show the same "Backend error" message right after "Validating exam, please wait…". The examination is saved all the same: click **View** to open it. [When the test ends](/apps/studio/measurement-wizard/#when-the-test-ends)
+
 ## Try again
 
 1. Wait until the current attempt has ended. Do not start a test or close Studio meanwhile.

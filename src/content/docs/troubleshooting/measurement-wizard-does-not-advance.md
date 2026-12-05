@@ -7,6 +7,8 @@ sidebar:
 
 Use this page when a step on **Measure** stays on screen longer than expected. Usually the plates or the person are not yet in the state the step waits for.
 
+Steps that ask the person to stand still can take up to about 20 seconds before Studio moves on. That is normal.
+
 Keep the person safe. Do not click buttons again and again to force the next step.
 
 ## Match the step
@@ -15,10 +17,14 @@ Keep the person safe. Do not click buttons again and again to force the next ste
 |---|---|
 | Step 1: "Please wait until the system has completed the tare measurement…" | Empty plates for about 3 seconds. Take everything off every plate. |
 | "…step onto the platform for the system to measure your weight." | The person standing still, both feet fully on the plates. |
+| CMJ: "Ready for jump..." | The person keeping still. Studio then shows "Jump!". |
+| Drop Jump: "Please step down from the platform and prepare for drop jump" | The person off the plates. |
+| Drop Jump: "Jump!" | The person landing on the plates. Studio waits as long as it takes. |
 | "…assume the squat position and keep still. Recording will start automatically." | The person holding the squat without moving. |
 | "…sit down on the chair and place your feet on the platform." | The person seated, both feet on the plates. |
 | "…step onto the platform and stand still." | The person standing still. |
 | Free Recording: "…then press Record to start recording." | You: click **Record**. |
+| Free Recording: "Recording in progress. Press Stop to finish." | You: click **Stop**. If the Subject Display hides it, minimise the Subject Display. |
 
 In a guided test, **Record** stays grey because Studio starts the recording itself. That is normal. [The guided steps of each test](/apps/studio/measurement-wizard/)
 

@@ -9,7 +9,18 @@ The person steps off a box, lands on the plates, rebounds straight up at once, a
 
 Use the **Drop Jump** tile, a configuration with the two plates side by side, and a steady box that suits the planned task.
 
-On screen, Studio guides you through 6 steps. Step 1 zeros the plates; step 2 says "Please step onto the platform for the system to measure your weight." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
+On screen, Studio guides you through 6 steps and runs the recording itself, so **Record** stays grey. The person stands on the plates first, so Studio can measure their weight, and only then goes to the box. Saved trials show the exam type **Drop Jump Analysis** in **View**.
+
+| Step | Studio says | The person |
+|---|---|---|
+| 1/6 | "Please wait until the system has completed the tare measurement…" | Stays off the plates. |
+| 2/6 | "Please step onto the platform for the system to measure your weight." | Steps on and stands still until the screen changes. |
+| 3/6 | "Please step down from the platform and prepare for drop jump" | Steps off and climbs onto the box. |
+| 4/6 | "Jump!" | Steps off the box, lands, rebounds at once and lands again. |
+| 5/6 | "Wait few seconds before stepping out the platform" | Stands still on the plates. |
+| 6/6 | "Exam finished." | Steps off. |
+
+At "Jump!", Studio waits until the person lands. There is no time limit. [The guided steps of each test](/apps/studio/measurement-wizard/)
 
 ![Drop jump in four steps: stand on the box beside the plates, step off without jumping up, land and jump again at once, land and stand still.](/img/diagrams/protocol-drop-jump.svg)
 
@@ -27,13 +38,13 @@ On screen, Studio guides you through 6 steps. Step 1 zeros the plates; step 2 sa
 
 1. Select the **Drop Jump** tile to open **Measure**.
 2. Keep the plates empty during tare. The box must not touch either plate.
-3. If the wizard asks the person to stand on the plates first, they stand still in the right position.
-4. The person climbs onto the box by a safe route that does not touch the plates.
-5. Check that the person and the spotter are ready and the area is still clear.
-6. On the cue, the person steps off the box without jumping up from it.
+3. At step 2, the person stands still on the plates, one foot on each plate, until the screen changes.
+4. At "Please step down from the platform and prepare for drop jump", the person steps off and climbs onto the box by a safe route that does not touch the plates.
+5. Check that the person and the spotter are ready and the area is still clear. Studio waits at "Jump!" as long as needed.
+6. At "Jump!", the person steps off the box without jumping up from it.
 7. The person lands with one foot on each plate, rebounds at once, lands again and stands still.
-8. Wait for the wizard to finish before the person steps away.
-9. In **View**, check that the step, first landing, rebound, time in the air, final landing and standing still appear in that order.
+8. Wait for "Exam finished." before the person steps away.
+9. Click **View** in the **Exam recorder**. Check that the step, first landing, rebound, time in the air, final landing and standing still appear in that order.
 10. In the notes, record box height, arm instruction, footwear, how the feet landed, any help, and why you repeated a trial.
 
 You should now see one saved Drop Jump trial with its setup noted and one unbroken step, land, rebound, land.
@@ -46,5 +57,7 @@ You should now see one saved Drop Jump trial with its setup noted and one unbrok
 - The saved trace does not match what you saw.
 
 Stop the attempt safely and let the person recover fully. Check the box, plate layout, cue and spotting again, then start a new examination from tare.
+
+If you press **Abort** after step 2, the recording is already running, so Studio saves the examination. Write "aborted" in its notes in **View**.
 
 Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [Before every measurement](/measure/before-every-measurement/)

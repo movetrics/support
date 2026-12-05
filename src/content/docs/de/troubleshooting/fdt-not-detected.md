@@ -32,6 +32,8 @@ Studio nennt das FDT **controller**.
 
 Starten Sie Studio nach dem Verbinden des FDT mit leeren Kraftmessplatten neu.
 
+Bricht die Verbindung ab, während Studio geöffnet ist, zeigt Studio „Controller Disconnected“. [Studio meldet „Controller Disconnected“](/de/troubleshooting/controller-disconnected/)
+
 ## Immer noch nicht gefunden
 
 Notieren Sie den Computer, sein Betriebssystem, die Software und ihre Version, was das FDT beim Einschalten tut und ob der Geräte-Manager (Windows) es anzeigt. [Wenden Sie sich dann an den Support](/de/contact/).

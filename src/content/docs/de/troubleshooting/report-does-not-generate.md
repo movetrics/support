@@ -19,6 +19,10 @@ Nach einem Klick auf **Generate report** zeigt Studio das Ergebnis unten links i
 | Jede andere „Backend error“ | Studio hat den Berichtsdienst erreicht, und der Dienst hat einen Fehler gemeldet. | Versuchen Sie es noch einmal. Wiederholt es sich, wenden Sie sich mit dem genauen Text an den Support. |
 | Nichts passiert, oder **Report** öffnet sich nicht | Studio hat den Berichtsdienst nicht erreicht, meist weil der Computer offline ist. | Prüfen Sie die Internetverbindung und versuchen Sie es noch einmal. |
 
+### Dieselbe Meldung direkt nach einem Test
+
+Wenn ein geführter Test endet, kann die Statusleiste unter **Measure** direkt nach „Validating exam, please wait…“ dieselbe Meldung „Backend error“ zeigen. Die Untersuchung ist trotzdem gespeichert: Klicken Sie auf **View**, um sie zu öffnen. [Wenn der Test endet](/de/apps/studio/measurement-wizard/#wenn-der-test-endet)
+
 ## Erneut versuchen
 
 1. Warten Sie, bis der aktuelle Versuch beendet ist. Starten Sie in der Zwischenzeit keinen Test und schließen Sie Studio nicht.

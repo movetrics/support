@@ -29,7 +29,9 @@ Das Subject Display verdeckt den größten Teil des Tabs **Measure**. So sehen S
 1. Klicken Sie in der Titelleiste des Subject Display auf –. Es schrumpft auf eine kleine Leiste unten links im Studio-Fenster.
 2. Um es zurückzuholen, klicken Sie auf □ in dieser kleinen Leiste.
 
-Beim nächsten Test öffnet sich das Subject Display wieder bildschirmfüllend. Minimieren oder schließen Sie es erneut.
+Beim nächsten Test öffnet sich das Subject Display wieder in der zuletzt verwendeten Größe: bildschirmfüllend, wenn Sie es maximiert hatten, sonst als Fenster. Minimieren oder schließen Sie es erneut.
+
+Als Fenster verdeckt es die Mitte von **Measure** und den größten Teil von **Stop** im **Exam recorder**. Klicken Sie in einer Free Recording auf den kleinen sichtbaren Teil von **Stop**, oder minimieren Sie das Subject Display, bevor Sie es brauchen. [Freie Aufnahme](/de/measure/free-recording/)
 
 ## Für einen Test schließen
 

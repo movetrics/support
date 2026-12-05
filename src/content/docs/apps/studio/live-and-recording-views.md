@@ -9,7 +9,7 @@ sidebar:
 
 [![The Measure tab during a countermovement jump at step 2, with 15 numbered callouts.](/img/studio/measure.webp)](/img/studio/measure.webp)
 
-1. **Test name**, for example CMJ or Free Recording.
+1. **Test name**, for example CMJ or Free Recording. It flashes red while Studio records.
 2. **Clock**: runs during the recording. Before a recording it still shows the length of the last one.
 3. **Active Subject**: the person this examination is saved under.
 4. **Platform 1**, **Platform 2**, **Combined**: which plate the plots show. "(Comb)" in a plot name means Combined.
@@ -38,9 +38,13 @@ sidebar:
 |---|---|
 | **Record** | Starts the recording in a **Free Recording**. In the guided tests it stays grey, because Studio starts the recording itself. |
 | **Stop** | Ends a running recording and saves the examination. Active only while recording. |
-| **View** | Leaves the test without recording and opens **View** on the newest examination. Active only while not recording. |
+| **View** | Opens **View** on the newest examination. Before a recording it leaves the test without recording. Active only while not recording. |
 
 **Abort** (13) goes back to **Home** before the recording starts, and saves the examination if a recording is running. [The guided steps of each test](/apps/studio/measurement-wizard/)
+
+## When the test ends
+
+The clock stops at the length of the recording, and **View** is the only active button in the **Exam recorder**. Click **View** to open the new examination. After a Free Recording, **Record** stays active as well. [When the test ends](/apps/studio/measurement-wizard/#when-the-test-ends)
 
 ## Keep the screen quick
 

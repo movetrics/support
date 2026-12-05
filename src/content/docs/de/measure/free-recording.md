@@ -9,7 +9,14 @@ Verwenden Sie **Free Recording**, wenn keine geführte Untersuchung zu Ihrer Auf
 
 Eine freie Aufnahme ist kein Standardtest. Vergleichen Sie sie nur mit Aufnahmen, die auf dieselbe Weise entstanden sind.
 
-Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Step onto the platform, then press Record to start recording.“ Hier klicken Sie selbst auf **Record** (1) und **Stop** (2).
+Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Hier klicken Sie selbst auf **Record** (1) und **Stop** (2). Gespeicherte freie Aufnahmen zeigen unter **View** die Untersuchungsart **Free Run**.
+
+| Schritt | Studio zeigt | Sie und die Person |
+|---|---|---|
+| 1/4 | „Please wait until the system has completed the tare measurement…“ | Die Platten bleiben leer. |
+| 2/4 | „Step onto the platform, then press Record to start recording.“ | Die Person nimmt ihre Position ein. Sie klicken zum geplanten Start auf **Record**. |
+| 3/4 | „Recording in progress. Press Stop to finish.“ | Die Person führt die Aufgabe aus. Sie klicken zum geplanten Ende auf **Stop**. |
+| 4/4 | „Exam finished.“ | Die Statusleiste zeigt „Recording complete — exam saved“. |
 
 [![Der untere Teil des Tabs Measure bei Schritt 2 einer Free Recording: Record als 1, Stop als 2, die Anweisungsleiste als 3 und Abort als 4 markiert.](/img/studio/measure-free-step2.webp)](/img/studio/measure-free-step2.webp)
 
@@ -34,9 +41,15 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Schritt 1 nullt die Platt
 9. Notieren Sie Aufgabe, Anweisung, Konfiguration, Ausrüstung, Start- und Endpunkt, jede Hilfe, alles, was anders verlief, und warum Sie einen Versuch wiederholt haben.
 10. Exportieren oder verwenden Sie die Aufnahme nur für ihren geplanten Zweck, mit einer Prüfung, die zur Aufgabe passt.
 
-[![Der Tab Measure während einer Aufnahme: Kopfzeile und laufende Uhr, Record grau, Stop aktiv, die Anweisungsleiste und Abort.](/img/studio/measure-recording.webp)](/img/studio/measure-recording.webp)
+[![Eine Free Recording bei Schritt 3: die laufende Uhr (1), das Subject Display mit Step 3/4 — Recording in progress. Press Stop to finish. (2), die Schaltfläche Stop, größtenteils hinter dem Subject Display verdeckt (3), Abort (4) und Recording started in der Statusleiste (5).](/img/studio/free-recording-step3.webp)](/img/studio/free-recording-step3.webp)
 
-Drücken Sie **Abort**, während die Uhr läuft, beendet Studio die Aufnahme und speichert sie. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/#die-drei-schaltflächen-die-einen-test-beenden)
+1. Die Uhr läuft, während Studio aufnimmt.
+2. Das Subject Display zeigt Schritt 3.
+3. **Stop** liegt unten links. Das Subject Display kann sie größtenteils verdecken: Klicken Sie auf den sichtbaren Rest oder minimieren Sie zuerst das Subject Display.
+4. **Abort** beendet die Aufnahme ebenfalls und speichert sie.
+5. Die Statusleiste zeigt „Recording started“.
+
+Nach **Stop** zeigt die Statusleiste „Recording complete — exam saved“. **Record** und **View** sind aktiv; klicken Sie auf **View**, um die Aufnahme zu prüfen. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/#die-drei-schaltflächen-die-einen-test-beenden)
 
 Sie sehen jetzt eine gespeicherte Aufnahme, die an den schriftlich festgelegten Punkten beginnt und endet, mit Notizen, die gut genug sind, damit jemand anderes den Aufbau wiederholen kann.
 

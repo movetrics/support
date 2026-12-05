@@ -39,14 +39,20 @@ Each question below says which article waits on the answer.
    - **Calibration window.** Closing Platform Calibration without pressing anything shows "Calibration ended successfully for all axes". Confirm nothing was written. *(apps/studio/plate-configuration, faq)*
    - **Status-bar icon** at the bottom right: "?" without an FDT, bars with one. Is it the FDT battery level? *(troubleshooting/fdt-not-detected)*
    - **Eighth tile** on Home (grid with an arrow) does nothing. Remove it, or say what it is for. *(apps/studio/faq)*
-   - **Steps 3 to 6** of each guided test, and what Stop and the last step show. Capture with a person on the plates. *(apps/studio/measurement-wizard, measure/*)*
+   - ~~**Steps 3 to 6**~~ Captured with Saad on 5 Dec 2026 for CMJ, Drop Jump, Balance and Free Recording; on the site. Still to capture: Squat Jump, Gait and Sit to stand (see B 1b). *(apps/studio/measurement-wizard, measure/*)*
+   - **Squat Jump tile does not start.** On 5 Dec 2026 the Squat Jump tile on Home did nothing (six clicks, around 12:37 and again at 14:43), while CMJ, Drop Jump, Balance and Free Recording started at once. Please check. *(measure/squat-jump)*
+   - **Balance and CMJ end the recording by themselves.** How long does Balance record (about 20 s in our test), and is it a setting? What triggers "Jump!" in the CMJ: a timer, or the start of the dip? *(measure/balance, measure/countermovement-jump)*
+   - **Prompt wording.** "Wait few seconds before stepping out the platform" (CMJ, Drop Jump step 5) should read "Wait a few seconds before stepping off the platform". *(UI polish)*
+   - **Subject Display covers Stop.** As a window, the Subject Display hides most of the Stop button in a Free Recording. Move the window or the button? *(subject-display, free-recording)*
+   - **Status bar after a test.** After a guided test, the status bar shows "Backend error: SSL handshake failed: The certificate has expired" (same as the report). What does Studio contact when an exam ends? *(troubleshooting/report-does-not-generate)*
+   - **Controller Disconnected.** Seen once on 5 Dec 2026 after a pause; after Reconnect no data came until Studio was restarted. Is that known? *(troubleshooting/controller-disconnected)*
    - **Abort during a recording saves the examination** (seen with Gait). Intended? A confirmation or "discard" would avoid stray examinations. *(measurement-wizard, faq)*
    - **Opening an examination in View switches the active Subject on Home.** Intended? It risks saving the next test under the wrong person. *(faq, project-and-subject)*
    - **New Subjects are not linked to the current project.** Link automatically when created from Home's "Add a new one…"? *(project-and-subject)*
    - **Filter settings.** Are the shown values the factory defaults, does Reset restore them, and do changes affect new recordings only? *(apps/studio/preferences)*
    - **CSV columns.** Column names and units in `-channels.csv` and the fields in `-details.csv`, so the export article can list them. *(apps/studio/export-import-delete)*
    - **Labels.** Exam Details says "Examinator" (not "Examiner"); the header says "CMJ" but "Drop Jump", "Squat Jump"; the "already running" message is Italian in every language. *(UI polish)*
-   - **Demo data on Saad's PC** from this check: project "Support demo", Subject "A-07 Demo" (linked to Basketball), John Doe linked to Basketball, an empty 16 s gait examination of John Doe (5 Dec 2026 00:42), and exports in `C:\Users\sjabi\New folder`. Delete when no longer needed.
+   - **Demo data on Saad's PC** from this check: project "Support demo", Subject "A-07 Demo" (linked to Basketball), John Doe linked to Basketball, an empty 16 s gait examination of John Doe (5 Dec 2026 00:42), and exports in `C:\Users\sjabi\New folder`. From the session with Saad on 5 Dec 2026, under A-07 Demo in Basketball: Balance 12:14, CMJ 12:17, 12:19 and 12:22, Free Run 12:34, Drop Jump 12:38 (missed prompts), 12:41 (aborted at step 5) and 14:42. Delete when no longer needed.
 17. ~~**Cloud names.**~~ Answered 4 Dec 2026 from movetrics/cloud main: Account > Members > Invite; Move to trash; Trash (30 days) > Put back / Delete now…; Download; Account > Delete your account > Delete… (typed confirmation + password); Download my account records. Workspace deletion only via support.
 18. ~~**Cloud plans and prices.**~~ Answered 4 Dec 2026 (Marius): no prices defined; Cloud is free in the beta. The site names no plans or prices. Update when prices exist.
 19. ~~**Data processing agreement.**~~ Answered 4 Dec 2026 (Marius): yes, we offer a DPA for Cloud; on request from support. **We still need the DPA document itself** (see B).
@@ -63,7 +69,7 @@ Each question below says which article waits on the answer.
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label, feet), cables, the box contents.
-1b. **Studio screenshots with a person.** Re-shoot the Measure steps after step 2 for CMJ, drop jump, squat jump, gait, sit to stand and balance, a generated report (once the certificate is renewed), and the Report tab with a report open. Use the demo Subject A-07. *(apps/studio/*, measure/*, results/generate-and-save-a-report)*
+1b. **Studio screenshots with a person.** Done 5 Dec 2026 for CMJ, drop jump, balance and free recording. Still open: squat jump (once the tile works), gait, sit to stand (needs a stable chair without wheels), a generated report (once the certificate is renewed), and the Report tab with a report open. Use the demo Subject A-07. *(apps/studio/*, measure/*, results/generate-and-save-a-report)*
 2. ~~**Diagrams.**~~ Done 4 Dec 2026 (PR #2): 13 diagrams redrawn as English and German SVGs in `public/img/diagrams/`, generator and mapping in `scripts/diagrams/`; 15 text-only cards dropped. Still open: new screenshots of the app and Cloud from Marius (list in the thread).
 3. ~~**Studio wording.**~~ Done 4 Dec 2026: 29 Studio, measurement, results and troubleshooting articles rewritten in plain words; roles now described as tasks (who runs the test, who manages Studio, the practitioner, Movetrics). The old role diagram is redrawn with the diagrams.
 4. ~~**movetrics.com link.**~~ Done (Marius 4 Dec 2026).

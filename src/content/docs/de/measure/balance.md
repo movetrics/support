@@ -9,7 +9,18 @@ Die Person steht in einer vereinbarten Position so still, wie es ihr gut möglic
 
 Verwenden Sie die Kachel **Balance** (die stehende Figur, sechste Kachel) und die Konfiguration für Ihren Raum. Vergleichen Sie nur Versuche, die unter denselben Bedingungen entstanden sind.
 
-Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please step onto the platform and stand still.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. Gespeicherte Gleichgewichtsuntersuchungen zeigen unter **View** die Untersuchungsart **Static Analysis**. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+Auf dem Bildschirm führt Studio Sie durch 4 Schritte und steuert die Aufnahme selbst, daher bleibt **Record** grau. Gespeicherte Gleichgewichtsuntersuchungen zeigen unter **View** die Untersuchungsart **Static Analysis**.
+
+| Schritt | Studio zeigt | Die Person |
+|---|---|---|
+| 1/4 | „Please wait until the system has completed the tare measurement…“ | Bleibt von den Platten herunter. |
+| 2/4 | „Please step onto the platform and stand still.“ | Steigt in der vereinbarten Standposition auf und steht still. Studio startet die Aufnahme, sobald das Stehen ruhig ist. Das kann bis zu etwa 20 Sekunden dauern. |
+| 3/4 | „Recording...“ | Steht weiter still. Studio beendet die Aufnahme von selbst. |
+| 4/4 | „Exam finished.“ | Steigt ab, wenn Sie es sagen. |
+
+[![Der Tab Measure während der Aufnahme eines Gleichgewichtstests: Balance in der Kopfzeile (1), die laufende Uhr (2), Step 3/4 — Recording... im Subject Display (3), Recording started in der Statusleiste (4) und Abort (5).](/img/studio/measure-recording-balance.webp)](/img/studio/measure-recording-balance.webp)
+
+Während Studio aufnimmt, blinkt der Name des Tests in der Kopfzeile (1) rot, und die Uhr (2) läuft. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
 
 ![Aufbau für Gleichgewicht: Die Person steht ruhig, ein Fuß auf jeder Platte, und schaut auf einen Blickpunkt auf Augenhöhe; eine Sicherungsperson steht nahe, aber neben den Platten.](/img/diagrams/protocol-balance.de.svg)
 
@@ -28,12 +39,12 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Schritt 1 nullt die Platt
 1. Tragen Sie die vollständige Bedingung in die Notizen zur Untersuchung ein, bevor Sie messen.
 2. Wählen Sie die Kachel **Balance**, um **Measure** zu öffnen.
 3. Halten Sie während des Nullabgleichs (Tara) jede Platte leer.
-4. Wenn der Assistent dazu auffordert, helfen Sie der Person, jeden Fuß in die vereinbarte Position zu stellen, ohne an die Platten zu stoßen.
-5. Lassen Sie die Person zur Ruhe kommen und prüfen Sie die Standposition.
-6. Beginnen Sie mit der vereinbarten Augenbedingung. Geben Sie während der Aufnahme keine Hinweise.
-7. Beobachten Sie die Person die ganze Zeit und beenden Sie die Bedingung sicher, wenn der Assistent es anzeigt.
-8. Warten Sie, bis der Assistent sagt, dass die Person sich bewegen darf, und helfen Sie ihr bei Bedarf herunter.
-9. Prüfen Sie in **View**, ob die Aufnahme den ruhigen Teil der vereinbarten Bedingung abdeckt.
+4. Bei Schritt 2 helfen Sie der Person, jeden Fuß in die vereinbarte Position zu stellen, ohne an die Platten zu stoßen.
+5. Lassen Sie die Person zur Ruhe kommen und prüfen Sie die Standposition. Beginnen Sie jetzt mit der vereinbarten Augenbedingung, denn Studio startet die Aufnahme, sobald das Stehen ruhig ist.
+6. Bei „Recording...“ geben Sie keine Hinweise. Beobachten Sie die Person die ganze Zeit.
+7. Bei „Exam finished.“ beenden Sie die Bedingung sicher.
+8. Helfen Sie der Person bei Bedarf herunter.
+9. Klicken Sie im **Exam recorder** auf **View**. Prüfen Sie, ob die Aufnahme den ruhigen Teil der vereinbarten Bedingung abdeckt.
 10. Notieren Sie Standposition, Schuhe, Augenbedingung, Dauer, Unterstützung, jede Unterbrechung und warum Sie einen Versuch wiederholt haben.
 
 Sie sehen jetzt einen gespeicherten Gleichgewichtsversuch mit notierter Bedingung und ohne ungeplanten Wechsel von Standposition, Augen oder Unterstützung.

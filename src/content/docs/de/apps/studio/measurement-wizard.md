@@ -1,11 +1,11 @@
 ---
 title: "Die geführten Schritte jedes Tests"
-description: "Was Studio bei jedem Schritt zeigt, wie viele Schritte jeder Test hat, wie die Aufnahme beginnt und was Abort bewirkt."
+description: "Jede Anweisung, die Studio zeigt, Test für Test, was die Person bei jedem Schritt tut, wie die Aufnahme beginnt und endet und was Abort bewirkt."
 sidebar:
   order: 7
 ---
 
-Jeder Test, den Sie mit einer Kachel unter **Home** starten, läuft unter **Measure** in nummerierten Schritten ab: „Step 1/6“, „Step 2/6“ und so weiter. Der aktuelle Schritt steht in der Anweisungsleiste unter den Diagrammen und in großer Schrift im [Subject Display](/de/apps/studio/subject-display/).
+Jeder Test, den Sie mit einer Kachel unter **Home** starten, läuft unter **Measure** in nummerierten Schritten ab: „Step 1/6“, „Step 2/6“ und so weiter. Der aktuelle Schritt steht in der Anweisungsleiste unter den Diagrammen und in großer Schrift im [Subject Display](/de/apps/studio/subject-display/). Studio geht von selbst zum nächsten Schritt, sobald die Person tut, was der Schritt verlangt.
 
 ## Schritt 1 ist immer der Nullabgleich
 
@@ -15,40 +15,111 @@ Jeder Test beginnt mit demselben Schritt: „Please wait until the system has co
 - Die Statusleiste zeigt „Controller reset sent. Waiting 3 s“, dann einen Countdown.
 - **Abort** ist grau, bis der Nullabgleich (Tara) endet.
 
-## Schritt 2 und wie jeder Test aufnimmt
+## Schritt 2 wartet auf ruhiges Stehen
 
-| Test (Kopfzeile) | Schritte | Schritt 2 lautet | So beginnt die Aufnahme |
+In den meisten Tests verlangt Schritt 2, dass die Person auf die Platten steigt und stillsteht. Studio geht erst weiter, wenn der Messwert ruhig ist. Das kann bis zu etwa 20 Sekunden dauern. Bleiben Sie ruhig stehen und klicken Sie nichts an.
+
+## Jede Anweisung, Test für Test
+
+### CMJ (6 Schritte)
+
+| Schritt | Studio zeigt | Die Person |
+|---|---|---|
+| 1/6 | „Please wait until the system has completed the tare measurement before stepping onto the platform.“ | Bleibt von den Platten herunter. |
+| 2/6 | „Please step onto the platform for the system to measure your weight.“ | Steigt auf, einen Fuß auf jede Platte, Hände an den Hüften, und steht still. |
+| 3/6 | „Ready for jump...“ | Bleibt still. Die Aufnahme läuft. |
+| 4/6 | „Jump!“ | Geht einmal in die Knie, springt senkrecht hoch und landet auf denselben Stellen. |
+| 5/6 | „Wait few seconds before stepping out the platform“ | Steht still auf den Platten. |
+| 6/6 | „Exam finished.“ | Steigt ab. |
+
+[Countermovement-Jump](/de/measure/countermovement-jump/)
+
+### Drop Jump (6 Schritte)
+
+| Schritt | Studio zeigt | Die Person |
+|---|---|---|
+| 1/6 | „Please wait until the system has completed the tare measurement before stepping onto the platform.“ | Bleibt von den Platten herunter. |
+| 2/6 | „Please step onto the platform for the system to measure your weight.“ | Steigt auf, einen Fuß auf jede Platte, und steht still. |
+| 3/6 | „Please step down from the platform and prepare for drop jump“ | Steigt ab und auf die Box. |
+| 4/6 | „Jump!“ | Steigt von der Box, landet mit einem Fuß auf jeder Platte, springt sofort senkrecht hoch und landet erneut. |
+| 5/6 | „Wait few seconds before stepping out the platform“ | Steht still auf den Platten. |
+| 6/6 | „Exam finished.“ | Steigt ab. |
+
+Bei Schritt 4 wartet Studio, bis die Person landet. Es gibt kein Zeitlimit, niemand muss sich beeilen. [Drop-Jump](/de/measure/drop-jump/)
+
+### Balance (4 Schritte)
+
+| Schritt | Studio zeigt | Die Person |
+|---|---|---|
+| 1/4 | „Please wait until the system has completed the tare measurement before stepping onto the platform.“ | Bleibt von den Platten herunter. |
+| 2/4 | „Please step onto the platform and stand still.“ | Steigt in der vereinbarten Standposition auf und steht still. Studio startet die Aufnahme, sobald das Stehen ruhig ist. |
+| 3/4 | „Recording...“ | Steht weiter still. Studio beendet die Aufnahme von selbst. |
+| 4/4 | „Exam finished.“ | Steigt ab, wenn Sie es sagen. |
+
+[Gleichgewicht](/de/measure/balance/)
+
+### Free Recording (4 Schritte)
+
+| Schritt | Studio zeigt | Sie und die Person |
+|---|---|---|
+| 1/4 | „Please wait until the system has completed the tare measurement before stepping onto the platform.“ | Die Platten bleiben leer. |
+| 2/4 | „Step onto the platform, then press Record to start recording.“ | Die Person steigt auf. Sie klicken zum geplanten Start auf **Record**. |
+| 3/4 | „Recording in progress. Press Stop to finish.“ | Die Person führt die Aufgabe aus. Sie klicken zum geplanten Ende auf **Stop**. |
+| 4/4 | „Exam finished.“ | Die Statusleiste zeigt „Recording complete — exam saved“. |
+
+[Freie Aufnahme](/de/measure/free-recording/)
+
+### Squat Jump, Gait und Sit-to-Stand
+
+| Test | Schritte | Schritt 2 lautet | So beginnt die Aufnahme |
 |---|---|---|---|
-| **CMJ** | 6 | „Please step onto the platform for the system to measure your weight.“ | Studio startet sie; **Record** bleibt grau |
-| **Drop Jump** | 6 | „Please step onto the platform for the system to measure your weight.“ | Studio startet sie; **Record** bleibt grau |
 | **Squat Jump** | 5 | „Please step onto the platform, assume the squat position and keep still. Recording will start automatically.“ | Studio startet sie, sobald die Person die Hocke hält |
 | **Gait** | 3 | „Walk!“ | Läuft bereits: Die Aufnahme beginnt, sobald der Nullabgleich endet |
 | **Sit-to-Stand** | 5 | „Please sit down on the chair and place your feet on the platform.“ | Studio startet sie; **Record** bleibt grau |
-| **Balance** | 4 | „Please step onto the platform and stand still.“ | Studio startet sie; **Record** bleibt grau |
-| **Free Recording** | 4 | „Step onto the platform, then press Record to start recording.“ | Sie klicken auf **Record**, dann auf **Stop** |
 
-Ab Schritt 3 folgen Sie jeder Anweisung, sobald sie erscheint. Jede Testseite beschreibt Aufbau und Anweisung: [CMJ](/de/measure/countermovement-jump/) · [Drop Jump](/de/measure/drop-jump/) · [Squat Jump](/de/measure/squat-jump/) · [Gang](/de/measure/gait/) · [Aufstehen vom Stuhl](/de/measure/sit-to-stand/) · [Gleichgewicht](/de/measure/balance/) · [Freie Aufnahme](/de/measure/free-recording/)
+Ab Schritt 3 folgen Sie jeder Anweisung, sobald sie erscheint: [Squat-Jump](/de/measure/squat-jump/) · [Gang](/de/measure/gait/) · [Sit-to-Stand](/de/measure/sit-to-stand/)
 
 ## Woran Sie erkennen, dass Studio aufnimmt
 
-[![Der Tab Measure während einer Gang-Aufnahme: Die Kopfzeile zeigt Gait und eine laufende Uhr, Record ist grau, Stop ist aktiv, die Anweisungsleiste zeigt Walk!, und Abort steht rechts.](/img/studio/measure-recording.webp)](/img/studio/measure-recording.webp)
+[![Der Tab Measure während der Aufnahme eines Gleichgewichtstests: Die Kopfzeile zeigt Balance (1) und eine laufende Uhr (2), das Subject Display zeigt Step 3/4 — Recording... (3), die Statusleiste zeigt Recording started (4), und Abort steht rechts (5).](/img/studio/measure-recording-balance.webp)](/img/studio/measure-recording-balance.webp)
 
-1. Die Kopfzeile zeigt den Namen des Tests.
+1. Der Name des Tests in der Kopfzeile blinkt rot.
 2. Die Uhr läuft.
-3. **Record** ist grau.
-4. **Stop** ist aktiv.
-5. Die Anweisungsleiste zeigt den aktuellen Schritt.
-6. **Abort** beendet den Test.
+3. Der Schritt sagt es, zum Beispiel „Recording...“ oder „Ready for jump...“.
+4. Die Statusleiste zeigt „Recording started“.
+5. **Abort** beendet jetzt die Aufnahme und speichert sie.
 
-In einer Free Recording sieht Schritt 2 so aus, bis Sie auf **Record** (1) klicken:
+In einem geführten Test bleibt **Record** grau, weil Studio die Aufnahme selbst startet.
 
-[![Der untere Teil des Tabs Measure in einer Free Recording bei Schritt 2: Record ist aktiv, Stop ist grau, die Anweisungsleiste zeigt Step 2/4, und Abort steht rechts.](/img/studio/measure-free-step2.webp)](/img/studio/measure-free-step2.webp)
+## Wenn der Test endet
+
+[![Der Tab Measure nach einem Gleichgewichtstest: Die Uhr steht auf der Länge der Aufnahme (1), View ist die einzige aktive Schaltfläche im Exam recorder (2), Record und Stop sind grau (3), und Abort ist grau (4).](/img/studio/measure-after-test.webp)](/img/studio/measure-after-test.webp)
+
+1. Die Uhr bleibt stehen und zeigt die Länge der Aufnahme.
+2. **View** ist die einzige aktive Schaltfläche. Klicken Sie darauf, um die neue Untersuchung zu öffnen.
+3. **Record** und **Stop** sind grau.
+4. **Abort** ist grau.
+
+Die Statusleiste zeigt zuerst „Validating exam, please wait…“. Danach kann „Backend error: SSL handshake failed: The certificate has expired“ erscheinen. Diese Meldung betrifft Berichte. Die Untersuchung ist trotzdem gespeichert. [Der Bericht wird nicht erstellt](/de/troubleshooting/report-does-not-generate/)
+
+Nach einer Free Recording sind **Record** und **View** aktiv, und die Statusleiste zeigt „Recording complete — exam saved“.
+
+## Die Untersuchungsart in View
+
+**View** nennt den Test jeder gespeicherten Untersuchung unter **Exam Details** › **Exam Type**:
+
+| Test | Exam Type in View |
+|---|---|
+| **CMJ** | CMJ Analysis |
+| **Drop Jump** | Drop Jump Analysis |
+| **Balance** | Static Analysis |
+| **Free Recording** | Free Run |
 
 ## Die drei Schaltflächen, die einen Test beenden
 
 | Schaltfläche | Vor Beginn der Aufnahme | Während der Aufnahme |
 |---|---|---|
-| **Abort** | Kehrt zu **Home** zurück. Nichts wird gespeichert. | Beendet die Aufnahme und **speichert** die Untersuchung („Recording complete — exam saved“). |
+| **Abort** | Kehrt zu **Home** zurück. Nichts wird gespeichert. | Beendet die Aufnahme, kehrt zu **Home** zurück und **speichert** die Untersuchung. |
 | **Stop** (Free Recording) | Grau | Beendet die Aufnahme und speichert die Untersuchung. |
 | **View** (im **Exam recorder**) | Verlässt den Test ohne Aufnahme und öffnet **View** mit der neuesten Untersuchung. | Grau |
 
@@ -58,11 +129,11 @@ Studio fragt bei keiner davon nach. Das Öffnen von **View** macht außerdem den
 
 - während des Nullabgleichs etwas eine Platte berührt hat.
 - die Person sich bewegt hat, als ein Schritt Stillstand verlangte.
-- die Anweisung nicht zu dem passte, was die Person tat.
+- die Person vor der Anweisung gehandelt hat, zum Beispiel bei „Ready for jump...“ statt bei „Jump!“ gesprungen ist.
 - Sie während einer Aufnahme **Abort** gedrückt haben: Diese Untersuchung ist gespeichert, schreiben Sie also „abgebrochen“ in ihre Notizen unter **View**.
 
 ## Wenn ein Schritt nicht weitergeht
 
-Lesen Sie die Anweisung erneut und bringen Sie Platten und Person in den verlangten Zustand: leer für den Nullabgleich, stillstehend, wenn verlangt, in der Hocke beim Squat Jump. Bleibt er hängen, drücken Sie **Abort**, prüfen **Home** und starten erneut. [Der Messassistent geht nicht weiter](/de/troubleshooting/measurement-wizard-does-not-advance/)
+Lesen Sie die Anweisung erneut und bringen Sie Platten und Person in den verlangten Zustand: leer für den Nullabgleich, stillstehend, wenn verlangt, von den Platten herunter, wenn der Drop Jump das Absteigen verlangt, in der Hocke beim Squat Jump. Bleibt er hängen, drücken Sie **Abort**, prüfen **Home** und starten erneut. [Der Messassistent geht nicht weiter](/de/troubleshooting/measurement-wizard-does-not-advance/)
 
 Siehe auch: [Der Bildschirm Measure](/de/apps/studio/live-and-recording-views/) · [Das Fenster Subject Display](/de/apps/studio/subject-display/)
