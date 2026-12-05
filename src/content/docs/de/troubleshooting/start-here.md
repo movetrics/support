@@ -18,7 +18,11 @@ Die meisten Probleme haben eine von fünf Ursachen: Das FDT (Force Data Terminal
 | Linien brechen ab, springen oder haben Lücken | [Lücken oder Sprünge in den Daten](/de/troubleshooting/gaps-in-the-data/) |
 | Ein Ergebnis oder ein Bericht ergibt keinen Sinn | [Ein Ergebnis wirkt unplausibel](/de/troubleshooting/result-looks-implausible/) |
 | Der Assistent in Studio geht nicht weiter | [Der Messassistent geht nicht weiter](/de/troubleshooting/measurement-wizard-does-not-advance/) |
-| Ein Bericht wird nicht erstellt oder öffnet sich nicht | [Der Bericht wird nicht erstellt oder öffnet sich nicht](/de/troubleshooting/report-does-not-generate/) |
+| Studio zeigt „Controller not connected“ oder „Measure features require registration and controller connected“ | [Das FDT wird nicht erkannt](/de/troubleshooting/fdt-not-detected/#was-studio-ohne-fdt-zeigt) |
+| Ein Bericht wird nicht erstellt oder öffnet sich nicht, oder Studio meldet „SSL handshake failed“ | [Der Bericht wird nicht erstellt oder öffnet sich nicht](/de/troubleshooting/report-does-not-generate/) |
+| Studio meldet „Movetrics Studio è già in esecuzione!“ | [Studio meldet, dass es bereits läuft](/de/troubleshooting/studio-already-running/) |
+| Ein neuer Proband fehlt unter Home in Studio, oder der Proband hat sich von selbst geändert | [Fragen und Antworten zu Studio](/de/apps/studio/faq/#projekte-und-probanden) |
+| Ein großes Fenster mit Anweisungen verdeckt Studio | [Das Fenster Subject Display](/de/apps/studio/subject-display/) |
 | Die 3D-Ansicht in Studio ist langsam oder leer | [Die 3D-Ansicht ist langsam oder leer](/de/troubleshooting/3d-view-slow-or-blank/) |
 | Die App schließt sich oder friert ein | [Die App schließt sich oder friert ein](/de/troubleshooting/app-closes-or-freezes/) |
 | Probleme bei Anmeldung, Upload oder im Browser mit Movetrics Cloud | [Probleme mit Movetrics Cloud](/de/troubleshooting/cloud-problems/) |

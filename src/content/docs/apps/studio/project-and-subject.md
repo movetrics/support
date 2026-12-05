@@ -1,46 +1,92 @@
 ---
 title: "Create or select a project and Subject"
-description: "Save the next examination under the right project and person, with only the information you need."
+description: "Create a project, create a Subject, enter the birth date, link the Subject to the project, and select both on Home."
 sidebar:
   order: 5
 ---
 
-In Studio, **Subject** means the person you measure. Manage projects and Subjects in **Database**; choose them for the next examination on **Home**.
+Every examination is saved under one **project** and one **Subject** (the person you measure). You manage both in **Database** and choose them for the next test on **Home**.
 
-![Database area used to select a project and Subject before returning to Home](/img/old/movetrics-support-v2-database-146f5839f902.webp)
+Follow your organisation's rules for names and personal data. A code such as A-07 works as well as a name, and keeps exported file names free of names.
 
-![Sanitized Subject manager with record list and editable Subject fields](/img/old/movetrics-support-v2-studio-subject-manager-7679d7d2b40e.webp)
+## Create a project
 
-## Before you start
-
-- Follow your organisation's rules for names, consent, access, keeping and deleting records.
-- Check whether the project and Subject already exist, so you do not create a duplicate.
-- Enter only the information you need. A code such as A-07 works as well as a name.
-
-## Steps
+[![The Database tab after clicking New: a new Unnamed project in the list and its name selected in Project Name, with the New and Save buttons marked.](/img/studio/database-new-project.webp)](/img/studio/database-new-project.webp)
 
 1. Open **Database**.
-2. Search for the project and select it. If it does not exist and your role allows it, create it with the plus control, using the name your organisation uses.
-3. Open **Subject \> Edit**.
-4. Search for the person by the code or name your organisation uses. Select the existing record when you are sure it is the right one.
-5. If you need a new record and your role allows it, create the Subject and fill in only the fields you need.
-6. Link the Subject to the project.
-7. Save.
-8. Go back to **Home**.
-9. Select the project and the Subject, and check both before you choose an examination.
+2. Click **New** (1), the + at the top of the toolbar next to **Projects**. An **Unnamed** project appears in the list (2), and its name is selected in **Project Name** (3).
+3. Type the project's name.
+4. Click **Save** (4). Studio confirms "Project '…' saved successfully."
 
-![Home screen with the project, configuration, and sanitized Subject selections](/img/old/movetrics-support-v2-studio-home-selection-0cf2bc21be82.webp)
+A new project starts with the configuration shown in **Project Details**. Check it, and change it with **Edit** next to **Configuration** if your plates are laid out differently. [Select and check the plate configuration](/apps/studio/plate-configuration/)
 
-You should now see the right project and Subject on **Home**, with no duplicate record and no extra personal details.
+To rename a project, select it, change **Project Name**, and click **Save**. **Clone** copies the selected project. Use **Delete** only for a project created by mistake; [ask us](/contact/) before you delete a project that holds examinations.
 
-## Stop and check if
+## Create a Subject
 
-- Two records may be the same person and you cannot tell which is right.
-- The project or Subject selected is wrong.
-- You are not sure whether some information may be entered or shared.
+[![The Subject manager in Database with a new Subject filled in: New, the Subject Details fields, the Birth Date field and Save subject are marked.](/img/studio/subject-new.webp)](/img/studio/subject-new.webp)
+
+1. Open the Subject manager: in **Database**, click **Edit** next to **Subject**. (Or on **Home**, choose **Add a new one…** in **Subject name** and click **Edit**.)
+2. Click **New** (1), the + at the top of the toolbar. **Subject Details** shows an empty form (2).
+3. Fill in **First Name**, **Last Name**, **Height (cm)**, **Weight (Kg)** and **Sex**.
+4. Set **Birth Date** (3) with the calendar, as shown below.
+5. Click **Save subject** (4). Studio confirms "New subject created successfully."
+
+### Enter the birth date
+
+[![Three views of the Birth Date calendar: 1 the calendar open, 2 the year selected for typing, 3 the month list.](/img/studio/subject-birth-date.webp)](/img/studio/subject-birth-date.webp)
+
+1. Click the small arrow at the right of **Birth Date**. The calendar opens (1).
+2. Click the year at the top and type the year of birth, then press Enter (2).
+3. Click the month at the top and pick the month from the list (3).
+4. Click the day.
+
+Typing digits straight into the date field does not change it; use the calendar.
+
+## Link the Subject to the project
+
+A new Subject is **not** linked to any project yet, so it does not appear on **Home**.
+
+[![The Subject manager with the new Subject selected and a chain-link icon in front of its name; Link to current project and Unlink from project are marked.](/img/studio/subject-linked.webp)](/img/studio/subject-linked.webp)
+
+1. In the Subject manager, click the Subject in the list.
+2. Click **Link to current project** (2). A chain-link icon appears in front of the name (1).
+3. Close the Subject manager with **Close this window** (the × at the bottom of the toolbar).
+4. Open **Home**. Studio asks "There are unsaved changes to project '…'. Do you want to save before leaving?"
+
+[![The Unsaved Changes question with the Save button marked 1 and the Discard button marked 2.](/img/studio/database-unsaved-project.webp)](/img/studio/database-unsaved-project.webp)
+
+5. Click **Save** (1). Studio confirms that the project was saved.
+
+**Unlink from project** (3) takes the Subject off this project's list. The Subject record itself stays in the Subject manager.
+
+## Select the project and Subject for the next test
+
+1. Open **Home**.
+2. Click the project under **Select a project**.
+3. Open **Subject name** and choose the person. The list shows **Add a new one…** (1) and the Subjects linked to this project.
+
+[![The Subject name list on Home, opened, with Add a new one… marked 1 and the linked Subjects below it.](/img/studio/home-subject-list.webp)](/img/studio/home-subject-list.webp)
+
+4. Check the name at the top right of the window. That is the person the next examination is saved under.
+
+:::caution[The active Subject can change without you choosing it]
+- Selecting an examination in **View** makes its person the active Subject.
+- After a restart, Studio selects the first project in the list and the Subject saved with that project.
+
+Check the Subject on **Home** before every test.
+:::
+
+## Change or remove a Subject's details
+
+1. In the Subject manager, click the Subject.
+2. Change the fields in **Subject Details**.
+3. Click **Save subject**.
+
+**Delete subject** removes the Subject. Use it only for a record created by mistake, and [ask us](/contact/) first if the Subject has examinations. **Show Exams** opens **View** with this Subject's examinations; it is grey while the Subject has none.
 
 ## If it does not work
 
-Do not create a second record to get around a problem. Leave the record as it is, note the name or code shown, and ask the person who manages Studio at your site to sort it out.
+Do not create a second record to get round a problem. Note the name or code and what you see, and [contact support](/contact/).
 
 Related: [Select and check the plate configuration](/apps/studio/plate-configuration/) · [Share reports and files safely](/results/export-pdf-safely/)

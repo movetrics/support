@@ -7,7 +7,9 @@ sidebar:
 
 The person stands as still as they comfortably can, in one agreed position. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
 
-Use the **Static Balance** tile and the configuration for your room. Compare only trials made under the same conditions.
+Use the **Balance** tile (the standing figure, sixth tile) and the configuration for your room. Compare only trials made under the same conditions.
+
+On screen, Studio guides you through 4 steps. Step 1 zeros the plates; step 2 says "Please step onto the platform and stand still." Studio runs the recording itself, so **Record** stays grey. Saved balance examinations show the exam type **Static Analysis** in **View**. [The guided steps of each test](/apps/studio/measurement-wizard/)
 
 ![Balance setup: the person stands still with one foot on each plate and looks at a target at eye level; a spotter stands close by, off the plates.](/img/diagrams/protocol-balance.svg)
 
@@ -17,14 +19,14 @@ Use the **Static Balance** tile and the configuration for your room. Compare onl
 - For eyes open, give the person a clear target to look at.
 - Place a spotter where they can help without touching a plate.
 - The plates are steady, empty and match the selected configuration.
-- On **Home**, the project, Subject, configuration and **Static Balance** examination are selected.
+- On **Home**, the project, Subject, configuration and **Balance** examination are selected.
 
 **Cue:** "Stand as still as you comfortably can in the agreed position. Keep your head level and follow the eyes-open or eyes-closed instruction until I tell you the trial is finished."
 
 ## Steps
 
 1. Write the full condition in the examination notes before you measure.
-2. Select the **Static Balance** tile to open **Measure**.
+2. Select the **Balance** tile to open **Measure**.
 3. Keep every plate empty during tare.
 4. When the wizard asks, help the person place each foot in the agreed position without bumping the plates.
 5. Let the person settle, and check the stance.

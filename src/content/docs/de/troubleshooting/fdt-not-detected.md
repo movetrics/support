@@ -16,6 +16,22 @@ Gehen Sie die Punkte der Reihe nach durch und testen Sie nach jedem Schritt.
 7. **Android:** Das Smartphone oder Tablet muss USB OTG unterstützen. Erlauben Sie der Movetrics-App, das USB-Gerät zu verwenden, wenn Android fragt. Viele Smartphones können das FDT nicht lange mit Strom versorgen; laden Sie es vorher.
 8. **Mac:** Verwenden Sie einen USB-C-Anschluss direkt am Mac und erlauben Sie der Movetrics-App den Zugriff, wenn macOS fragt.
 
+## Was Studio ohne FDT zeigt
+
+Studio nennt das FDT **controller**.
+
+- Das Symbol am rechten Ende der Statusleiste von Studio zeigt ein Fragezeichen, solange Studio kein FDT hat, und Akkubalken, sobald es eines hat.
+- **Preferences** › **Serial** › **Port** zeigt den Port des FDT, zum Beispiel COM3, und ist ohne FDT leer.
+- Ein Klick auf eine Testkachel unter **Home** zeigt eine Meldung mit dem Titel „Critical Error“: „Measure features require registration and controller connected“. Verbinden Sie das FDT; ist es verbunden und die Meldung bleibt, ist die Lizenz von Studio nicht aktiviert. [Softwarelizenz](/de/buying/software-licence-and-updates/)
+
+[![Die Meldung „Measure features require registration and controller connected“.](/img/studio/message-measure-requires-registration.webp)](/img/studio/message-measure-requires-registration.webp)
+
+- **Calibrate** im Konfigurationseditor zeigt „Controller not connected. Please connect the controller before calibration.“
+
+[![Die Meldung „Controller not connected. Please connect the controller before calibration.“](/img/studio/message-controller-not-connected.webp)](/img/studio/message-controller-not-connected.webp)
+
+Starten Sie Studio nach dem Verbinden des FDT mit leeren Kraftmessplatten neu.
+
 ## Immer noch nicht gefunden
 
 Notieren Sie den Computer, sein Betriebssystem, die Software und ihre Version, was das FDT beim Einschalten tut und ob der Geräte-Manager (Windows) es anzeigt. [Wenden Sie sich dann an den Support](/de/contact/).

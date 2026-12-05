@@ -9,6 +9,8 @@ Die Person steigt von einer Box herunter, landet auf den Platten, springt sofort
 
 Verwenden Sie die Kachel **Drop Jump**, eine Konfiguration mit den beiden Kraftmessplatten nebeneinander und eine stabile Box, die zur geplanten Aufgabe passt.
 
+Auf dem Bildschirm führt Studio Sie durch 6 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please step onto the platform for the system to measure your weight.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
 ![Drop Jump in vier Schritten: auf der Box neben den Platten stehen, absteigen, ohne hochzuspringen, landen und sofort wieder abspringen, landen und ruhig stehen.](/img/diagrams/protocol-drop-jump.de.svg)
 
 ## Bevor Sie beginnen

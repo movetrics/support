@@ -1,48 +1,51 @@
 ---
-title: "Live signal and recording views"
-description: "Check that the signals follow the movement, and use the record controls only when the task needs them."
+title: "The Measure screen"
+description: "Every part of the Measure tab: live plots, plate tabs, axis controls, the 3D view, the Exam recorder and Abort."
 sidebar:
   order: 8
 ---
 
-**Measure** shows the live signals during every guided examination and during Free Recording. What you show or hide on screen does not change the stored measurement.
+**Measure** shows the live signals while a test runs. What you show, hide or zoom on screen never changes the stored measurement.
 
-![Measure tab showing platform selection and live force, moment, and 3D panels](/img/old/movetrics-support-v2-measure-83fafd0412f1.webp)
+[![The Measure tab during a countermovement jump at step 2, with 15 numbered callouts.](/img/studio/measure.webp)](/img/studio/measure.webp)
 
-## Before you start
+1. **Test name**, for example CMJ or Free Recording.
+2. **Clock**: runs during the recording. Before a recording it still shows the length of the last one.
+3. **Active Subject**: the person this examination is saved under.
+4. **Platform 1**, **Platform 2**, **Combined**: which plate the plots show. "(Comb)" in a plot name means Combined.
+5. **Force plots**: ForceX, ForceY and ForceZ in newtons (N).
+6. **Moment plots**: MomentX, MomentY and MomentZ in newton-metres (Nm).
+7. **Force axis controls**: ↑ and ↓ move the force scale, + and − zoom it, = fits it to the data.
+8. **Moment axis controls**: the same for the moment plots.
+9. **Time axis controls**: − shows more time, + shows less, = shows the whole recording.
+10. **3D View**: the plates seen from above, with the centre of pressure (COP) and the force vector. [Read the 3D view](/apps/studio/3d-view/)
+11. **Exam recorder**: **Record**, **Stop** and **View**.
+12. **Instruction bar**: the current step, for example "Step 2/6 — Please step onto the platform for the system to measure your weight."
+13. **Abort**: ends the test.
+14. **Show**: tick or untick **Fx**, **Fy**, **Fz**, **Mx**, **My**, **Mz** and **3D** to show or hide each plot.
+15. **Minimised Subject Display**: click it to bring the large instruction window back. [The Subject Display window](/apps/studio/subject-display/)
 
-- Check the project, Subject, configuration and task.
-- Keep the plates empty until tare is done.
-- For Free Recording, decide in writing when you start and when you stop.
+## Check the signals before the person steps on
 
-## Steps
+1. With the plates empty after the tare, every line sits on 0 and stays flat.
+2. The plots show a rolling live preview of the last 10 seconds. The small gap in each line is where the newest value is being drawn.
+3. When the person steps on, ForceZ rises to about their body weight and settles while they stand still.
+4. If lines jump while nothing touches the plates, stop and check the cables and the plates. [Empty plates show a force](/troubleshooting/empty-plates-show-force/)
 
-1. Select a guided examination on **Home** to open **Measure**.
-2. Find the wizard prompt, the signal charts and the 3D view, if it is shown.
-3. With the plates empty and untouched, check that the lines are steady.
-4. When the person steps on, check that the lines respond, then settle again when the person stands still.
-5. Show or hide the Force and Moment charts or the 3D view as needed, to keep the screen clear and quick.
-6. In a guided examination, let the wizard start and stop the recording, unless the screen asks you to act.
-7. In Free Recording, select **Record** at your planned start and **Stop** at your planned end.
-8. Watch the person as well as the lines. Safety and a well-done task come before the screen.
-9. After recording, open **View** and check the saved trace before you make or share a report.
+## The Exam recorder
 
-![Live signal charts and recording controls used while the operator watches the person](/img/old/movetrics-support-v2-live-view-f4df60d88076.webp)
+| Button | What it does |
+|---|---|
+| **Record** | Starts the recording in a **Free Recording**. In the guided tests it stays grey, because Studio starts the recording itself. |
+| **Stop** | Ends a running recording and saves the examination. Active only while recording. |
+| **View** | Leaves the test without recording and opens **View** on the newest examination. Active only while not recording. |
 
-![Channel controls for Fx, Fy, Fz, Mx, My, Mz, 3D, and COP display choices](/img/old/movetrics-support-v2-studio-channel-controls-161614b7d7e8.webp)
+**Abort** (13) goes back to **Home** before the recording starts, and saves the examination if a recording is running. [The guided steps of each test](/apps/studio/measurement-wizard/)
 
-![A single force graph maximized for closer on-screen inspection](/img/old/movetrics-support-v2-studio-maximized-graph-bc62bff0ee6e.webp)
+## Keep the screen quick
 
-You should now see lines that follow each contact and movement, a screen that responds quickly, and a saved recording that covers the whole task.
+- Untick **3D** in **Show** (14) if the screen reacts slowly. [3D view is slow or blank](/troubleshooting/3d-view-slow-or-blank/)
+- Choose **Platform 1** or **Platform 2** (4) to check that each plate takes the load you expect.
+- Watch the person as well as the lines. A clean line is not proof that the task was done right.
 
-## Stop and check if
-
-- Lines are missing, frozen, unsteady while nothing moves, or do not match the contacts you see.
-- The screen stops responding, or the recording started too early or stopped too late.
-- A display problem gets in the way of the record controls or takes your attention off the person.
-
-## If it does not work
-
-Hide the 3D view first and check whether the charts and controls respond again. If the recording itself is affected, stop: keep any part that was saved and note exactly what happened. [3D view is slow or blank](/troubleshooting/3d-view-slow-or-blank/)
-
-Related: [Follow the measurement wizard](/apps/studio/measurement-wizard/) · [Free recording](/measure/free-recording/)
+Related: [The guided steps of each test](/apps/studio/measurement-wizard/) · [Free recording](/measure/free-recording/)

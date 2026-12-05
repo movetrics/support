@@ -9,6 +9,8 @@ Die Person hält eine ruhige Hocke und springt dann gerade nach oben, ohne vorhe
 
 Verwenden Sie die Kachel **Squat Jump** und eine Konfiguration mit den beiden Kraftmessplatten nebeneinander. Damit sich Versuche vergleichen lassen, behalten Sie dieselbe Hocktiefe und dieselben Anweisungen bei.
 
+Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please step onto the platform, assume the squat position and keep still. Recording will start automatically.“ [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
 ![Squat Jump in vier Schritten: ruhig stehen, in die Hocke gehen und still halten, ohne Ausholen abspringen, landen und ruhig stehen.](/img/diagrams/protocol-squat-jump.de.svg)
 
 ## Bevor Sie beginnen

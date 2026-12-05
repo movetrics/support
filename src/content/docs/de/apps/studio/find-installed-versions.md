@@ -1,43 +1,36 @@
 ---
 title: "Installierte Versionen finden"
-description: "Notieren Sie die Versionen von Studio, FDT und Firmware für eine Support-Anfrage, und wissen Sie, welche Einstellungen unter Preferences Sie nicht ändern."
+description: "Die Studio-Version und die Angaben finden, die der Support braucht, und wissen, welche Einstellungen Sie unverändert lassen."
 sidebar:
   order: 21
 ---
 
-Der Support braucht oft die genauen Versionen auf Ihrem System. Sie finden sie unter **Preferences**.
-
-![Bereich Preferences mit den üblichen Oberflächeneinstellungen und vertraulichen Angaben zur installierten Version](/img/old/movetrics-support-v2-preferences-31f61b9f0623.webp)
+Der Support braucht oft die genaue Studio-Version auf Ihrem Computer. Sie finden sie unter **Preferences**.
 
 ## Schritte
 
-1. Speichern Sie eine laufende Untersuchung.
+1. Speichern Sie Notizen unter **View** mit **Save Notes**.
 2. Öffnen Sie **Preferences**.
-3. Übernehmen Sie die vollständige Version von Movetrics Studio genau so, wie sie angezeigt wird.
-4. Notieren Sie die Angaben zum FDT.
-5. Notieren Sie die angezeigte Firmware für jedes Teil.
+3. Lesen Sie die Version unter **About** rechts ab (9 im Bild) und übernehmen Sie sie genau so, wie sie dort steht.
 
-Behandeln Sie die Angaben zum FDT vertraulich: Veröffentlichen Sie sie nicht auf einer öffentlichen Seite und zeigen Sie sie nicht auf einem Screenshot, den Sie offen teilen. Mit den Angaben zu Probanden gehen Sie genauso um.
+[![Der Tab Preferences mit nummerierten Markierungen; About, mit der installierten Version, ist Nummer 9.](/img/studio/preferences.webp)](/img/studio/preferences.webp)
 
-![Detailansicht von Preferences mit Oberflächenoptionen und dem Bereich About, in dem Sie die installierte Version finden](/img/old/movetrics-support-v2-studio-preferences-detail-d9fb3bda3a1f.webp)
+Die Windows-Titelleiste zeigt dieselbe Version neben „Movetrics Studio“.
 
-## Weitere Einstellungen unter Preferences
+## Was Sie außerdem mit einer Support-Anfrage senden
 
-- **Anzeigeoptionen** wie Tooltips, Dezimalstellen und Diagrammdarstellung: Ändern Sie sie, wenn Ihre Organisation das erlaubt.
-- **Serieller Anschluss:** Ändern Sie ihn nur, wenn sich die Verbindung zum FDT geändert hat und der Support Sie dazu auffordert. Starten Sie Movetrics Studio danach neu.
-- **Nicht ändern:** Lizenzierung, Firmware-Updates, Datenbankwiederherstellung, Einstellungen des Datendienstes und Kalibrierung.
+- Die Seriennummer des FDT von seinem Etikett. [Seriennummern](/de/hardware/serial-numbers/)
+- Die genaue Meldung, wie sie in der Statusleiste von Studio oder in einem Meldungsfenster steht.
+- Einen Screenshot. Decken Sie den Namen des Probanden ab, bevor Sie ihn senden.
 
-## Weitere Routineaufgaben
+[Eine hilfreiche Support-Anfrage vorbereiten](/de/contact/prepare-a-support-request/)
 
-Die Person, die Studio an Ihrem Standort betreut, übernimmt außerdem Folgendes:
+## Einstellungen, die Sie unverändert lassen
 
-- Sie legt Projekte und Probanden unter **Database** an und verknüpft sie, nach den Datenregeln Ihrer Organisation;
-- sie wählt nur Plattenkonfigurationen aus, die zu den Platten auf dem Boden passen;
-- sie korrigiert unter **View** den Untersucher oder ergänzt sachliche Notizen; das aufgezeichnete Signal ändert sich dadurch nicht;
-- sie speichert Berichte und Exporte an dem Ort, den Ihre Organisation dafür nutzt.
+Ändern Sie Anzeigeoptionen unter **Preferences**, wenn Ihre Einrichtung es erlaubt. Lassen Sie **WiFi**, **Bluetooth**, **Analogic**, **OpenGL hardware support** und die Kalibrierung unverändert, es sei denn, wir bitten Sie darum. Ändern Sie die **Filter settings** nur, wenn Ihr Protokoll andere Werte verlangt. [Preferences, Einstellung für Einstellung](/de/apps/studio/preferences/)
 
 ## Wenn es nicht funktioniert
 
-Wenn Sie den richtigen Datensatz, die richtige Konfiguration oder Version nicht finden oder eine Aufgabe Lizenzierung, Firmware, Kalibrierung, die Datenbank oder Service-Einstellungen betrifft, hören Sie auf. Kehren Sie zur letzten Einstellung zurück, die funktioniert hat. Installieren Sie Studio nicht neu und bearbeiten Sie keine geschützten Dateien. Notieren Sie den Bildschirm, was Sie tun wollten und was Sie bisher herausgefunden haben, und [wenden Sie sich an den Support](/de/contact/prepare-a-support-request/).
+Betrifft eine Aufgabe Lizenz, Firmware, Kalibrierung oder die Datenbank, halten Sie an und kehren Sie zur letzten funktionierenden Einstellung zurück. Installieren Sie Studio nicht neu und bearbeiten Sie keine seiner Dateien. Notieren Sie den Bildschirm und was Sie tun wollten, und [wenden Sie sich an den Support](/de/contact/prepare-a-support-request/).
 
-Verwandt: [Wer macht was in Studio](/de/apps/studio/user-roles/)
+Siehe auch: [Wer was in Studio erledigt](/de/apps/studio/user-roles/)

@@ -1,35 +1,44 @@
 ---
 title: "Der Messassistent geht nicht weiter"
-description: "Bringen Sie Platten und Person in den Zustand, den die Anweisung verlangt, und starten Sie sauber neu, wenn ein Schritt hängen bleibt."
+description: "Platten und Person in den Zustand bringen, den der Schritt verlangt, und sauber neu starten, wenn ein Schritt hängen bleibt."
 sidebar:
   order: 9
 ---
 
-Verwenden Sie diese Seite, wenn der Assistent länger als erwartet bei einem Schritt bleibt und keinen eindeutigen Hardwarefehler zeigt. Meist sind die Kraftmessplatten oder die Person noch nicht in dem Zustand, auf den der Schritt wartet.
+Nutzen Sie diese Seite, wenn ein Schritt unter **Measure** länger als erwartet stehen bleibt. Meist sind die Kraftmessplatten oder die Person noch nicht in dem Zustand, auf den der Schritt wartet.
 
-Sorgen Sie dafür, dass die Person sicher und still bleibt, oder lassen Sie sie zurücktreten, wenn der aktuelle Schritt das erlaubt. Drücken Sie nicht wiederholt auf Steuerelemente, um den nächsten Schritt zu erzwingen.
+Achten Sie auf die Sicherheit der Person. Klicken Sie nicht immer wieder auf Schaltflächen, um den nächsten Schritt zu erzwingen.
 
-## Schritte
+## Den Schritt erfüllen
 
-1. Lesen Sie die ganze Anweisung auf dem Bildschirm und achten Sie auf eine Audio-Anweisung.
-2. Finden Sie heraus, worauf der Schritt wartet: leere Platten, die Person in Position, Stillstand, Ihre Bestätigung, die Bewegung oder eine Pause.
-3. Prüfen Sie, ob das gewählte Protokoll und die Konfiguration zur Aufgabe auf den Platten passen.
-4. Ist der Schritt der Nullabgleich (Tara), entfernen Sie alles von allen Platten.
-5. Verlangt der Schritt, dass die Person steht, stehen beide Füße vollständig auf ihren Platten und die Person steht still.
-6. Verlangt der Schritt Ihre Bestätigung, drücken Sie das genannte Steuerelement einmal.
-7. Warten Sie, bis der Schritt reagiert, ohne weitere Bewegung oder Eingabe.
-8. Hängt er immer noch, beenden Sie die Untersuchung mit dem normalen Steuerelement.
-9. Kehren Sie zu **Home** zurück, prüfen Sie Projekt, Proband, Konfiguration und Protokoll und starten Sie eine saubere neue Untersuchung.
+| Der Schritt zeigt | Er wartet auf |
+|---|---|
+| Schritt 1: „Please wait until the system has completed the tare measurement…“ | Leere Platten für etwa 3 Sekunden. Nehmen Sie alles von jeder Platte. |
+| „…step onto the platform for the system to measure your weight.“ | Die Person steht still, beide Füße ganz auf den Platten. |
+| „…assume the squat position and keep still. Recording will start automatically.“ | Die Person hält die Hocke, ohne sich zu bewegen. |
+| „…sit down on the chair and place your feet on the platform.“ | Die Person sitzt, beide Füße auf den Platten. |
+| „…step onto the platform and stand still.“ | Die Person steht still. |
+| Free Recording: „…then press Record to start recording.“ | Auf Sie: Klicken Sie auf **Record**. |
 
-Sie sehen jetzt, wie der Assistent weitergeht, sobald Platten und Person wie verlangt sind, oder der Neustart zeigt Ihnen genau, welcher Schritt immer wieder scheitert.
+In einem geführten Test bleibt **Record** grau, weil Studio die Aufnahme selbst startet. Das ist normal. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
+## Wenn er hängen bleibt
+
+1. Lesen Sie den ganzen Schritt in der Anweisungsleiste unter den Diagrammen.
+2. Prüfen Sie den gewählten Test in der Kopfzeile und die Konfiguration unter **Home** gegen das, was auf den Platten steht.
+3. Bewegt sich unter **Measure** keine Linie, wenn die Person ihr Gewicht verlagert, prüfen Sie FDT und Kabel. [Das FDT wird nicht erkannt](/de/troubleshooting/fdt-not-detected/)
+4. Drücken Sie **Abort**. Vor einer Aufnahme kehrt das ohne Speichern zu **Home** zurück.
+5. Prüfen Sie unter **Home** Projekt, Proband und Konfiguration, und starten Sie den Test erneut. Reagiert die Kachel nicht, klicken Sie noch einmal.
+
+:::caution[Abort während einer Aufnahme speichert]
+Lief die Uhr, beendet **Abort** die Aufnahme und speichert die Untersuchung. Schreiben Sie „abgebrochen“ in ihre Notizen unter **View**, damit niemand sie versehentlich verwendet.
+:::
 
 ## Wenden Sie sich an den Support, wenn
 
-- die Anweisung nicht zu dem Schritt passt, auf dem der Assistent zu stehen scheint.
+- der angezeigte Schritt nicht zu dem passt, was auf den Platten geschieht.
 - derselbe Schritt nach einem sauberen Neustart wieder hängen bleibt.
 
-Kann die Person die verlangte Position nicht sicher halten, brechen Sie ab.
+Notieren Sie den Test, den genauen Text des hängenden Schritts, die Konfiguration und was Person und Platten gerade taten.
 
-Behalten Sie die Untersuchung, wenn sie gespeichert wurde. Notieren Sie das Protokoll, den hängenden Schritt, die genaue Anweisung, die Konfiguration und was die Person und die Platten gerade taten. Überspringen Sie den Assistenten nicht und ändern Sie keine Service-Einstellungen.
-
-Verwandt: [Dem Messassistenten folgen](/de/apps/studio/measurement-wizard/) · [Der Nullabgleich (Tara) wird nicht abgeschlossen](/de/troubleshooting/tare-does-not-finish/)
+Siehe auch: [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/) · [Der Nullabgleich wird nicht fertig](/de/troubleshooting/tare-does-not-finish/)

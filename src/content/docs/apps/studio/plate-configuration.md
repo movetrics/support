@@ -1,46 +1,99 @@
 ---
 title: "Select and check the plate configuration"
-description: "Make sure Studio's plate layout matches the plates on the floor before you record."
+description: "Open the configuration editor, read every part of it, check the layout against the floor, link a configuration and import the layout from the FDT."
 sidebar:
   order: 6
 ---
 
-The plate configuration tells Studio where each plate lies and which way it points. Plate numbers have no fixed left or right: the configuration you select decides. Use a configuration that already exists for your room.
+The plate configuration tells Studio how many plates you use, where each lies, and which way it points. Plate numbers have no fixed left or right: the configuration decides. Each project is linked to one configuration.
 
-![Configuration view matched to the physical platform numbers, positions, and orientations](/img/old/movetrics-support-v2-configuration-2c053cf954d6.webp)
+## Open the configuration editor
 
-## Before you start
+1. Open **Database** and click the project.
+2. Click **Edit** next to **Configuration**. The editor opens on the right.
 
-- Place the F1-3D plates on a steady floor, in the layout for your room. [Position and orient the plates](/hardware/position-and-orient-the-plates/)
-- Find each plate's number and its orientation mark.
-- Know the walking direction for gait, or where each foot goes for the test.
+[![The configuration editor with 11 numbered callouts: configurations list, chain-link icon, configuration toolbar, layout toolbar, configuration name, floor canvas, selected plate, Platform Info, Channels, Calibrate and Floor side.](/img/studio/configuration-editor.webp)](/img/studio/configuration-editor.webp)
 
-## Steps
+1. **Configurations**: every saved layout.
+2. **Chain link**: marks the configuration linked to the current project.
+3. **Configuration toolbar**: create, save, clone, link, unlink, delete, close (see the table below).
+4. **Layout toolbar**: tools to place and arrange plates (see the table below).
+5. **Configuration Name**.
+6. **Floor**: a grid seen from above, with **Front**, **Back**, **Left** and **Right**.
+7. **Plate**: grey when not selected, yellow when selected. The red dot marks the plate's reference corner.
+8. **Platform Info**: for the selected plate, its ID, position, orientation (for example N), type, size, and **Thickness**.
+9. **Channels**: the signals recorded from this plate (**Force X/Y/Z**, **Moment X/Y/Z**, **Sync**).
+10. **Calibrate**: Movetrics service only. [See below](#calibrate-is-for-movetrics-service)
+11. **Floor side**: the size of the floor grid, for example 2 m.
 
-1. On **Home**, find the configuration selection.
-2. Select the configuration for the test.
-3. To see its layout, open it in **Database**.
-4. Compare each plate number on screen with the plate on the floor.
-5. Compare the orientation on screen with the mark on each plate.
-6. For tests with one foot on each plate, check which plate takes which foot. Do not assume which number is left or right.
-7. For gait, check the walking direction and the order in which the person will step on the plates.
-8. If Studio asks for a restart after a configuration change, save your work, restart, and select the configuration again before you measure.
-9. Go back to **Home** and check the final selection.
+Clicking another configuration in the list (1) only shows it. The project stays linked to the configuration with the chain link until you click **Link to current project**.
 
-![Saved force-plate configurations available for selection and project linking](/img/old/movetrics-support-v2-studio-configuration-list-0defb6b1b453.webp)
+## The toolbars
 
-![Configuration editor showing platform positions and orientation in the saved layout](/img/old/movetrics-support-v2-studio-configuration-editor-1d18fc6af39e.webp)
+| Configuration toolbar | What it does |
+|---|---|
+| **Create new configuration** (+) | Starts an empty floor |
+| **Save configuration** | Saves the layout shown |
+| **Clone configuration** | Copies the layout shown |
+| **Link to current project** | Makes the layout shown the project's configuration |
+| **Unlink from project** | Removes the link |
+| **Delete configuration** | Deletes the layout shown |
+| **Close this window** (×) | Closes the editor; asks first if something changed |
 
-You should now see the same plate numbers, positions, orientation and direction on screen as on the floor.
+| Layout toolbar | What it does |
+|---|---|
+| **Reset tool** (arrow) | The normal pointer: select and move plates |
+| **Move all platforms to top-left corner** | Packs the layout into the corner |
+| **Single platform** (1), **Double platform** (2), **Combo platform** (3), **Quad platform** (4) | Places that plate type |
+| **Custom platform** | Click to place; hold Shift and drag to resize |
+| **Delete platform** | Removes the selected plate |
+| **Snap to Grid** | Aligns plates to the grid |
+| **Import platform layout from connected controller** | Reads the plates from the FDT |
 
-## Stop and check if
+## Check the layout against the floor
 
-- A plate number, position, orientation or direction does not match.
-- The configuration you need is missing.
-- Studio asked for a restart and you have not restarted yet.
+1. Click each plate on the floor grid. **Platform Info** shows its number, position and orientation.
+2. Compare each plate number with the plate on the floor.
+3. Compare the red corner with the mark on each real plate.
+4. For tests with one foot on each plate, note which plate takes which foot.
+5. For gait, check the walking direction against **Front** and **Back**.
 
-## If it does not work
+If it does not match, select the configuration that does, or move the real plates to match. [Position and orient the plates](/hardware/position-and-orient-the-plates/)
 
-Do not change the calibration or make up a new layout. Keep the plates empty and ask the person who manages Studio at your site to select or check the configuration. Contact support if it still does not match.
+## Link a configuration to the project
 
-Related: [Position and orient the plates](/hardware/position-and-orient-the-plates/) · [The measurement wizard does not advance](/troubleshooting/measurement-wizard-does-not-advance/)
+1. Click the configuration in the list (1).
+2. Click **Link to current project**. The chain link moves to it.
+3. Close the editor. When you leave **Database**, click **Save** to save the project.
+
+## Import the layout from the FDT
+
+With the FDT connected, **Import platform layout from connected controller** places the plates the FDT reports.
+
+1. Click **Create new configuration** (+) for an empty floor, or open the layout to replace.
+2. Click **Import platform layout from connected controller** (the last button in the layout toolbar).
+3. If the floor already holds plates, Studio warns that they will be replaced:
+
+[![The Import from controller warning: the floor already contains platforms, and the import will replace them. Yes and No buttons.](/img/studio/configuration-import-warning.webp)](/img/studio/configuration-import-warning.webp)
+
+4. Click **Yes** to replace them, or **No** to keep the layout.
+5. Studio confirms, for example "2 platform(s) imported from controller."
+6. Type a **Configuration Name**, check the positions against the floor, and click **Save configuration**.
+
+## When Studio asks about unsaved changes
+
+Closing the editor after a change shows "The configuration '…' has unsaved changes. Do you want to save before closing?" Studio can ask this even after you only clicked plates or browsed the list.
+
+- **Save** keeps the layout as it is on screen.
+- **Discard** drops the changes. Choose it whenever you did not mean to change the layout.
+- **Cancel** returns to the editor.
+
+## Calibrate is for Movetrics service
+
+Calibration is done by Movetrics, at delivery and at every TRU Check. The **Platform Calibration** window has buttons that change how a plate converts its sensor signal into force, so it is not part of normal use.
+
+[![The Platform Calibration window with per-axis buttons for Force X, Y and Z and three live plots.](/img/studio/calibration-window.webp)](/img/studio/calibration-window.webp)
+
+If you open it by mistake, close it with its × without pressing anything else, and tell us if you are unsure. [Zero and calibration, what is different](/hardware/tare-and-calibration/)
+
+Related: [Position and orient the plates](/hardware/position-and-orient-the-plates/) · [Create or select a project and Subject](/apps/studio/project-and-subject/)

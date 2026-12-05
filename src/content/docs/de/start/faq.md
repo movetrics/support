@@ -154,6 +154,23 @@ Ja, mit Zustimmung eines Elternteils oder Erziehungsberechtigten und nach densel
 ### Wie schwer darf eine Person sein?
 Weit schwerer als jeder Mensch; die Grenzen stehen unter [Belastungsgrenzen](/de/hardware/load-limits/).
 
+## Movetrics Studio
+
+### Warum öffnet Studio mit Measure, und was ist das große Fenster mit Anweisungen?
+Studio startet mit einer Free Recording und nullt die Platten; halten Sie sie also leer, während Studio startet. Das große Fenster ist das Subject Display für die Person auf den Platten. [Fragen und Antworten zu Studio](/de/apps/studio/faq/) · [Das Fenster Subject Display](/de/apps/studio/subject-display/)
+
+### Warum fehlt mein neuer Proband unter Home in Studio?
+Ein neuer Proband erscheint erst, wenn Sie ihn mit dem Projekt verknüpfen und das Projekt speichern. [Proband anlegen und verknüpfen](/de/apps/studio/project-and-subject/#proband-anlegen)
+
+### Warum hat sich der Proband in Studio von selbst geändert?
+Wenn Sie unter View eine Untersuchung auswählen, wird deren Person zum aktiven Probanden. Prüfen Sie vor jedem Test den Probanden unter Home. [Fragen und Antworten zu Studio](/de/apps/studio/faq/#warum-hat-sich-der-proband-unter-home-von-selbst-geändert)
+
+### Welche Kachel in Studio ist welcher Test?
+Obere Reihe: Countermovement Jump, Drop Jump, Squat Jump, Gang. Untere Reihe: Aufstehen vom Stuhl, Gleichgewicht, freie Aufnahme; die achte Kachel hat keine Funktion. [Welche Kachel welcher Test ist](/de/apps/studio/faq/#welche-kachel-ist-welcher-test)
+
+### Was macht Abort in Studio?
+Vor Beginn der Aufnahme bricht es ohne Speichern ab; während einer Aufnahme beendet es sie und speichert die Untersuchung. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
 ## Ergebnisse und Daten
 
 ### Was bedeutet das Ergebnis?

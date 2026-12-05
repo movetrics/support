@@ -18,7 +18,11 @@ Most problems have one of five causes: the FDT is off or asleep, a second device
 | Lines stop, jump, or have gaps | [Gaps or jumps in the data](/troubleshooting/gaps-in-the-data/) |
 | A result or a report does not make sense | [A result looks implausible](/troubleshooting/result-looks-implausible/) |
 | The Studio wizard does not move on | [The measurement wizard does not advance](/troubleshooting/measurement-wizard-does-not-advance/) |
-| A report does not generate or open | [The report does not generate](/troubleshooting/report-does-not-generate/) |
+| Studio shows "Controller not connected" or "Measure features require registration and controller connected" | [The FDT is not detected](/troubleshooting/fdt-not-detected/#what-studio-shows-without-an-fdt) |
+| A report does not generate or open, or Studio says "SSL handshake failed" | [The report does not generate](/troubleshooting/report-does-not-generate/) |
+| Studio says "Movetrics Studio è già in esecuzione!" | [Studio says it is already running](/troubleshooting/studio-already-running/) |
+| A new Subject is missing on Studio's Home, or the Subject changed by itself | [Studio questions and answers](/apps/studio/faq/#projects-and-subjects) |
+| A big window with instructions covers Studio | [The Subject Display window](/apps/studio/subject-display/) |
 | Studio's 3D view is slow or blank | [3D view is slow or blank](/troubleshooting/3d-view-slow-or-blank/) |
 | The app closes or freezes | [The app closes or freezes](/troubleshooting/app-closes-or-freezes/) |
 | Movetrics Cloud sign-in, upload or browser problems | [Movetrics Cloud problems](/troubleshooting/cloud-problems/) |

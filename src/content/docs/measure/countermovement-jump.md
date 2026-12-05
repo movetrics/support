@@ -9,6 +9,8 @@ The person makes one quick downward movement, jumps straight up, and lands back 
 
 Use the **CMJ** tile and a configuration with the two plates side by side. The configuration decides which plate is under which foot.
 
+On screen, Studio guides you through 6 steps. Step 1 zeros the plates; step 2 says "Please step onto the platform for the system to measure your weight." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
+
 ![Countermovement jump in four steps: stand still on the plates, dip down quickly, jump straight up, land and stand still.](/img/diagrams/protocol-countermovement-jump.svg)
 
 ## Before you start

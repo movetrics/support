@@ -9,7 +9,7 @@ Ihre Daten gehören Ihnen. Messen, die Kernberechnungen und der Export von Rohda
 
 | Aus | Formate | So geht's |
 |---|---|---|
-| Movetrics Studio | CSV, C3D, PDF-Bericht | Klicken Sie in **View** auf das Symbol **CSV** oder **C3D**; der Bericht hat einen eigenen PDF-Export. Die Dateien landen in dem Ordner, den Sie wählen. |
+| Movetrics Studio | CSV, C3D, PDF-Bericht | Wählen Sie in **View** eine oder mehrere Untersuchungen und klicken Sie auf **CSV** oder **C3D**; die Dateien landen in dem Ordner, den Sie wählen. Ein CSV-Export erzeugt eine `-channels.csv` mit den Werten und eine `-details.csv` mit den Angaben zur Untersuchung. Der Bericht hat eine eigene Speichern-Schaltfläche. [Exportieren, importieren und löschen in Studio](/de/apps/studio/export-import-delete/) |
 | Die Movetrics-App | CSV, Diagramm als PNG, alles als ZIP | Öffnen Sie die Aufnahme, wählen Sie **Aufnahme teilen** und dann **Daten als CSV**, **Diagramm als Bild (PNG)** oder **Alles als ZIP**. Unter **Team** teilt **Als CSV teilen** die Tabelle. |
 | Movetrics Cloud | Rohdaten und Ergebnisse, CSV und mehr | Öffnen Sie die Aufnahme und wählen Sie **Download**. |
 

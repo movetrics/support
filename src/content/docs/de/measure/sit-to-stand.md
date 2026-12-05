@@ -9,6 +9,8 @@ Die Person steht in einer durchgehenden Bewegung von einem Stuhl auf. Diese Schr
 
 Verwenden Sie die Kachel **Sit-to-Stand**, eine Konfiguration mit den beiden Kraftmessplatten nebeneinander und denselben Aufbau für jeden Versuch, den Sie vergleichen möchten.
 
+Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please sit down on the chair and place your feet on the platform.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
 ![Aufstehen vom Stuhl in vier Schritten: ruhig sitzen, die Füße auf den Platten, nach vorn lehnen, in einem Zug aufstehen, ruhig stehen.](/img/diagrams/protocol-sit-to-stand.de.svg)
 
 ## Bevor Sie beginnen
