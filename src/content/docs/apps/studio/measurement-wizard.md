@@ -100,7 +100,7 @@ In a guided test, **Record** stays grey because Studio starts the recording itse
 3. **Record** and **Stop** are grey.
 4. **Abort** is grey.
 
-The status bar first says "Validating exam, please wait…". It can then show "Backend error: SSL handshake failed: The certificate has expired". That message is about reports. The examination is saved all the same. [The report does not generate](/troubleshooting/report-does-not-generate/)
+The status bar first says "Validating exam, please wait…". It can then show "Backend error: SSL handshake failed: The certificate has expired", the same message that reports show. The examination is saved all the same. [The report does not generate](/troubleshooting/report-does-not-generate/)
 
 After a Free Recording, **Record** and **View** are active and the status bar says "Recording complete — exam saved".
 

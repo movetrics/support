@@ -100,7 +100,7 @@ In einem geführten Test bleibt **Record** grau, weil Studio die Aufnahme selbst
 3. **Record** und **Stop** sind grau.
 4. **Abort** ist grau.
 
-Die Statusleiste zeigt zuerst „Validating exam, please wait…“. Danach kann „Backend error: SSL handshake failed: The certificate has expired“ erscheinen. Diese Meldung betrifft Berichte. Die Untersuchung ist trotzdem gespeichert. [Der Bericht wird nicht erstellt](/de/troubleshooting/report-does-not-generate/)
+Die Statusleiste zeigt zuerst „Validating exam, please wait…“. Danach kann „Backend error: SSL handshake failed: The certificate has expired“ erscheinen, dieselbe Meldung wie bei Berichten. Die Untersuchung ist trotzdem gespeichert. [Der Bericht wird nicht erstellt](/de/troubleshooting/report-does-not-generate/)
 
 Nach einer Free Recording sind **Record** und **View** aktiv, und die Statusleiste zeigt „Recording complete — exam saved“.
 
