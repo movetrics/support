@@ -31,6 +31,8 @@ Text in plain English. Link other articles with absolute paths: [Zero the plates
 | `buying/` | Orders, licences and plans |
 | `contact/` | Contact |
 
+A subfolder becomes a group in the sidebar, named after the folder; give it a proper name in `src/routeData.ts` (for example `studio` shows as "Movetrics Studio").
+
 Images go in `public/img/` and are linked as `/img/name.webp`. Renaming or moving an article: add a line to `public/_redirects` so old links keep working.
 
 ## Build and check

@@ -38,6 +38,8 @@ export default defineConfig({
       lastUpdated: false,
       editLink: undefined,
       tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 2 },
+      // Proper names for subfolder groups in the sidebar (apps/studio/ -> "Movetrics Studio"): see src/routeData.ts.
+      routeMiddleware: './src/routeData.ts',
       sidebar: [
         { label: 'Start here', translations: { de: 'Erste Schritte' }, items: [{ autogenerate: { directory: 'start' } }] },
         { label: 'Force plates and FDT', translations: { de: 'Kraftmessplatten und FDT' }, items: [{ autogenerate: { directory: 'hardware' } }] },
