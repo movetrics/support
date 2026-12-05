@@ -1,45 +1,76 @@
 ---
-title: "Gespeicherte Untersuchung prüfen und mit Notizen versehen"
-description: "Prüfen Sie, ob eine gespeicherte Untersuchung die gemeinte ist, und notieren Sie, was jemand später zum Verständnis braucht."
+title: "Untersuchung unter View prüfen"
+description: "Eine gespeicherte Untersuchung öffnen, abspielen, genaue Werte ablesen, Untersucher und Notizen ergänzen und speichern."
 sidebar:
   order: 9
 ---
 
-Tun Sie das in **View** direkt nach der Aufnahme, bevor Sie einen Bericht erstellen oder Daten exportieren.
+Nutzen Sie **View** direkt nach der Aufnahme, bevor Sie einen Bericht erstellen oder Daten exportieren.
 
-![Bereich View mit Auswahl der gespeicherten Untersuchung, Wiedergabesteuerung, Kurven, Untersucher und Notizen](/img/old/movetrics-support-v2-review-ad25d226349a.webp)
+[![Der Tab View mit 16 nummerierten Markierungen: Untersuchungsliste, Werkzeugleiste, Angaben, Untersucher, Notizen, Generate report, Platten-Tabs, Diagramme, Achsensteuerung, Werte, Wiedergabe, Zeitsteuerung, 3D-Ansicht, CoP, 3D-Steuerung und Show-Kästchen.](/img/studio/view.webp)](/img/studio/view.webp)
 
-## Bevor Sie beginnen
+1. **Exams**: alle gespeicherten Untersuchungen, die neueste zuerst, mit Datum, Uhrzeit und Proband.
+2. **Werkzeugleiste**: löschen, als CSV exportieren, als C3D exportieren, importieren, Notizen speichern. [Siehe unten](#die-werkzeugleiste-neben-der-liste)
+3. **Exam Details**: Proband, Startdatum und -zeit, Dauer, Untersuchungsart, Konfiguration und Projekt.
+4. **Examinator**: die Person, die den Test durchgeführt hat.
+5. **Notizen**: freier Text zum Aufbau und zu allem, was anders lief.
+6. **Generate report**: erstellt den Bericht zur gewählten Untersuchung (braucht Internet).
+7. **Platform 1**, **Platform 2**, **Combined**: welche Platte die Diagramme zeigen.
+8. **Diagramme**: ForceX, ForceY, ForceZ und weiter unten MomentX, MomentY, MomentZ. Scrollen Sie im Diagrammbereich, um die Momente zu sehen.
+9. **Achsensteuerung Kraft**: ↑ ↓ verschieben, + − vergrößern und verkleinern, = anpassen.
+10. **Zeit und Werte**: die Zeit am roten Cursor und die Kräfte (N) und Momente (Nm) in diesem Moment.
+11. **Wiedergabe** und **Zeitschieber**: ▶ spielt ab und pausiert; ziehen Sie den Schieber zu einem beliebigen Moment.
+12. **Zeitachse**: ← und → verschieben in der Zeit, + und − vergrößern und verkleinern, = zeigt die ganze Aufnahme.
+13. **3D View**: die Platten, der Kraftvektor und der Druckmittelpunkt. [Die 3D-Ansicht lesen](/de/apps/studio/3d-view/)
+14. **COP**: der Druckmittelpunkt am Cursor in Millimetern. Er zeigt „—“, wenn niemand auf den Platten steht.
+15. **3D-Steuerung**: **Reset view**, **Zoom**, **Pitch X**, **Roll Y**, **Yaw Z**, **Show COP path**, **Show axes**, **Show vectors**.
+16. **Show**: **Fx**, **Fy**, **Fz**, **Mx**, **My**, **Mz** und **3D** an- oder abhaken, um jedes Diagramm ein- oder auszublenden.
 
-- Erinnern Sie sich, was während der Aufgabe passiert ist: Anleitung, Zögern, eine verfehlte Platte, Hilfe durch jemanden, eine Unterbrechung.
-- Kennen Sie die geplanten Testbedingungen und die Regeln Ihrer Organisation für Freitextnotizen.
+## Eine Untersuchung prüfen
 
-## Schritte
+1. Öffnen Sie **View** und klicken Sie unter **Exams** (1) auf die Untersuchung. Die Statusleiste meldet „Exam loaded — ready for playback“.
+2. Prüfen Sie jede Zeile von **Exam Details** (3) gegen Ihre Planung.
+3. Klicken Sie auf ▶ (11), um in Echtzeit abzuspielen. Ein weiterer Klick pausiert.
+4. Ziehen Sie den Schieber (11) zu dem Moment, den Sie ablesen möchten. Die Werte (10) und der CoP (14) passen sich an.
+5. Wählen Sie **Platform 1** oder **Platform 2** (7), um zu prüfen, ob jede Kraftmessplatte den erwarteten Fuß trug.
+6. Für einen genaueren Blick nutzen Sie + an der Zeitachse (12), dann ← und →. Mit = sehen Sie wieder die ganze Aufnahme.
 
-1. Öffnen Sie **View**.
-2. Wählen Sie die Untersuchung und prüfen Sie Datum, Uhrzeit, Dauer, Protokoll, Projekt, Proband und Konfiguration.
-3. Tragen Sie den Untersucher ein oder prüfen Sie ihn.
-4. Ergänzen Sie kurze Notizen zu Aufbau und Anweisungen, die für eine spätere Prüfung wichtig sind.
-5. Notieren Sie alles, was anders lief: unerwartete Unterstützung, ein Wechsel der Ausrüstung oder warum Sie den Versuch wiederholen werden.
-6. Gehen Sie die gespeicherten Signale mit Wiedergabe, Zeitschieberegler und Zoom durch.
-7. Vergleichen Sie **Platform 1**, **Platform 2** und **Combined**, wo es hilft.
-8. Prüfen Sie, ob die Kontakte und Bewegungen in der Kurve zu dem passen, was Sie gesehen haben.
-9. Speichern Sie die Notizen, bevor Sie eine andere Untersuchung wählen.
+Eine verwendbare Kurve zeigt, was Sie gesehen haben: ruhiges Stehen, die Bewegung und ruhiges Stehen am Ende.
 
-![Wiedergabe einer gespeicherten Untersuchung mit Zeitposition, genauen Kanalwerten und Plattformsteuerung](/img/old/movetrics-support-v2-studio-review-playback-39f113db33b6.webp)
+:::caution[Das Auswählen einer Untersuchung ändert den aktiven Probanden]
+Die Person der gewählten Untersuchung wird zum aktiven Probanden, in der Kopfzeile und unter **Home**. Öffnen Sie vor dem nächsten Test **Home** und wählen Sie den richtigen Probanden erneut.
+:::
 
-![Anonymisierte Details einer gespeicherten Untersuchung, mit denen Sie den Kontext vor dem Bericht prüfen](/img/old/movetrics-support-v2-studio-saved-examination-2f27d3364024.webp)
+## Untersucher und Notizen ergänzen
 
-Sie sehen jetzt die richtige Untersuchung ausgewählt, eine Kurve, die die Aufgabe der Person zeigt, und Notizen, die den Aufbau und alles erklären, was anders lief.
+[![Der Tab View mit ausgefülltem Feld Examinator und Notizen, und die Frage Unsaved Changes mit Save, Discard und Cancel.](/img/studio/view-unsaved-notes.webp)](/img/studio/view-unsaved-notes.webp)
+
+1. Klicken Sie in **Examinator** (1) und tragen Sie den Untersucher ein, zum Beispiel ein Mitarbeiterkürzel.
+2. Klicken Sie in das Notizfeld (2) und beschreiben Sie Aufbau, Anweisungen und alles, was anders lief.
+3. Klicken Sie auf **Save Notes**, die letzte Schaltfläche der Werkzeugleiste. Studio bestätigt „Changes saved successfully.“
+
+Wählen Sie vor dem Speichern eine andere Untersuchung, fragt Studio „You have unsaved changes on this exam. Do you want to save them?“ (3). Klicken Sie auf **Save**, um Ihren Text zu behalten, auf **Discard**, um ihn zu verwerfen, oder auf **Cancel**, um bei der Untersuchung zu bleiben.
+
+Notizen ändern nie das aufgezeichnete Signal.
+
+## Die Werkzeugleiste neben der Liste
+
+[![Die Werkzeugleiste neben der Liste Exams, nummeriert von 1 bis 5: löschen, CSV-Export, C3D-Export, importieren und Notizen speichern.](/img/studio/view-exam-toolbar.webp)](/img/studio/view-exam-toolbar.webp)
+
+1. **Delete**: löscht die gewählte Untersuchung. [Untersuchung löschen](/de/apps/studio/export-import-delete/#untersuchung-löschen)
+2. **Export** (CSV): speichert die Untersuchung als CSV-Dateien.
+3. **Export to C3D**: speichert sie als C3D-Datei.
+4. **Import Exam**: fügt eine Untersuchung aus einem CSV-Export von Studio hinzu.
+5. **Save Notes**: speichert Untersucher und Notizen.
+
+[Exportieren, importieren und löschen](/de/apps/studio/export-import-delete/)
 
 ## Halten Sie an und prüfen Sie, wenn
 
-- der falsche Proband, das falsche Protokoll, die falsche Konfiguration oder Untersuchung gewählt ist.
-- die Kurve, welche Platte welchen Fuß aufgenommen hat, das Standgewicht oder die Reihenfolge der Ereignisse keinen Sinn ergibt.
+- Proband, Untersuchungsart oder Konfiguration unter **Exam Details** falsch sind.
+- die Kurve, die Platte unter jedem Fuß oder das Standgewicht keinen Sinn ergeben.
 - die Notizen persönliche Angaben enthalten würden, die niemand braucht.
 
-## Wenn es nicht funktioniert
+Erstellen Sie keinen Bericht aus einem Versuch, bei dem Sie unsicher sind. Behalten Sie die Untersuchung und notieren Sie den Grund in ihren Notizen.
 
-Erstellen Sie keinen Bericht aus einem Versuch, bei dem Sie unsicher sind. Behalten Sie die Untersuchung. Wenn Sie das Problem festhalten müssen, schreiben Sie es außerhalb der Freitextfelder des Probanden auf. Wiederholen Sie die Aufgabe nur, wenn es sicher und nötig ist.
-
-Verwandt: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Bericht erstellen und speichern](/de/results/generate-and-save-a-report/)
+Siehe auch: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Bericht erstellen und speichern](/de/results/generate-and-save-a-report/)

@@ -154,6 +154,23 @@ Yes, with a parent's or guardian's agreement and the same safety rules. [Safe us
 ### How heavy can a person be?
 Far heavier than any person; the limits are in [Load limits](/hardware/load-limits/).
 
+## Movetrics Studio
+
+### Why does Studio open on Measure, and what is the big window with instructions?
+Studio starts with a Free Recording and zeros the plates, so keep them empty while it starts. The big window is the Subject Display for the person on the plates. [Studio questions and answers](/apps/studio/faq/) · [The Subject Display window](/apps/studio/subject-display/)
+
+### Why is my new Subject missing on Studio's Home?
+A new Subject appears only after you link it to the project and save the project. [Create and link a Subject](/apps/studio/project-and-subject/#create-a-subject)
+
+### Why did the Subject in Studio change by itself?
+Selecting an examination in View makes its person the active Subject. Check the Subject on Home before every test. [Studio questions and answers](/apps/studio/faq/#why-did-the-subject-on-home-change-by-itself)
+
+### Which Studio tile is which test?
+Top row: countermovement jump, drop jump, squat jump, gait. Bottom row: sit to stand, balance, free recording; the eighth tile has no function. [Which tile is which test](/apps/studio/faq/#which-tile-is-which-test)
+
+### What does Abort do in Studio?
+Before the recording starts it cancels without saving; during a recording it ends and saves the examination. [The guided steps of each test](/apps/studio/measurement-wizard/)
+
 ## Results and data
 
 ### What does the result mean?

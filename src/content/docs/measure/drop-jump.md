@@ -9,6 +9,8 @@ The person steps off a box, lands on the plates, rebounds straight up at once, a
 
 Use the **Drop Jump** tile, a configuration with the two plates side by side, and a steady box that suits the planned task.
 
+On screen, Studio guides you through 6 steps. Step 1 zeros the plates; step 2 says "Please step onto the platform for the system to measure your weight." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
+
 ![Drop jump in four steps: stand on the box beside the plates, step off without jumping up, land and jump again at once, land and stand still.](/img/diagrams/protocol-drop-jump.svg)
 
 ## Before you start

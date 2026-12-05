@@ -33,6 +33,20 @@ Each question below says which article waits on the answer.
 16a. **Studio report service.** Which data does Studio send when it makes a report, to which service, and where is it processed? *(results/privacy-and-where-data-is-stored)* **Saad.**
 16b. **Sit to stand.** The app's guided test is five times up and down; the Studio protocol is one rise. Confirm both are right. *(measure/guided-tests-in-the-app, measure/sit-to-stand)* **Saad.**
 16. **Studio.** Licence answered 4 Dec 2026 (Marius): activated or moved with an activation key we provide; customers ask support to move it. Still open for **Saad**: which installer and USB driver Studio needs today. *(apps/studio/install)*
+16c. **Studio, checked in the app on 5 Dec 2026 (Studio Windows build on Saad's PC, FDT connected, no person on the plates).** The Studio articles now describe what the app showed. Still open for **Saad**:
+   - **Report service certificate.** Generate report fails with "Backend error: SSL handshake failed: The certificate has expired" (seen 2 and 5 Dec). Renew it, then tell us so the article can drop the note. *(troubleshooting/report-does-not-generate, apps/studio/faq)*
+   - **Delete.** Does the bin button in View (and Delete project / Delete subject) ask for confirmation, and does deleting a project or Subject delete its examinations? The site says "ask us first". *(apps/studio/export-import-delete, project-and-subject)*
+   - **Calibration window.** Closing Platform Calibration without pressing anything shows "Calibration ended successfully for all axes". Confirm nothing was written. *(apps/studio/plate-configuration, faq)*
+   - **Status-bar icon** at the bottom right: "?" without an FDT, bars with one. Is it the FDT battery level? *(troubleshooting/fdt-not-detected)*
+   - **Eighth tile** on Home (grid with an arrow) does nothing. Remove it, or say what it is for. *(apps/studio/faq)*
+   - **Steps 3 to 6** of each guided test, and what Stop and the last step show. Capture with a person on the plates. *(apps/studio/measurement-wizard, measure/*)*
+   - **Abort during a recording saves the examination** (seen with Gait). Intended? A confirmation or "discard" would avoid stray examinations. *(measurement-wizard, faq)*
+   - **Opening an examination in View switches the active Subject on Home.** Intended? It risks saving the next test under the wrong person. *(faq, project-and-subject)*
+   - **New Subjects are not linked to the current project.** Link automatically when created from Home's "Add a new one…"? *(project-and-subject)*
+   - **Filter settings.** Are the shown values the factory defaults, does Reset restore them, and do changes affect new recordings only? *(apps/studio/preferences)*
+   - **CSV columns.** Column names and units in `-channels.csv` and the fields in `-details.csv`, so the export article can list them. *(apps/studio/export-import-delete)*
+   - **Labels.** Exam Details says "Examinator" (not "Examiner"); the header says "CMJ" but "Drop Jump", "Squat Jump"; the "already running" message is Italian in every language. *(UI polish)*
+   - **Demo data on Saad's PC** from this check: project "Support demo", Subject "A-07 Demo" (linked to Basketball), John Doe linked to Basketball, an empty 16 s gait examination of John Doe (5 Dec 2026 00:42), and exports in `C:\Users\sjabi\New folder`. Delete when no longer needed.
 17. ~~**Cloud names.**~~ Answered 4 Dec 2026 from movetrics/cloud main: Account > Members > Invite; Move to trash; Trash (30 days) > Put back / Delete now…; Download; Account > Delete your account > Delete… (typed confirmation + password); Download my account records. Workspace deletion only via support.
 18. ~~**Cloud plans and prices.**~~ Answered 4 Dec 2026 (Marius): no prices defined; Cloud is free in the beta. The site names no plans or prices. Update when prices exist.
 19. ~~**Data processing agreement.**~~ Answered 4 Dec 2026 (Marius): yes, we offer a DPA for Cloud; on request from support. **We still need the DPA document itself** (see B).
@@ -49,6 +63,7 @@ Each question below says which article waits on the answer.
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label, feet), cables, the box contents.
+1b. **Studio screenshots with a person.** Re-shoot the Measure steps after step 2 for CMJ, drop jump, squat jump, gait, sit to stand and balance, a generated report (once the certificate is renewed), and the Report tab with a report open. Use the demo Subject A-07. *(apps/studio/*, measure/*, results/generate-and-save-a-report)*
 2. ~~**Diagrams.**~~ Done 4 Dec 2026 (PR #2): 13 diagrams redrawn as English and German SVGs in `public/img/diagrams/`, generator and mapping in `scripts/diagrams/`; 15 text-only cards dropped. Still open: new screenshots of the app and Cloud from Marius (list in the thread).
 3. ~~**Studio wording.**~~ Done 4 Dec 2026: 29 Studio, measurement, results and troubleshooting articles rewritten in plain words; roles now described as tasks (who runs the test, who manages Studio, the practitioner, Movetrics). The old role diagram is redrawn with the diagrams.
 4. ~~**movetrics.com link.**~~ Done (Marius 4 Dec 2026).

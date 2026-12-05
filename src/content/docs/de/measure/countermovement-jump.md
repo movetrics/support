@@ -9,6 +9,8 @@ Die Person macht eine schnelle Abwärtsbewegung, springt gerade nach oben und la
 
 Verwenden Sie die Kachel **CMJ** und eine Konfiguration mit den beiden Kraftmessplatten nebeneinander. Die Konfiguration legt fest, welche Platte unter welchem Fuß liegt.
 
+Auf dem Bildschirm führt Studio Sie durch 6 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please step onto the platform for the system to measure your weight.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
 ![Countermovement Jump in vier Schritten: ruhig auf den Platten stehen, schnell in die Knie gehen, senkrecht abspringen, landen und ruhig stehen.](/img/diagrams/protocol-countermovement-jump.de.svg)
 
 ## Bevor Sie beginnen

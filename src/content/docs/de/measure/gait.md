@@ -9,6 +9,8 @@ Die Person geht in ihrem normalen Tempo über die Platten und geht danach weiter
 
 Verwenden Sie die Kachel **Gait** und eine versetzte Konfiguration, mit den Kraftmessplatten in Gehrichtung. Die Aufnahme erfasst nur die Schritte, die auf den Platten landen.
 
+Auf dem Bildschirm führt Studio Sie durch 3 Schritte. Schritt 1 nullt die Platten. Sobald der Nullabgleich endet, beginnt Studio die Aufnahme und zeigt „Step 2/3 — Walk!“; die Person muss also am Startpunkt bereitstehen, bevor Sie auf die Kachel klicken. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
 ![Gang: vor den Platten starten, in normalem Tempo über die Platten gehen, ohne auf sie zu zielen, und hinter den Platten weitergehen.](/img/diagrams/protocol-gait.de.svg)
 
 ## Bevor Sie beginnen
@@ -23,12 +25,12 @@ Verwenden Sie die Kachel **Gait** und eine versetzte Konfiguration, mit den Kraf
 
 ## Schritte
 
-1. Wählen Sie die Kachel **Gait**, um **Measure** zu öffnen.
-2. Halten Sie die Gehstrecke und jede Platte während des Nullabgleichs (Tara) frei.
-3. Die Person wartet am geplanten Startpunkt, nicht auf einer Platte.
-4. Prüfen Sie, ob der Assistent bereit ist, der Ausgang frei ist und die Person die Richtung kennt.
+1. Die Person wartet am geplanten Startpunkt, nicht auf einer Platte, und kennt die Richtung. Prüfen Sie, ob der Ausgang frei ist.
+2. Wählen Sie die Kachel **Gait**. **Measure** öffnet sich, und der Nullabgleich (Tara) beginnt.
+3. Halten Sie die Gehstrecke und jede Platte während des Nullabgleichs frei.
+4. Zeigt Studio „Step 2/3 — Walk!“, läuft die Aufnahme: Bitten Sie die Person zu gehen.
 5. Beginnen Sie jeden Durchgang am selben Startpunkt, damit sich die Versuche vergleichen lassen.
-6. Lassen Sie die Person gehen. Geben Sie während des Durchgangs keine Hinweise und sagen Sie ihr nicht, dass sie auf die Platten zielen soll.
+6. Geben Sie während des Durchgangs keine Hinweise und sagen Sie der Person nicht, dass sie auf die Platten zielen soll.
 7. Die Person geht an der letzten Platte vorbei weiter, bevor sie langsamer wird oder umdreht.
 8. Schließen Sie den Assistenten ab und prüfen Sie, ob die Person sicher ist, bevor Sie sich die Aufnahme ansehen.
 9. Prüfen Sie in **View**, ob jeder vorgesehene Fuß sauber auf seiner Platte gelandet ist, in der Reihenfolge, die Sie gesehen haben.

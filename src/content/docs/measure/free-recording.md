@@ -9,7 +9,9 @@ Use **Free Recording** when no guided examination fits your task. These steps fo
 
 A free recording is not a standard test. Compare it only with recordings made the same way.
 
-![Movetrics Studio live view used to prepare and start a Free Recording](/img/old/movetrics-support-v2-measure-83fafd0412f1.webp)
+On screen, Studio guides you through 4 steps. Step 1 zeros the plates; step 2 says "Step onto the platform, then press Record to start recording." Here you click **Record** (1) and **Stop** (2) yourself.
+
+[![The bottom of the Measure tab at step 2 of a Free Recording: Record marked 1, Stop marked 2, the instruction bar marked 3 and Abort marked 4.](/img/studio/measure-free-step2.webp)](/img/studio/measure-free-step2.webp)
 
 ## Before you start
 
@@ -21,8 +23,8 @@ A free recording is not a standard test. Compare it only with recordings made th
 
 ## Steps
 
-1. On **Home**, select **Free Recording**, or use the live view.
-2. If a tare runs, keep every plate empty until it is confirmed.
+1. On **Home**, select the **Free Recording** tile (the plate with a signal and +). Studio also opens a Free Recording by itself when it starts.
+2. Keep every plate empty during the tare (step 1).
 3. Place the person and any equipment exactly as written. Nothing else may touch a plate.
 4. Check that the person, you and the spotter are ready.
 5. Select **Record** at the planned start point, not while you are still getting ready.
@@ -32,7 +34,9 @@ A free recording is not a standard test. Compare it only with recordings made th
 9. In the notes, record the task, cue, configuration, equipment, start and stop points, any help, anything that went differently, and why you repeated a trial.
 10. Export or use the recording only for its planned purpose, with a review that suits the task.
 
-![Live graphs and recording controls available during a custom recording](/img/old/movetrics-support-v2-live-view-f4df60d88076.webp)
+[![The Measure tab during a recording: the header and running clock, Record grey, Stop active, the instruction bar and Abort.](/img/studio/measure-recording.webp)](/img/studio/measure-recording.webp)
+
+If you press **Abort** while the clock runs, Studio ends the recording and saves it. [The guided steps of each test](/apps/studio/measurement-wizard/#the-three-buttons-that-end-a-test)
 
 You should now see one saved recording that starts and stops at the written points, with notes good enough for someone else to set it up again.
 

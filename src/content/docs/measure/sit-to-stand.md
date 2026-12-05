@@ -9,6 +9,8 @@ The person stands up from a chair in one continuous movement. These steps follow
 
 Use the **Sit-to-Stand** tile, a configuration with the two plates side by side, and the same setup for every trial you want to compare.
 
+On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 says "Please sit down on the chair and place your feet on the platform." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
+
 ![Sit to stand in four steps: sit still with the feet on the plates, lean forward, stand up in one go, stand still.](/img/diagrams/protocol-sit-to-stand.svg)
 
 ## Before you start

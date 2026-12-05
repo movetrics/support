@@ -9,7 +9,9 @@ Verwenden Sie **Free Recording**, wenn keine geführte Untersuchung zu Ihrer Auf
 
 Eine freie Aufnahme ist kein Standardtest. Vergleichen Sie sie nur mit Aufnahmen, die auf dieselbe Weise entstanden sind.
 
-![Live-Ansicht von Movetrics Studio, mit der eine Free Recording vorbereitet und gestartet wird](/img/old/movetrics-support-v2-measure-83fafd0412f1.webp)
+Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Step onto the platform, then press Record to start recording.“ Hier klicken Sie selbst auf **Record** (1) und **Stop** (2).
+
+[![Der untere Teil des Tabs Measure bei Schritt 2 einer Free Recording: Record als 1, Stop als 2, die Anweisungsleiste als 3 und Abort als 4 markiert.](/img/studio/measure-free-step2.webp)](/img/studio/measure-free-step2.webp)
 
 ## Bevor Sie beginnen
 
@@ -21,8 +23,8 @@ Eine freie Aufnahme ist kein Standardtest. Vergleichen Sie sie nur mit Aufnahmen
 
 ## Schritte
 
-1. Wählen Sie auf **Home** die Option **Free Recording** oder verwenden Sie die Live-Ansicht.
-2. Wenn ein Nullabgleich (Tara) läuft, halten Sie jede Platte leer, bis er bestätigt ist.
+1. Wählen Sie auf **Home** die Kachel **Free Recording** (die Platte mit Signal und +). Studio öffnet beim Start auch von selbst eine Free Recording.
+2. Halten Sie jede Platte während des Nullabgleichs (Tara, Schritt 1) leer.
 3. Platzieren Sie die Person und die Ausrüstung genau wie beschrieben. Nichts anderes darf eine Platte berühren.
 4. Prüfen Sie, ob die Person, Sie selbst und die sichernde Person bereit sind.
 5. Wählen Sie **Record** am geplanten Startpunkt, nicht während Sie sich noch vorbereiten.
@@ -32,7 +34,9 @@ Eine freie Aufnahme ist kein Standardtest. Vergleichen Sie sie nur mit Aufnahmen
 9. Notieren Sie Aufgabe, Anweisung, Konfiguration, Ausrüstung, Start- und Endpunkt, jede Hilfe, alles, was anders verlief, und warum Sie einen Versuch wiederholt haben.
 10. Exportieren oder verwenden Sie die Aufnahme nur für ihren geplanten Zweck, mit einer Prüfung, die zur Aufgabe passt.
 
-![Live-Diagramme und Aufnahmesteuerung während einer eigenen Aufnahme](/img/old/movetrics-support-v2-live-view-f4df60d88076.webp)
+[![Der Tab Measure während einer Aufnahme: Kopfzeile und laufende Uhr, Record grau, Stop aktiv, die Anweisungsleiste und Abort.](/img/studio/measure-recording.webp)](/img/studio/measure-recording.webp)
+
+Drücken Sie **Abort**, während die Uhr läuft, beendet Studio die Aufnahme und speichert sie. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/#die-drei-schaltflächen-die-einen-test-beenden)
 
 Sie sehen jetzt eine gespeicherte Aufnahme, die an den schriftlich festgelegten Punkten beginnt und endet, mit Notizen, die gut genug sind, damit jemand anderes den Aufbau wiederholen kann.
 

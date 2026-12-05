@@ -18,18 +18,18 @@ You make a report in Movetrics Studio from a saved examination in **View**. This
 
 1. Open **View** and select the saved examination.
 2. Check the project, Subject, protocol, date and time, and configuration again.
-3. Select **Generate report**.
+3. Select **Generate report**. It is grey when several examinations are selected; click just one.
 4. Wait while the report is made. Do not close Movetrics Studio or start another examination.
 5. When **Report** opens, check that it belongs to the examination you selected.
 6. Look over the details, tables, units, graphs and the AI text.
 7. Compare the important statements with the saved trace and what the person did. Do not accept a report that contradicts them.
-8. Use the save control in **Report**.
+8. In **Report**, click **Save the current report to a file**, the top button in the toolbar on the left. Zoom with + and − below it, or Ctrl++ and Ctrl+−.
 9. Choose your organisation's folder and a file name that identifies the examination without extra personal details.
 10. Open the saved PDF once and check that it is complete and readable.
 
-![Movetrics Studio showing that report generation is in progress](/img/old/movetrics-support-v2-studio-report-progress-0e9f7a2c5883.webp)
+[![The Report tab with Save the current report to a file marked 1 and the zoom buttons marked 2.](/img/studio/report-tab.webp)](/img/studio/report-tab.webp)
 
-![Generated report open in the Report tab with navigation, zoom, and save controls](/img/old/movetrics-support-v2-studio-report-view-0232c07d4f92.webp)
+Until a report has been generated, the **Report** tab shows an empty grey page.
 
 You should now see the full report in **Report**, and a readable PDF of the right examination in your organisation's folder.
 
@@ -42,7 +42,7 @@ You should now see the full report in **Report**, and a readable PDF of the righ
 
 ## If it does not work
 
-Keep the examination. Check the internet connection, then select **Generate report** once more from the same examination. Do not repeat the measurement just to fix a report problem. [The report does not generate or open](/troubleshooting/report-does-not-generate/)
+Keep the examination. Read the message in the status bar, check the internet connection, then select **Generate report** once more from the same examination. Do not repeat the measurement just to fix a report problem. [The report does not generate or open](/troubleshooting/report-does-not-generate/)
 
 ![Home, Database, Measure, View and Preferences work offline. Only Generate report needs an internet connection. Without a connection the examination stays saved; try again later.](/img/diagrams/studio-offline.svg)
 

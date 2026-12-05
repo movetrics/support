@@ -1,48 +1,76 @@
 ---
 title: "Ihre erste Messung in Studio"
-description: "Eine geführte Untersuchung durchführen, prüfen und das Ergebnis speichern."
+description: "Einen geführten Test von Anfang bis Ende durchführen: wählen, nullen, aufnehmen, prüfen und speichern."
 sidebar:
   order: 3
 ---
 
-So läuft jede geführte Untersuchung in Movetrics Studio ab. Jede Testseite ergänzt den Aufbau und die Anweisung für die Person, zum Beispiel [Countermovement-Jump](/de/measure/countermovement-jump/).
-
-![Home, Measure und View als die drei Hauptschritte einer ersten Messung](/img/old/movetrics-support-v2-home-a2277cefe5fb.webp)
+So läuft jeder geführte Test in Movetrics Studio ab. Jede Testseite ergänzt den Aufbau und die Anweisung an die Person, zum Beispiel [Countermovement Jump](/de/measure/countermovement-jump/).
 
 ## Bevor Sie beginnen
 
-- Das FDT ist verbunden, die Kraftmessplatten liegen stabil und der Testbereich ist frei.
+- Das FDT ist eingeschaltet und per USB-C mit dem Computer verbunden. [Per USB-C verbinden](/de/hardware/usb/)
+- Die Kraftmessplatten stehen fest, sind leer und so angeordnet wie die Konfiguration in Studio.
 - Der Test passt zur Person, und jemand steht bereit, um sie bei Bedarf zu sichern.
-- Sie wissen, welche Aufgabe, welches Schuhwerk und welchen Stand Sie verwenden, damit Sie sie notieren können.
-- Das Projekt und der Proband sind angelegt. Geben Sie nur ein, was Ihre Organisation braucht. [Projekt und Probanden anlegen oder auswählen](/de/apps/studio/project-and-subject/)
+- Projekt und Proband sind in Studio angelegt. [Projekt und Proband anlegen oder auswählen](/de/apps/studio/project-and-subject/)
 
-## Schritte
+## 1. Projekt, Proband und Test wählen
 
-1. Öffnen Sie Movetrics Studio und warten Sie, bis es bereit ist.
-2. Wählen Sie auf **Home** das Projekt.
-3. Wählen Sie die Plattenkonfiguration, die dazu passt, wie die Platten auf dem Boden liegen und in welche Richtung sie zeigen.
-4. Wählen Sie den Probanden (**Subject**).
-5. Wählen Sie die Kachel der Untersuchung. **Measure** öffnet sich mit dem Untersuchungsassistenten.
-6. Halten Sie jede Platte leer, während der Assistent den Nullabgleich (Tara) durchführt.
-7. Bitten Sie die Person erst dann auf die Platten, wenn der Assistent dazu auffordert.
-8. Prüfen Sie, ob die Person die ganze Aufgabe verstanden hat und der Bereich frei ist.
-9. Folgen Sie jeder Anweisung auf dem Bildschirm oder per Audio. Unterbrechen Sie keinen Schritt, der von selbst läuft.
-10. Nach der Aufgabe steht die Person still, bis der Assistent sagt, dass sie absteigen kann.
-11. Öffnen Sie **View**, wählen Sie die neue Untersuchung und sehen Sie sich die Kurve und die Reihenfolge der Ereignisse an.
-12. Tragen Sie den Untersucher und Notizen ein: Aufbau, Anweisungen, alles, was anders lief, und warum Sie einen Versuch wiederholt haben.
-13. Ist der Versuch verwendbar, wählen Sie **Generate report**, warten Sie, bis sich **Report** öffnet, prüfen Sie den Bericht und speichern Sie ihn dort, wo Ihre Organisation Berichte aufbewahrt.
+[![Der Tab Home mit nummerierten Markierungen: Tabs, aktiver Proband, Exit, Projektliste, Konfiguration, Probandenliste, Edit, Untersuchungskacheln und Statusleiste.](/img/studio/home.webp)](/img/studio/home.webp)
 
-Sie sehen jetzt die neue Untersuchung in **View** unter dem richtigen Projekt und Probanden. Ihre Kurve passt zu dem, was die Person getan hat, und jeder gespeicherte Bericht gehört zu ihr.
+1. Öffnen Sie **Home**.
+2. Klicken Sie unter **Select a project** auf das Projekt (4).
+3. Prüfen Sie, ob **Configuration** (5) zu den Platten auf dem Boden passt.
+4. Wählen Sie die Person unter **Subject name** (6). Ihr Name steht jetzt oben rechts (2).
+5. Klicken Sie unter **Start exam** (8) auf die Kachel des Tests. Passiert nichts, klicken Sie noch einmal.
+
+[![Die acht Untersuchungskacheln: 1 Countermovement Jump, 2 Drop Jump, 3 Squat Jump, 4 Gang, 5 Aufstehen vom Stuhl, 6 Gleichgewicht, 7 freie Aufnahme, 8 ohne Funktion.](/img/studio/home-exam-tiles.webp)](/img/studio/home-exam-tiles.webp)
+
+Die Kacheln sind: 1 Countermovement Jump, 2 Drop Jump, 3 Squat Jump, 4 Gang, 5 Aufstehen vom Stuhl, 6 Gleichgewicht, 7 freie Aufnahme. Kachel 8 hat keine Funktion.
+
+## 2. Nullabgleich mit leeren Platten
+
+Studio wechselt zu **Measure**, zeigt den Namen des Tests in der Kopfzeile und öffnet das **Subject Display** mit großen Anweisungen für die Person.
+
+[![Das Subject Display in Schritt 1, mit der Anweisung zum Nullabgleich, den Platten, den Fensterschaltflächen, dem Countdown in der Statusleiste und der grauen Schaltfläche Abort.](/img/studio/subject-display.webp)](/img/studio/subject-display.webp)
+
+1. Lesen Sie Schritt 1 (1): „Please wait until the system has completed the tare measurement before stepping onto the platform.“
+2. Halten Sie jede Platte leer und unberührt. Die Statusleiste (4) zählt etwa 3 Sekunden herunter.
+3. **Abort** (5) bleibt während des Nullabgleichs grau.
+
+Mit nur einem Bildschirm minimieren Sie das Subject Display mit seiner Schaltfläche – (3), um das Hauptfenster zu sehen. [Das Fenster Subject Display](/de/apps/studio/subject-display/)
+
+## 3. Den Schritten folgen und aufnehmen
+
+1. Lesen Sie Schritt 2 vor. Sein Text hängt vom Test ab; [die geführten Schritte](/de/apps/studio/measurement-wizard/) listen alle auf.
+2. Lassen Sie die Person erst jetzt aufsteigen, und prüfen Sie, ob beide Füße ganz auf den Platten stehen.
+3. Erklären Sie die Aufgabe noch einmal und prüfen Sie, ob der Bereich frei ist.
+4. Folgen Sie jedem weiteren Schritt auf dem Bildschirm. Studio steuert die Aufnahme selbst; in einer Free Recording klicken Sie auf **Record** und **Stop**.
+5. Meldet die Statusleiste „Recording complete — exam saved“, ist die Untersuchung gespeichert.
+
+## 4. Unter View prüfen und notieren
+
+1. Öffnen Sie **View**. Ihre neue Untersuchung steht oben in der Liste **Exams**; klicken Sie darauf.
+2. Prüfen Sie **Exam Details**: Proband, Datum und Uhrzeit, Dauer, Untersuchungsart, Konfiguration und Projekt.
+3. Klicken Sie auf ▶, um abzuspielen, und vergleichen Sie die Kurve mit dem, was die Person getan hat.
+4. Tragen Sie den Untersucher unter **Examinator** ein und Ihre Notizen in das Feld darunter.
+5. Klicken Sie in der Werkzeugleiste links neben der Liste auf **Save Notes**. Studio bestätigt „Changes saved successfully.“
+
+[Untersuchung unter View prüfen](/de/apps/studio/review-and-annotate/)
+
+## 5. Bericht
+
+1. Lassen Sie die Untersuchung unter **View** ausgewählt, mit dem Computer online.
+2. Klicken Sie auf **Generate report**.
+3. Prüfen Sie den Bericht unter **Report** und speichern Sie ihn mit seiner Speichern-Schaltfläche.
+
+[Bericht erstellen und speichern](/de/results/generate-and-save-a-report/)
 
 ## Wiederholen Sie den Versuch, wenn
 
 - während des Nullabgleichs etwas eine Platte berührt hat.
-- Sie das falsche Projekt, den falschen Probanden, die falsche Konfiguration oder Untersuchung gewählt haben.
+- das falsche Projekt, der falsche Proband, die falsche Konfiguration oder der falsche Test gewählt war.
 - die Person sich bewegt hat, als sie stillstehen sollte, eine Platte verfehlt oder eine andere Aufgabe ausgeführt hat.
-- die Kurve oder die Reihenfolge der Ereignisse nicht zu dem passt, was Sie gesehen haben.
+- die Wiedergabe nicht zu dem passt, was Sie gesehen haben.
 
-## Wenn es nicht funktioniert
-
-Kehren Sie zu **Home** zurück, prüfen Sie die vier Auswahlen und versuchen Sie es erneut. Wenden Sie sich an den Support, wenn das Verbinden, der Nullabgleich oder der Bericht immer wieder fehlschlägt: Behalten Sie die gespeicherte Untersuchung und notieren Sie den Schritt und die genaue Meldung.
-
-Verwandt: [Vor jeder Messung](/de/measure/before-every-measurement/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)
+Siehe auch: [Vor jeder Messung](/de/measure/before-every-measurement/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)

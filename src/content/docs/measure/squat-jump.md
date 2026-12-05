@@ -9,6 +9,8 @@ The person holds a still squat, then jumps straight up without dipping again. Th
 
 Use the **Squat Jump** tile and a configuration with the two plates side by side. To compare trials, keep the same squat depth and instructions.
 
+On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 says "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." [The guided steps of each test](/apps/studio/measurement-wizard/)
+
 ![Squat jump in four steps: stand still, squat and hold still, jump without dipping first, land and stand still.](/img/diagrams/protocol-squat-jump.svg)
 
 ## Before you start

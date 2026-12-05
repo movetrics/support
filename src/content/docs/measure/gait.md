@@ -9,6 +9,8 @@ The person walks across the plates at their normal pace and keeps going past the
 
 Use the **Gait** tile and a staggered configuration, with the plates in walking direction. The recording covers only the steps that land on the plates.
 
+On screen, Studio guides you through 3 steps. Step 1 zeros the plates. As soon as the tare ends, Studio starts recording and shows "Step 2/3 — Walk!", so the person must be ready at the start point before you click the tile. [The guided steps of each test](/apps/studio/measurement-wizard/)
+
 ![Gait: start before the plates, walk at a normal pace across the plates without aiming for them, and keep walking past them.](/img/diagrams/protocol-gait.svg)
 
 ## Before you start
@@ -23,12 +25,12 @@ Use the **Gait** tile and a staggered configuration, with the plates in walking 
 
 ## Steps
 
-1. Select the **Gait** tile to open **Measure**.
-2. Keep the walkway and every plate clear during tare.
-3. The person waits at the planned start point, not on a plate.
-4. Check that the wizard is ready, the exit is clear, and the person knows the direction.
+1. The person waits at the planned start point, not on a plate, and knows the direction. Check the exit is clear.
+2. Select the **Gait** tile. **Measure** opens and the tare starts.
+3. Keep the walkway and every plate clear during the tare.
+4. When Studio shows "Step 2/3 — Walk!", the recording is running: ask the person to walk.
 5. Start each pass from the same start point, so trials compare.
-6. Let the person walk. Do not coach during the pass or tell them to aim for the plates.
+6. Do not coach during the pass or tell them to aim for the plates.
 7. The person keeps walking past the last plate before slowing down or turning.
 8. Finish the wizard and check that the person is safe before you look at the recording.
 9. In **View**, check that each intended foot landed cleanly on its plate, in the order you saw.

@@ -1,35 +1,44 @@
 ---
 title: "The measurement wizard does not advance"
-description: "Match the plates and the person to what the prompt asks, and restart cleanly if a step stays stuck."
+description: "Match the plates and the person to what the step asks, and restart cleanly if a step stays stuck."
 sidebar:
   order: 9
 ---
 
-Use this page when the wizard stays on one step longer than expected and shows no clear hardware error. Usually the plates or the person are not yet in the state the step waits for.
+Use this page when a step on **Measure** stays on screen longer than expected. Usually the plates or the person are not yet in the state the step waits for.
 
-Keep the person safe and still, or let them step away if the current step allows it. Do not press controls again and again to force the next step.
+Keep the person safe. Do not click buttons again and again to force the next step.
 
-## Steps
+## Match the step
 
-1. Read the whole prompt on screen and listen for any audio instruction.
-2. Work out what the step waits for: empty plates, the person in position, standing still, your confirmation, the movement, or a rest.
-3. Check that the selected protocol and configuration match the task on the plates.
-4. If the step is tare, remove everything from all plates.
-5. If the step needs the person standing, both feet are fully on their plates and the person stands still.
-6. If the step needs your confirmation, press the named control once.
-7. Wait for the step to respond, without more movement or input.
-8. If it is still stuck, stop the examination with the normal control.
-9. Go back to **Home**, check the project, Subject, configuration and protocol, and start one clean new examination.
+| The step shows | It waits for |
+|---|---|
+| Step 1: "Please wait until the system has completed the tare measurement…" | Empty plates for about 3 seconds. Take everything off every plate. |
+| "…step onto the platform for the system to measure your weight." | The person standing still, both feet fully on the plates. |
+| "…assume the squat position and keep still. Recording will start automatically." | The person holding the squat without moving. |
+| "…sit down on the chair and place your feet on the platform." | The person seated, both feet on the plates. |
+| "…step onto the platform and stand still." | The person standing still. |
+| Free Recording: "…then press Record to start recording." | You: click **Record**. |
 
-You should now see the wizard move on once the plates and person are as asked, or the restart shows you exactly which step keeps failing.
+In a guided test, **Record** stays grey because Studio starts the recording itself. That is normal. [The guided steps of each test](/apps/studio/measurement-wizard/)
+
+## If it stays stuck
+
+1. Read the whole step in the instruction bar under the plots.
+2. Check the selected test in the header and the configuration on **Home** against what is on the plates.
+3. If no line on **Measure** moves while the person shifts their weight, check the FDT and cables. [The FDT is not detected](/troubleshooting/fdt-not-detected/)
+4. Press **Abort**. Before a recording, this goes back to **Home** without saving.
+5. On **Home**, check the project, the Subject and the configuration, and start the test once more. If the tile does not react, click it again.
+
+:::caution[Abort during a recording saves]
+If the clock was running, **Abort** ends the recording and saves the examination. Write "aborted" in its notes in **View**, so nobody uses it by mistake.
+:::
 
 ## Contact support if
 
-- The prompt does not match the step the wizard seems to be on.
+- The step shown does not match what is happening on the plates.
 - The same step stays stuck after one clean restart.
 
-If the person cannot safely hold the position asked for, stop.
+Note the test, the stuck step's exact text, the configuration, and what the person and the plates were doing.
 
-Keep the examination if it was saved. Note the protocol, the stuck step, the exact prompt, the configuration, and what the person and plates were doing. Do not skip the wizard or change service settings.
-
-Related: [Follow the measurement wizard](/apps/studio/measurement-wizard/) · [Zero (tare) does not finish](/troubleshooting/tare-does-not-finish/)
+Related: [The guided steps of each test](/apps/studio/measurement-wizard/) · [Zero (tare) does not finish](/troubleshooting/tare-does-not-finish/)
