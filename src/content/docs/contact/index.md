@@ -19,7 +19,7 @@ We are there **every day from 8:00 to 18:00**, German time, and answer within on
 
 Put these in your first message, and we can usually help without a second round:
 
-1. The **serial number** of the plate or FDT concerned (or a photo of its label)
+1. The **serial number** of the plate concerned (or a photo of its label); for the FDT, your order number
 2. **What you were doing** and **what you see**, with a photo or screenshot of the screen
 3. **Which device and software:** phone, tablet or computer, the app, Studio or Cloud, and their versions
 4. **When it started**, and whether anything changed: a move, an update, a drop, a new cable

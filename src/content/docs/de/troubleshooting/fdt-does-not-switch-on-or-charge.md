@@ -17,4 +17,4 @@ Der Akku wird schwach. Ist er sehr schwach, ist die Datenübertragung nicht mehr
 
 ## Es bleibt dunkel
 
-Öffnen Sie das FDT nicht. Schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com) und geben Sie seine Seriennummer an. Das FDT ist ab Lieferung zwei Jahre abgedeckt, sein Akku 12 Monate. [Die Movetrics-Garantie](/de/service/guarantee/)
+Öffnen Sie das FDT nicht. Schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com) und geben Sie Ihre Bestellnummer an. Das FDT ist ab Lieferung zwei Jahre abgedeckt, sein Akku 12 Monate. [Die Movetrics-Garantie](/de/service/guarantee/)
