@@ -29,7 +29,7 @@ Nutzen Sie **View** direkt nach der Aufnahme, bevor Sie einen Bericht erstellen 
 ## Eine Untersuchung prüfen
 
 1. Öffnen Sie **View** und klicken Sie unter **Exams** (1) auf die Untersuchung. Die Statusleiste meldet „Exam loaded — ready for playback“.
-2. Prüfen Sie jede Zeile von **Exam Details** (3) gegen Ihre Planung.
+2. Prüfen Sie jede Zeile von **Exam Details** (3) gegen Ihre Planung. **Exam Type** nennt den Test, zum Beispiel **CMJ Analysis** oder **Static Analysis** für Balance. [Untersuchungsarten](/de/apps/studio/measurement-wizard/#die-untersuchungsart-in-view)
 3. Klicken Sie auf ▶ (11), um in Echtzeit abzuspielen. Ein weiterer Klick pausiert.
 4. Ziehen Sie den Schieber (11) zu dem Moment, den Sie ablesen möchten. Die Werte (10) und der CoP (14) passen sich an.
 5. Wählen Sie **Platform 1** oder **Platform 2** (7), um zu prüfen, ob jede Kraftmessplatte den erwarteten Fuß trug.

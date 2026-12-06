@@ -29,7 +29,7 @@ Use **View** straight after recording, before you make a report or export data.
 ## Check an examination
 
 1. Open **View** and click the examination in **Exams** (1). The status bar says "Exam loaded — ready for playback".
-2. Check every line of **Exam Details** (3) against what you planned.
+2. Check every line of **Exam Details** (3) against what you planned. **Exam Type** names the test, for example **CMJ Analysis** or **Static Analysis** for Balance. [Exam types](/apps/studio/measurement-wizard/#the-exam-type-in-view)
 3. Click ▶ (11) to replay in real time. Click it again to pause.
 4. Drag the slider (11) to a moment you want to read. The values (10) and the COP (14) update.
 5. Choose **Platform 1** or **Platform 2** (7) to check that each plate took the foot you expect.

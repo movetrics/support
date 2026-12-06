@@ -32,6 +32,8 @@ Studio calls the FDT the **controller**.
 
 After connecting the FDT, restart Studio with the plates empty.
 
+If the connection drops while Studio is open, Studio shows "Controller Disconnected". [Studio says "Controller Disconnected"](/troubleshooting/controller-disconnected/)
+
 ## Still not found
 
 Note the computer, its operating system, the software and version, what the FDT does when you switch it on, and whether the Device Manager (Windows) shows it. Then [contact support](/contact/).

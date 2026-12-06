@@ -9,7 +9,14 @@ Verwenden Sie **Free Recording**, wenn keine geführte Untersuchung zu Ihrer Auf
 
 Eine freie Aufnahme ist kein Standardtest. Vergleichen Sie sie nur mit Aufnahmen, die auf dieselbe Weise entstanden sind.
 
-Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Step onto the platform, then press Record to start recording.“ Hier klicken Sie selbst auf **Record** (1) und **Stop** (2).
+Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Hier klicken Sie selbst auf **Record** (1) und **Stop** (2). Gespeicherte freie Aufnahmen zeigen unter **View** die Untersuchungsart **Free Run**.
+
+| Schritt | Studio zeigt | Sie und die Person |
+|---|---|---|
+| 1/4 | „Please wait until the system has completed the tare measurement…“ | Die Platten bleiben leer. |
+| 2/4 | „Step onto the platform, then press Record to start recording.“ | Die Person nimmt ihre Position ein. Sie klicken zum geplanten Start auf **Record**. |
+| 3/4 | „Recording in progress. Press Stop to finish.“ | Die Person führt die Aufgabe aus. Sie klicken zum geplanten Ende auf **Stop**. |
+| 4/4 | „Exam finished.“ | Die Statusleiste zeigt „Recording complete — exam saved“. |
 
 [![Der untere Teil des Tabs Measure bei Schritt 2 einer Free Recording: Record als 1, Stop als 2, die Anweisungsleiste als 3 und Abort als 4 markiert.](/img/studio/measure-free-step2.webp)](/img/studio/measure-free-step2.webp)
 
@@ -30,13 +37,19 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Schritt 1 nullt die Platt
 5. Wählen Sie **Record** am geplanten Startpunkt, nicht während Sie sich noch vorbereiten.
 6. Beobachten Sie die ganze Zeit die Person und die Live-Kurven.
 7. Wählen Sie **Stop** am geplanten Endpunkt.
-8. Öffnen Sie **View** und prüfen Sie, ob die Aufnahme die ganze Aufgabe abdeckt und nichts anderes.
+8. Klicken Sie im **Exam recorder** auf **View** und prüfen Sie, ob die Aufnahme die ganze Aufgabe abdeckt und nichts anderes.
 9. Notieren Sie Aufgabe, Anweisung, Konfiguration, Ausrüstung, Start- und Endpunkt, jede Hilfe, alles, was anders verlief, und warum Sie einen Versuch wiederholt haben.
 10. Exportieren oder verwenden Sie die Aufnahme nur für ihren geplanten Zweck, mit einer Prüfung, die zur Aufgabe passt.
 
-[![Der Tab Measure während einer Aufnahme: Kopfzeile und laufende Uhr, Record grau, Stop aktiv, die Anweisungsleiste und Abort.](/img/studio/measure-recording.webp)](/img/studio/measure-recording.webp)
+[![Eine Free Recording bei Schritt 3: die laufende Uhr (1), das Subject Display mit Step 3/4 — Recording in progress. Press Stop to finish. (2), die Schaltfläche Stop, größtenteils hinter dem Subject Display verdeckt (3), Abort (4) und Recording started in der Statusleiste (5).](/img/studio/free-recording-step3.webp)](/img/studio/free-recording-step3.webp)
 
-Drücken Sie **Abort**, während die Uhr läuft, beendet Studio die Aufnahme und speichert sie. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/#die-drei-schaltflächen-die-einen-test-beenden)
+1. Die Uhr läuft, während Studio aufnimmt.
+2. Das Subject Display zeigt Schritt 3.
+3. **Stop** liegt unten links. Verdeckt das Subject Display die Schaltfläche, klicken Sie auf den Teil von **Stop**, der am linken Fensterrand sichtbar ist, oder minimieren Sie das Subject Display.
+4. **Abort** beendet die Aufnahme ebenfalls und speichert sie.
+5. Die Statusleiste zeigt „Recording started“.
+
+Nach **Stop** zeigt die Statusleiste „Recording complete — exam saved“. **Record** und **View** sind aktiv; klicken Sie auf **View**, um die Aufnahme zu prüfen. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/#die-drei-schaltflächen-die-einen-test-beenden)
 
 Sie sehen jetzt eine gespeicherte Aufnahme, die an den schriftlich festgelegten Punkten beginnt und endet, mit Notizen, die gut genug sind, damit jemand anderes den Aufbau wiederholen kann.
 
@@ -49,4 +62,4 @@ Sie sehen jetzt eine gespeicherte Aufnahme, die an den schriftlich festgelegten 
 
 Retten Sie eine unklare Aufnahme nicht allein mit einer Beschreibung. Schreiben Sie die Aufgabe oder die Regel für Start und Ende neu, bauen Sie erneut auf, nullen Sie bei Bedarf und nehmen Sie einen neuen Versuch auf, sobald es sicher ist.
 
-Siehe auch: [Live-Signale und Aufnahmeansichten](/de/apps/studio/live-and-recording-views/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)
+Siehe auch: [Der Bildschirm Measure](/de/apps/studio/live-and-recording-views/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)

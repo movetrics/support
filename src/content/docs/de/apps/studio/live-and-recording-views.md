@@ -9,7 +9,7 @@ sidebar:
 
 [![Der Tab Measure während eines Countermovement Jump bei Schritt 2, mit 15 nummerierten Markierungen.](/img/studio/measure.webp)](/img/studio/measure.webp)
 
-1. **Name des Tests**, zum Beispiel CMJ oder Free Recording.
+1. **Name des Tests**, zum Beispiel CMJ oder Free Recording. Er blinkt rot, während Studio aufnimmt.
 2. **Uhr**: läuft während der Aufnahme. Vor einer Aufnahme zeigt sie noch die Länge der letzten.
 3. **Aktiver Proband**: die Person, unter der diese Untersuchung gespeichert wird.
 4. **Platform 1**, **Platform 2**, **Combined**: welche Platte die Diagramme zeigen. „(Comb)“ im Diagrammnamen bedeutet Combined.
@@ -38,9 +38,13 @@ sidebar:
 |---|---|
 | **Record** | Startet die Aufnahme in einer **Free Recording**. In den geführten Tests bleibt sie grau, weil Studio die Aufnahme selbst startet. |
 | **Stop** | Beendet eine laufende Aufnahme und speichert die Untersuchung. Nur während der Aufnahme aktiv. |
-| **View** | Verlässt den Test ohne Aufnahme und öffnet **View** mit der neuesten Untersuchung. Nur aktiv, solange nicht aufgenommen wird. |
+| **View** | Öffnet **View** mit der neuesten Untersuchung. Vor einer Aufnahme verlässt es den Test ohne Aufnahme. Nur aktiv, solange nicht aufgenommen wird. |
 
 **Abort** (13) kehrt vor Beginn der Aufnahme zu **Home** zurück und speichert die Untersuchung, wenn eine Aufnahme läuft. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+
+## Wenn der Test endet
+
+Die Uhr bleibt auf der Länge der Aufnahme stehen, und **View** ist die einzige aktive Schaltfläche im **Exam recorder**. Klicken Sie auf **View**, um die neue Untersuchung zu öffnen. Nach einer Free Recording bleibt auch **Record** aktiv. [Wenn der Test endet](/de/apps/studio/measurement-wizard/#wenn-der-test-endet)
 
 ## Den Bildschirm flüssig halten
 

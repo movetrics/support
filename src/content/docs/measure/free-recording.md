@@ -9,7 +9,14 @@ Use **Free Recording** when no guided examination fits your task. These steps fo
 
 A free recording is not a standard test. Compare it only with recordings made the same way.
 
-On screen, Studio guides you through 4 steps. Step 1 zeros the plates; step 2 says "Step onto the platform, then press Record to start recording." Here you click **Record** (1) and **Stop** (2) yourself.
+On screen, Studio guides you through 4 steps. Here you click **Record** (1) and **Stop** (2) yourself. Saved free recordings show the exam type **Free Run** in **View**.
+
+| Step | Studio says | You and the person |
+|---|---|---|
+| 1/4 | "Please wait until the system has completed the tare measurement…" | The plates stay empty. |
+| 2/4 | "Step onto the platform, then press Record to start recording." | The person gets into position. You click **Record** at the planned start. |
+| 3/4 | "Recording in progress. Press Stop to finish." | The person does the task. You click **Stop** at the planned end. |
+| 4/4 | "Exam finished." | The status bar says "Recording complete — exam saved". |
 
 [![The bottom of the Measure tab at step 2 of a Free Recording: Record marked 1, Stop marked 2, the instruction bar marked 3 and Abort marked 4.](/img/studio/measure-free-step2.webp)](/img/studio/measure-free-step2.webp)
 
@@ -30,13 +37,19 @@ On screen, Studio guides you through 4 steps. Step 1 zeros the plates; step 2 sa
 5. Select **Record** at the planned start point, not while you are still getting ready.
 6. Watch the person and the live lines throughout.
 7. Select **Stop** at the planned stop point.
-8. Open **View** and check that the recording covers the whole task and nothing else.
+8. Click **View** in the **Exam recorder** and check that the recording covers the whole task and nothing else.
 9. In the notes, record the task, cue, configuration, equipment, start and stop points, any help, anything that went differently, and why you repeated a trial.
 10. Export or use the recording only for its planned purpose, with a review that suits the task.
 
-[![The Measure tab during a recording: the header and running clock, Record grey, Stop active, the instruction bar and Abort.](/img/studio/measure-recording.webp)](/img/studio/measure-recording.webp)
+[![A Free Recording at step 3: the running clock (1), the Subject Display saying Step 3/4 — Recording in progress. Press Stop to finish. (2), the Stop button mostly hidden behind the Subject Display (3), Abort (4) and Recording started in the status bar (5).](/img/studio/free-recording-step3.webp)](/img/studio/free-recording-step3.webp)
 
-If you press **Abort** while the clock runs, Studio ends the recording and saves it. [The guided steps of each test](/apps/studio/measurement-wizard/#the-three-buttons-that-end-a-test)
+1. The clock runs while Studio records.
+2. The Subject Display shows step 3.
+3. **Stop** sits at the bottom left. If the Subject Display covers it, click the part of **Stop** that shows at the window's left edge, or minimise the Subject Display.
+4. **Abort** also ends the recording and saves it.
+5. The status bar says "Recording started".
+
+After **Stop**, the status bar says "Recording complete — exam saved". **Record** and **View** are active; click **View** to check the recording. [The guided steps of each test](/apps/studio/measurement-wizard/#the-three-buttons-that-end-a-test)
 
 You should now see one saved recording that starts and stops at the written points, with notes good enough for someone else to set it up again.
 
@@ -49,4 +62,4 @@ You should now see one saved recording that starts and stops at the written poin
 
 Do not fix an unclear recording with a description alone. Rewrite the task or the start and stop rule, set up again, tare when needed, and record a new trial when it is safe.
 
-Related: [Live signal and recording views](/apps/studio/live-and-recording-views/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
+Related: [The Measure screen](/apps/studio/live-and-recording-views/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)

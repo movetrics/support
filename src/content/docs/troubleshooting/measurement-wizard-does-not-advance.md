@@ -5,7 +5,9 @@ sidebar:
   order: 9
 ---
 
-Use this page when a step on **Measure** stays on screen longer than expected. Usually the plates or the person are not yet in the state the step waits for.
+Use this page when a step on **Measure** stays on screen longer than expected. Then the plates or the person are not yet in the state the step waits for.
+
+A step that asks the person to stand still moves on as soon as the reading is steady. Wait, and keep the person still.
 
 Keep the person safe. Do not click buttons again and again to force the next step.
 
@@ -13,12 +15,16 @@ Keep the person safe. Do not click buttons again and again to force the next ste
 
 | The step shows | It waits for |
 |---|---|
-| Step 1: "Please wait until the system has completed the tare measurement…" | Empty plates for about 3 seconds. Take everything off every plate. |
+| Step 1: "Please wait until the system has completed the tare measurement…" | Empty plates until the countdown in the status bar ends. Take everything off every plate. |
 | "…step onto the platform for the system to measure your weight." | The person standing still, both feet fully on the plates. |
+| CMJ: "Ready for jump..." | The person keeping still. Studio then shows "Jump!". |
+| Drop Jump: "Please step down from the platform and prepare for drop jump" | The person off the plates. |
+| Drop Jump: "Jump!" | The person landing on the plates. Studio stays on this step until then. |
 | "…assume the squat position and keep still. Recording will start automatically." | The person holding the squat without moving. |
 | "…sit down on the chair and place your feet on the platform." | The person seated, both feet on the plates. |
 | "…step onto the platform and stand still." | The person standing still. |
 | Free Recording: "…then press Record to start recording." | You: click **Record**. |
+| Free Recording: "Recording in progress. Press Stop to finish." | You: click **Stop**. If the Subject Display covers it, click the part of **Stop** at its left edge, or minimise the Subject Display. |
 
 In a guided test, **Record** stays grey because Studio starts the recording itself. That is normal. [The guided steps of each test](/apps/studio/measurement-wizard/)
 

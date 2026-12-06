@@ -18,6 +18,7 @@ Die meisten Probleme haben eine von fünf Ursachen: Das FDT (Force Data Terminal
 | Linien brechen ab, springen oder haben Lücken | [Lücken oder Sprünge in den Daten](/de/troubleshooting/gaps-in-the-data/) |
 | Ein Ergebnis oder ein Bericht ergibt keinen Sinn | [Ein Ergebnis wirkt unplausibel](/de/troubleshooting/result-looks-implausible/) |
 | Der Assistent in Studio geht nicht weiter | [Der Messassistent geht nicht weiter](/de/troubleshooting/measurement-wizard-does-not-advance/) |
+| Studio meldet „Controller Disconnected“ | [Studio meldet „Controller Disconnected“](/de/troubleshooting/controller-disconnected/) |
 | Studio zeigt „Controller not connected“ oder „Measure features require registration and controller connected“ | [Das FDT wird nicht erkannt](/de/troubleshooting/fdt-not-detected/#was-studio-ohne-fdt-zeigt) |
 | Ein Bericht wird nicht erstellt oder öffnet sich nicht, oder Studio meldet „SSL handshake failed“ | [Der Bericht wird nicht erstellt oder öffnet sich nicht](/de/troubleshooting/report-does-not-generate/) |
 | Studio meldet „Movetrics Studio è già in esecuzione!“ | [Studio meldet, dass es bereits läuft](/de/troubleshooting/studio-already-running/) |

@@ -9,7 +9,18 @@ Die Person macht eine schnelle Abwärtsbewegung, springt gerade nach oben und la
 
 Verwenden Sie die Kachel **CMJ** und eine Konfiguration mit den beiden Kraftmessplatten nebeneinander. Die Konfiguration legt fest, welche Platte unter welchem Fuß liegt.
 
-Auf dem Bildschirm führt Studio Sie durch 6 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please step onto the platform for the system to measure your weight.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+Auf dem Bildschirm führt Studio Sie durch 6 Schritte und steuert die Aufnahme selbst, daher bleibt **Record** grau. Gespeicherte Versuche zeigen unter **View** die Untersuchungsart **CMJ Analysis**.
+
+| Schritt | Studio zeigt | Die Person |
+|---|---|---|
+| 1/6 | „Please wait until the system has completed the tare measurement…“ | Bleibt von den Platten herunter. |
+| 2/6 | „Please step onto the platform for the system to measure your weight.“ | Steigt auf und steht still, bis die Anzeige wechselt. |
+| 3/6 | „Ready for jump...“ | Bleibt still. Die Aufnahme läuft. |
+| 4/6 | „Jump!“ | Springt jetzt. |
+| 5/6 | „Wait few seconds before stepping out the platform“ | Steht still auf den Platten. |
+| 6/6 | „Exam finished.“ | Steigt ab. |
+
+[Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
 
 ![Countermovement Jump in vier Schritten: ruhig auf den Platten stehen, schnell in die Knie gehen, senkrecht abspringen, landen und ruhig stehen.](/img/diagrams/protocol-countermovement-jump.de.svg)
 
@@ -26,16 +37,26 @@ Auf dem Bildschirm führt Studio Sie durch 6 Schritte. Schritt 1 nullt die Platt
 
 1. Wählen Sie die Kachel **CMJ**. **Measure** öffnet sich mit dem Assistenten.
 2. Halten Sie beide Platten während des Nullabgleichs (Tara) leer und unberührt.
-3. Wenn der Assistent dazu auffordert, stellt die Person einen Fuß auf jede Platte und steht still.
+3. Bei Schritt 2 stellt die Person einen Fuß auf jede Platte und steht still.
 4. Prüfen Sie, ob der Wert im Stand ruhig ist und beide Füße vollständig auf den Platten stehen.
-5. Wiederholen Sie die Anweisung, prüfen Sie den Landebereich und ob die Person bereit ist.
-6. Beginnen Sie erst auf das Signal des Assistenten. Die Person macht eine durchgehende Abwärtsbewegung und springt gerade nach oben.
-7. Die Person landet mit einem Fuß auf jeder Platte und steht still, bis der Assistent sagt, dass sie heruntersteigen kann.
-8. Öffnen Sie **View**. Die Kurve sollte ruhiges Stehen, das Absenken, den Absprung, die Landung und danach wieder ruhiges Stehen zeigen.
+5. Bei „Ready for jump...“ bleibt die Person still. Wiederholen Sie die Anweisung und prüfen Sie den Landebereich.
+6. Bei „Jump!“ macht die Person eine durchgehende Abwärtsbewegung und springt gerade nach oben.
+7. Die Person landet mit einem Fuß auf jeder Platte und steht still bis „Exam finished.“
+8. Klicken Sie im **Exam recorder** auf **View**. Die Kurve sollte ruhiges Stehen, das Absenken, den Absprung, die Landung und danach wieder ruhiges Stehen zeigen.
 9. Notieren Sie die Armhaltung, die Schuhe, Ihre Hinweise an die Person, jede ungewöhnliche Landung und warum Sie einen Versuch wiederholt haben.
 10. Erstellen Sie einen Bericht erst, wenn der Versuch in Ordnung aussieht.
 
 Sie sehen jetzt einen gespeicherten CMJ-Versuch unter dem richtigen Probanden und der richtigen Konfiguration, mit einem Absenken, einer klaren Flugzeit und einer stabilen Landung.
+
+## Ein CMJ-Versuch in View
+
+[![Ein Countermovement-Jump in View: die Untersuchung in der Liste (1), die Untersuchungsart CMJ Analysis (2) und die ForceZ-Kurve mit dem Abdruck (3), ForceZ bei 0, während die Person in der Luft ist (4), und der Landung (5). Die Namen anderer Personen in der Liste sind unkenntlich gemacht.](/img/studio/view-cmj.webp)](/img/studio/view-cmj.webp)
+
+1. Die neue Untersuchung steht oben unter **Exams**.
+2. **Exam Type** zeigt **CMJ Analysis**.
+3. ForceZ steigt beim Abdruck über den Wert im Stand.
+4. ForceZ fällt auf 0, solange die Person in der Luft ist.
+5. ForceZ erreicht bei der Landung eine Spitze und kehrt dann zum Wert im Stand zurück.
 
 ## Wiederholen Sie den Versuch, wenn
 
