@@ -37,7 +37,7 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Hier klicken Sie selbst a
 5. Wählen Sie **Record** am geplanten Startpunkt, nicht während Sie sich noch vorbereiten.
 6. Beobachten Sie die ganze Zeit die Person und die Live-Kurven.
 7. Wählen Sie **Stop** am geplanten Endpunkt.
-8. Öffnen Sie **View** und prüfen Sie, ob die Aufnahme die ganze Aufgabe abdeckt und nichts anderes.
+8. Klicken Sie im **Exam recorder** auf **View** und prüfen Sie, ob die Aufnahme die ganze Aufgabe abdeckt und nichts anderes.
 9. Notieren Sie Aufgabe, Anweisung, Konfiguration, Ausrüstung, Start- und Endpunkt, jede Hilfe, alles, was anders verlief, und warum Sie einen Versuch wiederholt haben.
 10. Exportieren oder verwenden Sie die Aufnahme nur für ihren geplanten Zweck, mit einer Prüfung, die zur Aufgabe passt.
 
@@ -45,7 +45,7 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Hier klicken Sie selbst a
 
 1. Die Uhr läuft, während Studio aufnimmt.
 2. Das Subject Display zeigt Schritt 3.
-3. **Stop** liegt unten links. Das Subject Display kann sie größtenteils verdecken: Klicken Sie auf den sichtbaren Rest oder minimieren Sie zuerst das Subject Display.
+3. **Stop** liegt unten links. Verdeckt das Subject Display die Schaltfläche, klicken Sie auf den Teil von **Stop**, der am linken Fensterrand sichtbar ist, oder minimieren Sie das Subject Display.
 4. **Abort** beendet die Aufnahme ebenfalls und speichert sie.
 5. Die Statusleiste zeigt „Recording started“.
 
@@ -62,4 +62,4 @@ Sie sehen jetzt eine gespeicherte Aufnahme, die an den schriftlich festgelegten 
 
 Retten Sie eine unklare Aufnahme nicht allein mit einer Beschreibung. Schreiben Sie die Aufgabe oder die Regel für Start und Ende neu, bauen Sie erneut auf, nullen Sie bei Bedarf und nehmen Sie einen neuen Versuch auf, sobald es sicher ist.
 
-Siehe auch: [Live-Signale und Aufnahmeansichten](/de/apps/studio/live-and-recording-views/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)
+Siehe auch: [Der Bildschirm Measure](/de/apps/studio/live-and-recording-views/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)

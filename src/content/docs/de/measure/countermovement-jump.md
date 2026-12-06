@@ -14,7 +14,7 @@ Auf dem Bildschirm führt Studio Sie durch 6 Schritte und steuert die Aufnahme s
 | Schritt | Studio zeigt | Die Person |
 |---|---|---|
 | 1/6 | „Please wait until the system has completed the tare measurement…“ | Bleibt von den Platten herunter. |
-| 2/6 | „Please step onto the platform for the system to measure your weight.“ | Steigt auf und steht still, bis die Anzeige wechselt. Das kann bis zu etwa 20 Sekunden dauern. |
+| 2/6 | „Please step onto the platform for the system to measure your weight.“ | Steigt auf und steht still, bis die Anzeige wechselt. |
 | 3/6 | „Ready for jump...“ | Bleibt still. Die Aufnahme läuft. |
 | 4/6 | „Jump!“ | Springt jetzt. |
 | 5/6 | „Wait few seconds before stepping out the platform“ | Steht still auf den Platten. |

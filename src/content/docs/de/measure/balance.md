@@ -1,6 +1,6 @@
 ---
 title: "Gleichgewicht (ruhiges Stehen)"
-description: "Ruhiges Stehen aufnehmen, mit Standposition, Augenbedingung, Schuhen und Dauer, jedes Mal notiert."
+description: "Ruhiges Stehen aufnehmen, mit Standposition, Augenbedingung und Schuhen, jedes Mal notiert."
 sidebar:
   order: 6
 ---
@@ -14,7 +14,7 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte und steuert die Aufnahme s
 | Schritt | Studio zeigt | Die Person |
 |---|---|---|
 | 1/4 | „Please wait until the system has completed the tare measurement…“ | Bleibt von den Platten herunter. |
-| 2/4 | „Please step onto the platform and stand still.“ | Steigt in der vereinbarten Standposition auf und steht still. Studio startet die Aufnahme, sobald das Stehen ruhig ist. Das kann bis zu etwa 20 Sekunden dauern. |
+| 2/4 | „Please step onto the platform and stand still.“ | Steigt in der vereinbarten Standposition auf und steht still. Studio startet die Aufnahme, sobald das Stehen ruhig ist. |
 | 3/4 | „Recording...“ | Steht weiter still. Studio beendet die Aufnahme von selbst. |
 | 4/4 | „Exam finished.“ | Steigt ab, wenn Sie es sagen. |
 
@@ -26,7 +26,7 @@ Während Studio aufnimmt, blinkt der Name des Tests in der Kopfzeile (1) rot, un
 
 ## Bevor Sie beginnen
 
-- Legen Sie Standposition, Fußstellung, Schuhe, Augen offen oder geschlossen, Dauer und erlaubte Unterstützung fest.
+- Legen Sie Standposition, Fußstellung, Schuhe, Augen offen oder geschlossen und erlaubte Unterstützung fest. Die Länge der Aufnahme legt Studio fest.
 - Geben Sie der Person bei offenen Augen ein klares Ziel, auf das sie blickt.
 - Stellen Sie eine sichernde Person so auf, dass sie helfen kann, ohne eine Platte zu berühren.
 - Die Kraftmessplatten sind stabil, leer und passen zur gewählten Konfiguration.
@@ -45,7 +45,7 @@ Während Studio aufnimmt, blinkt der Name des Tests in der Kopfzeile (1) rot, un
 7. Bei „Exam finished.“ beenden Sie die Bedingung sicher.
 8. Helfen Sie der Person bei Bedarf herunter.
 9. Klicken Sie im **Exam recorder** auf **View**. Prüfen Sie, ob die Aufnahme den ruhigen Teil der vereinbarten Bedingung abdeckt.
-10. Notieren Sie Standposition, Schuhe, Augenbedingung, Dauer, Unterstützung, jede Unterbrechung und warum Sie einen Versuch wiederholt haben.
+10. Notieren Sie Standposition, Schuhe, Augenbedingung, Unterstützung, jede Unterbrechung und warum Sie einen Versuch wiederholt haben. Die Dauer zeigt **View** selbst.
 
 Sie sehen jetzt einen gespeicherten Gleichgewichtsversuch mit notierter Bedingung und ohne ungeplanten Wechsel von Standposition, Augen oder Unterstützung.
 

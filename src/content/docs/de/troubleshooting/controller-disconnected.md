@@ -5,11 +5,11 @@ sidebar:
   order: 3
 ---
 
-Studio nennt das FDT (Force Data Terminal) den **Controller**. Diese Meldung bedeutet, dass Studio die USB-Verbindung zum FDT verloren hat, zum Beispiel weil sich das Kabel gelöst hat oder das FDT ausgeschaltet wurde oder in den Ruhezustand gegangen ist. Ihre gespeicherten Untersuchungen sind davon nicht betroffen.
+Studio nennt das FDT (Force Data Terminal) den **Controller**. Diese Meldung bedeutet, dass Studio die USB-Verbindung zum FDT verloren hat. Ihre gespeicherten Untersuchungen sind davon nicht betroffen.
 
 [![Die Meldung Controller Disconnected: „The connection to the controller was lost: The I/O operation has been aborted because of either a thread exit or an application request. Please check the USB connection and press Reconnect, or close.“ Reconnect ist mit 1 markiert, Close mit 2.](/img/studio/message-controller-disconnected.webp)](/img/studio/message-controller-disconnected.webp)
 
-1. **Reconnect** versucht, das FDT erneut zu verbinden.
+1. **Reconnect** verbindet Studio wieder mit dem FDT.
 2. **Close** schließt die Meldung, ohne neu zu verbinden.
 
 ## Neu verbinden
@@ -22,13 +22,13 @@ Studio nennt das FDT (Force Data Terminal) den **Controller**. Diese Meldung bed
 
 ## Wenn nach Reconnect keine Daten kommen
 
-Manchmal verschwindet die Meldung, aber die Linien bleiben flach oder der Nullabgleich wird nicht abgeschlossen. Starten Sie in dieser Reihenfolge neu:
+Verschwindet die Meldung, bleiben die Linien aber flach oder wird der Nullabgleich nicht abgeschlossen, starten Sie in dieser Reihenfolge neu:
 
 1. Drücken Sie **Abort**, wenn ein Test geöffnet ist.
 2. Klicken Sie oben rechts in Studio auf **Exit**.
 3. Schalten Sie das FDT aus, warten Sie fünf Sekunden und schalten Sie es mit leeren Platten wieder ein.
 4. Starten Sie Studio erneut und warten Sie, bis der Start abgeschlossen ist. Halten Sie die Platten leer.
-5. Wählen Sie unter **Home** Projekt, Konfiguration und Proband erneut aus. Nach einem Neustart kann Studio einen anderen Probanden anzeigen.
+5. Wählen Sie unter **Home** Projekt, Konfiguration und Proband erneut aus. Studio behält Ihren Probanden über einen Neustart nicht bei.
 6. Starten Sie den Test.
 
 ## Vorbeugen

@@ -31,7 +31,7 @@ The Subject Display covers most of the **Measure** tab. To see the plots and the
 
 At the next test the Subject Display opens again, at the size it had last: filling the screen if you had maximised it, as a window if not. Minimise it again, or close it.
 
-As a window, it covers the middle of **Measure** and most of **Stop** in the **Exam recorder**. In a Free Recording, click the small visible part of **Stop**, or minimise the Subject Display before you need it. [Free recording](/measure/free-recording/)
+As a window, it sits over the middle of **Measure**. If it covers **Stop** in a Free Recording, click the part of **Stop** that shows at its left edge, or minimise the Subject Display. [Free recording](/measure/free-recording/)
 
 ## Close it for one test
 

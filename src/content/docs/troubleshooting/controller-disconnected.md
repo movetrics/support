@@ -5,11 +5,11 @@ sidebar:
   order: 3
 ---
 
-Studio calls the FDT the **controller**. This message means Studio lost the USB connection to it, for example because the cable came loose or the FDT was switched off or went to sleep. Your saved examinations are not affected.
+Studio calls the FDT (Force Data Terminal) the **controller**. This message means Studio lost the USB connection to the FDT. Your saved examinations are not affected.
 
 [![The message Controller Disconnected: "The connection to the controller was lost: The I/O operation has been aborted because of either a thread exit or an application request. Please check the USB connection and press Reconnect, or close." Reconnect is marked 1 and Close is marked 2.](/img/studio/message-controller-disconnected.webp)](/img/studio/message-controller-disconnected.webp)
 
-1. **Reconnect** tries to connect to the FDT again.
+1. **Reconnect** connects Studio to the FDT again.
 2. **Close** closes the message without reconnecting.
 
 ## Reconnect
@@ -22,13 +22,13 @@ Studio calls the FDT the **controller**. This message means Studio lost the USB 
 
 ## If no data comes after Reconnect
 
-Sometimes the message goes away, but the lines stay flat or the tare does not finish. Restart in this order:
+If the message goes away but the lines stay flat or the tare does not finish, restart in this order:
 
 1. Press **Abort** if a test is open.
 2. Click **Exit** at the top right of Studio.
 3. Switch the FDT off, wait five seconds, and switch it on with the plates empty.
 4. Start Studio again and wait until it has finished starting. Keep the plates empty.
-5. On **Home**, select the project, the configuration and the Subject again. After a restart, Studio may show a different Subject.
+5. On **Home**, select the project, the configuration and the Subject again. Studio does not keep your Subject through a restart.
 6. Start the test.
 
 ## Prevent it

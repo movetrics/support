@@ -14,7 +14,7 @@ On screen, Studio guides you through 6 steps and runs the recording itself, so *
 | Step | Studio says | The person |
 |---|---|---|
 | 1/6 | "Please wait until the system has completed the tare measurement…" | Stays off the plates. |
-| 2/6 | "Please step onto the platform for the system to measure your weight." | Steps on and stands still until the screen changes. This can take up to about 20 seconds. |
+| 2/6 | "Please step onto the platform for the system to measure your weight." | Steps on and stands still until the screen changes. |
 | 3/6 | "Ready for jump..." | Keeps still. The recording is running. |
 | 4/6 | "Jump!" | Jumps now. |
 | 5/6 | "Wait few seconds before stepping out the platform" | Stands still on the plates. |

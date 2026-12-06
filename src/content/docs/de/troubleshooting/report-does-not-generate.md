@@ -21,7 +21,7 @@ Nach einem Klick auf **Generate report** zeigt Studio das Ergebnis unten links i
 
 ### Dieselbe Meldung direkt nach einem Test
 
-Wenn ein geführter Test endet, kann die Statusleiste unter **Measure** direkt nach „Validating exam, please wait…“ dieselbe Meldung „Backend error“ zeigen. Die Untersuchung ist trotzdem gespeichert: Klicken Sie auf **View**, um sie zu öffnen. [Wenn der Test endet](/de/apps/studio/measurement-wizard/#wenn-der-test-endet)
+Zeigt die Statusleiste unter **Measure** direkt nach dem Ende eines geführten Tests dieselbe Meldung „Backend error“, ist die Untersuchung trotzdem gespeichert. Klicken Sie auf **View**, um sie zu öffnen. [Wenn der Test endet](/de/apps/studio/measurement-wizard/#wenn-der-test-endet)
 
 ## Erneut versuchen
 

@@ -37,7 +37,7 @@ On screen, Studio guides you through 4 steps. Here you click **Record** (1) and 
 5. Select **Record** at the planned start point, not while you are still getting ready.
 6. Watch the person and the live lines throughout.
 7. Select **Stop** at the planned stop point.
-8. Open **View** and check that the recording covers the whole task and nothing else.
+8. Click **View** in the **Exam recorder** and check that the recording covers the whole task and nothing else.
 9. In the notes, record the task, cue, configuration, equipment, start and stop points, any help, anything that went differently, and why you repeated a trial.
 10. Export or use the recording only for its planned purpose, with a review that suits the task.
 
@@ -45,7 +45,7 @@ On screen, Studio guides you through 4 steps. Here you click **Record** (1) and 
 
 1. The clock runs while Studio records.
 2. The Subject Display shows step 3.
-3. **Stop** sits at the bottom left. The Subject Display can hide most of it: click the small visible part, or minimise the Subject Display first.
+3. **Stop** sits at the bottom left. If the Subject Display covers it, click the part of **Stop** that shows at the window's left edge, or minimise the Subject Display.
 4. **Abort** also ends the recording and saves it.
 5. The status bar says "Recording started".
 
@@ -62,4 +62,4 @@ You should now see one saved recording that starts and stops at the written poin
 
 Do not fix an unclear recording with a description alone. Rewrite the task or the start and stop rule, set up again, tare when needed, and record a new trial when it is safe.
 
-Related: [Live signal and recording views](/apps/studio/live-and-recording-views/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
+Related: [The Measure screen](/apps/studio/live-and-recording-views/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)

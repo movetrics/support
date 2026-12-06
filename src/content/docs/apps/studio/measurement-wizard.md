@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-Every test you start from a tile on **Home** runs as numbered steps on **Measure**: "Step 1/6", "Step 2/6" and so on. The current step shows in the instruction bar under the plots and, in large type, in the [Subject Display](/apps/studio/subject-display/). Studio moves to the next step by itself when the person does what the step asks.
+Every test you start from a tile on **Home** runs as numbered steps on **Measure**: "Step 1/6", "Step 2/6" and so on. The current step shows in the instruction bar under the plots and, in large type, in the [Subject Display](/apps/studio/subject-display/). Studio moves to the next step by itself as soon as the person does what the step asks. In a Free Recording, you move it on with **Record** and **Stop**.
 
 ## Step 1 is always the tare
 
@@ -17,7 +17,7 @@ Every test starts with the same step: "Please wait until the system has complete
 
 ## Step 2 waits for steady standing
 
-In most tests, step 2 asks the person to step on and stand still. Studio moves on only when the reading is steady, which can take up to about 20 seconds. Keep standing still; do not click anything.
+In the CMJ, Drop Jump and Balance tests, step 2 asks the person to step on and stand still. Studio moves on as soon as the reading is steady. The person keeps standing still, and you click nothing.
 
 ## Every prompt, test by test
 
@@ -26,7 +26,7 @@ In most tests, step 2 asks the person to step on and stand still. Studio moves o
 | Step | Studio says | The person |
 |---|---|---|
 | 1/6 | "Please wait until the system has completed the tare measurement before stepping onto the platform." | Stays off the plates. |
-| 2/6 | "Please step onto the platform for the system to measure your weight." | Steps on, one foot on each plate, hands on hips, and stands still. |
+| 2/6 | "Please step onto the platform for the system to measure your weight." | Steps on, one foot on each plate, and stands still. |
 | 3/6 | "Ready for jump..." | Keeps still. The recording is running. |
 | 4/6 | "Jump!" | Dips once and jumps straight up, then lands on the same spots. |
 | 5/6 | "Wait few seconds before stepping out the platform" | Stands still on the plates. |
@@ -41,11 +41,11 @@ In most tests, step 2 asks the person to step on and stand still. Studio moves o
 | 1/6 | "Please wait until the system has completed the tare measurement before stepping onto the platform." | Stays off the plates. |
 | 2/6 | "Please step onto the platform for the system to measure your weight." | Steps on, one foot on each plate, and stands still. |
 | 3/6 | "Please step down from the platform and prepare for drop jump" | Steps off and climbs onto the box. |
-| 4/6 | "Jump!" | Steps off the box, lands with one foot on each plate and jumps straight up at once, then lands again. |
+| 4/6 | "Jump!" | On your cue, steps off the box, lands with one foot on each plate, jumps straight up at once and lands again. |
 | 5/6 | "Wait few seconds before stepping out the platform" | Stands still on the plates. |
 | 6/6 | "Exam finished." | Steps off. |
 
-At step 4, Studio waits until the person lands. There is no time limit, so nobody needs to rush. [Drop jump](/measure/drop-jump/)
+Studio shows step 4 once the person is off the plates and waits there until they land, so nobody needs to rush. [Drop jump](/measure/drop-jump/)
 
 ### Balance (4 steps)
 
@@ -73,11 +73,11 @@ At step 4, Studio waits until the person lands. There is no time limit, so nobod
 
 | Test | Steps | Step 2 says | How the recording starts |
 |---|---|---|---|
-| **Squat Jump** | 5 | "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." | Studio starts it when the person holds the squat |
-| **Gait** | 3 | "Walk!" | Already running: recording starts as soon as the tare ends |
+| **Squat Jump** | 5 | "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." | Studio starts it when the person holds the squat still |
+| **Gait** | 3 | "Walk!" | Studio starts it as soon as the tare ends |
 | **Sit-to-Stand** | 5 | "Please sit down on the chair and place your feet on the platform." | Studio starts it; **Record** stays grey |
 
-From step 3 on, follow each prompt as it appears: [Squat jump](/measure/squat-jump/) · [Gait](/measure/gait/) · [Sit to stand](/measure/sit-to-stand/)
+From step 3 on, the person follows each prompt as it appears: [Squat jump](/measure/squat-jump/) · [Gait](/measure/gait/) · [Sit to stand](/measure/sit-to-stand/)
 
 ## How to tell that Studio is recording
 
@@ -85,7 +85,7 @@ From step 3 on, follow each prompt as it appears: [Squat jump](/measure/squat-ju
 
 1. The test name in the header flashes red.
 2. The clock runs.
-3. The step says so, for example "Recording..." or "Ready for jump...".
+3. The step says what to do while Studio records, for example "Recording..." or "Ready for jump...".
 4. The status bar says "Recording started".
 5. **Abort** now ends the recording and saves it.
 
@@ -100,7 +100,7 @@ In a guided test, **Record** stays grey because Studio starts the recording itse
 3. **Record** and **Stop** are grey.
 4. **Abort** is grey.
 
-The status bar first says "Validating exam, please wait…". It can then show "Backend error: SSL handshake failed: The certificate has expired", the same message that reports show. The examination is saved all the same. [The report does not generate](/troubleshooting/report-does-not-generate/)
+The status bar says "Validating exam, please wait…". If it then shows a message that starts with "Backend error", the examination is saved all the same.
 
 After a Free Recording, **Record** and **View** are active and the status bar says "Recording complete — exam saved".
 

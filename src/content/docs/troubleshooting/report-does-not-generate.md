@@ -21,7 +21,7 @@ After you click **Generate report**, Studio shows the outcome in the status bar 
 
 ### The same message right after a test
 
-When a guided test ends, the status bar on **Measure** can show the same "Backend error" message right after "Validating exam, please wait…". The examination is saved all the same: click **View** to open it. [When the test ends](/apps/studio/measurement-wizard/#when-the-test-ends)
+If the status bar on **Measure** shows the same "Backend error" message right after a guided test ends, the examination is saved all the same. Click **View** to open it. [When the test ends](/apps/studio/measurement-wizard/#when-the-test-ends)
 
 ## Try again
 

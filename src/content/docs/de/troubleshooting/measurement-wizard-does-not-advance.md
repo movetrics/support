@@ -5,9 +5,9 @@ sidebar:
   order: 9
 ---
 
-Nutzen Sie diese Seite, wenn ein Schritt unter **Measure** länger als erwartet stehen bleibt. Meist sind die Kraftmessplatten oder die Person noch nicht in dem Zustand, auf den der Schritt wartet.
+Nutzen Sie diese Seite, wenn ein Schritt unter **Measure** länger als erwartet stehen bleibt. Dann sind die Kraftmessplatten oder die Person noch nicht in dem Zustand, auf den der Schritt wartet.
 
-Schritte, in denen die Person stillstehen soll, können bis zu etwa 20 Sekunden dauern, bevor Studio weitergeht. Das ist normal.
+Ein Schritt, in dem die Person stillstehen soll, geht weiter, sobald der Messwert ruhig ist. Warten Sie und achten Sie darauf, dass die Person still bleibt.
 
 Achten Sie auf die Sicherheit der Person. Klicken Sie nicht immer wieder auf Schaltflächen, um den nächsten Schritt zu erzwingen.
 
@@ -15,16 +15,16 @@ Achten Sie auf die Sicherheit der Person. Klicken Sie nicht immer wieder auf Sch
 
 | Der Schritt zeigt | Er wartet auf |
 |---|---|
-| Schritt 1: „Please wait until the system has completed the tare measurement…“ | Leere Platten für etwa 3 Sekunden. Nehmen Sie alles von jeder Platte. |
+| Schritt 1: „Please wait until the system has completed the tare measurement…“ | Leere Platten, bis der Countdown in der Statusleiste endet. Nehmen Sie alles von jeder Platte. |
 | „…step onto the platform for the system to measure your weight.“ | Die Person steht still, beide Füße ganz auf den Platten. |
 | CMJ: „Ready for jump...“ | Die Person bleibt still. Danach zeigt Studio „Jump!“. |
 | Drop Jump: „Please step down from the platform and prepare for drop jump“ | Die Person ist von den Platten herunter. |
-| Drop Jump: „Jump!“ | Die Person landet auf den Platten. Studio wartet, so lange es dauert. |
+| Drop Jump: „Jump!“ | Die Person landet auf den Platten. Bis dahin bleibt Studio bei diesem Schritt. |
 | „…assume the squat position and keep still. Recording will start automatically.“ | Die Person hält die Hocke, ohne sich zu bewegen. |
 | „…sit down on the chair and place your feet on the platform.“ | Die Person sitzt, beide Füße auf den Platten. |
 | „…step onto the platform and stand still.“ | Die Person steht still. |
 | Free Recording: „…then press Record to start recording.“ | Auf Sie: Klicken Sie auf **Record**. |
-| Free Recording: „Recording in progress. Press Stop to finish.“ | Auf Sie: Klicken Sie auf **Stop**. Verdeckt das Subject Display die Schaltfläche, minimieren Sie es. |
+| Free Recording: „Recording in progress. Press Stop to finish.“ | Auf Sie: Klicken Sie auf **Stop**. Verdeckt das Subject Display die Schaltfläche, klicken Sie auf den Teil von **Stop** an seinem linken Rand oder minimieren Sie das Subject Display. |
 
 In einem geführten Test bleibt **Record** grau, weil Studio die Aufnahme selbst startet. Das ist normal. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
 

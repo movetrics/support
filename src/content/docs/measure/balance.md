@@ -1,6 +1,6 @@
 ---
 title: "Balance (quiet standing)"
-description: "Record quiet standing with one stance, eyes condition, footwear and duration, noted every time."
+description: "Record quiet standing with one stance, eyes condition and footwear, noted every time."
 sidebar:
   order: 6
 ---
@@ -14,7 +14,7 @@ On screen, Studio guides you through 4 steps and runs the recording itself, so *
 | Step | Studio says | The person |
 |---|---|---|
 | 1/4 | "Please wait until the system has completed the tare measurement…" | Stays off the plates. |
-| 2/4 | "Please step onto the platform and stand still." | Steps on in the agreed stance and stands still. Studio starts the recording once the standing is steady, which can take up to about 20 seconds. |
+| 2/4 | "Please step onto the platform and stand still." | Steps on in the agreed stance and stands still. Studio starts the recording as soon as the standing is steady. |
 | 3/4 | "Recording..." | Keeps standing still. Studio ends the recording by itself. |
 | 4/4 | "Exam finished." | Steps off when you say so. |
 
@@ -26,7 +26,7 @@ While Studio records, the test name in the header (1) flashes red and the clock 
 
 ## Before you start
 
-- Decide the stance, foot position, footwear, eyes open or closed, duration, and what support is allowed.
+- Decide the stance, foot position, footwear, eyes open or closed, and what support is allowed. Studio sets the length of the recording.
 - For eyes open, give the person a clear target to look at.
 - Place a spotter where they can help without touching a plate.
 - The plates are steady, empty and match the selected configuration.
@@ -45,7 +45,7 @@ While Studio records, the test name in the header (1) flashes red and the clock 
 7. At "Exam finished.", end the condition safely.
 8. Help the person off if needed.
 9. Click **View** in the **Exam recorder**. Check that the recording covers the steady part of the agreed condition.
-10. In the notes, record stance, footwear, eyes condition, duration, support, any interruption, and why you repeated a trial.
+10. In the notes, record stance, footwear, eyes condition, support, any interruption, and why you repeated a trial. **View** shows the duration itself.
 
 You should now see one saved balance trial with its condition noted and no unplanned change of stance, eyes or support.
 
