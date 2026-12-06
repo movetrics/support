@@ -1,24 +1,35 @@
 ---
 title: "FDT (Force Data Terminal)"
-description: "Die Anschlüsse, Tasten und Verbindungen des FDT, und wofür sie jeweils da sind."
+description: "Vorder- und Rückseite des FDT: Leuchte, Schalter, Taste und Anschlüsse, und wofür sie jeweils da sind."
 sidebar:
   order: 3
 ---
 
 Das FDT (Force Data Terminal) verbindet Ihre Kraftmessplatten, versorgt sie mit Strom, stellt alle Messwerte auf einen gemeinsamen Takt und sendet die Daten an Ihren Computer, Ihr Telefon oder Tablet. Es ist 27 × 21 × 14 cm groß, wiegt 1,75 kg und läuft mit seinem Akku oder dem 12-V-Netzteil.
 
-## Anschlüsse, Schalter und Taste
+## Vorderseite
+
+<img src="/img/fdt/fdt-front.jpg" alt="Vorderseite des FDT: oben links die Statusleuchte, oben rechts die Reset-Taste, in der Mitte der Anschluss Force Plate Input, unten drei Buchsen: Sync Out, Sync In 1 und Sync In 2." width="450" />
 
 | Teil | Wofür es da ist |
 |---|---|
-| **Ein/Aus-Schalter** | Ein Schalter mit zwei Stellungen, ein und aus. |
-| **RJ45 (Platten)** | Das Plattenkabel. Ein Anschluss für alle Platten: Daten und Strom über ein geschirmtes Kabel, bis 25 m. |
-| **USB-C** | Ihr Computer, Mac oder Android-Gerät: Daten, und Laden über das angeschlossene Gerät. |
-| **12-V-Buchse** | Das mitgelieferte 12-V-Netzteil, zum Laden und für lange Messungen. |
-| **Reset-Taste** | Startet das FDT neu. Einmaliges Drücken öffnet außerdem für zwei Minuten die Bluetooth-Kopplung für ein neues Telefon oder Tablet. [Bluetooth](/de/hardware/bluetooth/) |
-| **Sync In, Sync Out** | 3,5-mm-Buchsen für einen gemeinsamen Trigger mit anderen Laborgeräten (TTL, 3,3 V). [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
-| **Analogausgang (DB-25)** | 16 Analogausgänge, ±10 V, für Platte 1 und 2. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
-| **Micro-USB** | Ein Serviceanschluss für uns. Lassen Sie ihn frei. |
+| **Statusleuchte** (Status) | Leuchtet, solange das FDT eingeschaltet ist, und ist aus, wenn es aus ist. Andere Zustände zeigt sie nicht. |
+| **Reset-Taste** (oben rechts) | Startet das FDT neu. Einmaliges Drücken öffnet außerdem für zwei Minuten die Bluetooth-Kopplung für ein neues Telefon oder Tablet. Drücken Sie sie nie während eines Tests: Das beendet die Aufnahme. [Bluetooth](/de/hardware/bluetooth/) |
+| **Force Plate Input** | Das Plattenkabel zu Platte 1 (RJ45). Daten und Strom über ein geschirmtes Netzwerkkabel; mit 25 m getestet. |
+| **Sync Out, Sync In 1, Sync In 2** | 3,5-mm-Buchsen für einen gemeinsamen Trigger mit anderen Laborgeräten (TTL, 3,3 V). [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
+
+## Rückseite
+
+<img src="/img/fdt/fdt-back.jpg" alt="Rückseite des FDT: oben links der rote Ein/Aus-Schalter (Power), oben rechts der Anschluss Analog Out, links drei Anschlüsse mit den Aufschriften Wi-Fi, Service und PC / COM, unten rechts die Buchse Power Input (12 V) und ein QR-Code zu support.movetrics.com." width="450" />
+
+| Teil | Wofür es da ist |
+|---|---|
+| **Ein/Aus-Schalter** (Power) | Ein Schalter mit zwei Stellungen, ein (I) und aus (O). |
+| **Analog Out** (DB-25) | Analogausgänge, ±10 V, für Platte 1 und 2. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
+| **PC / COM** | Das USB-C-Kabel zu Ihrem Computer, Mac oder Android-Gerät: Daten, und Laden über das angeschlossene Gerät. |
+| **Power Input** (12 V) | Das mitgelieferte 12-V-Netzteil, zum Laden und für lange Messungen. |
+| **Wi-Fi** und **Service** | Für uns. Lassen Sie sie frei, außer wir bitten Sie darum. |
+| **QR-Code** | Öffnet diese Support-Website. |
 
 ## Verbindungen
 

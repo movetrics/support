@@ -82,7 +82,7 @@ Bürsten oder saugen Sie den Staub ab, dann ein kaum feuchtes Tuch mit milder Se
 In den Originalkartons oder einem gepolsterten Koffer, flach und gesichert. [Pflege, Reinigung, Lagerung und Transport](/de/hardware/care-cleaning-storage-transport/)
 
 ### Wo ist die Seriennummer?
-Auf dem Etikett jeder Platte und auf dem FDT. [Seriennummer finden](/de/hardware/serial-numbers/)
+Auf dem Etikett jeder Platte. Das FDT hat keine: Nennen Sie die Nummer einer Platte oder Ihre Bestellnummer. [Seriennummer finden](/de/hardware/serial-numbers/)
 
 ## FDT, Akku und Verbindungen
 

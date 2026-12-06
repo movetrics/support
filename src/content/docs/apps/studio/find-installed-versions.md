@@ -19,7 +19,7 @@ The Windows title bar shows the same version next to "Movetrics Studio".
 
 ## What else to send with a support request
 
-- The FDT's serial number, from its label. [Serial numbers](/hardware/serial-numbers/)
+- The serial numbers of the plates, from their labels (the FDT has none). [Serial numbers](/hardware/serial-numbers/)
 - The exact message, as shown in Studio's status bar or in a message window.
 - A screenshot. Cover the Subject's name before you send it.
 
