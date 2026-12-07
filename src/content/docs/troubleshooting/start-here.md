@@ -26,6 +26,7 @@ Most problems have one of five causes: the FDT is off or asleep, a second device
 | A big window with instructions covers Studio | [The Subject Display window](/apps/studio/subject-display/) |
 | Studio's 3D view is slow or blank | [3D view is slow or blank](/troubleshooting/3d-view-slow-or-blank/) |
 | The app closes or freezes | [The app closes or freezes](/troubleshooting/app-closes-or-freezes/) |
+| Cloud does not combine your camera system's C3D, or the result has warnings | [Add your plates to a camera system's C3D](/results/combine-with-camera-c3d/#if-cloud-refuses-the-take) |
 | Movetrics Cloud sign-in, upload or browser problems | [Movetrics Cloud problems](/troubleshooting/cloud-problems/) |
 
 Still stuck? [Contact support](/contact/) with the serial number, what you did, and what you see. A photo of the screen helps more than a description.
