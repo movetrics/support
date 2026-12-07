@@ -19,7 +19,7 @@ Die Windows-Titelleiste zeigt dieselbe Version neben „Movetrics Studio“.
 
 ## Was Sie außerdem mit einer Support-Anfrage senden
 
-- Die Seriennummer des FDT von seinem Etikett. [Seriennummern](/de/hardware/serial-numbers/)
+- Die Seriennummern der Platten von ihren Etiketten (das FDT hat keine). [Seriennummern](/de/hardware/serial-numbers/)
 - Die genaue Meldung, wie sie in der Statusleiste von Studio oder in einem Meldungsfenster steht.
 - Einen Screenshot. Decken Sie den Namen des Probanden ab, bevor Sie ihn senden.
 

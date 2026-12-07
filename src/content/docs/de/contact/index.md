@@ -19,7 +19,7 @@ Wir sind **täglich von 8:00 bis 18:00 Uhr** deutscher Zeit für Sie da und antw
 
 Schreiben Sie Folgendes in Ihre erste Nachricht, dann können wir meist ohne Rückfrage helfen:
 
-1. Die **Seriennummer** der betroffenen Kraftmessplatte oder des FDT (Force Data Terminal), oder ein Foto des Etiketts
+1. Die **Seriennummer** der betroffenen Kraftmessplatte oder ein Foto ihres Etiketts; beim FDT (Force Data Terminal) Ihre Bestellnummer
 2. **Was Sie gerade getan haben** und **was Sie sehen**, mit einem Foto oder Screenshot des Bildschirms
 3. **Welches Gerät und welche Software:** Smartphone, Tablet oder Computer, die App, Studio oder Cloud, und deren Versionen
 4. **Seit wann** es auftritt und ob sich etwas geändert hat: ein Umzug, ein Update, ein Sturz, ein neues Kabel

@@ -9,7 +9,7 @@ The FDT has two ways to work with other laboratory equipment.
 
 ## Sync In and Sync Out
 
-Two 3.5 mm mono jacks, TTL logic level, 3.3 V high. They share a trigger with the rest of your laboratory, for example motion capture, EMG or a camera system: Sync In takes a trigger from another system, Sync Out passes one on. How to line up recordings from several systems is explained step by step at [developers.movetrics.com: record with EMG and cameras](https://developers.movetrics.com/start/emg-and-cameras/).
+Three 3.5 mm jacks on the front of the FDT, labelled Sync Out, Sync In 1 and Sync In 2; TTL logic level, 3.3 V high. They share a trigger with the rest of your laboratory, for example motion capture, EMG or a camera system: Sync In takes a trigger from another system, Sync Out passes one on. How to line up recordings from several systems is explained step by step at [developers.movetrics.com: record with EMG and cameras](https://developers.movetrics.com/start/emg-and-cameras/).
 
 - Use shielded cables and connect only TTL-level signals. Higher voltages can damage the FDT and are not covered by the guarantee.
 - Check the other system's trigger level. If it needs 5 V, ask us first.

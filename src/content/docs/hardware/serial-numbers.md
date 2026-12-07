@@ -5,10 +5,10 @@ sidebar:
   order: 19
 ---
 
-Every plate and every FDT has a serial number on a label. We keep your calibration certificate, guarantee dates and TRU Check record under these numbers, so you never need a receipt to claim the guarantee.
+Every plate has a serial number on a label. We keep your calibration certificate, guarantee dates and TRU Check record under these numbers and your order, so you never need a receipt to claim the guarantee.
 
 - **Plates:** on the label on the plate, and on its calibration certificate.
-- **FDT:** on the label on the FDT. After each TRU Check, a sticker on the FDT also shows the next due date.
+- **FDT:** the FDT has no serial-number label. When you write to us about it, give the serial number of one of its plates, or your order or invoice number. After each TRU Check, a sticker on the FDT shows the next due date.
 - **Software:** the app, Studio and Cloud show the versions in use. [Find the installed versions](/apps/studio/find-installed-versions/)
 
-When you write to support, add the serial number of the part concerned, or a photo of its label.
+When you write to support, add the serial number of the plate concerned, or a photo of its label.

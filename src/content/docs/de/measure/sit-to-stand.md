@@ -7,6 +7,8 @@ sidebar:
 
 Die Person steht in einer durchgehenden Bewegung von einem Stuhl auf. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Die Movetrics-App und Movetrics Cloud verwenden dieselbe Reihenfolge: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
 
+Das geführte Aufstehen in der Movetrics-App ist ein anderer Test: fünfmal auf und ab, so schnell es sicher geht. Beides ist so vorgesehen; vergleichen Sie Ergebnisse nur innerhalb desselben Tests. [Geführte Tests in der App](/de/measure/guided-tests-in-the-app/)
+
 Verwenden Sie die Kachel **Sit-to-Stand**, eine Konfiguration mit den beiden Kraftmessplatten nebeneinander und denselben Aufbau für jeden Versuch, den Sie vergleichen möchten.
 
 Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please sit down on the chair and place your feet on the platform.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
