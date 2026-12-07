@@ -11,12 +11,12 @@ Ihre Daten gehören Ihnen. Messen, die Kernberechnungen und der Export von Rohda
 |---|---|---|
 | Movetrics Studio | CSV, C3D, PDF-Bericht | Wählen Sie in **View** eine oder mehrere Untersuchungen und klicken Sie auf **CSV** oder **C3D**; die Dateien landen in dem Ordner, den Sie wählen. Ein CSV-Export erzeugt eine `-channels.csv` mit den Werten und eine `-details.csv` mit den Angaben zur Untersuchung. Der Bericht hat eine eigene Speichern-Schaltfläche. [Exportieren, importieren und löschen in Studio](/de/apps/studio/export-import-delete/) |
 | Die Movetrics-App | CSV, Diagramm als PNG, alles als ZIP | Öffnen Sie die Aufnahme, wählen Sie **Aufnahme teilen** und dann **Daten als CSV**, **Diagramm als Bild (PNG)** oder **Alles als ZIP**. Unter **Team** teilt **Als CSV teilen** die Tabelle. |
-| Movetrics Cloud | Rohdaten und Ergebnisse, CSV und mehr | Öffnen Sie die Aufnahme und wählen Sie **Download**. |
+| Movetrics Cloud | Ergebnis als PDF, CSV mit jedem Kennwert, die Originaldatei, das Movetrics-Format, die C3D Ihres Kamerasystems mit den Platten | Öffnen Sie die Aufnahme, klicken Sie auf **Download** und wählen Sie **Result as PDF**, **Numbers as CSV**, **Original file** (genau wie hochgeladen), **Movetrics format** (das bereinigte Signal, Ereignisse und Ergebnisse, für andere Software) oder **With your camera's C3D**. [Platten in die C3D-Datei eines Kamerasystems einfügen](/de/results/combine-with-camera-c3d/) |
 
 ## Welches Format wofür
 
 - **CSV** öffnet sich in Excel, Numbers, Google Sheets, Python, MATLAB und R. Eine Spalte pro Kanal, eine Zeile pro Messwert, mit der Zeit.
-- **C3D** ist das Standardformat von Bewegungsanalyse-Software wie OpenSim und Visual3D.
+- **C3D** ist das Standardformat von Bewegungsanalyse-Software wie OpenSim und Visual3D. Wenn Sie zusätzlich Marker mit einem Kamerasystem aufnehmen, fügt Cloud Ihre Platten in dessen C3D ein. [Platten in die C3D-Datei eines Kamerasystems einfügen](/de/results/combine-with-camera-c3d/)
 - **PDF** ist ein Bericht, den Sie mit einer Person teilen. [Berichte und Dateien sicher teilen](/de/results/export-pdf-safely/)
 - **MP4** ist das Video, sofern Sie eines aufgenommen haben.
 

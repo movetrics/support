@@ -28,7 +28,7 @@ Each question below says which article waits on the answer.
 ### Apps and Cloud
 
 13. **App install.** Answered 4 Dec 2026 (Marius): by invitation only (Android beta now, Apple TestFlight next, app stores after). The site says "available by invitation, ask support", with no dates. **Change the install steps to the app stores when the apps are listed there.** *(apps/movetrics-app)*
-14. ~~**Button names.**~~ Answered 4 Dec 2026 from the Android app's labels and Marius: Home > Use USB-C / Use Bluetooth; zero automatic before streaming, Lab > Zero plates > Zero now; Share recording > Data as CSV / Chart as image (PNG) / Everything as ZIP; Team > Share as CSV; Studio exports with the CSV and C3D icons. "Change" in the app changes the session context, not the FDT (site fixed). Check again when the Apple apps ship. Cloud's labels still unchecked.
+14. ~~**Button names.**~~ Answered 4 Dec 2026 from the Android app's labels and Marius: Home > Use USB-C / Use Bluetooth; zero automatic before streaming, Lab > Zero plates > Zero now; Share recording > Data as CSV / Chart as image (PNG) / Everything as ZIP; Team > Share as CSV; Studio exports with the CSV and C3D icons. "Change" in the app changes the session context, not the FDT (site fixed). Check again when the Apple apps ship. Cloud's **Download** dialog labels checked 7 Dec 2026 from movetrics/cloud main (Result as PDF, Numbers as CSV, Original file, Movetrics format, With your camera's C3D); the rest of Cloud's labels still unchecked.
 15. ~~**Movetrics Play.**~~ Answered 4 Dec 2026 (Marius): a separate product, not included; games depend on the application and can be custom.
 16a. **Studio report service.** Which data does Studio send when it makes a report, to which service, and where is it processed? *(results/privacy-and-where-data-is-stored)* **Saad.**
 16b. **Sit to stand.** The app's guided test is five times up and down; the Studio protocol is one rise. Confirm both are right. *(measure/guided-tests-in-the-app, measure/sit-to-stand)* **Saad.**
@@ -56,6 +56,7 @@ Each question below says which article waits on the answer.
 17. ~~**Cloud names.**~~ Answered 4 Dec 2026 from movetrics/cloud main: Account > Members > Invite; Move to trash; Trash (30 days) > Put back / Delete now…; Download; Account > Delete your account > Delete… (typed confirmation + password); Download my account records. Workspace deletion only via support.
 18. ~~**Cloud plans and prices.**~~ Answered 4 Dec 2026 (Marius): no prices defined; Cloud is free in the beta. The site names no plans or prices. Update when prices exist.
 19. ~~**Data processing agreement.**~~ Answered 4 Dec 2026 (Marius): yes, we offer a DPA for Cloud; on request from support. **We still need the DPA document itself** (see B).
+19b. **Camera C3D in Cloud** (new 7 Dec 2026; Cloud Download > **With your camera's C3D**, merged 2 Dec). The article follows the dialog and the SDK's method. (a) Answered by Marius 7 Dec 2026: not yet tried with a real camera system, and the article may go live as it is; it tells labs to check their first file in their own software. Still open for **Marius or Saad**: (b) Does it work for a Studio export imported into Cloud, or only for recordings made live in Cloud or uploaded from the app? The site names only the last two. *(results/combine-with-camera-c3d)*
 
 ### Service and contact
 
