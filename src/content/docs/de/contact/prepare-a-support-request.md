@@ -9,7 +9,7 @@ Die Support-Anfragen, die am schnellsten gelöst werden, enthalten genug, um das
 
 ## Senden Sie
 
-- Die **Seriennummern** der betroffenen Kraftmessplatten und des FDT (Force Data Terminal), oder ein Foto der Etiketten.
+- Die **Seriennummern** der betroffenen Kraftmessplatten oder ein Foto der Etiketten. Das FDT (Force Data Terminal) hat keine: Nennen Sie Ihre Bestellnummer.
 - **Das Gerät und die Software:** zum Beispiel „iPad, Movetrics-App 1.x, über Bluetooth“ oder „Windows-11-Laptop, Movetrics Studio, über USB-C“. Die Versionen finden Sie im Info-Bildschirm der App oder in Studio unter Preferences.
 - **Was Sie getan haben**, Schritt für Schritt, und **was Sie erwartet haben**.
 - **Was stattdessen passiert ist**, mit einem Foto oder Screenshot des Bildschirms und dem genauen Wortlaut jeder Meldung.

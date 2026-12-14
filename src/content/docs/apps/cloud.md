@@ -14,6 +14,7 @@ Movetrics Cloud runs as a beta at [beta.movetrics.com](https://beta.movetrics.co
 - [Sign in](/apps/cloud-sign-in/): no password, a code by email
 - [Record live in the browser](/apps/cloud-live-capture/): FDT over USB in Chrome, Edge or Firefox
 - [Import files](/apps/cloud-import-files/): from Movetrics and from other force plates
+- [Check and correct a jump](/apps/cloud-check-a-jump/): checks beside every countermovement jump, start, take-off and landing by hand, updating older results
 - [Team, workspace and people](/apps/cloud-team-and-people/): invite colleagues, keep people apart
 - [AI explanations and your own AI](/apps/cloud-ai-and-mcp/): optional, and only with your consent
 - [Where your data is stored](/results/privacy-and-where-data-is-stored/)
