@@ -51,7 +51,7 @@ The analog values reach your system after a short delay that is the same in ever
 2. Read the time from the switch edge to the force onset. That is your delay.
 3. Enter it as an offset in your analysis, or shift the force channels by it. It holds for every recording as long as the stream rate and the filter stay the same.
 
-We do this check with you during setup. For millisecond work, ask us to set the analog outputs without the FDT's low-pass filter, and filter afterwards in your own software with a zero-lag filter. The FDT also sends the Sync In level with every frame's analog values, so a trigger edge travels the same path as the forces and the delay cancels. The numbers for each setting are on [movetrics.com: timing of the analog outputs](https://movetrics.com/connect-emg-motion-capture/).
+We do this check with you during setup. For millisecond work, ask us to set the analog outputs without the FDT's low-pass filter, and filter afterwards in your own software with a zero-lag filter. The numbers for each setting are on [movetrics.com: timing of the analog outputs](https://movetrics.com/connect-emg-motion-capture/).
 
 Ask us for the connector's pin assignment at [support@movetrics.com](mailto:support@movetrics.com). The full technical description is at [developers.movetrics.com: analog outputs](https://developers.movetrics.com/reference/23-analog-outputs/).
 

@@ -51,7 +51,7 @@ Die Analogwerte erreichen Ihr System mit einer kurzen Verzögerung, die bei glei
 2. Lesen Sie die Zeit von der Schalterflanke bis zum Kraftanstieg ab. Das ist Ihre Verzögerung.
 3. Tragen Sie sie als Versatz in Ihrer Auswertung ein, oder verschieben Sie die Kraftkanäle um diesen Wert. Er gilt für jede Aufnahme, solange Übertragungsrate und Filter gleich bleiben.
 
-Diese Prüfung machen wir bei der Einrichtung mit Ihnen. Für Arbeit auf die Millisekunde bitten Sie uns, die Analogausgänge ohne den Tiefpassfilter des FDT einzustellen, und filtern Sie danach in Ihrer eigenen Software mit einem phasenfreien Filter. Das FDT sendet außerdem den Pegel von Sync In mit den Analogwerten jedes Frames, sodass eine Triggerflanke denselben Weg nimmt wie die Kräfte und sich die Verzögerung aufhebt. Die Werte für jede Einstellung finden Sie unter [movetrics.com: Timing der Analogausgänge](https://movetrics.com/de/emg-motion-capture-verbinden/).
+Diese Prüfung machen wir bei der Einrichtung mit Ihnen. Für Arbeit auf die Millisekunde bitten Sie uns, die Analogausgänge ohne den Tiefpassfilter des FDT einzustellen, und filtern Sie danach in Ihrer eigenen Software mit einem phasenfreien Filter. Die Werte für jede Einstellung finden Sie unter [movetrics.com: Timing der Analogausgänge](https://movetrics.com/de/emg-motion-capture-verbinden/).
 
 Die Pinbelegung des Steckers erhalten Sie auf Anfrage unter [support@movetrics.com](mailto:support@movetrics.com). Die vollständige technische Beschreibung finden Sie unter [developers.movetrics.com: analog outputs](https://developers.movetrics.com/reference/23-analog-outputs/).
 
