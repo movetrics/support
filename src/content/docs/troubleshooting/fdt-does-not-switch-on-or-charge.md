@@ -17,4 +17,4 @@ The battery is running low. When it is very low, streaming is no longer reliable
 
 ## Still dark
 
-Do not open the FDT. Write to [support@movetrics.com](mailto:support@movetrics.com) with its serial number. The FDT is covered for two years from delivery, and its battery for 12 months. [Guarantee](/service/guarantee/)
+Do not open the FDT. Write to [support@movetrics.com](mailto:support@movetrics.com) with your order number. The FDT is covered for two years from delivery, and its battery for 12 months. [Guarantee](/service/guarantee/)

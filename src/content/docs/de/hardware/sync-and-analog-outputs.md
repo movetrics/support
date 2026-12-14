@@ -9,7 +9,7 @@ Das FDT (Force Data Terminal) bietet zwei Wege, mit anderen Laborgeräten zusamm
 
 ## Sync In und Sync Out
 
-Zwei 3,5-mm-Monobuchsen, TTL-Logikpegel, 3,3 V High. Sie teilen einen Trigger mit dem Rest Ihres Labors, zum Beispiel Motion Capture, EMG oder einem Kamerasystem: Sync In nimmt einen Trigger von einem anderen System an, Sync Out gibt einen weiter. Wie Sie Aufnahmen aus mehreren Systemen zeitlich abgleichen, wird Schritt für Schritt unter [developers.movetrics.com: record with EMG and cameras](https://developers.movetrics.com/start/emg-and-cameras/) erklärt.
+Drei 3,5-mm-Buchsen auf der Vorderseite des FDT, beschriftet mit Sync Out, Sync In 1 und Sync In 2; TTL-Logikpegel, 3,3 V High. Sie teilen einen Trigger mit dem Rest Ihres Labors, zum Beispiel Motion Capture, EMG oder einem Kamerasystem: Sync In nimmt einen Trigger von einem anderen System an, Sync Out gibt einen weiter. Wie Sie Aufnahmen aus mehreren Systemen zeitlich abgleichen, wird Schritt für Schritt unter [developers.movetrics.com: record with EMG and cameras](https://developers.movetrics.com/start/emg-and-cameras/) erklärt.
 
 - Verwenden Sie geschirmte Kabel und schließen Sie nur Signale mit TTL-Pegel an. Höhere Spannungen können das FDT beschädigen und sind nicht durch die Garantie abgedeckt.
 - Prüfen Sie den Triggerpegel des anderen Systems. Braucht es 5 V, fragen Sie uns vorher.

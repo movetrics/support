@@ -82,7 +82,7 @@ Brush or vacuum the dust off, then a cloth that is barely damp with mild soap; t
 In the original cartons or a padded case, flat and secured. [Transport](/hardware/care-cleaning-storage-transport/)
 
 ### Where is the serial number?
-On the label on each plate and on the FDT. [Find the serial number](/hardware/serial-numbers/)
+On the label on each plate. The FDT has none: give a plate's number or your order number. [Find the serial number](/hardware/serial-numbers/)
 
 ## FDT, battery and connections
 

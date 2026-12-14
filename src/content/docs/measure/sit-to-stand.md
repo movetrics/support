@@ -7,6 +7,8 @@ sidebar:
 
 The person stands up from a chair in one continuous movement. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
 
+The guided sit to stand in the Movetrics app is a different test: five times up and down, as fast as safely possible. Both are as intended; compare results only within the same test. [Guided tests in the app](/measure/guided-tests-in-the-app/)
+
 Use the **Sit-to-Stand** tile, a configuration with the two plates side by side, and the same setup for every trial you want to compare.
 
 On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 says "Please sit down on the chair and place your feet on the platform." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)

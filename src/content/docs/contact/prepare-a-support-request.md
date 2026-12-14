@@ -9,7 +9,7 @@ The fastest support requests contain enough to reproduce the problem without a r
 
 ## Send
 
-- **Serial numbers** of the plates and FDT concerned, or a photo of the labels.
+- **Serial numbers** of the plates concerned, or a photo of the labels. The FDT has none: give your order number.
 - **The device and software:** for example "iPad, Movetrics app 1.x, over Bluetooth" or "Windows 11 laptop, Movetrics Studio, over USB-C". Versions are in the app's About screen or Studio's Preferences.
 - **What you did**, step by step, and **what you expected**.
 - **What happened instead**, with a photo or screenshot of the screen and the exact wording of any message.
