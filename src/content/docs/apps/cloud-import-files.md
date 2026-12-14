@@ -13,8 +13,16 @@ Movetrics Cloud reads recordings from Movetrics and from most other force plates
 
 1. Open Movetrics Cloud and choose **Import** (or drag files onto the page).
 2. Pick one or more files.
-3. Check what Cloud recognised: the plates, the channels, the units and the sampling rate. Correct anything it could not tell from the file.
+3. Check what Cloud recognised: the plates, the channels, the units and the sampling rate. Cloud settles axes and signs from the forces when only one reading makes physical sense, and asks you only what the file cannot tell. It recommends the right answer where it can; choose that one unless you know better.
 4. Assign the recording to a person and a test.
+
+Cloud recognises the exports of several other makers' force plate software and reads their plates, sides and centre of pressure. On the **Graphs** tab, two-plate files show each foot where the file says which plate was left and which was right, and **Plate 1** and **Plate 2** where it does not.
+
+## If a file has damaged rows
+
+Some exports move characters across the commas, so a few rows no longer read. Where the file carries its own total (for example a total force beside the left and right columns), Cloud puts each damaged row back only if exactly one reading matches that total. Rows it cannot check are left out, and the **Graphs** tab says how many were repaired and why any gaps remain.
+
+If a file from another maker showed no result, gaps, or no pressure point after an earlier import, upload it again: Cloud now reads it better.
 
 ## If a file is refused
 
@@ -24,3 +32,5 @@ Movetrics Cloud reads recordings from Movetrics and from most other force plates
 ## From the Movetrics app and Studio
 
 In the Movetrics app, upload recordings to Cloud when you choose. From Movetrics Studio, export CSV or C3D and import the files here.
+
+Once a jump is imported, see [Check and correct a jump in Cloud](/apps/cloud-check-a-jump/).

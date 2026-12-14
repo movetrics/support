@@ -16,7 +16,7 @@ Das FDT (Force Data Terminal) verbindet Ihre Kraftmessplatten, versorgt sie mit 
 | **Statusleuchte** (Status) | Leuchtet, solange das FDT eingeschaltet ist, und ist aus, wenn es aus ist. Andere Zustände zeigt sie nicht. |
 | **Reset-Taste** (oben rechts) | Startet das FDT neu. Einmaliges Drücken öffnet außerdem für zwei Minuten die Bluetooth-Kopplung für ein neues Telefon oder Tablet. Drücken Sie sie nie während eines Tests: Das beendet die Aufnahme. [Bluetooth](/de/hardware/bluetooth/) |
 | **Force Plate Input** | Das Plattenkabel zu Platte 1 (RJ45). Daten und Strom über ein geschirmtes Netzwerkkabel; mit 25 m getestet. |
-| **Sync Out, Sync In 1, Sync In 2** | 3,5-mm-Buchsen für einen gemeinsamen Trigger mit anderen Laborgeräten (TTL, 3,3 V). [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
+| **Sync Out, Sync In 1, Sync In 2** | 3,5-mm-Buchsen für einen gemeinsamen Trigger mit anderen Laborgeräten: Sync In nimmt Logikpegel von 0 bis 5 V an (TTL), Sync Out gibt ihn mit 3,3 V weiter. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
 
 ## Rückseite
 

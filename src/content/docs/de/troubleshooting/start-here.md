@@ -27,6 +27,8 @@ Die meisten Probleme haben eine von fünf Ursachen: Das FDT (Force Data Terminal
 | Die 3D-Ansicht in Studio ist langsam oder leer | [Die 3D-Ansicht ist langsam oder leer](/de/troubleshooting/3d-view-slow-or-blank/) |
 | Die App schließt sich oder friert ein | [Die App schließt sich oder friert ein](/de/troubleshooting/app-closes-or-freezes/) |
 | Cloud führt die C3D Ihres Kamerasystems nicht zusammen, oder das Ergebnis hat Warnungen | [Platten in die C3D-Datei eines Kamerasystems einfügen](/de/results/combine-with-camera-c3d/#wenn-cloud-den-durchgang-ablehnt) |
+| Cloud zeigt **Look** neben einem Sprung, oder Absprung oder Landung liegen an der falschen Stelle | [Einen Sprung in Cloud prüfen und korrigieren](/de/apps/cloud-check-a-jump/) |
+| Cloud meldet "Movetrics measures this better now." | [Ältere Ergebnisse aktualisieren](/de/apps/cloud-check-a-jump/#ältere-ergebnisse-aktualisieren) |
 | Probleme bei Anmeldung, Upload oder im Browser mit Movetrics Cloud | [Probleme mit Movetrics Cloud](/de/troubleshooting/cloud-problems/) |
 
 Kommen Sie nicht weiter? [Wenden Sie sich an den Support](/de/contact/) und nennen Sie die Seriennummer, was Sie getan haben und was Sie sehen. Ein Foto des Bildschirms hilft mehr als eine Beschreibung.

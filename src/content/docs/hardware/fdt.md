@@ -16,7 +16,7 @@ The FDT connects your plates, powers them, puts every sample on one clock and se
 | **Status light** | On while the FDT is switched on, off when it is off. It shows no other states. |
 | **Reset button** (top right) | Restarts the FDT. One press also opens Bluetooth pairing for a new phone or tablet for two minutes. Never press it during a test: it ends the recording. [Bluetooth](/hardware/bluetooth/) |
 | **Force Plate Input** | The plate cable to plate 1 (RJ45). Data and power on one shielded network cable; tested with 25 m. |
-| **Sync Out, Sync In 1, Sync In 2** | 3.5 mm jacks for a trigger shared with other laboratory equipment (TTL, 3.3 V). [Sync and analog outputs](/hardware/sync-and-analog-outputs/) |
+| **Sync Out, Sync In 1, Sync In 2** | 3.5 mm jacks for a trigger shared with other laboratory equipment: Sync In takes 0 to 5 V logic (TTL), Sync Out passes it on at 3.3 V. [Sync and analog outputs](/hardware/sync-and-analog-outputs/) |
 
 ## Back
 
