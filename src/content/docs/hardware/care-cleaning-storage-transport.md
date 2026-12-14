@@ -44,4 +44,4 @@ The plate top is steel with a textile-based anti-slip covering stuck on top. The
 
 ## Wear parts
 
-Cables, feet, the anti-slip covering and cases wear with use. We replace them at list price. [Spare parts and wear parts](/service/spare-and-wear-parts/)
+Cables, the anti-slip covering and cases wear with use. We replace them at list price. [Spare parts and wear parts](/service/spare-and-wear-parts/)

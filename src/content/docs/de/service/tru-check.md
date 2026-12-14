@@ -10,12 +10,12 @@ Der Movetrics TRU Check (Tested, Recalibrated, Upheld) ist die zweijährliche Wa
 ## Was er umfasst
 
 - Kalibrierung jeder Platte
-- Inspektion der Platten, des FDT (Force Data Terminal), der Kabel und der Füße
+- Inspektion der Platten, des FDT (Force Data Terminal) und der Kabel
 - Ein Firmware-Update
 - Ein Zertifikat mit den gemessenen Werten, unter Ihren Seriennummern
 - Ein Aufkleber auf dem FDT mit dem nächsten Fälligkeitsdatum
 
-Verschlissene Verschleißteile (Kabel, Füße, Rutschschutz, Koffer, der Akku des FDT) werden zum Listenpreis ersetzt, nur mit Ihrer Zustimmung.
+Verschlissene Verschleißteile (Kabel, Rutschschutz, Koffer, der Akku des FDT) werden zum Listenpreis ersetzt, nur mit Ihrer Zustimmung.
 
 ## Wann er fällig ist
 

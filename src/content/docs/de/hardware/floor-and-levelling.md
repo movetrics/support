@@ -17,7 +17,7 @@ Teppich, Turnmatten, Schaumstoff, Gummifliesen, federnde Holzböden mit Unterkon
 
 ## Muss ich die Platten nivellieren?
 
-Die Platten haben keine verstellbaren Füße und brauchen auf einem normalen ebenen Boden keine Wasserwaage: **Nullen Sie sie dort, wo sie stehen**, dann ist der Leerwert berücksichtigt. Wichtig ist, dass:
+Die Platten haben keine Füße zum Verstellen und brauchen auf einem normalen ebenen Boden keine Wasserwaage: **Nullen Sie sie dort, wo sie stehen**, dann ist der Leerwert berücksichtigt. Wichtig ist, dass:
 
 - die Platte **fest** auf dem Boden **aufliegt** und **nicht kippelt** (drücken Sie auf jede Ecke),
 - der Boden **eben** ist und kein sichtbares Gefälle hat, und

@@ -10,12 +10,12 @@ The Movetrics TRU Check (Tested, Recalibrated, Upheld) is the two-yearly service
 ## What it includes
 
 - Calibration of every plate
-- Inspection of the plates, the FDT, the cables and the feet
+- Inspection of the plates, the FDT and the cables
 - A firmware update
 - A certificate with the measured values, under your serial numbers
 - A sticker on the FDT with the next due date
 
-Worn wear parts (cables, feet, anti-slip covering, cases, the FDT's battery) are replaced at list price, only with your consent.
+Worn wear parts (cables, anti-slip covering, cases, the FDT's battery) are replaced at list price, only with your consent.
 
 ## When it is due
 

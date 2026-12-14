@@ -17,7 +17,7 @@ Carpet, gym mats, foam, rubber tiles, raised wooden floors that bounce, and anyt
 
 ## Do I need to level the plates?
 
-The plates have no adjustable feet and need no spirit level on a normal flat floor: **zero them where they stand** and the empty reading is taken care of. What matters is that:
+The plates have no feet to adjust and need no spirit level on a normal flat floor: **zero them where they stand** and the empty reading is taken care of. What matters is that:
 
 - the plate **sits firmly** on the floor and **does not rock** (press each corner),
 - the floor is **flat**, not sloping visibly, and

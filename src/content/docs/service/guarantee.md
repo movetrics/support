@@ -23,7 +23,7 @@ For at least 10 years after delivery, we repair an FDT at our prices or offer a 
 
 ## What is not covered
 
-- **Wear parts:** cables, feet, the anti-slip covering, cases, and the FDT's battery after 12 months.
+- **Wear parts:** cables, the anti-slip covering, cases, and the FDT's battery after 12 months.
 - **Damage** from loads above the product sheet, impacts, dropped objects or falls of the equipment; liquids, outdoor use, or temperature or humidity outside the product sheet; wrong voltages or signals at the connectors; opening, repair or modification by anyone other than us or an authorised partner; transport without suitable packaging.
 - **Cosmetic changes**, and the slow change of calibration over time, which the TRU Check corrects.
 - **Software** other than the firmware, and Movetrics Cloud.
