@@ -23,7 +23,7 @@ Mindestens 10 Jahre nach Lieferung reparieren wir ein FDT zu unseren Preisen ode
 
 ## Was nicht abgedeckt ist
 
-- **Verschleißteile:** Kabel, Füße, Rutschschutz, Koffer und der Akku des FDT nach 12 Monaten.
+- **Verschleißteile:** Kabel, Rutschschutz, Koffer und der Akku des FDT nach 12 Monaten.
 - **Schäden** durch Lasten über dem Produktblatt, Stöße, herabfallende Gegenstände oder Stürze der Geräte; durch Flüssigkeiten, Verwendung im Freien oder Temperatur oder Luftfeuchtigkeit außerhalb des Produktblatts; durch falsche Spannungen oder Signale an den Anschlüssen; durch Öffnen, Reparatur oder Veränderung durch andere als uns oder einen autorisierten Partner; durch Transport ohne geeignete Verpackung.
 - **Optische Veränderungen** sowie die langsame Veränderung der Kalibrierung über die Zeit, die der TRU Check korrigiert.
 - **Software** außer der Firmware, sowie Movetrics Cloud.

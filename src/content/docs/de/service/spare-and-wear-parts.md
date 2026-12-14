@@ -1,11 +1,11 @@
 ---
 title: "Ersatz- und Verschleißteile"
-description: "Kabel, Füße, Rutschschutz, Koffer und der Akku des FDT: was verschleißt, und wie Sie Ersatz bestellen."
+description: "Kabel, Rutschschutz, Koffer und der Akku des FDT: was verschleißt, und wie Sie Ersatz bestellen."
 sidebar:
   order: 6
 ---
 
-Einige Teile verschleißen durch die Nutzung und sind nach ihrer eigenen Frist nicht von der Garantie abgedeckt: Kabel, Füße, Rutschschutz, Koffer und der Akku des FDT (Force Data Terminal) nach 12 Monaten. Wir liefern sie zum Listenpreis. Beim TRU Check ersetzen wir verschlissene Teile nur mit Ihrer Zustimmung.
+Einige Teile verschleißen durch die Nutzung und sind nach ihrer eigenen Frist nicht von der Garantie abgedeckt: Kabel, Rutschschutz, Koffer und der Akku des FDT (Force Data Terminal) nach 12 Monaten. Wir liefern sie zum Listenpreis. Beim TRU Check ersetzen wir verschlissene Teile nur mit Ihrer Zustimmung.
 
 | Teil | Hinweise |
 |---|---|

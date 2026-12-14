@@ -44,4 +44,4 @@ Die Oberseite der Kraftmessplatte besteht aus Stahl mit einem aufgeklebten Antir
 
 ## Verschleißteile
 
-Kabel, Füße, der Antirutschbelag und Koffer nutzen sich im Gebrauch ab. Wir ersetzen sie zum Listenpreis. [Ersatz- und Verschleißteile](/de/service/spare-and-wear-parts/)
+Kabel, der Antirutschbelag und Koffer nutzen sich im Gebrauch ab. Wir ersetzen sie zum Listenpreis. [Ersatz- und Verschleißteile](/de/service/spare-and-wear-parts/)

@@ -1,11 +1,11 @@
 ---
 title: "Spare and wear parts"
-description: "Cables, feet, anti-slip covering, cases and the FDT battery: what wears, and how to order replacements."
+description: "Cables, anti-slip covering, cases and the FDT battery: what wears, and how to order replacements."
 sidebar:
   order: 6
 ---
 
-Some parts wear with use and are not covered by the guarantee after their own period: cables, feet, the anti-slip covering, cases, and the FDT's battery after 12 months. We supply them at list price. At a TRU Check we replace worn parts only with your consent.
+Some parts wear with use and are not covered by the guarantee after their own period: cables, the anti-slip covering, cases, and the FDT's battery after 12 months. We supply them at list price. At a TRU Check we replace worn parts only with your consent.
 
 | Part | Notes |
 |---|---|
