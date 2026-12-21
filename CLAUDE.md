@@ -10,7 +10,8 @@ Help site for Movetrics users at support.movetrics.com. Readers are coaches, phy
 - One article per Markdown file under `src/content/docs/<section>/`; the sidebar autogenerates per folder, ordered by `sidebar.order`. See README.md.
 - German pages live in `src/content/docs/de/<same path>` and follow TRANSLATION.md (glossary, labels, links). Every English change gets its German counterpart.
 - Old WordPress URLs (until 22 Nov 2026) redirect in `public/_redirects`. Never delete a line there.
-- Before every push: `npm run build && npm run check` (0 broken links).
+- Before every push: `npm run build && npm run check && npm test` (0 broken links, connector tests pass).
+- AI connector `/mcp`: see README. A new article needs a line in `connector/keywords.json`; a customer question that found the wrong article goes into `connector/questions.json`.
 
 ## Content rules (these override anything else)
 
@@ -27,4 +28,4 @@ Help site for Movetrics users at support.movetrics.com. Readers are coaches, phy
 1. Read TODO.md and the project's new decisions (memory, threads, movetrics.com changes, app and firmware releases).
 2. Update affected articles; answer TODO items that now have confirmed facts and remove them from TODO.md.
 3. Add articles for new questions customers asked support (one file each) and list new problems in `troubleshooting/start-here.md`.
-4. `npm run build && npm run check`, then a branch + draft PR (Cloudflare posts a preview link); merge to `main` only with Marius's OK.
+4. `npm run build && npm run check && npm test`, then a branch + draft PR (Cloudflare posts a preview link); merge to `main` only with Marius's OK.

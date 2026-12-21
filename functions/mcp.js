@@ -1,282 +1,460 @@
 // Movetrics Support MCP connector: https://support.movetrics.com/mcp
 //
-// A read-only, public Model Context Protocol server (Streamable HTTP, JSON responses, no sessions, no auth).
-// It searches and returns the support articles that scripts/ai-export.mjs writes to /ai/articles.json at build time,
-// so the connector always matches the published site. Tools follow the `search` / `fetch` shape that ChatGPT
-// connectors expect and that Claude uses as is.
+// A read-only, public Model Context Protocol server (Streamable HTTP, JSON responses, no sessions, no sign-in).
+// It searches and returns the support articles that scripts/ai-export.mjs writes to /ai/ at build time, so the
+// connector always matches the published site. `search` and `fetch` have the shape ChatGPT expects of a connector.
+//
+// It speaks both generations of the protocol on one address: the handshake versions (up to 2025-11-25) and the
+// stateless version 2026-07-28, where every request names its version in _meta and in the HTTP headers.
+// Nothing is logged or stored. Search: connector/search.mjs. Tests: `npm test`.
+import { search, prepare, near } from '../connector/search.mjs';
+import { SITE, CONTACT } from '../connector/facts.mjs';
 
-const SERVER = { name: 'movetrics-support', title: 'Movetrics Support', version: '1.0.0' };
-const PROTOCOLS = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
-const RATE_LIMIT = 120; // requests per minute per IP and isolate; the content is public, this only stops floods
+const SERVER = {
+  name: 'movetrics-support',
+  title: 'Movetrics Support',
+  version: '2.0.0',
+  description: 'Official help for Movetrics force plates, the FDT, the apps and Movetrics Cloud.',
+  websiteUrl: SITE,
+  icons: [
+    { src: `${SITE}/favicon.svg`, mimeType: 'image/svg+xml', sizes: ['any'] },
+    { src: `${SITE}/apple-touch-icon.png`, mimeType: 'image/png', sizes: ['180x180'] },
+  ],
+};
+const LEGACY = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
+const MODERN = ['2026-07-28'];
+const VERSIONS = [...MODERN, ...LEGACY];
+const CAPABILITIES = { tools: {} };
+const LIST_TTL = 3600000; // clients may keep the tool list for an hour
 
-const INSTRUCTIONS = `You can search and read the Movetrics support site (support.movetrics.com): force plates (F1-3D, F1-3D S), the FDT (Force Data Terminal), the Movetrics app, Movetrics Studio, Movetrics Cloud, measurements, results, troubleshooting, guarantee, orders and contact.
-- Use \`search\` with a few English or German keywords (translate the user's question if needed), then \`fetch\` the best article before answering.
-- Answer in the user's language, from the article text, and give the article URL.
-- If the articles do not answer the question, say so and point to support: support@movetrics.com, WhatsApp +49 15678 616 529, every day 8:00 to 18:00 German time. Do not guess numbers, features or prices.
-- Movetrics systems measure forces and moments, calculate metrics and display them. They are not medical devices: do not diagnose, interpret results medically or give treatment advice.
-- For the guarantee and the terms, the legal texts on movetrics.com are binding.`;
+const MAX_BODY = 64 * 1024;
+const MAX_BATCH = 20;
+// Per IP address, minute and isolate; it only stops floods. It is high on purpose: everyone who uses Claude or ChatGPT
+// reaches us from the few addresses of Anthropic and OpenAI, so a low limit would lock out customers together.
+const RATE_LIMIT = 1200;
+
+// Some clients cut instructions after 2,000 characters: keep it shorter (tested).
+const INSTRUCTIONS = `Official support knowledge of Movetrics: force plates (F1-3D, F1-3D S), the FDT (Force Data Terminal, the box the plates plug into), the Movetrics app (phone, tablet, Mac), Movetrics Studio (Windows), Movetrics Cloud (browser), measuring, results, troubleshooting, guarantee, orders. It cannot see the user's recordings or account.
+
+How to help well:
+- Search before you answer, with English or German keywords or the exact on-screen message. Search again with other words if the results do not fit. Fetch the article before you give steps, numbers or terms.
+- If the fix depends on the device, the app or USB-C versus Bluetooth and the user has not said, ask that one question.
+- Answer in the user's language: the answer first, then short numbered steps, the likeliest fix first. Keep button names as the article writes them. Link the article.
+- Use only what the articles say. If they do not answer it, say so. Never guess numbers, prices, dates or features.
+- If the steps did not help, something is damaged, or the user wants a person: call get_support_contact and offer to write the message for them, with what they already told you.
+
+Limits:
+- Movetrics systems measure, calculate and display. They are not medical devices. Do not diagnose, judge a result as normal or abnormal, or advise treatment or training; that is the practitioner's decision.
+- If equipment is hot, smells, is wet, swollen or damaged: first tell them to stop using it and unplug it, then how to reach support.
+- Users should not share names or health data of the people they measure; codes are enough.
+- Terms and guarantee: the legal texts on movetrics.com are binding. Prices: movetrics.com/prices. Programming and data formats: developers.movetrics.com.`;
+
+const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
+const LANGUAGE = { type: 'string', enum: ['en', 'de'] };
+const str = (description) => ({ type: 'string', description });
 
 const TOOLS = [
   {
     name: 'search',
-    title: 'Search Movetrics support articles',
+    title: 'Search Movetrics support',
     description:
-      'Search the Movetrics support articles (English and German). Returns matching articles with id, title, URL and a short snippet. Use English or German keywords, e.g. "bluetooth pairing", "zero plates", "battery charge", "export CSV", "Garantie". Then call fetch with an id to read the article.',
+      'Search the Movetrics support articles. Returns up to 6 articles, best first, each with its id, title, link and the passage that matches. Works with a short question, keywords or the exact text of an error message, in English or German; translate other languages to English first. Examples: "tablet does not find the FDT", "battery life", "SSL handshake failed", "Platten nullen". Read an article in full with fetch.',
     inputSchema: {
       type: 'object',
       properties: {
-        query: { type: 'string', description: 'Keywords or a short question.' },
-        language: { type: 'string', enum: ['en', 'de'], description: 'Optional: only English (en) or German (de) articles. Omit to search both.' },
+        query: str('A short question, keywords, or the exact on-screen message, in English or German.'),
+        language: { ...LANGUAGE, description: 'Language of the articles to return. Leave out to follow the language of the query; use "en" for users of any language other than German.' },
       },
       required: ['query'],
     },
-    annotations: { readOnlyHint: true, openWorldHint: false, title: 'Search Movetrics support articles' },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        results: {
+          type: 'array',
+          items: {
+            type: 'object',
+            properties: {
+              id: str('Article id for fetch.'),
+              title: str('Article title.'),
+              url: str('Link to the matching part of the article.'),
+              text: str('What the article covers, and the passage that matches.'),
+              language: str('en or de.'),
+              section: str('Section of the support site.'),
+            },
+            required: ['id', 'title', 'url', 'text'],
+          },
+        },
+        note: str('Only when nothing was found: what to try next.'),
+      },
+      required: ['results'],
+    },
   },
   {
     name: 'fetch',
     title: 'Read a Movetrics support article',
     description:
-      'Return the full text (Markdown) of one Movetrics support article, by the id from search (e.g. "hardware/bluetooth" or "de/hardware/bluetooth") or by its URL on support.movetrics.com.',
+      'Return the full text (Markdown) of one Movetrics support article: steps, numbers, limits and links. Accepts the id from search (e.g. "hardware/bluetooth", German "de/hardware/bluetooth") or any article link on support.movetrics.com, such as the links inside an article.',
     inputSchema: {
       type: 'object',
-      properties: { id: { type: 'string', description: 'Article id from search, or the article URL.' } },
+      properties: { id: str('Article id from search, or an article link on support.movetrics.com.') },
       required: ['id'],
     },
-    annotations: { readOnlyHint: true, openWorldHint: false, title: 'Read a Movetrics support article' },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        id: str('Article id.'),
+        title: str('Article title.'),
+        text: str('Full article in Markdown.'),
+        url: str('Link to the article.'),
+        metadata: {
+          type: 'object',
+          properties: {
+            language: str('en or de.'),
+            section: str('Section of the support site.'),
+            other_language_id: str('Id of the same article in the other language.'),
+          },
+        },
+      },
+      required: ['id', 'title', 'text', 'url'],
+    },
   },
   {
     name: 'list_articles',
-    title: 'List all Movetrics support articles',
-    description: 'List every support article by section, with id, title and one-line description. Useful to browse what exists.',
+    title: 'List Movetrics support articles',
+    description:
+      'List every Movetrics support article by section, with id, title and one line on what it covers. For an overview of the topics; to answer a question, search is faster.',
     inputSchema: {
       type: 'object',
-      properties: { language: { type: 'string', enum: ['en', 'de'], description: 'en (default) or de.' } },
+      properties: { language: { ...LANGUAGE, description: 'en (default) or de.' } },
     },
-    annotations: { readOnlyHint: true, openWorldHint: false, title: 'List all Movetrics support articles' },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        language: str('en or de.'),
+        sections: {
+          type: 'object',
+          description: 'Section name to its articles.',
+          additionalProperties: {
+            type: 'array',
+            items: { type: 'object', properties: { id: { type: 'string' }, title: { type: 'string' }, description: { type: 'string' } }, required: ['id', 'title'] },
+          },
+        },
+      },
+      required: ['language', 'sections'],
+    },
   },
-];
+  {
+    name: 'get_support_contact',
+    title: 'Get Movetrics support contact',
+    description:
+      'How to reach a person at Movetrics support: email, phone, WhatsApp, opening hours and whether they are open right now, the languages they speak, and what a message should contain so that they can help without asking back. Sends nothing.',
+    inputSchema: { type: 'object', properties: {} },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        email: { type: 'string' },
+        phone: { type: 'string' },
+        whatsapp: str('Opens a WhatsApp chat. Append ?text= and the URL-encoded message to fill it in.'),
+        hours: { type: 'string' },
+        open_now: { type: 'boolean' },
+        time_in_germany: { type: 'string' },
+        answer_time: { type: 'string' },
+        languages: { type: 'array', items: { type: 'string' } },
+        include_in_message: { type: 'array', items: { type: 'string' } },
+        leave_out: { type: 'array', items: { type: 'string' } },
+        sales: str('For questions before buying.'),
+        url: { type: 'string' },
+      },
+      required: ['email', 'phone', 'whatsapp', 'hours', 'open_now', 'url'],
+    },
+  },
+].map((t) => ({ ...t, annotations: { title: t.title, ...READ_ONLY } }));
 
+// Any website may call this server: it is public, read-only, and has no sign-in or cookies to protect. That is also
+// why every Origin is accepted; the protocol's Origin check guards private and local servers.
 const CORS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
-  'Access-Control-Allow-Headers': 'Content-Type, Accept, Authorization, Mcp-Session-Id, Mcp-Protocol-Version, Last-Event-ID',
-  'Access-Control-Expose-Headers': 'Mcp-Session-Id, Mcp-Protocol-Version',
+  'Access-Control-Allow-Headers':
+    'Content-Type, Accept, Authorization, Mcp-Session-Id, Mcp-Protocol-Version, Mcp-Method, Mcp-Name, Last-Event-ID',
+  'Access-Control-Expose-Headers': 'Mcp-Protocol-Version, Retry-After',
   'Access-Control-Max-Age': '86400',
 };
 
-let INDEX = null; // cached per isolate
+let INDEX = null; // per isolate, and an isolate only ever serves one deployment
 const hits = new Map();
 
 export async function onRequest({ request, env }) {
   if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
-  if (request.method === 'GET') {
-    return new Response(
-      'Movetrics Support MCP server. Add this URL as a custom connector in Claude or ChatGPT: https://support.movetrics.com/mcp\nHow to: https://support.movetrics.com/start/ask-ai/\n',
-      { status: 405, headers: { ...CORS, Allow: 'POST, OPTIONS', 'Content-Type': 'text/plain; charset=utf-8' } },
-    );
-  }
+  if (request.method === 'GET' || request.method === 'HEAD') return visitor(request);
   if (request.method !== 'POST') return new Response(null, { status: 405, headers: { ...CORS, Allow: 'POST, GET, OPTIONS' } });
 
-  const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+  if (tooMany(request)) return json(failure(null, -32000, 'Too many requests. Try again in a minute.'), 429, { 'Retry-After': '60' });
+
+  if (Number(request.headers.get('Content-Length')) > MAX_BODY) return json(failure(null, -32600, 'Request too large.'), 413);
+  const raw = await request.text();
+  if (raw.length > MAX_BODY) return json(failure(null, -32600, 'Request too large.'), 413);
+  let body;
+  try {
+    body = JSON.parse(raw);
+  } catch {
+    return json(failure(null, -32700, 'Parse error: the body is not valid JSON.'), 400);
+  }
+
+  if (Array.isArray(body)) {
+    // Batches exist only in protocol 2025-03-26.
+    if (!body.length || body.length > MAX_BATCH) return json(failure(null, -32600, `Invalid request: a batch holds 1 to ${MAX_BATCH} messages.`), 400);
+    const replies = [];
+    for (const msg of body) {
+      const r = await answer(msg, request, env);
+      if (r.reply) replies.push(r.reply);
+    }
+    return replies.length ? json(replies) : accepted();
+  }
+  const { reply, status } = await answer(body, request, env);
+  return reply ? json(reply, status) : accepted();
+}
+
+// Someone opened the connector address in a browser: show them how to connect it. Clients get the plain 405.
+function visitor(request) {
+  if ((request.headers.get('Accept') || '').includes('text/html')) {
+    const german = /^\s*de\b/i.test(request.headers.get('Accept-Language') || '');
+    return new Response(null, {
+      status: 302,
+      headers: { ...CORS, Location: `${german ? '/de' : ''}/start/ask-ai/`, Vary: 'Accept, Accept-Language', 'Cache-Control': 'no-store' },
+    });
+  }
+  return new Response(`Movetrics Support MCP server. Add this address to your AI assistant: ${SITE}/mcp\nHow to: ${SITE}/start/ask-ai/\n`, {
+    status: 405,
+    headers: { ...CORS, Allow: 'POST, OPTIONS', 'Content-Type': 'text/plain; charset=utf-8' },
+  });
+}
+
+function tooMany(request) {
   const minute = Math.floor(Date.now() / 60000);
-  const key = `${ip}:${minute}`;
+  const key = `${request.headers.get('CF-Connecting-IP') || 'unknown'}:${minute}`;
   const n = (hits.get(key) || 0) + 1;
   hits.set(key, n);
   if (hits.size > 5000) for (const k of hits.keys()) if (!k.endsWith(`:${minute}`)) hits.delete(k);
-  if (n > RATE_LIMIT) return json({ jsonrpc: '2.0', id: null, error: { code: -32000, message: 'Too many requests; try again in a minute.' } }, 429);
+  return n > RATE_LIMIT;
+}
 
-  let body;
+const accepted = () => new Response(null, { status: 202, headers: CORS });
+const failure = (id, code, message, data) => ({ jsonrpc: '2.0', id, error: { code, message, ...(data ? { data } : {}) } });
+const json = (obj, status = 200, headers = {}) =>
+  new Response(JSON.stringify(obj), { status, headers: { ...CORS, 'Content-Type': 'application/json', 'Cache-Control': 'no-store', ...headers } });
+
+const META = 'io.modelcontextprotocol/';
+const isObject = (x) => x !== null && typeof x === 'object' && !Array.isArray(x);
+
+// One message in, { reply, status } out; no reply for notifications.
+async function answer(msg, request, env) {
+  if (!isObject(msg) || msg.jsonrpc !== '2.0' || typeof msg.method !== 'string') {
+    const id = isObject(msg) && ['string', 'number'].includes(typeof msg.id) ? msg.id : null;
+    return { reply: failure(id, -32600, 'Invalid request: expected one JSON-RPC 2.0 message.'), status: 400 };
+  }
+  if (!('id' in msg)) return {}; // notifications/initialized, notifications/cancelled, ...
+
+  const { id, method } = msg;
+  const params = isObject(msg.params) ? msg.params : {};
+  const meta = isObject(params._meta) ? params._meta : {};
+  const header = request.headers.get('Mcp-Protocol-Version');
+  const version = meta[`${META}protocolVersion`];
+
+  // A client of the handshake generation opens with initialize, whatever version it hopes for.
+  if (method === 'initialize') {
+    const protocolVersion = LEGACY.includes(params.protocolVersion) ? params.protocolVersion : LEGACY[0];
+    return { reply: { jsonrpc: '2.0', id, result: { protocolVersion, capabilities: CAPABILITIES, serverInfo: SERVER, instructions: INSTRUCTIONS } } };
+  }
+
+  const asked = version ?? header;
+  if (asked != null && !VERSIONS.includes(asked)) {
+    return { reply: failure(id, -32022, 'Unsupported protocol version', { supported: VERSIONS, requested: String(asked) }), status: 400 };
+  }
+  const modern = version !== undefined || MODERN.includes(header);
+  if (modern) {
+    const problem = checkModern(method, params, meta, request);
+    if (problem) return { reply: failure(id, ...problem), status: 400 };
+  }
+
+  const r = await run(method, params, request, env, modern);
+  if (r.error) return { reply: failure(id, ...r.error), status: modern && r.error[0] === -32601 ? 404 : 200 };
+  const result = modern
+    ? { resultType: 'complete', ...r.result, ...(r.cacheable ? { ttlMs: LIST_TTL, cacheScope: 'public' } : {}), _meta: { [`${META}serverInfo`]: SERVER } }
+    : r.result;
+  return { reply: { jsonrpc: '2.0', id, result } };
+}
+
+// Protocol 2026-07-28: the headers must be there and say the same as the body.
+function checkModern(method, params, meta, request) {
+  const expected = { 'Mcp-Protocol-Version': meta[`${META}protocolVersion`], 'Mcp-Method': method };
+  if (method === 'tools/call') expected['Mcp-Name'] = params.name;
+  if (typeof expected['Mcp-Protocol-Version'] !== 'string') return [-32602, `Invalid params: _meta["${META}protocolVersion"] is required.`];
+  if (!isObject(meta[`${META}clientCapabilities`])) return [-32602, `Invalid params: _meta["${META}clientCapabilities"] is required.`];
+  for (const [name, value] of Object.entries(expected)) {
+    const got = request.headers.get(name);
+    if (got === null) return [-32020, `Header mismatch: the ${name} header is missing.`];
+    if (decodeHeader(got) !== value) return [-32020, `Header mismatch: ${name} does not match the request body.`];
+  }
+  return null;
+}
+
+function decodeHeader(value) {
+  const m = value.match(/^=\?base64\?(.*)\?=$/);
+  if (!m) return value;
   try {
-    body = await request.json();
+    return new TextDecoder().decode(Uint8Array.from(atob(m[1]), (c) => c.charCodeAt(0)));
   } catch {
-    return json({ jsonrpc: '2.0', id: null, error: { code: -32700, message: 'Parse error' } }, 400);
+    return null;
   }
-
-  const batch = Array.isArray(body);
-  const replies = [];
-  for (const msg of batch ? body : [body]) {
-    const reply = await handle(msg, request, env);
-    if (reply) replies.push(reply);
-  }
-  if (!replies.length) return new Response(null, { status: 202, headers: CORS });
-  return json(batch ? replies : replies[0]);
 }
 
-function json(obj, status = 200) {
-  return new Response(JSON.stringify(obj), { status, headers: { ...CORS, 'Content-Type': 'application/json' } });
-}
-
-async function handle(msg, request, env) {
-  if (!msg || msg.jsonrpc !== '2.0' || typeof msg.method !== 'string') {
-    return msg && 'id' in msg ? { jsonrpc: '2.0', id: msg.id ?? null, error: { code: -32600, message: 'Invalid request' } } : null;
-  }
-  const isNotification = !('id' in msg);
-  const ok = (result) => (isNotification ? null : { jsonrpc: '2.0', id: msg.id, result });
-  const fail = (code, message) => (isNotification ? null : { jsonrpc: '2.0', id: msg.id, error: { code, message } });
-
-  switch (msg.method) {
-    case 'initialize': {
-      const asked = msg.params?.protocolVersion;
-      return ok({
-        protocolVersion: PROTOCOLS.includes(asked) ? asked : PROTOCOLS[0],
-        capabilities: { tools: { listChanged: false } },
-        serverInfo: SERVER,
-        instructions: INSTRUCTIONS,
-      });
-    }
-    case 'ping':
-      return ok({});
+async function run(method, params, request, env, modern) {
+  switch (method) {
+    case 'server/discover':
+      return {
+        cacheable: true,
+        result: { supportedVersions: VERSIONS, capabilities: CAPABILITIES, instructions: INSTRUCTIONS },
+      };
     case 'tools/list':
-      return ok({ tools: TOOLS });
-    case 'tools/call': {
-      const name = msg.params?.name;
-      const args = msg.params?.arguments || {};
-      try {
-        const index = await load(request, env);
-        if (name === 'search') return ok(result(search(index, String(args.query || ''), args.language)));
-        if (name === 'fetch') {
-          const doc = fetchDoc(index, String(args.id || ''));
-          if (!doc) return ok({ isError: true, content: [{ type: 'text', text: `No article found for "${args.id}". Use search first.` }] });
-          return ok(result(doc));
-        }
-        if (name === 'list_articles') return ok(result(list(index, args.language === 'de' ? 'de' : 'en')));
-        return fail(-32602, `Unknown tool: ${name}`);
-      } catch (e) {
-        return ok({ isError: true, content: [{ type: 'text', text: `The support index could not be loaded: ${e.message}` }] });
-      }
-    }
+      return { cacheable: true, result: { tools: TOOLS } };
+    case 'tools/call':
+      return callTool(params, request, env);
+    // Not offered, but some clients ask anyway and show an error if the answer is one.
     case 'resources/list':
-      return ok({ resources: [] });
+      return { cacheable: true, result: { resources: [] } };
+    case 'resources/templates/list':
+      return { cacheable: true, result: { resourceTemplates: [] } };
     case 'prompts/list':
-      return ok({ prompts: [] });
-    default:
-      if (isNotification) return null; // notifications/initialized, notifications/cancelled, ...
-      return fail(-32601, `Method not found: ${msg.method}`);
+      return { cacheable: true, result: { prompts: [] } };
+    case 'ping':
+      if (!modern) return { result: {} };
   }
+  return { error: [-32601, `Method not found: ${method}`] };
 }
 
-function result(obj) {
-  return { content: [{ type: 'text', text: JSON.stringify(obj) }], structuredContent: obj };
+const done = (obj) => ({ result: { content: [{ type: 'text', text: JSON.stringify(obj) }], structuredContent: obj } });
+// Tool errors are written for the assistant: what went wrong and what to do instead.
+const toolError = (text) => ({ result: { isError: true, content: [{ type: 'text', text }] } });
+
+async function callTool({ name, arguments: given }, request, env) {
+  if (!TOOLS.some((t) => t.name === name)) return { error: [-32602, `Unknown tool: ${name}. Tools: ${TOOLS.map((t) => t.name).join(', ')}.`] };
+  const args = isObject(given) ? given : {};
+  if (name === 'get_support_contact') return done(contact(new Date()));
+
+  let index;
+  try {
+    index = await load(request, env);
+  } catch {
+    return toolError(`The support articles cannot be read right now. Try once more; if it fails again, the articles are at ${SITE} and support is at ${CONTACT.email}.`);
+  }
+  // "de-DE", "DE" and languages we do not have are not worth an error: follow the query instead.
+  const language = ['en', 'de'].find((l) => String(args.language ?? '').toLowerCase().split(/[-_]/)[0] === l);
+
+  if (name === 'list_articles') return done(list(index, language || 'en'));
+  if (name === 'search') {
+    if (typeof args.query !== 'string' || !args.query.trim()) return toolError('search needs "query": a short question, keywords or the exact on-screen message.');
+    const results = search(index, args.query, language);
+    return done(results.length ? { results } : {
+      results,
+      note: 'No article matches. Try other English or German words, list_articles for the topics, or get_support_contact to reach a person.',
+    });
+  }
+  if (typeof args.id !== 'string' || !args.id.trim()) return toolError('fetch needs "id": an article id from search, or an article link on support.movetrics.com.');
+  return article(index, args.id.trim(), request);
 }
 
 async function load(request, env) {
   if (INDEX) return INDEX;
-  const res = await env.ASSETS.fetch(new URL('/ai/articles.json', request.url));
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  const data = await res.json();
-  for (const a of data.articles) {
-    a._title = tokens(a.title);
-    a._desc = tokens(a.description);
-    a._body = tokens(a.text);
-    a._tf = new Map();
-    for (const t of a._body) a._tf.set(t, (a._tf.get(t) || 0) + 1);
-    a._flat = norm(`${a.title} ${a.description} ${a.text}`);
-  }
-  data.avgLen = data.articles.reduce((s, a) => s + a._body.length, 0) / data.articles.length;
-  INDEX = data;
-  return data;
-}
-
-const STOP = new Set(
-  'the a an and or of to in on for is are be with my how what why when do does can i it this that not from at by as your you was der die das und oder ein eine ist sind wie was warum wann mit von zu im in auf für nicht ich es den dem des bei kann'.split(' '),
-);
-
-function norm(s) {
-  return s
-    .toLowerCase()
-    .replace(/ä/g, 'ae').replace(/ö/g, 'oe').replace(/ü/g, 'ue').replace(/ß/g, 'ss')
-    .normalize('NFKD').replace(/[̀-ͯ]/g, '');
-}
-
-function tokens(s) {
-  return norm(s).split(/[^a-z0-9]+/).filter((t) => t.length > 1 && !STOP.has(t));
-}
-
-function search(index, query, language) {
-  const q = [...new Set(tokens(query))];
-  if (!q.length) return { results: [] };
-  // The connector how-to quotes sample questions in several languages; keep it out of
-  // answers unless the user asks about AI assistants or the connector itself.
-  const aboutAi = q.some((t) => /^(ai|ki|claude|chatgpt|openai|anthropic|mcp|connector|llms?)$/.test(t));
-  const pool = index.articles.filter(
-    (a) => (!language || a.lang === language) && (aboutAi || !/(^|\/)start\/ask-ai$/.test(a.id)),
-  );
-  const N = pool.length;
-  const df = new Map(q.map((t) => [t, pool.filter((a) => a._tf.has(t) || a._flat.includes(t)).length]));
-  const scored = [];
-  for (const a of pool) {
-    let score = 0;
-    for (const t of q) {
-      const idf = Math.log(1 + (N - df.get(t) + 0.5) / (df.get(t) + 0.5));
-      const tf = a._tf.get(t) || 0;
-      const k = 1.2, b = 0.75;
-      score += idf * ((tf * (k + 1)) / (tf + k * (1 - b + (b * a._body.length) / index.avgLen)));
-      if (a._title.includes(t)) score += 3 * idf;
-      else if (t.length >= 4 && a._title.some((w) => w.includes(t))) score += 2 * idf; // German compounds
-      if (a._desc.includes(t)) score += 1.5 * idf;
-      if (!tf && t.length >= 4 && a._flat.includes(t)) score += 0.5 * idf;
-    }
-    if (score > 0) scored.push([score, a]);
-  }
-  scored.sort((x, y) => y[0] - x[0]);
-  // Without a language filter, show each article once (in whichever language matched best).
-  const seen = new Set();
-  const top = [];
-  for (const s of scored) {
-    const base = s[1].id.replace(/^de\//, '');
-    if (!language && seen.has(base)) continue;
-    seen.add(base);
-    top.push(s);
-    if (top.length === 8) break;
-  }
-  return {
-    results: top.map(([, a]) => ({
-      id: a.id,
-      title: a.title,
-      url: a.url,
-      language: a.lang,
-      section: index.sections[a.section]?.[a.lang] || a.section,
-      text: snippet(a, q),
-    })),
+  const read = async (path) => {
+    const res = await env.ASSETS.fetch(new URL(path, request.url));
+    if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+    return res.json();
   };
+  const [articles, idx] = await Promise.all([read('/ai/articles.json'), read('/ai/search.json')]);
+  INDEX = prepare(articles, idx);
+  return INDEX;
 }
 
-function snippet(a, q) {
-  const plain = a.text.replace(/[#*>`_[\]]/g, '').replace(/\(https?:[^)]+\)/g, '').replace(/\s+/g, ' ');
-  const low = norm(plain);
-  let at = -1;
-  for (const t of q) {
-    at = low.indexOf(t);
-    if (at >= 0) break;
+function article(index, id, request) {
+  let path = id.slice(0, 500);
+  if (/^(https?:)?\/\//i.test(path) || /^(www\.)?(support\.)?movetrics\.com\//i.test(path)) {
+    let url;
+    try {
+      url = new URL(/^https?:/i.test(path) ? path : `https://${path.replace(/^\/\//, '')}`);
+    } catch {
+      return toolError(`"${path}" is not a valid link. Use an article id from search.`);
+    }
+    const ours = [new URL(SITE).host, `www.${new URL(SITE).host}`, new URL(request.url).host];
+    if (!ours.includes(url.host)) {
+      return toolError(`fetch only reads articles on support.movetrics.com. Give the user this link to open: ${url.href}`);
+    }
+    path = url.pathname;
   }
-  if (at < 0) return a.description;
-  const start = Math.max(0, at - 80);
-  return `${a.description} … ${start > 0 ? '…' : ''}${plain.slice(start, start + 260).trim()}…`;
-}
-
-function fetchDoc(index, id) {
-  let key = id.trim();
-  const m = key.match(/^https?:\/\/[^/]+\/(.*)$/);
-  if (m) key = m[1];
-  key = key.replace(/\.md$/, '').replace(/^\/+|\/+$/g, '') || 'index';
-  if (key === 'de') key = 'de/index';
-  const a = index.articles.find((x) => x.id === key);
-  if (!a) return null;
-  const other = index.articles.find((x) => x.lang !== a.lang && x.id.replace(/^de\//, '') === a.id.replace(/^de\//, ''));
-  return {
+  const clean = (p) => p.replace(/[?#].*$/, '').replace(/^\/+|\/+$/g, '').replace(/(^|\/)index\.html$/, '$1').replace(/\.md$/, '').replace(/\/+$/, '');
+  const find = (key) => index.byId.get(key) || index.byId.get(key ? `${key}/index` : 'index');
+  const key = clean(path).toLowerCase();
+  let a = find(key);
+  if (!a && Object.hasOwn(index.redirects, key)) a = find(clean(index.redirects[key]));
+  if (!a) {
+    // First the same or nearly the same last part of the address, then what a search for its words finds.
+    const lang = key.startsWith('de/') ? 'de' : 'en';
+    const name = (x) => x.split('/').pop();
+    const same = index.articles.filter((x) => x.lang === lang && near(name(key), name(x.id), 2));
+    const like = [...new Set([...same, ...search(index, name(key).replace(/[_-]+/g, ' '), lang, 3).map((r) => index.byId.get(r.id))])].slice(0, 3);
+    return toolError(
+      like.length
+        ? `There is no article "${path}". Closest articles: ${like.map((x) => `${x.id} (${x.title})`).join('; ')}.`
+        : `There is no article "${path}". Use search or list_articles to find one.`,
+    );
+  }
+  const base = a.id.replace(/^de\//, '');
+  const other = index.byId.get(a.lang === 'de' ? base : `de/${base}`);
+  return done({
     id: a.id,
     title: a.title,
-    url: a.url,
     text: `# ${a.title}\n\n${a.description}\n\n${a.text}`,
-    metadata: { language: a.lang, section: index.sections[a.section]?.[a.lang] || a.section, markdown_url: a.markdown_url, ...(other ? { other_language_id: other.id } : {}) },
-  };
+    url: a.url,
+    metadata: {
+      language: a.lang,
+      section: index.sections[a.section]?.[a.lang] || (a.lang === 'de' ? 'Startseite' : 'Home'),
+      ...(other ? { other_language_id: other.id } : {}),
+    },
+  });
 }
 
 function list(index, lang) {
   const out = {};
-  for (const a of index.articles.filter((x) => x.lang === lang)) {
-    const s = index.sections[a.section]?.[lang] || (lang === 'de' ? 'Start' : 'Home');
-    (out[s] ||= []).push({ id: a.id, title: a.title, description: a.description });
+  for (const a of index.articles) {
+    if (a.lang !== lang || a.section === 'home') continue;
+    (out[index.sections[a.section]?.[lang] || a.section] ||= []).push({ id: a.id, title: a.title, description: a.description });
   }
   return { language: lang, sections: out };
+}
+
+// The same facts as the articles contact/index and contact/prepare-a-support-request.
+export function contact(now) {
+  const time = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Berlin', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(now);
+  const hour = Number(time.slice(0, 2));
+  return {
+    email: CONTACT.email,
+    phone: CONTACT.phone,
+    whatsapp: CONTACT.whatsapp,
+    hours: `Every day, ${CONTACT.opens}:00 to ${CONTACT.closes}:00 German time`,
+    open_now: hour >= CONTACT.opens && hour < CONTACT.closes,
+    time_in_germany: time,
+    answer_time: 'Within one working day',
+    languages: ['English', 'German', 'Italian', 'Arabic'],
+    include_in_message: [
+      'Serial number of the plate, or a photo of its label (the FDT has none: give the order number)',
+      'Device and software: phone, tablet or computer; app, Studio or Cloud; USB-C or Bluetooth; the versions',
+      'What the user did, what they expected, and what they see, with a photo or screenshot and the exact message',
+      'When it started and what changed before: a move, a drop, an update, a new cable',
+      'What they already tried',
+    ],
+    leave_out: ['Names, birth dates, health information or video of the people measured: use codes', 'Passwords and sign-in codes'],
+    sales: 'contact@movetrics.com',
+    url: `${SITE}/contact/`,
+  };
 }

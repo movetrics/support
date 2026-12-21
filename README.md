@@ -45,8 +45,23 @@ Images go in `public/img/` and are linked as `/img/name.webp`. Renaming or movin
 npm ci
 npm run build     # builds dist/ and the search index
 npm run check     # fails on any broken internal link, image or #anchor
+npm test          # after a build: tests the AI connector, including 174 customer questions
 npm run dev       # local preview at http://localhost:4321
 ```
+
+## The AI connector (https://support.movetrics.com/mcp)
+
+People connect it to Claude, ChatGPT or another assistant, which then answers from these articles. It is read-only, needs no sign-in, and stores nothing.
+
+| File | What it does |
+|---|---|
+| `functions/mcp.js` | The server: instructions for the assistant, the four tools (`search`, `fetch`, `list_articles`, `get_support_contact`), the protocol |
+| `connector/search.mjs` | The search; the build writes its index to `/ai/search.json` |
+| `connector/keywords.json` | For each article, words customers use that the article does not ("warranty", "crash", "Handy"). **A new article needs a line here** |
+| `connector/questions.json` | Customer questions and the articles that answer them; `npm test` asks them all |
+| `connector/facts.mjs` | Phone, email, opening hours; the tests compare them with the contact article |
+
+When a customer's question finds the wrong article: add it to `questions.json`, add their words to `keywords.json`, then build and test. Every question in the FAQ and every row of "Find your problem" already counts for the article it links to.
 
 ## Rules for content
 

@@ -83,6 +83,11 @@ Each one is a place where the site could not be made clearer without a fact we d
 2. **Apple screenshots.** App pictures are from Android only. Add iPhone, iPad and Mac pictures when those apps are final.
 3. **Studio and app guide (PDF).** public/downloads/ holds the English and German guide (edition December 2026, on its cover). Rebuild both when screens change.
 
+## Open questions from the connector review, 22 Dec 2026
+
+1. **Hot, wet or swollen FDT.** No article says what to do when the FDT gets hot, smells, was splashed or its battery swells. The connector tells people to stop using it, unplug it and contact support. Confirm, then add it to start/safety. *(start/safety, hardware/battery-and-charging)*
+2. **Pacemaker, pregnancy.** People will ask whether someone with a pacemaker or a pregnant person may stand on the plates. The site says nothing, so the connector points to support. *(start/safety)*
+
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label), cables, the box contents.
