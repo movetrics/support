@@ -22,14 +22,15 @@ Sie exportieren, importieren und löschen Untersuchungen unter **View**, mit den
 3. **Select Export Folder** öffnet sich und beginnt immer in Ihrem Windows-Benutzerordner. Gehen Sie in den Ordner, in dem Sie Exporte ablegen, und klicken Sie auf **Select Folder**.
 4. Studio bestätigt „Successfully exported 1 exam(s) to:“ und nennt den Ordner.
 
-Ein CSV-Export erzeugt je Untersuchung **zwei Dateien**:
+Ein CSV-Export erzeugt je Untersuchung diese Dateien:
 
 | Datei | Inhalt |
 |---|---|
 | `…-channels.csv` | Die Messwerte über die Zeit: eine Zeile je Messpunkt. |
 | `…-details.csv` | Die Angaben zur Untersuchung, wie unter **Exam Details** in **View**. |
+| `…-configuration.csv` | Die Platten: welche Platten, wo sie standen und in welche Richtung sie zeigten. Neuere Studio-Versionen schreiben sie; ältere schreiben nur die ersten beiden Dateien. |
 
-Beide Namen beginnen mit Datum und Uhrzeit der Untersuchung, dann folgt der Name des Probanden, zum Beispiel `2026-12-05_00_42_00_000_-_A-07_Demo-channels.csv`. Mit Kürzeln statt Namen für Probanden bleiben Namen aus Ihren Dateinamen heraus.
+Alle Namen beginnen mit Datum und Uhrzeit der Untersuchung, dann folgt der Name des Probanden, zum Beispiel `2026-12-05_00_42_00_000_-_A-07_Demo-channels.csv`. Mit Kürzeln statt Namen für Probanden bleiben Namen aus Ihren Dateinamen heraus.
 
 [![Drei exportierte Dateien in einem Ordner: eine C3D-Datei und zwei CSV-Dateien, die auf -channels.csv und -details.csv enden.](/img/studio/export-files.webp)](/img/studio/export-files.webp)
 
@@ -59,7 +60,7 @@ Solange mehrere Untersuchungen ausgewählt sind, bleibt **Exam Details** leer (3
 2. **Select CSV Exam File to Import** öffnet sich. Es listet nur Dateien, die auf `-channels.csv` enden, also die Dateien eines CSV-Exports von Studio.
 3. Wählen Sie die Datei und klicken Sie auf **Open**.
 
-Bewahren Sie die beiden Dateien eines Exports zusammen in einem Ordner auf.
+Bewahren Sie alle Dateien eines Exports zusammen in einem Ordner auf. Um eine Untersuchung in Movetrics Cloud zu übernehmen, laden Sie alle ihre Dateien auf einmal hoch. [Dateien in Cloud importieren](/de/apps/cloud-import-files/#aus-movetrics-studio)
 
 ## Untersuchung löschen
 

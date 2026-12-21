@@ -9,7 +9,7 @@ Your data is yours. Measuring, core calculations and exporting raw data never ne
 
 | From | Formats | How |
 |---|---|---|
-| Movetrics Studio | CSV, C3D, PDF report | In **View**, select one or more examinations and click the **CSV** or **C3D** button; files go to the folder you pick. A CSV export creates a `-channels.csv` with the values and a `-details.csv` with the examination details. The report has its own save button. [Export, import and delete in Studio](/apps/studio/export-import-delete/) |
+| Movetrics Studio | CSV, C3D, PDF report | In **View**, select one or more examinations and click the **CSV** or **C3D** button; files go to the folder you pick. A CSV export creates a `-channels.csv` with the values, a `-details.csv` with the examination details and, in newer Studio versions, a `-configuration.csv` with the plate layout. Keep them together. The report has its own save button. [Export, import and delete in Studio](/apps/studio/export-import-delete/) |
 | The Movetrics app | CSV, chart as PNG, everything as ZIP | Open the recording, choose **Share recording**, then **Data as CSV**, **Chart as image (PNG)** or **Everything as ZIP**. In **Team**, **Share as CSV** shares the table. |
 | Movetrics Cloud | PDF result, CSV of every measure, the original file, the Movetrics format, your camera system's C3D with the plates added | Open the recording, click **Download** and choose **Result as PDF**, **Numbers as CSV**, **Original file** (exactly as uploaded), **Movetrics format** (the clean signal, events and results, for other software) or **With your camera's C3D**. [Add your plates to a camera system's C3D](/results/combine-with-camera-c3d/) |
 

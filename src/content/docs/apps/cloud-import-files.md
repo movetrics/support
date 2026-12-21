@@ -13,7 +13,7 @@ Movetrics Cloud reads recordings from Movetrics and from most other force plates
 
 1. Open Movetrics Cloud and choose **Import** (or drag files onto the page).
 2. Pick one or more files.
-3. Check what Cloud recognised: the plates, the channels, the units and the sampling rate. Cloud settles axes and signs from the forces when only one reading makes physical sense, and asks you only what the file cannot tell. It recommends the right answer where it can; choose that one unless you know better.
+3. Check what Cloud recognised: the plates, the channels, the units and the sampling rate. Cloud settles axes and signs from the forces when only one reading makes physical sense, and asks you only what the file cannot tell. It recommends the right answer where it can; choose that one unless you know better. If Cloud asks for the force unit, each option shows what the standing person would weigh in that unit, for example "Newtons (N), standing load 66 kg"; pick the one that gives the person's real weight.
 4. Assign the recording to a person and a test.
 
 Cloud recognises the exports of several other makers' force plate software and reads their plates, sides and centre of pressure. On the **Graphs** tab, two-plate files show each foot where the file says which plate was left and which was right, and **Plate 1** and **Plate 2** where it does not.
@@ -29,8 +29,23 @@ If a file from another maker showed no result, gaps, or no pressure point after 
 - Some makers' files store raw sensor counts that only their own calibration file can turn into newtons. Cloud refuses those and says why; export the file in newtons from the maker's software instead.
 - Send us an example file at [support@movetrics.com](mailto:support@movetrics.com) (with names removed) if a format you need is not recognised.
 
-## From the Movetrics app and Studio
+## From Movetrics Studio
 
-In the Movetrics app, upload recordings to Cloud when you choose. From Movetrics Studio, export CSV or C3D and import the files here.
+A Studio CSV export writes several files for each examination, all starting with the same name. Upload them together, and Cloud reads them as one recording:
+
+1. In Studio, export the examination as CSV. [Export from Studio](/apps/studio/export-import-delete/#export-as-csv)
+2. In Cloud, choose **Import** and select **all files of that examination** at once: the `-channels.csv` and, next to it, the `-details.csv` and the `-configuration.csv` if your Studio wrote one.
+3. Cloud groups them into one recording and asks no setup questions. It reads the sampling rate from the files and the plate layout from `-configuration.csv`.
+
+- It does not matter which FDT ports the plates were connected to.
+- With the `-configuration.csv`, a pair of F1-3D S plates shows each foot on the **Graphs** tab.
+- If you upload a `-details.csv` or `-configuration.csv` on its own, Cloud says to upload it with its `-channels.csv`.
+- If a Studio recording you imported earlier asked setup questions or shows only one plate, upload it again with all its files.
+
+Studio's C3D export imports as well.
+
+## From the Movetrics app
+
+In the Movetrics app, upload recordings to Cloud when you choose.
 
 Once a jump is imported, see [Check and correct a jump in Cloud](/apps/cloud-check-a-jump/).

@@ -13,6 +13,8 @@ sidebar:
 
 **Ein Upload hängt.** Lassen Sie den Tab geöffnet, bis er abgeschlossen ist; prüfen Sie Ihre Internetverbindung; große Dateien dauern länger. Eine Aufnahme, deren Upload noch nicht abgeschlossen ist, geht verloren, wenn Sie den Tab schließen; lassen Sie ihn also geöffnet, bis der Upload fertig ist.
 
+**Ein Studio-Export stellt Fragen zur Einrichtung, erscheint als leere Aufnahme oder zeigt nur eine Platte.** Laden Sie alle Dateien der Untersuchung zusammen hoch: die `-channels.csv` mit ihrer `-details.csv` und `-configuration.csv`. Löschen Sie den früheren Import und laden Sie erneut hoch. [Aus Studio importieren](/de/apps/cloud-import-files/#aus-movetrics-studio)
+
 **Eine importierte Datei wird abgelehnt.** Siehe [Dateien importieren](/de/apps/cloud-import-files/). Senden Sie uns ein Beispiel ohne Namen, wenn das Format funktionieren sollte.
 
 **Ein Ergebnis fehlt oder sieht falsch aus.** Öffnen Sie die Aufnahme: Jedes Ergebnis nennt seine Methode und Version. Prüfen Sie den Test, die Person und das Plattenlayout. [Ein Ergebnis wirkt unplausibel](/de/troubleshooting/result-looks-implausible/)
