@@ -140,7 +140,7 @@ In Movetrics Studio: Countermovement-Jump, Squat-Jump, Drop-Jump, Gleichgewicht,
 Das FDT nullt beim Start, und die Software nullt vor jedem Test erneut. Halten Sie die Platten in diesen Momenten leer und nullen Sie erneut, nachdem Sie eine Platte bewegt haben. [Platten nullen (Tara)](/de/hardware/zero-the-plates/)
 
 ### Was ist der Unterschied zwischen Nullabgleich und Kalibrierung?
-Der Nullabgleich setzt die leeren Platten auf „nichts“, und Sie machen ihn vor dem Messen. Die Kalibrierung legt fest, wie viele Newton ein Sensorsignal bedeutet, und wir machen sie bei der Lieferung und bei jedem TRU Check. [Nullabgleich und Kalibrierung: der Unterschied](/de/hardware/tare-and-calibration/)
+Der Nullabgleich setzt die leeren Platten auf „nichts“, und Sie machen ihn vor dem Messen. Die Kalibrierung legt fest, wie viele Newton ein Sensorsignal bedeutet. Wir machen sie bei der Lieferung und bei jedem TRU Check, und Sie können sie in der Movetrics-App mit Ihrem Körpergewicht machen. [Nullabgleich und Kalibrierung: der Unterschied](/de/hardware/tare-and-calibration/)
 
 ### Sollen die Personen Schuhe tragen?
 Beides geht. Halten Sie es bei allen Messungen gleich, die Sie vergleichen wollen, und notieren Sie es bei der Aufnahme.

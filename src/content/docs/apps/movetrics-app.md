@@ -56,7 +56,7 @@ Once connected, tap **Start training**. The app tells you to step on, then to ju
 <figure><a href="/img/app/best-jumps_en.webp"><img src="/img/app/best-jumps_en.webp" alt="The history of person A-07: best jump, the usual range and one entry for each day." width="618" height="1338" loading="lazy" /></a><figcaption>History: one person over time</figcaption></figure>
 </div>
 
-For weight and left and right, the app asks you to teach the plates with your own weight first: tap the plate status at the top of the training screen, then **Teach the plates**.
+For weight and left and right, the app asks you to teach the plates with your own weight first: tap the plate status at the top of the training screen, then **Teach the plates**. [Calibrate with your body weight](/service/calibration/#calibrate-with-your-body-weight)
 
 ## Your data
 

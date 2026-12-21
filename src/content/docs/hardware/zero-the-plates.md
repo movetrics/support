@@ -29,6 +29,6 @@ Zeroing (also called tare) tells the plates "this is nothing": everything they s
 
 ## Zero is not calibration
 
-Zero sets the starting point; calibration sets the scale, that is, how many newtons a sensor signal stands for. You zero, in seconds. We calibrate, at delivery and at every [TRU Check](/service/tru-check/). [Zero and calibration: the difference](/hardware/tare-and-calibration/)
+Zero sets the starting point; calibration sets the scale, that is, how many newtons a sensor signal stands for. You zero, in seconds. We calibrate at delivery and at every [TRU Check](/service/tru-check/), and you can [calibrate with your body weight](/service/calibration/#calibrate-with-your-body-weight) in the app. [Zero and calibration: the difference](/hardware/tare-and-calibration/)
 
 Not finishing? See [Zero does not finish](/troubleshooting/tare-does-not-finish/).

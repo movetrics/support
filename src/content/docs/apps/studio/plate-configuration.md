@@ -90,7 +90,7 @@ Closing the editor after a change shows "The configuration '…' has unsaved cha
 
 ## Calibrate is for Movetrics service
 
-Calibration is done by Movetrics, at delivery and at every TRU Check. The **Platform Calibration** window has buttons that change how a plate converts its sensor signal into force, so it is not part of normal use.
+In Studio, calibration is done by Movetrics, at delivery and at every TRU Check. The **Platform Calibration** window has buttons that change how a plate converts its sensor signal into force, so it is not part of normal use.
 
 [![The Platform Calibration window with per-axis buttons for Force X, Y and Z and three live plots.](/img/studio/calibration-window.webp)](/img/studio/calibration-window.webp)
 

@@ -140,7 +140,7 @@ Countermovement jump, squat jump, drop jump, balance, sit to stand, gait and fre
 The FDT zeroes when it starts, and the software zeroes again before each test. Keep the plates empty at those moments, and zero again after moving a plate. [Zero the plates](/hardware/zero-the-plates/)
 
 ### What is the difference between zero and calibration?
-Zero sets the empty plates to "nothing", and you do it before measuring. Calibration sets how many newtons a sensor signal means, and we do it at delivery and at every TRU Check. [Zero and calibration](/hardware/tare-and-calibration/)
+Zero sets the empty plates to "nothing", and you do it before measuring. Calibration sets how many newtons a sensor signal means. We do it at delivery and at every TRU Check, and you can do it with your body weight in the Movetrics app. [Zero and calibration](/hardware/tare-and-calibration/)
 
 ### Should people wear shoes?
 Either works. Keep it the same for every measurement you want to compare, and note it with the recording.

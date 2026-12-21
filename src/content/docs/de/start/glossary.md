@@ -35,7 +35,7 @@ sidebar:
 
 **Nullen, Nullabgleich (Tara).** Die Anzeige der leeren Platten auf null setzen, sodass nur die Kräfte der Person zählen. [Platten nullen (Tara)](/de/hardware/zero-the-plates/).
 
-**Kalibrierung.** Festlegen, wie viele Newton ein Sensorsignal bedeutet. Das macht Movetrics, nicht Sie. [Nullabgleich und Kalibrierung](/de/hardware/tare-and-calibration/).
+**Kalibrierung.** Festlegen, wie viele Newton ein Sensorsignal bedeutet. Movetrics macht das mit Referenzgewichten; Sie können es auch in der App mit Ihrem Körpergewicht machen. [Nullabgleich und Kalibrierung](/de/hardware/tare-and-calibration/).
 
 **Versuch.** Eine einzelne Ausführung einer Aufgabe, zum Beispiel ein Sprung.
 

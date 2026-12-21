@@ -29,6 +29,6 @@ Der Nullabgleich (Tara) sagt den Kraftmessplatten: „Das ist nichts.“ Alles, 
 
 ## Nullabgleich ist keine Kalibrierung
 
-Der Nullabgleich legt den Ausgangspunkt fest; die Kalibrierung legt die Skala fest, also wie vielen Newton ein Sensorsignal entspricht. Sie nullen, in Sekunden. Wir kalibrieren, bei Auslieferung und bei jedem [TRU Check](/de/service/tru-check/). [Nullabgleich und Kalibrierung: der Unterschied](/de/hardware/tare-and-calibration/)
+Der Nullabgleich legt den Ausgangspunkt fest; die Kalibrierung legt die Skala fest, also wie vielen Newton ein Sensorsignal entspricht. Sie nullen, in Sekunden. Wir kalibrieren bei Auslieferung und bei jedem [TRU Check](/de/service/tru-check/), und Sie können in der App [mit Ihrem Körpergewicht kalibrieren](/de/service/calibration/#mit-dem-körpergewicht-kalibrieren). [Nullabgleich und Kalibrierung: der Unterschied](/de/hardware/tare-and-calibration/)
 
 Wird er nicht abgeschlossen? Siehe [Der Nullabgleich (Tara) wird nicht abgeschlossen](/de/troubleshooting/tare-does-not-finish/).

@@ -56,7 +56,7 @@ Tippen Sie nach dem Verbinden auf **Training starten**. Die App sagt, wann Sie a
 <figure><a href="/img/app/best-jumps_de.webp"><img src="/img/app/best-jumps_de.webp" alt="Der Verlauf der Person A-07: Bestleistung, üblicher Bereich und ein Eintrag je Tag." width="618" height="1338" loading="lazy" /></a><figcaption>Verlauf: eine Person über die Zeit</figcaption></figure>
 </div>
 
-Für Gewicht und links und rechts bittet die App zuerst, die Platten mit Ihrem eigenen Gewicht anzulernen: Tippen Sie oben im Trainingsbildschirm auf den Status der Platten, dann auf **Platten anlernen**.
+Für Gewicht und links und rechts bittet die App zuerst, die Platten mit Ihrem eigenen Gewicht anzulernen: Tippen Sie oben im Trainingsbildschirm auf den Status der Platten, dann auf **Platten anlernen**. [Mit dem Körpergewicht kalibrieren](/de/service/calibration/#mit-dem-körpergewicht-kalibrieren)
 
 ## Ihre Daten
 

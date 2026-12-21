@@ -118,6 +118,6 @@ Der Berichtsdienst hat ein Problem auf unserer Seite. Ihre Untersuchung ist sich
 **Preferences** › **Language** › English, Deutsch, Español de España, Français oder Italiano wählen › Studio neu starten. [Preferences](/de/apps/studio/preferences/)
 
 ### Wofür ist die Schaltfläche Calibrate?
-Die Kalibrierung übernimmt Movetrics, bei der Auslieferung und bei jedem TRU Check. Wenn Sie **Platform Calibration** versehentlich öffnen, schließen Sie es mit seinem ×, ohne etwas anderes zu drücken. [Plattenkonfiguration](/de/apps/studio/plate-configuration/#calibrate-ist-für-den-movetrics-service)
+In Studio übernimmt Movetrics die Kalibrierung, bei der Auslieferung und bei jedem TRU Check. Wenn Sie **Platform Calibration** versehentlich öffnen, schließen Sie es mit seinem ×, ohne etwas anderes zu drücken. [Plattenkonfiguration](/de/apps/studio/plate-configuration/#calibrate-ist-für-den-movetrics-service)
 
 Siehe auch: [Erste Schritte mit Movetrics Studio](/de/apps/studio/start-here/) · [Problem finden](/de/troubleshooting/start-here/)
