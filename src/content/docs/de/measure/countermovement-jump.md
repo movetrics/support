@@ -35,7 +35,7 @@ Auf dem Bildschirm führt Studio Sie durch 6 Schritte und steuert die Aufnahme s
 
 ## Schritte
 
-1. Wählen Sie die Kachel **CMJ**. **Measure** öffnet sich mit dem Assistenten.
+1. Wählen Sie die Kachel **CMJ**. **Measure** öffnet sich und zeigt die geführten Schritte.
 2. Halten Sie beide Platten leer und unberührt, während Studio sie nullt (Tara).
 3. Bei Schritt 2 stellt die Person einen Fuß auf jede Platte und steht still.
 4. Prüfen Sie, ob der Wert im Stand ruhig ist und beide Füße vollständig auf den Platten stehen.

@@ -35,7 +35,7 @@ On screen, Studio guides you through 6 steps and runs the recording itself, so *
 
 ## Steps
 
-1. Select the **CMJ** tile. **Measure** opens with the wizard.
+1. Select the **CMJ** tile. **Measure** opens and shows the guided steps.
 2. While Studio zeroes the plates (tare), keep both plates empty and untouched.
 3. At step 2, the person places one foot on each plate and stands still.
 4. Check that the standing reading is steady and both feet are fully on the plates.

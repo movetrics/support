@@ -11,9 +11,9 @@ Ihre Organisation entscheidet, wer welche Aufgabe übernimmt. Befolgen Sie ihre 
 
 ## Die Rollen
 
-1. **Die Person, die den Test durchführt,** bereitet den Bereich und die Person vor, wählt Projekt und Protokoll, folgt dem Assistenten, prüft den Versuch und schreibt die Notizen.
+1. **Die Person, die den Test durchführt,** bereitet den Bereich und die Person vor, wählt Projekt und Protokoll, folgt den geführten Schritten, prüft den Versuch und schreibt die Notizen.
 2. **Die Person, die Studio an Ihrem Standort betreut,** legt Projekte und Probanden an und verknüpft sie, wählt die Plattenkonfigurationen für Ihren Raum, bearbeitet Untersuchernotizen, speichert Berichte, exportiert Daten und notiert die installierten Versionen.
-3. **Die Fachperson** prüft Protokoll, Kurve, Ergebnisse, Kontext und den KI-Text im Bericht, bevor sie jemandem ein Ergebnis erklärt.
+3. **Die Fachperson** prüft Protokoll, Kraftkurve, Ergebnisse, Kontext und den KI-Text im Bericht, bevor sie jemandem ein Ergebnis erklärt.
 4. **Movetrics** kalibriert die Kraftmessplatten, bei Auslieferung und bei jedem TRU Check. Kein Anwender kalibriert sie.
 5. **Movetrics** übernimmt außerdem Installation, Lizenzierung, Firmware, Datenbankmigration oder -wiederherstellung, Service-Einstellungen, Einstellungen des Datendienstes sowie jedes Update und jedes Zurücksetzen auf eine frühere Version, das über die normalen Schritte auf dieser Website hinausgeht.
 

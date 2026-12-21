@@ -101,7 +101,7 @@ Sie haben den Untersucher oder die Notizen geändert und eine andere Untersuchun
 Halten Sie Strg gedrückt und klicken Sie in der Liste auf jede Untersuchung, dann auf **CSV** oder **C3D**. [Exportieren, importieren und löschen](/de/apps/studio/export-import-delete/)
 
 ### Welche Dateien erzeugt ein Export?
-Ein CSV-Export erzeugt zwei Dateien: eine auf `-channels.csv` mit den Messwerten und eine auf `-details.csv` mit den Angaben zur Untersuchung. Ein C3D-Export erzeugt eine `.c3d`-Datei. [Exportieren, importieren und löschen](/de/apps/studio/export-import-delete/)
+Ein CSV-Export erzeugt zwei oder drei Dateien: eine auf `-channels.csv` mit den Messwerten, eine auf `-details.csv` mit den Angaben zur Untersuchung und bei neueren Studio-Versionen eine auf `-configuration.csv` mit dem Plattenlayout. Ein C3D-Export erzeugt eine `.c3d`-Datei. [Exportieren, importieren und löschen](/de/apps/studio/export-import-delete/)
 
 ### Warum ist Generate report grau?
 Es ist mehr als eine Untersuchung ausgewählt. Wählen Sie eine.

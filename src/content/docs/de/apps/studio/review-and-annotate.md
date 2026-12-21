@@ -35,7 +35,7 @@ Nutzen Sie **View** direkt nach der Aufnahme, bevor Sie einen Bericht erstellen 
 5. Wählen Sie **Platform 1** oder **Platform 2** (7), um zu prüfen, ob jede Kraftmessplatte den erwarteten Fuß trug.
 6. Für einen genaueren Blick nutzen Sie + an der Zeitachse (12), dann ← und →. Mit = sehen Sie wieder die ganze Aufnahme.
 
-Eine verwendbare Kurve zeigt, was Sie gesehen haben: ruhiges Stehen, die Bewegung und ruhiges Stehen am Ende.
+Eine verwendbare Kraftkurve zeigt, was Sie gesehen haben: ruhiges Stehen, die Bewegung und ruhiges Stehen am Ende.
 
 :::caution[Das Auswählen einer Untersuchung ändert den aktiven Probanden]
 Die Person der gewählten Untersuchung wird zum aktiven Probanden, in der Kopfzeile und unter **Home**. Öffnen Sie vor dem nächsten Test **Home** und wählen Sie den richtigen Probanden erneut.
@@ -68,7 +68,7 @@ Notizen ändern nie das aufgezeichnete Signal.
 ## Halten Sie an und prüfen Sie, wenn
 
 - Proband, Untersuchungsart oder Konfiguration unter **Exam Details** falsch sind.
-- die Kurve, die Platte unter jedem Fuß oder das Standgewicht keinen Sinn ergeben.
+- die Kraftkurve, die Platte unter jedem Fuß oder das Standgewicht keinen Sinn ergeben.
 - die Notizen persönliche Angaben enthalten würden, die niemand braucht.
 
 Erstellen Sie keinen Bericht aus einem Versuch, bei dem Sie unsicher sind. Behalten Sie die Untersuchung und notieren Sie den Grund in ihren Notizen.

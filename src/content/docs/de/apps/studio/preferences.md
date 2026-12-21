@@ -40,7 +40,7 @@ Jeder Test hat seine eigene Abtastrate und Grenzfrequenz.
 
 | Test | Samples rate | Cutoff |
 |---|---|---|
-| CMJ, DJ, SJ, Gait, STS | 1000 sps | 200 Hz |
+| CMJ, Drop Jump (DJ), Squat Jump (SJ), Gang, Aufstehen vom Stuhl (STS) | 1000 sps | 200 Hz |
 | Balance | 2000 sps | 200 Hz |
 | Free | 500 sps | 50 Hz |
 

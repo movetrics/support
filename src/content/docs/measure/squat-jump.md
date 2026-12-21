@@ -26,12 +26,12 @@ On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 sa
 
 1. Select the **Squat Jump** tile to open **Measure**.
 2. Keep both plates empty while Studio zeroes them (tare).
-3. When the wizard asks, the person steps on with one foot on each plate.
+3. When Studio asks, the person steps on with one foot on each plate.
 4. The person lowers to the agreed squat depth and holds still.
 5. Check that the feet stay in place, the body is balanced, and the downward movement has stopped.
 6. Give the start cue only once the hold is steady.
 7. The person jumps straight up without dipping first, lands on the same plates, and stands still.
-8. Wait until the wizard says the person can step off.
+8. Wait until Studio says the person can step off.
 9. In **View**, check that the force curve matches what you saw: a steady hold, then at once the upward push and take-off.
 10. In the notes, record squat depth, hold instruction, arm position, footwear, any visible dip, and why you repeated a trial.
 

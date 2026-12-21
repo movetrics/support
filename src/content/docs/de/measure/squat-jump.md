@@ -26,12 +26,12 @@ Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platt
 
 1. Wählen Sie die Kachel **Squat Jump**, um **Measure** zu öffnen.
 2. Halten Sie beide Platten leer, während Studio sie nullt (Tara).
-3. Wenn der Assistent dazu auffordert, steigt die Person mit einem Fuß auf jede Platte.
+3. Wenn Studio dazu auffordert, steigt die Person mit einem Fuß auf jede Platte.
 4. Die Person geht auf die vereinbarte Hocktiefe und hält still.
 5. Prüfen Sie, ob die Füße an ihrem Platz bleiben, der Körper im Gleichgewicht ist und die Abwärtsbewegung aufgehört hat.
 6. Geben Sie das Startzeichen erst, wenn die Position ruhig gehalten wird.
 7. Die Person springt gerade nach oben, ohne vorher tiefer zu gehen, landet auf denselben Platten und steht still.
-8. Warten Sie, bis der Assistent sagt, dass die Person heruntersteigen kann.
+8. Warten Sie, bis Studio sagt, dass die Person heruntersteigen kann.
 9. Prüfen Sie in **View**, ob die Kraftkurve zu dem passt, was Sie gesehen haben: ein ruhiges Halten, dann sofort der Abdruck nach oben und der Absprung.
 10. Notieren Sie Hocktiefe, Anweisung zum Halten, Armhaltung, Schuhe, jedes sichtbare Absenken und warum Sie einen Versuch wiederholt haben.
 

@@ -32,7 +32,7 @@ On screen, Studio guides you through 3 steps. Step 1 zeroes the plates. As soon 
 5. Start each pass from the same start point, so that passes can be compared.
 6. Do not coach during the pass or tell them to aim for the plates.
 7. The person keeps walking past the last plate before slowing down or turning.
-8. Wait until the wizard has finished, and check that the person is safe before you look at the recording.
+8. Wait until Studio has finished, and check that the person is safe before you look at the recording.
 9. In **View**, check that each intended foot landed cleanly on its plate, in the order you saw.
 10. In the notes, record direction, footwear, walking aid, pace instruction, any partial contact or support, and why you repeated a trial.
 

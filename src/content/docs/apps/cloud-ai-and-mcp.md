@@ -7,9 +7,9 @@ sidebar:
 
 ## AI explanations in Movetrics Cloud
 
-Movetrics Cloud can explain a result in plain words. This is optional and needs your consent. The explanation uses the measured values; it never invents numbers, and every value it names comes with its method.
+Movetrics Cloud can explain a result in plain words. This is optional and needs your consent. It is built to work only from the measured values, and every value it names comes with its method. Check it all the same: AI text can be wrong.
 
-AI explanations are processed in the US, only with your consent. Your recordings themselves stay stored in the EU. An AI explanation describes a measurement; it is not a diagnosis, a treatment recommendation or professional advice. Read it critically, like any other text. [AI text: check before you share](/results/ai-text-review/)
+AI explanations are processed in the US. Your recordings themselves stay stored in the EU. An AI explanation describes a measurement; it is not a diagnosis, a treatment recommendation or professional advice. Read it critically, like any other text. [AI text: check before you share](/results/ai-text-review/)
 
 ## Connect your own AI assistant (MCP)
 

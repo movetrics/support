@@ -20,7 +20,7 @@ Movetrics Cloud has no password to remember or to leak. You sign in with a one-t
 
 ## Access
 
-During the beta, access is by invitation: apply at beta.movetrics.com, or ask us. Anyone who can read your mailbox can sign in as you, so protect your email account with a strong password and two-step login.
+During the beta, access is by invitation: apply at [beta.movetrics.com](https://beta.movetrics.com), or [ask us](/contact/). Anyone who can read your mailbox can sign in as you, so protect your email account with a strong password and two-step login.
 
 ## Sign out, change the address, delete the account
 

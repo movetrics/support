@@ -20,7 +20,7 @@ Movetrics Cloud hat kein Passwort, das Sie sich merken müssen oder das abhanden
 
 ## Zugang
 
-Während der Beta erhalten Sie Zugang auf Einladung: Bewerben Sie sich auf beta.movetrics.com oder fragen Sie uns. Wer Ihr Postfach lesen kann, kann sich als Sie anmelden. Schützen Sie Ihr E-Mail-Konto deshalb mit einem starken Passwort und einer Anmeldung in zwei Schritten.
+Während der Beta erhalten Sie Zugang auf Einladung: Bewerben Sie sich auf [beta.movetrics.com](https://beta.movetrics.com) oder [fragen Sie uns](/de/contact/). Wer Ihr Postfach lesen kann, kann sich als Sie anmelden. Schützen Sie Ihr E-Mail-Konto deshalb mit einem starken Passwort und einer Anmeldung in zwei Schritten.
 
 ## Abmelden, Adresse ändern, Konto löschen
 

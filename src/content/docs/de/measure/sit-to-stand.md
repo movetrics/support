@@ -30,10 +30,10 @@ Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platt
 1. Notieren Sie Stuhlaufbau, Fußstellung, Armhaltung und erlaubte Hilfe.
 2. Wählen Sie die Kachel **Sit-to-Stand**, um **Measure** zu öffnen.
 3. Halten Sie den Stuhl, die Person und alles andere von den Platten fern, während Studio sie nullt (Tara).
-4. Wenn der Assistent dazu auffordert, setzen Sie die Person sicher hin, mit einem Fuß auf jeder Platte.
+4. Wenn Studio dazu auffordert, setzen Sie die Person sicher hin, mit einem Fuß auf jeder Platte.
 5. Prüfen Sie, ob beide Füße und der Stuhl stabil sind und die Person bereit ist.
 6. Geben Sie das Zeichen. Die Person steht in einer durchgehenden Bewegung auf, ohne die Füße zu bewegen.
-7. Die Person steht aufrecht und still, bis der Assistent fertig ist.
+7. Die Person steht aufrecht und still, bis Studio fertig ist.
 8. Helfen Sie der Person danach bei Bedarf, ohne die Aufnahme zu stören.
 9. Prüfen Sie in **View**, ob die Aufnahme zu Start, Aufstehen und ruhigem Stand passt, wie Sie sie gesehen haben.
 10. Notieren Sie Stuhlaufbau, Fußstellung, Armeinsatz, jede Hilfe oder Pause, wie die Bewegung verlief und warum Sie einen Versuch wiederholt haben.

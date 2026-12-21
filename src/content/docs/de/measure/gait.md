@@ -32,7 +32,7 @@ Auf dem Bildschirm führt Studio Sie durch 3 Schritte. Schritt 1 nullt die Platt
 5. Beginnen Sie jeden Durchgang am selben Startpunkt, damit sich die Durchgänge vergleichen lassen.
 6. Geben Sie während des Durchgangs keine Hinweise und sagen Sie der Person nicht, dass sie auf die Platten zielen soll.
 7. Die Person geht an der letzten Platte vorbei weiter, bevor sie langsamer wird oder umdreht.
-8. Warten Sie, bis der Assistent fertig ist, und prüfen Sie, ob die Person sicher ist, bevor Sie sich die Aufnahme ansehen.
+8. Warten Sie, bis Studio fertig ist, und prüfen Sie, ob die Person sicher ist, bevor Sie sich die Aufnahme ansehen.
 9. Prüfen Sie in **View**, ob jeder vorgesehene Fuß sauber auf seiner Platte gelandet ist, in der Reihenfolge, die Sie gesehen haben.
 10. Notieren Sie Richtung, Schuhe, Gehhilfe, Anweisung zum Tempo, jeden Teilkontakt oder jede Unterstützung und warum Sie einen Versuch wiederholt haben.
 

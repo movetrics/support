@@ -30,10 +30,10 @@ On screen, Studio guides you through 5 steps. Step 1 zeroes the plates; step 2 s
 1. Note the chair setup, foot position, arm instruction and any help allowed.
 2. Select the **Sit-to-Stand** tile to open **Measure**.
 3. While Studio zeroes the plates (tare), keep the chair, the person and everything else off them.
-4. When the wizard asks, seat the person safely with one foot on each plate.
+4. When Studio asks, seat the person safely with one foot on each plate.
 5. Check that both feet and the chair are steady and the person is ready.
 6. Give the cue. The person stands up in one continuous movement without moving the feet.
-7. The person stands upright and still until the wizard finishes.
+7. The person stands upright and still until Studio finishes.
 8. Help the person afterwards if needed, without disturbing the recording.
 9. In **View**, check that the recording matches the start, the rise and the steady standing you saw.
 10. In the notes, record chair setup, foot position, arm use, any help or pause, how the movement went, and why you repeated a trial.

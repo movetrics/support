@@ -40,7 +40,7 @@ Each test has its own sample rate and filter cutoff.
 
 | Test | Samples rate | Cutoff |
 |---|---|---|
-| CMJ, DJ, SJ, Gait, STS | 1000 sps | 200 Hz |
+| CMJ, drop jump (DJ), squat jump (SJ), gait, sit to stand (STS) | 1000 sps | 200 Hz |
 | Balance | 2000 sps | 200 Hz |
 | Free | 500 sps | 50 Hz |
 
