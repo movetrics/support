@@ -13,6 +13,10 @@ On screen, Studio guides you through 3 steps. Step 1 zeroes the plates. As soon 
 
 ![Gait: start before the plates, walk at a normal pace across the plates without aiming for them, and keep walking past them.](/img/diagrams/protocol-gait.svg)
 
+<div class="mt-shots mt-shots-wide not-content">
+<figure><a href="/img/studio/prompt-gait.webp"><img src="/img/studio/prompt-gait.webp" alt="The Subject Display in step 2 of the gait test: Walk!" width="1200" height="587" loading="lazy" /></a><figcaption>What the person sees once recording has started</figcaption></figure>
+</div>
+
 ## Before you start
 
 - The plate order, orientation and walking direction match the selected configuration.

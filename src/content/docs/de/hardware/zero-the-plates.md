@@ -23,6 +23,10 @@ Der Nullabgleich (Tara) sagt den Kraftmessplatten: „Das ist nichts.“ Alles, 
 3. Halten Sie alles ruhig, bis die Software bestätigt, dass er abgeschlossen ist.
 4. Prüfen Sie: Bei weiterhin leeren Platten zeigt jede Kraft etwa null an.
 
+<div class="mt-shots not-content">
+<figure><a href="/img/app/zero-plates_de.webp"><img src="/img/app/zero-plates_de.webp" alt="Der Dialog Platten nullen im Labor mit Abbrechen und Jetzt nullen." width="618" height="1338" loading="lazy" /></a><figcaption>Movetrics-App (Android): Labor, Platten nullen, dann Jetzt nullen</figcaption></figure>
+</div>
+
 ## Nullabgleich ist keine Kalibrierung
 
 Der Nullabgleich legt den Ausgangspunkt fest; die Kalibrierung legt die Skala fest, also wie vielen Newton ein Sensorsignal entspricht. Sie nullen, in Sekunden. Wir kalibrieren, bei Auslieferung und bei jedem [TRU Check](/de/service/tru-check/). [Nullabgleich und Kalibrierung: der Unterschied](/de/hardware/tare-and-calibration/)

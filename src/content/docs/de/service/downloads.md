@@ -9,6 +9,7 @@ sidebar:
 
 - **Produktblätter** für F1-3D, F1-3D S, FDT (Force Data Terminal), Movetrics Studio, die Movetrics-App, Movetrics Cloud, Movetrics Gait und für Entwickler, auf Englisch und Deutsch: [movetrics.com/specs](https://movetrics.com/specs/#downloads)
 - **Broschüre:** [Englisch (PDF)](https://movetrics.com/wp-content/uploads/2026/11/movetrics-brochure-en.pdf) · [Deutsch (PDF)](https://movetrics.com/wp-content/uploads/2026/11/movetrics-brochure-de.pdf)
+- **Leitfaden zu Studio und App**, Bildschirm für Bildschirm: [Englisch (PDF, 4 MB)](/downloads/movetrics-studio-and-app-guide.pdf) · [Deutsch (PDF, 4 MB)](/downloads/movetrics-studio-und-app-leitfaden.pdf)
 - **Verkaufs- und Lieferbedingungen:** [movetrics.com/terms](https://movetrics.com/terms/#de)
 - **Movetrics-Garantie:** [movetrics.com/guarantee](https://movetrics.com/guarantee/#de)
 - **Entwicklerdokumentation, SDK und Protokoll:** [developers.movetrics.com](https://developers.movetrics.com/)

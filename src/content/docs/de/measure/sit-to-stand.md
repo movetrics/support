@@ -11,9 +11,13 @@ Studio nimmt **ein** Aufstehen auf. Der geführte Sit-to-Stand in der Movetrics-
 
 Verwenden Sie in Studio die Kachel **Sit-to-Stand**, eine Plattenkonfiguration mit den beiden Kraftmessplatten nebeneinander und denselben Aufbau für jeden Versuch, den Sie vergleichen möchten.
 
-Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please sit down on the chair and place your feet on the platform.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
+Auf dem Bildschirm führt Studio Sie durch 6 Schritte (in älteren Versionen 5). Schritt 1 nullt die Platten; Schritt 2 lautet „Please sit down on the chair and place your feet on the platform.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
 
 ![Aufstehen vom Stuhl in vier Schritten: ruhig sitzen, die Füße auf den Platten, nach vorn lehnen, in einem Zug aufstehen, ruhig stehen.](/img/diagrams/protocol-sit-to-stand.de.svg)
+
+<div class="mt-shots mt-shots-wide not-content">
+<figure><a href="/img/studio/prompt-sit-to-stand.webp"><img src="/img/studio/prompt-sit-to-stand.webp" alt="Das Subject Display in Schritt 2 des Sit-to-Stand: Please sit down on the chair and place your feet on the platform." width="1200" height="587" loading="lazy" /></a><figcaption>Das sieht die Person in Schritt 2</figcaption></figure>
+</div>
 
 ## Bevor Sie beginnen
 

@@ -9,6 +9,8 @@ Movetrics Studio ist die Windows-Software für die Kraftmessplatten F1-3D. Die P
 
 ![Die Platten sind mit dem FDT verbunden, das FDT mit einem Windows-Computer mit Movetrics Studio. In Studio wählen Sie unter Home aus, messen unter Measure, prüfen unter View und speichern unter Report.](/img/diagrams/studio-overview.de.svg)
 
+Alle Bildschirme in einer Datei, zum Ausdrucken oder ohne Internet: [Leitfaden zu Studio und App (PDF, 4 MB)](/downloads/movetrics-studio-und-app-leitfaden.pdf).
+
 ## Das Fenster auf einen Blick
 
 Klicken Sie auf einen Screenshot, um ihn in voller Größe zu öffnen.

@@ -13,6 +13,10 @@ Auf dem Bildschirm führt Studio Sie durch 3 Schritte. Schritt 1 nullt die Platt
 
 ![Gang: vor den Platten starten, in normalem Tempo über die Platten gehen, ohne auf sie zu zielen, und hinter den Platten weitergehen.](/img/diagrams/protocol-gait.de.svg)
 
+<div class="mt-shots mt-shots-wide not-content">
+<figure><a href="/img/studio/prompt-gait.webp"><img src="/img/studio/prompt-gait.webp" alt="Das Subject Display in Schritt 2 des Gangtests: Walk!" width="1200" height="587" loading="lazy" /></a><figcaption>Das sieht die Person, sobald die Aufnahme läuft</figcaption></figure>
+</div>
+
 ## Bevor Sie beginnen
 
 - Reihenfolge, Ausrichtung und Gehrichtung der Platten passen zur gewählten Konfiguration.

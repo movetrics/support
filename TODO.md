@@ -77,6 +77,13 @@ Each one is a place where the site could not be made clearer without a fact we d
 4. **App version.** Where does the Movetrics app show its version on a phone? We now say: Android Settings > Apps > Movetrics; Mac: About in the menu. iPhone and iPad are not covered.
 5. **AI explanations.** apps/cloud-ai-and-mcp says the explanation is "built to work only from the measured values". The older text said it never invents numbers, which the site cannot promise. Is the new wording right?
 
+## Open questions from the app pictures and guide, 21 Dec 2026
+
+1. **Jump steps in newer Studio.** The Studio we photographed counts 7 steps for the countermovement jump and 6 for the squat jump and sit to stand; the older version on the site counted one fewer. What is the added countermovement jump step? *(measure/countermovement-jump)*
+2. **Teach the plates.** The Android app can match the plates with a person's body weight. service/calibration says we calibrate. How should the site describe the two? *(apps/movetrics-app)*
+3. **Apple screenshots.** App pictures are from Android only. Add iPhone, iPad and Mac pictures when those apps are final.
+4. **Studio and app guide (PDF).** public/downloads/ holds the English and German guide (edition December 2026, on its cover). Rebuild both when screens change.
+
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label), cables, the box contents.

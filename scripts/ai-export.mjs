@@ -118,6 +118,9 @@ function toMarkdown(body) {
   const note = (alt, src) => (alt ? `(Image: ${alt} ${src.startsWith('/') ? SITE + src : src})` : '');
   s = s.replace(/\[!\[([^\]]*)\]\(([^)]+)\)\]\([^)]+\)/g, (_, alt, src) => note(alt, src));
   s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt, src) => note(alt, src));
+  // Screenshot rows (.mt-shots): keep the picture note and the caption, drop the wrappers.
+  s = s.replace(/<figure><a href="[^"]*">(<img\b[^>]*>)<\/a><figcaption>(.*?)<\/figcaption><\/figure>/g, '- $2 $1');
+  s = s.replace(/^<div class="mt-shots[^"]*">\n|^<\/div>$/gm, '');
   s = s.replace(/<img\b[^>]*>/g, (tag) => note(tag.match(/\balt="([^"]*)"/)?.[1], tag.match(/\bsrc="([^"]*)"/)?.[1] ?? ''));
   // Site-relative links become absolute.
   s = s.replace(/\]\(\/(?!\/)/g, `](${SITE}/`);
