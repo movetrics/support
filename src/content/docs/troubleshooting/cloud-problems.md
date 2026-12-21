@@ -13,6 +13,8 @@ sidebar:
 
 **An upload hangs.** Keep the tab open until it finishes; check your internet connection; large files take longer. A recording that has not finished uploading is lost if you close the tab, so keep it open until the upload completes.
 
+**A Studio export asks setup questions, appears as an empty recording, or shows only one plate.** Upload all files of the examination together: the `-channels.csv` with its `-details.csv` and `-configuration.csv`. Delete the earlier import and upload again. [Import from Studio](/apps/cloud-import-files/#from-movetrics-studio)
+
 **An imported file is refused.** See [Import files](/apps/cloud-import-files/). Send us a sample with names removed if the format should work.
 
 **A result is missing or looks wrong.** Open the recording: each result names its method and version. Check the test, the person and the plate layout. [A result looks implausible](/troubleshooting/result-looks-implausible/)

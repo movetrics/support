@@ -22,14 +22,15 @@ You export, import and delete examinations in **View**, with the buttons in the 
 3. **Select Export Folder** opens, always starting in your Windows user folder. Go to the folder where you keep exports and click **Select Folder**.
 4. Studio confirms "Successfully exported 1 exam(s) to:" followed by the folder.
 
-A CSV export creates **two files** for each examination:
+A CSV export creates these files for each examination:
 
 | File | Contains |
 |---|---|
 | `…-channels.csv` | The measured values over time: one row per sample. |
 | `…-details.csv` | The examination details, as shown under **Exam Details** in **View**. |
+| `…-configuration.csv` | The plates: which plates, where they stood and which way they faced. Newer Studio versions write it; older ones write only the first two files. |
 
-Both names start with the examination's date and time, then the Subject's name, for example `2026-12-05_00_42_00_000_-_A-07_Demo-channels.csv`. Using codes instead of names for Subjects keeps names out of your file names.
+All names start with the examination's date and time, then the Subject's name, for example `2026-12-05_00_42_00_000_-_A-07_Demo-channels.csv`. Using codes instead of names for Subjects keeps names out of your file names.
 
 [![Three exported files in a folder: one C3D file and two CSV files, ending in -channels.csv and -details.csv.](/img/studio/export-files.webp)](/img/studio/export-files.webp)
 
@@ -59,7 +60,7 @@ While several examinations are selected, **Exam Details** stays empty (3) and **
 2. **Select CSV Exam File to Import** opens. It lists only files ending in `-channels.csv`, the files a Studio CSV export creates.
 3. Select the file and click **Open**.
 
-Keep the two files of an export together in one folder.
+Keep all files of an export together in one folder. To bring an examination into Movetrics Cloud, upload all its files at once. [Import files into Cloud](/apps/cloud-import-files/#from-movetrics-studio)
 
 ## Delete an examination
 
