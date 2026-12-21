@@ -5,9 +5,9 @@ sidebar:
   order: 6
 ---
 
-The person stands as still as they comfortably can, in one agreed position. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
+The person stands as still as they comfortably can, in one agreed position, while the plates record how the force and the centre of pressure move. These steps follow the guided workflow in Movetrics Studio. Recording with the Movetrics app or Movetrics Cloud instead? Keep the same order: zero with empty plates, stand still, perform, stand still again.
 
-Use the **Balance** tile (the standing figure, sixth tile) and the configuration for your room. Compare only trials made under the same conditions.
+In Studio, use the **Balance** tile (the standing figure, the sixth tile) and the plate configuration for your room. Compare only trials made under the same conditions.
 
 On screen, Studio guides you through 4 steps and runs the recording itself, so **Record** stays grey. Saved balance examinations show the exam type **Static Analysis** in **View**.
 
@@ -38,9 +38,9 @@ While Studio records, the test name in the header (1) flashes red and the clock 
 
 1. Write the full condition in the examination notes before you measure.
 2. Select the **Balance** tile to open **Measure**.
-3. Keep every plate empty during tare.
+3. Keep every plate empty while Studio zeroes them (tare).
 4. At step 2, help the person place each foot in the agreed position without bumping the plates.
-5. Let the person settle, and check the stance. Start the agreed eyes condition now, because Studio starts recording as soon as the standing is steady.
+5. Let the person settle and check the stance. If the trial is eyes closed, ask them to close their eyes now, because Studio starts recording as soon as they stand steadily.
 6. At "Recording...", do not coach. Watch the person the whole time.
 7. At "Exam finished.", end the condition safely.
 8. Help the person off if needed.
@@ -51,10 +51,10 @@ You should now see one saved balance trial with its condition noted and no unpla
 
 ## Repeat the trial if
 
-- The person felt unsafe, stepped, changed stance, talked, or could not hold the condition.
-- The eyes opened during an eyes-closed condition, or the person used support you did not plan.
+- The person felt unsafe, took a step, changed stance, talked or could not hold the position.
+- Their eyes opened during an eyes-closed trial, or they used support you did not plan.
 - The trial was interrupted, or the recording does not match what you saw.
 
-If any of this happens, end the condition at once and steady the person. Safety comes before finishing the recording. Repeat only when the practitioner confirms a safe, clearly defined condition.
+If any of this happens during the recording, end the trial at once and steady the person. Safety comes before finishing the recording. Repeat only when the practitioner is sure the condition is safe and clearly defined.
 
 Related: [Before every measurement](/measure/before-every-measurement/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)

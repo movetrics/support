@@ -5,11 +5,11 @@ sidebar:
   order: 7
 ---
 
-Die Person steht in einer durchgehenden Bewegung von einem Stuhl auf. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Die Movetrics-App und Movetrics Cloud verwenden dieselbe Reihenfolge: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
+Die Person steht in einer durchgehenden Bewegung von einem Stuhl auf, die Füße auf den Platten, die die Kraft unter jedem Fuß aufzeichnen. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Nehmen Sie mit der Movetrics-App oder Movetrics Cloud auf? Dann behalten Sie dieselbe Reihenfolge bei: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
 
-Das geführte Aufstehen in der Movetrics-App ist ein anderer Test: fünfmal auf und ab, so schnell es sicher geht. Beides ist so vorgesehen; vergleichen Sie Ergebnisse nur innerhalb desselben Tests. [Geführte Tests in der App](/de/measure/guided-tests-in-the-app/)
+Studio nimmt **ein** Aufstehen auf. Der geführte Sit-to-Stand in der Movetrics-App ist ein anderer Test: fünfmal hintereinander aufstehen, so schnell es sicher geht. Beides ist richtig; vergleichen Sie Ergebnisse nur zwischen Versuchen desselben Tests. [Geführte Tests in der App](/de/measure/guided-tests-in-the-app/)
 
-Verwenden Sie die Kachel **Sit-to-Stand**, eine Konfiguration mit den beiden Kraftmessplatten nebeneinander und denselben Aufbau für jeden Versuch, den Sie vergleichen möchten.
+Verwenden Sie in Studio die Kachel **Sit-to-Stand**, eine Plattenkonfiguration mit den beiden Kraftmessplatten nebeneinander und denselben Aufbau für jeden Versuch, den Sie vergleichen möchten.
 
 Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platten; Schritt 2 lautet „Please sit down on the chair and place your feet on the platform.“ Studio steuert die Aufnahme selbst, daher bleibt **Record** grau. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
 
@@ -29,7 +29,7 @@ Auf dem Bildschirm führt Studio Sie durch 5 Schritte. Schritt 1 nullt die Platt
 
 1. Notieren Sie Stuhlaufbau, Fußstellung, Armhaltung und erlaubte Hilfe.
 2. Wählen Sie die Kachel **Sit-to-Stand**, um **Measure** zu öffnen.
-3. Halten Sie während des Nullabgleichs (Tara) den Stuhl, die Person und alles andere von den Platten fern.
+3. Halten Sie den Stuhl, die Person und alles andere von den Platten fern, während Studio sie nullt (Tara).
 4. Wenn der Assistent dazu auffordert, setzen Sie die Person sicher hin, mit einem Fuß auf jeder Platte.
 5. Prüfen Sie, ob beide Füße und der Stuhl stabil sind und die Person bereit ist.
 6. Geben Sie das Zeichen. Die Person steht in einer durchgehenden Bewegung auf, ohne die Füße zu bewegen.
@@ -45,7 +45,7 @@ Sie sehen jetzt einen gespeicherten Sit-to-Stand-Versuch mit notiertem Aufbau, e
 - der Stuhl eine Platte berührt oder verschoben hat oder der Nullabgleich gestört wurde.
 - sich die Füße bewegt haben, die Person pausiert hat oder die Arme anders als vereinbart eingesetzt wurden.
 - die Person nicht geplante Hilfe brauchte oder keinen ruhigen Stand erreicht hat.
-- die Kurve nicht zu dem passt, was Sie gesehen haben.
+- die Kraftkurve nicht zu dem passt, was Sie gesehen haben.
 
 Stabilisieren Sie zuerst die Person. Prüfen Sie Stuhl- und Fußposition, erlaubte Hilfe und Anweisung erneut. Wiederholen Sie nur, wenn Sie dieselbe sichere Position wieder einrichten können.
 

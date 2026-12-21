@@ -5,11 +5,18 @@ sidebar:
   order: 1
 ---
 
-Run this check before every guided examination and every free recording. It takes a minute.
+Run this check before every guided examination and every free recording. It takes about a minute.
+
+## Which test is in which software?
+
+| Software | Guided tests | Free recording |
+|---|---|---|
+| Movetrics Studio (Windows) | [Countermovement jump](/measure/countermovement-jump/), [squat jump](/measure/squat-jump/), [drop jump](/measure/drop-jump/), [balance](/measure/balance/), [sit to stand](/measure/sit-to-stand/), [gait](/measure/gait/) | [Free Recording](/measure/free-recording/) |
+| [Movetrics app](/apps/movetrics-app/) | [Countermovement jump and sit to stand](/measure/guided-tests-in-the-app/); also [Lift](/apps/lift/) and [Movetrics Gait](/hardware/movetrics-gait/) | Live recording |
 
 ## Before you start
 
-- Read the test page and set up what it needs: space, a chair, a box, a target to look at, or someone to spot.
+- Read the page for your test and prepare what it needs: space, a chair, a box, a target to look at, or a spotter (someone ready to steady the person).
 - Ask the person you measure to wait off the plates.
 
 ## Steps
@@ -22,7 +29,7 @@ Run this check before every guided examination and every free recording. It take
 6. Explain the whole task in plain words and ask the person to repeat the key instruction back to you.
 7. Decide whether the person can do the task safely, and whether they need someone to spot them or another safeguard.
 8. Check that footwear, stance, equipment and room match what you planned.
-9. Make sure nothing touches any plate before tare starts.
+9. Make sure nothing touches any plate before zeroing (tare) starts.
 
 You should now have a clear test area, steady and empty plates, software that matches the plates on the floor, and a person who understands the task.
 
@@ -31,8 +38,8 @@ You should now have a clear test area, steady and empty plates, software that ma
 - The person feels unsafe or unwell, or cannot follow the task.
 - A plate rocks, slides, or does not match the selected configuration.
 - Any part is damaged, wet or loose.
-- Tare or the standing weight still looks wrong after a clean repeat. [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/)
+- After zeroing again, the empty reading or the standing weight still looks wrong. [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/)
 
-If a check fails, do not work around it. Do not measure with that setup, and note which check failed.
+If a check fails, do not work around it: do not measure with that setup, and note which check failed.
 
 Related: [Position and orient the plates](/hardware/position-and-orient-the-plates/) · [Select and check the plate configuration](/apps/studio/plate-configuration/)

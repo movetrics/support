@@ -5,9 +5,9 @@ sidebar:
   order: 5
 ---
 
-The person steps off a box, lands on the plates, rebounds straight up at once, and lands again. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
+The person steps off a box onto the plates, jumps straight up again at once (the rebound) and lands a second time. The plates record both landings and the rebound. These steps follow the guided workflow in Movetrics Studio. Recording with the Movetrics app or Movetrics Cloud instead? Keep the same order: zero with empty plates, stand still, perform, stand still again.
 
-Use the **Drop Jump** tile, a configuration with the two plates side by side, and a steady box that suits the planned task.
+In Studio, use the **Drop Jump** tile, a plate configuration with the two plates side by side, and a steady box of the height you planned.
 
 On screen, Studio guides you through 6 steps and runs the recording itself, so **Record** stays grey. The person stands on the plates first, so Studio can measure their weight, and only then goes to the box. Saved trials show the exam type **Drop Jump Analysis** in **View**.
 
@@ -37,27 +37,27 @@ Studio shows "Jump!" once the person is off the plates and then waits until they
 ## Steps
 
 1. Select the **Drop Jump** tile to open **Measure**.
-2. Keep the plates empty during tare. The box must not touch either plate.
+2. Keep the plates empty while Studio zeroes them (tare). The box must not touch either plate.
 3. At step 2, the person stands still on the plates, one foot on each plate, until the screen changes.
 4. At "Please step down from the platform and prepare for drop jump", the person steps off and climbs onto the box by a safe route that does not touch the plates.
 5. "Jump!" appears once the person is off the plates. Studio waits there until they land.
 6. Check that the person and the spotter are ready and the area is still clear. Then give the cue: the person steps off the box without jumping up from it.
 7. The person lands with one foot on each plate, rebounds at once, lands again and stands still.
 8. Wait for "Exam finished." before the person steps away.
-9. Click **View** in the **Exam recorder**. The trace starts with the person standing for the weight and drops to 0 while they are off the plates. Check that the first landing, rebound, time in the air, final landing and standing still follow in that order.
+9. Click **View** in the **Exam recorder**. The force curve starts with the person standing for the weight and drops to 0 while they are off the plates. Check that the first landing, rebound, time in the air, final landing and standing still follow in that order.
 10. In the notes, record box height, arm instruction, footwear, how the feet landed, any help, and why you repeated a trial.
 
 You should now see one saved Drop Jump trial with its setup noted and one unbroken step, land, rebound, land.
 
 ## Repeat the trial if
 
-- The box or anything else touched a plate during tare or recording.
+- The box or anything else touched a plate during zeroing or recording.
 - The person jumped up from the box, missed a plate, paused after landing, or touched down more than planned.
 - The box height changed, the person needed help you did not plan, or the task became unsafe.
-- The saved trace does not match what you saw.
+- The saved force curve does not match what you saw.
 
-Stop the attempt safely and let the person recover fully. Check the box, plate layout, cue and spotting again, then start a new examination from tare.
+Stop the attempt safely and let the person recover fully. Check the box, plate layout, cue and spotter again, then start a new examination, beginning with zeroing.
 
-From step 3 on, the recording runs. If you press **Abort** then, Studio saves the examination: write "aborted" in its notes in **View**.
+The recording runs from step 3 on. If you press **Abort** after that, Studio still saves the examination, so write "aborted" in its notes in **View**.
 
 Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [Before every measurement](/measure/before-every-measurement/)

@@ -5,9 +5,9 @@ sidebar:
   order: 4
 ---
 
-The person holds a still squat, then jumps straight up without dipping again. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
+The person holds a still squat, then jumps straight up. Unlike the [countermovement jump](/measure/countermovement-jump/), there is no dip just before take-off. These steps follow the guided workflow in Movetrics Studio. Recording with the Movetrics app or Movetrics Cloud instead? Keep the same order: zero with empty plates, stand still, perform, stand still again.
 
-Use the **Squat Jump** tile and a configuration with the two plates side by side. To compare trials, keep the same squat depth and instructions.
+In Studio, use the **Squat Jump** tile and a plate configuration with the two plates side by side. So that trials can be compared, keep the same squat depth and instructions.
 
 On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 says "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." [The guided steps of each test](/apps/studio/measurement-wizard/)
 
@@ -25,25 +25,25 @@ On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 sa
 ## Steps
 
 1. Select the **Squat Jump** tile to open **Measure**.
-2. Keep both plates empty during tare.
+2. Keep both plates empty while Studio zeroes them (tare).
 3. When the wizard asks, the person steps on with one foot on each plate.
 4. The person lowers to the agreed squat depth and holds still.
 5. Check that the feet stay in place, the body is balanced, and the downward movement has stopped.
 6. Give the start cue only once the hold is steady.
 7. The person jumps straight up without dipping first, lands on the same plates, and stands still.
 8. Wait until the wizard says the person can step off.
-9. In **View**, check that the trace and what you saw both show a steady hold followed straight away by the upward push and take-off.
+9. In **View**, check that the force curve matches what you saw: a steady hold, then at once the upward push and take-off.
 10. In the notes, record squat depth, hold instruction, arm position, footwear, any visible dip, and why you repeated a trial.
 
 You should now see one saved Squat Jump trial with a steady hold at the start, no visible extra dip, a clear jump and a controlled landing.
 
 ## Repeat the trial if
 
-- Tare was disturbed, or the person could not hold the start position.
+- Something disturbed the zeroing, or the person could not hold the start position.
 - The person changed depth, dipped again before jumping, moved a foot, or used the arms differently.
 - The person lost balance, landed off a plate, or the task became unsafe.
-- The saved trace does not match what you saw.
+- The saved force curve does not match what you saw.
 
-Make the start depth and cue clear, let the person recover, and repeat the whole examination from tare. Do not edit or reinterpret a trial to hide a visible dip.
+Explain the start depth and cue again, let the person recover, and repeat the whole examination, beginning with zeroing. A trial with a visible dip is not a squat jump: do not keep it as one.
 
-Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [The measurement wizard does not advance](/troubleshooting/measurement-wizard-does-not-advance/)
+Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [A guided test does not move to the next step](/troubleshooting/measurement-wizard-does-not-advance/)

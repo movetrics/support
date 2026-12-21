@@ -5,9 +5,9 @@ sidebar:
   order: 5
 ---
 
-Die Person steigt von einer Box herunter, landet auf den Platten, springt sofort gerade nach oben ab und landet erneut. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Die Movetrics-App und Movetrics Cloud verwenden dieselbe Reihenfolge: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
+Die Person steigt von einer Box auf die Platten, springt sofort gerade nach oben ab (der Rebound) und landet ein zweites Mal. Die Platten zeichnen beide Landungen und den Rebound auf. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Nehmen Sie mit der Movetrics-App oder Movetrics Cloud auf? Dann behalten Sie dieselbe Reihenfolge bei: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
 
-Verwenden Sie die Kachel **Drop Jump**, eine Konfiguration mit den beiden Kraftmessplatten nebeneinander und eine stabile Box, die zur geplanten Aufgabe passt.
+Verwenden Sie in Studio die Kachel **Drop Jump**, eine Plattenkonfiguration mit den beiden Kraftmessplatten nebeneinander und eine stabile Box in der geplanten Höhe.
 
 Auf dem Bildschirm führt Studio Sie durch 6 Schritte und steuert die Aufnahme selbst, daher bleibt **Record** grau. Die Person steht zuerst auf den Platten, damit Studio ihr Gewicht misst, und geht erst dann auf die Box. Gespeicherte Versuche zeigen unter **View** die Untersuchungsart **Drop Jump Analysis**.
 
@@ -37,14 +37,14 @@ Studio zeigt „Jump!“, sobald die Person von den Platten herunter ist, und wa
 ## Schritte
 
 1. Wählen Sie die Kachel **Drop Jump**, um **Measure** zu öffnen.
-2. Halten Sie die Platten während des Nullabgleichs (Tara) leer. Die Box darf keine Platte berühren.
+2. Halten Sie die Platten leer, während Studio sie nullt (Tara). Die Box darf keine Platte berühren.
 3. Bei Schritt 2 steht die Person still auf den Platten, einen Fuß auf jeder Platte, bis die Anzeige wechselt.
 4. Bei „Please step down from the platform and prepare for drop jump“ steigt die Person ab und auf einem sicheren Weg auf die Box, ohne die Platten zu berühren.
 5. „Jump!“ erscheint, sobald die Person von den Platten herunter ist. Studio wartet dort, bis sie landet.
 6. Prüfen Sie, ob die Person und die sichernde Person bereit sind und der Bereich weiterhin frei ist. Geben Sie dann das Zeichen: Die Person steigt von der Box herunter, ohne von ihr nach oben abzuspringen.
 7. Die Person landet mit einem Fuß auf jeder Platte, springt sofort ab, landet erneut und steht still.
 8. Warten Sie auf „Exam finished.“, bevor die Person weggeht.
-9. Klicken Sie im **Exam recorder** auf **View**. Die Kurve beginnt mit dem Stehen für das Gewicht und fällt auf 0, solange die Person von den Platten herunter ist. Prüfen Sie, ob erste Landung, Absprung, Flugzeit, letzte Landung und Stillstehen in dieser Reihenfolge folgen.
+9. Klicken Sie im **Exam recorder** auf **View**. Die Kraftkurve beginnt mit dem Stehen für das Gewicht und fällt auf 0, solange die Person von den Platten herunter ist. Prüfen Sie, ob erste Landung, Absprung, Flugzeit, letzte Landung und Stillstehen in dieser Reihenfolge folgen.
 10. Notieren Sie Boxhöhe, Armhaltung, Schuhe, wie die Füße gelandet sind, jede Hilfe und warum Sie einen Versuch wiederholt haben.
 
 Sie sehen jetzt einen gespeicherten Drop-Jump-Versuch mit notiertem Aufbau und einem ununterbrochenen Ablauf aus Heruntersteigen, Landen, Abspringen, Landen.
@@ -54,10 +54,10 @@ Sie sehen jetzt einen gespeicherten Drop-Jump-Versuch mit notiertem Aufbau und e
 - die Box oder etwas anderes während des Nullabgleichs oder der Aufnahme eine Platte berührt hat.
 - die Person von der Box nach oben abgesprungen ist, eine Platte verfehlt hat, nach der Landung pausiert hat oder öfter aufgesetzt hat als geplant.
 - sich die Boxhöhe geändert hat, die Person nicht geplante Hilfe brauchte oder die Aufgabe unsicher wurde.
-- die gespeicherte Kurve nicht zu dem passt, was Sie gesehen haben.
+- die gespeicherte Kraftkurve nicht zu dem passt, was Sie gesehen haben.
 
-Beenden Sie den Versuch sicher und lassen Sie die Person sich vollständig erholen. Prüfen Sie Box, Plattenanordnung, Anweisung und Sicherung erneut und beginnen Sie dann eine neue Untersuchung ab dem Nullabgleich.
+Beenden Sie den Versuch sicher und lassen Sie die Person sich vollständig erholen. Prüfen Sie Box, Plattenanordnung, Anweisung und Sicherungsperson erneut und beginnen Sie dann eine neue Untersuchung, angefangen beim Nullabgleich.
 
-Ab Schritt 3 läuft die Aufnahme. Drücken Sie dann **Abort**, speichert Studio die Untersuchung: Schreiben Sie „abgebrochen“ in ihre Notizen unter **View**.
+Ab Schritt 3 läuft die Aufnahme. Drücken Sie danach **Abort**, speichert Studio die Untersuchung trotzdem; schreiben Sie deshalb „abgebrochen“ in ihre Notizen unter **View**.
 
 Siehe auch: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Vor jeder Messung](/de/measure/before-every-measurement/)

@@ -5,9 +5,9 @@ sidebar:
   order: 6
 ---
 
-Die Person steht in einer vereinbarten Position so still, wie es ihr gut möglich ist. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Die Movetrics-App und Movetrics Cloud verwenden dieselbe Reihenfolge: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
+Die Person steht in einer vereinbarten Position so still, wie es ihr gut möglich ist, während die Platten aufzeichnen, wie sich Kraft und Druckmittelpunkt bewegen. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Nehmen Sie mit der Movetrics-App oder Movetrics Cloud auf? Dann behalten Sie dieselbe Reihenfolge bei: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
 
-Verwenden Sie die Kachel **Balance** (die stehende Figur, sechste Kachel) und die Konfiguration für Ihren Raum. Vergleichen Sie nur Versuche, die unter denselben Bedingungen entstanden sind.
+Verwenden Sie in Studio die Kachel **Balance** (die stehende Figur, die sechste Kachel) und die Plattenkonfiguration für Ihren Raum. Vergleichen Sie nur Versuche, die unter denselben Bedingungen entstanden sind.
 
 Auf dem Bildschirm führt Studio Sie durch 4 Schritte und steuert die Aufnahme selbst, daher bleibt **Record** grau. Gespeicherte Gleichgewichtsuntersuchungen zeigen unter **View** die Untersuchungsart **Static Analysis**.
 
@@ -38,9 +38,9 @@ Während Studio aufnimmt, blinkt der Name des Tests in der Kopfzeile (1) rot, un
 
 1. Tragen Sie die vollständige Bedingung in die Notizen zur Untersuchung ein, bevor Sie messen.
 2. Wählen Sie die Kachel **Balance**, um **Measure** zu öffnen.
-3. Halten Sie während des Nullabgleichs (Tara) jede Platte leer.
+3. Halten Sie jede Platte leer, während Studio sie nullt (Tara).
 4. Bei Schritt 2 helfen Sie der Person, jeden Fuß in die vereinbarte Position zu stellen, ohne an die Platten zu stoßen.
-5. Lassen Sie die Person zur Ruhe kommen und prüfen Sie die Standposition. Beginnen Sie jetzt mit der vereinbarten Augenbedingung, denn Studio startet die Aufnahme, sobald das Stehen ruhig ist.
+5. Lassen Sie die Person zur Ruhe kommen und prüfen Sie die Standposition. Soll der Versuch mit geschlossenen Augen erfolgen, bitten Sie die Person jetzt, sie zu schließen, denn Studio startet die Aufnahme, sobald sie ruhig steht.
 6. Bei „Recording...“ geben Sie keine Hinweise. Beobachten Sie die Person die ganze Zeit.
 7. Bei „Exam finished.“ beenden Sie die Bedingung sicher.
 8. Helfen Sie der Person bei Bedarf herunter.
@@ -51,10 +51,10 @@ Sie sehen jetzt einen gespeicherten Gleichgewichtsversuch mit notierter Bedingun
 
 ## Wiederholen Sie den Versuch, wenn
 
-- die Person sich unsicher fühlte, einen Schritt gemacht, die Standposition gewechselt oder gesprochen hat oder die Bedingung nicht halten konnte.
-- die Augen bei einer Bedingung mit geschlossenen Augen aufgingen oder die Person Unterstützung genutzt hat, die Sie nicht geplant hatten.
+- die Person sich unsicher fühlte, einen Schritt gemacht, die Standposition gewechselt oder gesprochen hat oder die Position nicht halten konnte.
+- die Augen in einem Versuch mit geschlossenen Augen aufgingen oder die Person Unterstützung genutzt hat, die Sie nicht geplant hatten.
 - der Versuch unterbrochen wurde oder die Aufnahme nicht zu dem passt, was Sie gesehen haben.
 
-Wenn so etwas passiert, beenden Sie die Bedingung sofort und stabilisieren Sie die Person. Sicherheit geht vor dem Abschluss der Aufnahme. Wiederholen Sie nur, wenn die Fachperson eine sichere, klar festgelegte Bedingung bestätigt.
+Wenn so etwas während der Aufnahme passiert, beenden Sie den Versuch sofort und stabilisieren Sie die Person. Sicherheit geht vor dem Abschluss der Aufnahme. Wiederholen Sie nur, wenn die Fachperson sicher ist, dass die Bedingung sicher und klar festgelegt ist.
 
 Siehe auch: [Vor jeder Messung](/de/measure/before-every-measurement/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)

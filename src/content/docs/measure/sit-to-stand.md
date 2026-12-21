@@ -5,13 +5,13 @@ sidebar:
   order: 7
 ---
 
-The person stands up from a chair in one continuous movement. These steps follow the guided workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
+The person stands up from a chair in one continuous movement, with the feet on the plates, which record the force under each foot. These steps follow the guided workflow in Movetrics Studio. Recording with the Movetrics app or Movetrics Cloud instead? Keep the same order: zero with empty plates, stand still, perform, stand still again.
 
-The guided sit to stand in the Movetrics app is a different test: five times up and down, as fast as safely possible. Both are as intended; compare results only within the same test. [Guided tests in the app](/measure/guided-tests-in-the-app/)
+Studio records **one** stand-up. The guided sit to stand in the Movetrics app is a different test: five stand-ups in a row, as fast as safely possible. Both are correct; compare results only between trials of the same test. [Guided tests in the app](/measure/guided-tests-in-the-app/)
 
-Use the **Sit-to-Stand** tile, a configuration with the two plates side by side, and the same setup for every trial you want to compare.
+In Studio, use the **Sit-to-Stand** tile, a plate configuration with the two plates side by side, and the same setup for every trial you want to compare.
 
-On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 says "Please sit down on the chair and place your feet on the platform." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
+On screen, Studio guides you through 5 steps. Step 1 zeroes the plates; step 2 says "Please sit down on the chair and place your feet on the platform." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
 
 ![Sit to stand in four steps: sit still with the feet on the plates, lean forward, stand up in one go, stand still.](/img/diagrams/protocol-sit-to-stand.svg)
 
@@ -29,7 +29,7 @@ On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 sa
 
 1. Note the chair setup, foot position, arm instruction and any help allowed.
 2. Select the **Sit-to-Stand** tile to open **Measure**.
-3. During tare, keep the chair, the person and everything else off the plates.
+3. While Studio zeroes the plates (tare), keep the chair, the person and everything else off them.
 4. When the wizard asks, seat the person safely with one foot on each plate.
 5. Check that both feet and the chair are steady and the person is ready.
 6. Give the cue. The person stands up in one continuous movement without moving the feet.
@@ -42,10 +42,10 @@ You should now see one saved Sit-to-Stand trial with its setup noted, one contin
 
 ## Repeat the trial if
 
-- The chair touched or moved a plate, or tare was disturbed.
+- The chair touched or moved a plate, or something disturbed the zeroing.
 - The feet moved, the person paused, or the arms were used differently from the instruction.
 - The person needed help you did not plan, or did not reach steady standing.
-- The trace does not match what you saw.
+- The force curve does not match what you saw.
 
 Steady the person first. Check the chair and foot position, the help allowed and the cue again. Repeat only when you can set up the same safe position again.
 

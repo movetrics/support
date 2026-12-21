@@ -5,9 +5,9 @@ sidebar:
   order: 8
 ---
 
-Die Person geht in ihrem normalen Tempo über die Platten und geht danach weiter. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Die Movetrics-App und Movetrics Cloud verwenden dieselbe Reihenfolge: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
+Die Person geht in ihrem normalen Tempo über die Platten und geht danach weiter. Die Platten zeichnen die Kraft jedes Schrittes auf, der auf ihnen landet. Diese Schritte folgen dem geführten Ablauf in Movetrics Studio. Nehmen Sie mit der Movetrics-App oder Movetrics Cloud auf? Dann behalten Sie dieselbe Reihenfolge bei: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
 
-Verwenden Sie die Kachel **Gait** und eine versetzte Konfiguration, mit den Kraftmessplatten in Gehrichtung. Die Aufnahme erfasst nur die Schritte, die auf den Platten landen.
+Verwenden Sie in Studio die Kachel **Gait** und eine versetzte Plattenkonfiguration: die Platten in Gehrichtung, einen Schritt voneinander entfernt, eine für den linken und eine für den rechten Fuß. Die Aufnahme erfasst nur die Schritte, die darauf landen.
 
 Auf dem Bildschirm führt Studio Sie durch 3 Schritte. Schritt 1 nullt die Platten. Sobald der Nullabgleich endet, beginnt Studio die Aufnahme und zeigt „Step 2/3 — Walk!“; die Person muss also am Startpunkt bereitstehen, bevor Sie auf die Kachel klicken. [Die geführten Schritte jedes Tests](/de/apps/studio/measurement-wizard/)
 
@@ -27,12 +27,12 @@ Auf dem Bildschirm führt Studio Sie durch 3 Schritte. Schritt 1 nullt die Platt
 
 1. Die Person wartet am geplanten Startpunkt, nicht auf einer Platte, und kennt die Richtung. Prüfen Sie, ob der Ausgang frei ist.
 2. Wählen Sie die Kachel **Gait**. **Measure** öffnet sich, und der Nullabgleich (Tara) beginnt.
-3. Halten Sie die Gehstrecke und jede Platte während des Nullabgleichs frei.
+3. Halten Sie die Gehstrecke und jede Platte frei, bis er beendet ist.
 4. Zeigt Studio „Step 2/3 — Walk!“, läuft die Aufnahme: Bitten Sie die Person zu gehen.
-5. Beginnen Sie jeden Durchgang am selben Startpunkt, damit sich die Versuche vergleichen lassen.
+5. Beginnen Sie jeden Durchgang am selben Startpunkt, damit sich die Durchgänge vergleichen lassen.
 6. Geben Sie während des Durchgangs keine Hinweise und sagen Sie der Person nicht, dass sie auf die Platten zielen soll.
 7. Die Person geht an der letzten Platte vorbei weiter, bevor sie langsamer wird oder umdreht.
-8. Schließen Sie den Assistenten ab und prüfen Sie, ob die Person sicher ist, bevor Sie sich die Aufnahme ansehen.
+8. Warten Sie, bis der Assistent fertig ist, und prüfen Sie, ob die Person sicher ist, bevor Sie sich die Aufnahme ansehen.
 9. Prüfen Sie in **View**, ob jeder vorgesehene Fuß sauber auf seiner Platte gelandet ist, in der Reihenfolge, die Sie gesehen haben.
 10. Notieren Sie Richtung, Schuhe, Gehhilfe, Anweisung zum Tempo, jeden Teilkontakt oder jede Unterstützung und warum Sie einen Versuch wiederholt haben.
 
@@ -43,8 +43,8 @@ Sie sehen jetzt einen gespeicherten Gangdurchgang mit sauberen Kontakten in der 
 - der Nullabgleich gestört wurde oder die Gehrichtung nicht zur gewählten Konfiguration passt.
 - ein Fuß eine Platte teilweise verfehlt hat oder die Person auf die Platten gezielt oder ihre Schritte angepasst hat, um sie zu treffen.
 - die Person das Tempo geändert, sich auf einer Platte gedreht, ein Kabel berührt oder nicht geplante Unterstützung gebraucht hat.
-- die gespeicherte Kurve und die Kontakte, die Sie gesehen haben, nicht übereinstimmen.
+- die gespeicherte Kraftkurve nicht zu den Fußkontakten passt, die Sie gesehen haben.
 
-Sagen Sie der Person nicht, wohin sie jeden Fuß setzen soll. Verschieben Sie den Startpunkt nur, soweit Ihr Protokoll es erlaubt, lassen Sie die Person wieder natürlich gehen und wiederholen Sie ab einem sauberen Nullabgleich.
+Sagen Sie der Person nie, wohin sie die Füße setzen soll. Verfehlen die Füße die Platten immer wieder, verschieben Sie den Startpunkt (soweit Ihr Protokoll es erlaubt), lassen Sie die Person wieder natürlich gehen und wiederholen Sie den Versuch, angefangen beim Nullabgleich.
 
 Siehe auch: [Platten positionieren und ausrichten](/de/hardware/position-and-orient-the-plates/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)
