@@ -5,8 +5,25 @@ sidebar:
   order: 9
 ---
 
-- **Movetrics app:** delete a recording from its menu, or a person with all their recordings: open the person in **Memory** and choose **Delete with all data**. Removing the app deletes everything on that device.
-- **Movetrics Studio:** delete examinations and Subjects in **Database**. Exported files stay where you saved them; delete those yourself.
-- **Movetrics Cloud:** **Move to trash** keeps a recording in the **Trash** for 30 days, where **Put back** restores it and **Delete now…** deletes it for good. To delete your account, go to **Account**, then **Delete your account**, choose **Delete…**, and confirm with the text shown and a fresh sign-in code that Cloud emails you. This cannot be undone. Download your records first with **Download my account records**. To delete a whole workspace, write to [support@movetrics.com](mailto:support@movetrics.com).
+Where you delete depends on where the data is. A copy you exported, or a report you saved, stays until you delete it yourself.
 
-When a person you measured asks for their data to be deleted, delete it everywhere you keep it: on each device, in Cloud, and in exported files and reports.
+## Movetrics app
+
+- **One recording:** open the recording's menu and delete it.
+- **A person and all their recordings:** on **Home**, under **Who is training**, tap the person's name to select it, tap it again to open their past sessions, then choose **Delete with all data**.
+- **Everything on this device:** remove the app.
+
+## Movetrics Studio
+
+- **An examination:** open **View**, select it and click **Delete**. [Delete an examination](/apps/studio/export-import-delete/#delete-an-examination)
+- **A Subject or project:** in **Database**. Ask us first if it holds examinations. [Projects and Subjects](/apps/studio/project-and-subject/)
+
+## Movetrics Cloud
+
+- **One recording:** **Move to trash**. It stays in the **Trash** for 30 days, where **Put back** restores it and **Delete now…** deletes it for good.
+- **Your account:** first save your records with **Download my account records**. Then open **Account**, choose **Delete your account** and **Delete…**, and confirm with the text shown and the sign-in code Cloud emails you. This cannot be undone.
+- **A whole workspace:** write to [support@movetrics.com](mailto:support@movetrics.com).
+
+## When someone asks you to delete their data
+
+If a person you measured asks you to delete their data, delete every copy you keep: on each device, in Cloud, and in exported files and saved reports.

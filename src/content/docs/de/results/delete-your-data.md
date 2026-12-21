@@ -5,8 +5,25 @@ sidebar:
   order: 9
 ---
 
-- **Movetrics-App:** Löschen Sie eine Aufnahme über ihr Menü, oder eine Person mit allen ihren Aufnahmen: Öffnen Sie die Person unter **Memory** und wählen Sie **Mit allen Daten löschen**. Wenn Sie die App entfernen, wird alles auf diesem Gerät gelöscht.
-- **Movetrics Studio:** Löschen Sie Untersuchungen und Probanden unter **Database**. Exportierte Dateien bleiben dort, wo Sie sie gespeichert haben; diese löschen Sie selbst.
-- **Movetrics Cloud:** **Move to trash** behält eine Aufnahme 30 Tage lang im **Trash**; dort stellt **Put back** sie wieder her und **Delete now…** löscht sie endgültig. Um Ihr Konto zu löschen, gehen Sie zu **Account**, dann **Delete your account**, wählen **Delete…** und bestätigen mit dem angezeigten Text und einem neuen Anmeldecode, den Cloud Ihnen per E-Mail schickt. Das lässt sich nicht rückgängig machen. Laden Sie vorher Ihre Daten mit **Download my account records** herunter. Um einen ganzen Workspace zu löschen, schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com).
+Wo Sie löschen, hängt davon ab, wo die Daten liegen. Eine exportierte Kopie oder ein gespeicherter Bericht bleibt, bis Sie sie selbst löschen.
 
-Wenn eine Person, die Sie gemessen haben, die Löschung ihrer Daten verlangt, löschen Sie sie überall, wo Sie sie aufbewahren: auf jedem Gerät, in Cloud sowie in exportierten Dateien und Berichten.
+## Movetrics-App
+
+- **Eine Aufnahme:** Öffnen Sie das Menü der Aufnahme und löschen Sie sie.
+- **Eine Person mit allen ihren Aufnahmen:** Tippen Sie auf der **Startseite** unter **Wer trainiert** auf den Namen der Person, um sie auszuwählen, tippen Sie noch einmal, um ihre bisherigen Einheiten zu öffnen, und wählen Sie dann **Mit allen Daten löschen**.
+- **Alles auf diesem Gerät:** Entfernen Sie die App.
+
+## Movetrics Studio
+
+- **Eine Untersuchung:** Öffnen Sie **View**, wählen Sie sie aus und klicken Sie auf **Delete**. [Untersuchung löschen](/de/apps/studio/export-import-delete/#untersuchung-löschen)
+- **Ein Proband oder ein Projekt:** unter **Database**. Fragen Sie uns vorher, wenn es Untersuchungen enthält. [Projekte und Probanden](/de/apps/studio/project-and-subject/)
+
+## Movetrics Cloud
+
+- **Eine Aufnahme:** **Move to trash**. Sie bleibt 30 Tage im **Trash**; dort stellt **Put back** sie wieder her und **Delete now…** löscht sie endgültig.
+- **Ihr Konto:** Sichern Sie zuerst Ihre Daten mit **Download my account records**. Öffnen Sie dann **Account**, wählen Sie **Delete your account** und **Delete…** und bestätigen Sie mit dem angezeigten Text und dem Anmeldecode, den Cloud Ihnen per E-Mail schickt. Das lässt sich nicht rückgängig machen.
+- **Ein ganzer Workspace:** Schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com).
+
+## Wenn jemand die Löschung seiner Daten verlangt
+
+Verlangt eine Person, die Sie gemessen haben, die Löschung ihrer Daten, löschen Sie jede Kopie, die Sie aufbewahren: auf jedem Gerät, in Cloud und in exportierten Dateien und gespeicherten Berichten.

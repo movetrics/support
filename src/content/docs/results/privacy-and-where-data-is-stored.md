@@ -5,9 +5,11 @@ sidebar:
   order: 8
 ---
 
+Where a recording is kept depends on the software you used. In short: on your own device unless you export it, upload it, or make a report.
+
 ## On your own devices
 
-The Movetrics app and Movetrics Studio keep recordings on the device or computer they were made on. Nothing leaves it unless you export it, upload it to Movetrics Cloud, or make a report in Studio: report making uses an online service, so the data for that report goes to it. Video recorded in the app stays on the device unless you export it.
+The Movetrics app and Movetrics Studio keep recordings on the device or computer they were made on. Nothing leaves it unless you export it, upload it to Movetrics Cloud or make a report in Studio. Making a report uses an online service, so the data for that report is sent to it. Video recorded in the app stays on the device unless you export it.
 
 ## In Movetrics Cloud
 
@@ -20,7 +22,7 @@ The details are in the [Movetrics privacy policy](https://movetrics.com/privacy-
 
 ## Your responsibility
 
-When you measure other people, you decide what is recorded and why, so in data-protection terms you are usually the controller of their data, and we process Cloud data on your behalf. In practice:
+When you measure other people, you decide what is recorded and why. In data-protection terms you are therefore usually the *controller* of their data, and for data in Cloud we are your *processor*: we process it on your behalf. In practice:
 
 - Tell people what you record and why, and get their agreement, especially for video.
 - Record only what you need. Codes instead of names work everywhere.
