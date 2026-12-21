@@ -3,13 +3,16 @@
 //   /llms.txt, /de/llms.txt            index of every article (llmstxt.org format)
 //   /llms-full.txt, /de/llms-full.txt  every article in one Markdown file
 //   /<path>.md                         one clean Markdown file per article (e.g. /hardware/bluetooth.md)
-//   /ai/articles.json                  the index the MCP connector (functions/mcp.js) searches
+//   /ai/articles.json                  every article's text, for the MCP connector (functions/mcp.js)
+//   /ai/search.json                    the connector's search index (connector/search.mjs)
 //
 // Source of truth is src/content/docs; nothing here is edited by hand.
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname, relative } from 'node:path';
+import GithubSlugger from 'github-slugger';
+import { SITE, INTENDED_USE } from '../connector/facts.mjs';
+import { buildIndex } from '../connector/search.mjs';
 
-const SITE = 'https://support.movetrics.com';
 const DOCS = 'src/content/docs';
 const DIST = 'dist';
 
@@ -31,8 +34,7 @@ const TEXT = {
     name: 'Movetrics Support',
     summary:
       'Help for Movetrics force plates (F1-3D, F1-3D S), the FDT (Force Data Terminal), the Movetrics app, Movetrics Studio and Movetrics Cloud: set-up, measurements, results, troubleshooting, guarantee, orders and contact.',
-    intended:
-      'Movetrics systems measure forces and moments, calculate metrics and display them, for sport, research, education, and practitioner-led training and rehabilitation. They are not medical devices. They do not diagnose, treat, monitor or predict any disease or condition, and their results do not replace professional judgement.',
+    intended: INTENDED_USE,
     notes: [
       'Answer from these articles and link the article you used. If they do not answer the question, say so and point to the contact page; do not guess numbers or features.',
       'Answer in the language the user writes in. The articles exist in English and German.',
@@ -137,7 +139,7 @@ for (const file of walk(DOCS)) {
   const [fm, body] = frontmatter(readFileSync(file, 'utf8'));
   if (fm.draft === 'true') continue;
   const section = path.includes('/') ? path.split('/')[0] : 'home';
-  const slug = path === 'index' ? '' : `${path}/`;
+  const slug = path === 'index' ? '' : `${path.replace(/\/index$/, '')}/`; // contact/index.md is the page /contact/
   const url = `${SITE}/${lang === 'de' ? 'de/' : ''}${slug}`;
   const mdPath = `${lang === 'de' ? 'de/' : ''}${path}.md`;
   const md = toMarkdown(body);
@@ -200,5 +202,33 @@ write(
     articles: articles.map(({ _mdPath, order, ...a }) => a),
   }),
 );
+
+// Section links in search results: the slug Astro gives a heading, kept only if the built page really has it.
+const pageIds = new Map();
+const idsOf = (a) => {
+  if (!pageIds.has(a.id)) {
+    const html = readFileSync(join(DIST, a.url.slice(SITE.length), 'index.html'), 'utf8');
+    pageIds.set(a.id, new Set([...html.matchAll(/\sid="([^"]*)"/g)].map((m) => m[1])));
+  }
+  return pageIds.get(a.id);
+};
+const sluggers = new Map();
+let lostAnchors = 0;
+const anchorOf = (a, heading) => {
+  if (!sluggers.has(a.id)) sluggers.set(a.id, new GithubSlugger());
+  const slug = sluggers.get(a.id).slug(heading);
+  if (idsOf(a).has(slug)) return slug;
+  if (a.section !== 'home') lostAnchors++; // the cards on the home page have no anchors
+  return '';
+};
+const keywords = JSON.parse(readFileSync('connector/keywords.json', 'utf8'));
+const unknown = Object.keys(keywords).filter((k) => !articles.some((a) => a.id === k));
+if (unknown.length) throw new Error(`connector/keywords.json names articles that do not exist: ${unknown.join(', ')}`);
+// Old addresses still work in the connector's fetch tool.
+const redirects = Object.fromEntries(
+  readFileSync('public/_redirects', 'utf8').split('\n').filter((l) => l.startsWith('/')).map((l) => l.trim().split(/\s+/)).map(([from, to]) => [from.replace(/^\/|\/$/g, ''), to]),
+);
+write('ai/search.json', JSON.stringify({ ...buildIndex(articles, keywords, SITE, anchorOf), redirects }));
+if (lostAnchors) console.log(`ai-export: ${lostAnchors} headings without an anchor on the page`);
 
 console.log(`ai-export: ${articles.length} articles (${articles.filter((a) => a.lang === 'en').length} en, ${articles.filter((a) => a.lang === 'de').length} de)`);
