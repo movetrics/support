@@ -14,6 +14,7 @@ const BONUS = [[DESC, 0.9], [HEADING, 0.9], [ASKED, 2.2]];
 const titleBonus = (words) => 1.6 + 2 / words; // a word that is the whole title says more than one of six
 const MAX_QUERY = 300; // characters; longer queries add no meaning, only work
 const MAX_WORDS = 16;
+const CUTOFF = 0.4; // results scoring below this share of the best one are noise
 
 const EN_WORDS = 'the an and or of to in on for is are be with my how what why when do does did can cannot could it its this that not from at by as your you we our me there have has had if no into out about than then which who where will would should i don doesn won isn aren didn get got need want keep keeps please use using work works ve ll re am while during before after someone somebody something everything anything now just also very still today yesterday way does make makes'.split(' ');
 const DE_WORDS = 'der die das und oder ein eine einen einem einer ist sind wie was warum wann mit von zu im auf fuer nicht ich es den dem des bei kann koennen mein meine meinen wir sie ihr ihre man wird werden sich nur auch noch wo welche welcher welches lange bitte habe hat haben muss soll beim zum zur kein keine keinen waehrend vor nach jemand etwas alles jetzt heute gestern sehr dann wenn als aber so mal schon muessen darf'.split(' ');
@@ -246,7 +247,7 @@ export function search(index, rawQuery, language, limit = 6) {
   }
   const ranked = [...best].sort((x, y) => y[1] - x[1]);
   return ranked
-    .filter(([, s]) => s >= ranked[0][1] * 0.25)
+    .filter(([, s]) => s >= ranked[0][1] * CUTOFF)
     .slice(0, limit)
     .map(([base]) => {
       const a = index.byId.get(lang === 'de' ? `de/${base}` : base) || index.byId.get(base) || index.byId.get(`de/${base}`);
@@ -265,15 +266,19 @@ export function search(index, rawQuery, language, limit = 6) {
 // The part of the article that holds most of the question's words, so the answer is often in the search result already.
 function bestSection(index, a, value) {
   const doc = index.docs[index.articles.indexOf(a)];
+  const sum = (list) => [...new Set(list)].reduce((n, t) => n + (value.get(t) || 0), 0);
+  // The contact article opens with email, phone and WhatsApp: always show those, whatever words the question used.
+  const candidates = /(^|\/)contact\/index$/.test(a.id) ? doc.sections.slice(0, 1) : doc.sections;
   let top = { score: -1 };
-  for (const [heading, anchor, start, end] of doc.sections) {
+  candidates.forEach(([heading, anchor, start, end], i) => {
     const text = excerpt(a.text.slice(start, end));
-    if (text.length < 40) continue; // only a picture
-    const sum = (list) => [...new Set(list)].reduce((n, t) => n + (value.get(t) || 0), 0);
+    if (text.length < 40) return; // only a picture
     const score = sum(tokens(a.text.slice(start, end))) + sum(tokens(heading));
-    if (score > top.score) top = { score, heading, anchor, text };
-  }
-  return { heading: top.heading, anchor: top.anchor, passage: top.text || '' };
+    if (score > top.score) top = { score, heading, anchor, text, start, intro: i === 0 && !heading };
+  });
+  // An introduction alone rarely helps ("Use this page when ..."): let it run on into the first steps.
+  const passage = top.intro ? excerpt(a.text.slice(top.start).replace(/^#{2,3} (.+)$/gm, '$1:')) : top.text;
+  return { heading: top.heading, anchor: top.anchor, passage: passage || '' };
 }
 
 function excerpt(text, max = 600) {
