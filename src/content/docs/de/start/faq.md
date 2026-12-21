@@ -111,7 +111,7 @@ Es geht nach 5 Minuten ohne verbundene App in den Ruhezustand, oder der Akku ist
 Ja, beim ersten Mal. Aus Sicherheitsgründen nimmt das FDT nur Befehle von Geräten an, mit denen es gekoppelt ist. [Verbindung über Bluetooth](/de/hardware/bluetooth/)
 
 ### Wie kopple ich ein zweites Smartphone oder Tablet?
-Drücken Sie einmal die Reset-Taste des FDT und koppeln Sie innerhalb von zwei Minuten. Das FDT merkt sich drei Geräte. [Verbindung über Bluetooth](/de/hardware/bluetooth/#mehrere-smartphones-oder-tablets)
+Drücken Sie einmal die Reset-Taste des FDT und koppeln Sie innerhalb von zwei Minuten. Das FDT merkt sich drei Geräte. [Verbindung über Bluetooth](/de/hardware/bluetooth/#mehrere-telefone-oder-tablets)
 
 ### Können ein Computer und ein Smartphone gleichzeitig verbunden sein?
 Nein, das FDT spricht immer nur mit einem Gerät. [FDT (Force Data Terminal)](/de/hardware/fdt/)
