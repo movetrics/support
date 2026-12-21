@@ -67,6 +67,16 @@ Each question below says which article waits on the answer.
 24. ~~**Spare parts.**~~ Answered 4 Dec 2026 (Marius): cables are standard and can be bought anywhere; network cables must be shielded; USB-C must be a data cable. Other parts via support; prices not on the site.
 25. ~~**End of life.**~~ Answered 4 Dec 2026 (Marius): yes, we take systems back (legal duty); the page already says so. Add the WEEE registration number to the page once we have it to hand.
 
+## Open questions from the clarity review, 21 Dec 2026
+
+Each one is a place where the site could not be made clearer without a fact we do not have.
+
+1. **Quattro and Quad.** start/what-is-in-the-box names both "Quattro" and "Quad" systems. What is the difference, and how many plates does each of Solo, Triple, Quattro and Quad have?
+2. **Weight check tolerance.** service/calibration says the total should match a known weight "to within a few kilograms". What tolerance do you want a user to act on?
+3. **AI text in Studio reports.** Can it be edited or removed before the PDF is saved? The results articles say not to edit the PDF, and to reject a report whose AI text is wrong.
+4. **App version.** Where does the Movetrics app show its version on a phone? We now say: Android Settings > Apps > Movetrics; Mac: About in the menu. iPhone and iPad are not covered.
+5. **AI explanations.** apps/cloud-ai-and-mcp says the explanation is "built to work only from the measured values". The older text said it never invents numbers, which the site cannot promise. Is the new wording right?
+
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label), cables, the box contents.

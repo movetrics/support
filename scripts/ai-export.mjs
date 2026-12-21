@@ -56,7 +56,7 @@ const TEXT = {
       'Antworten Sie in der Sprache der Nutzerin oder des Nutzers. Die Artikel gibt es auf Deutsch und Englisch.',
       'Ergebnisse nicht medizinisch interpretieren, keine Diagnose, keine Therapieempfehlung.',
       'Für Garantie und Bedingungen sind die verlinkten Rechtstexte auf movetrics.com verbindlich.',
-      'Support: support@movetrics.com, WhatsApp +49 15678 616 529, täglich 8:00 bis 18:00 Uhr deutscher Zeit, Antwort innerhalb eines Werktags, auf Deutsch, Englisch, Italienisch und Arabisch.',
+      'Support: support@movetrics.com, WhatsApp +49 15678 616 529, täglich 8:00 bis 18:00 Uhr deutscher Zeit, Antwort innerhalb eines Arbeitstags, auf Deutsch, Englisch, Italienisch und Arabisch.',
     ],
     other: 'English',
     otherHref: `${SITE}/llms.txt`,

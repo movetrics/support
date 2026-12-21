@@ -1,6 +1,6 @@
 # German translation guide
 
-Repo: /home/user/support (Astro Starlight). English pages: `src/content/docs/<section>/<file>.md(x)`.
+English pages: `src/content/docs/<section>/<file>.md(x)`.
 Write each German page to `src/content/docs/de/<section>/<same file name>` (same folder structure, same file name, so the URL is /de/<section>/<slug>/).
 
 Readers: coaches, physiotherapists, clinicians, researchers, gym owners in Germany, Austria, Switzerland. Not developers.
@@ -25,11 +25,13 @@ Readers: coaches, physiotherapists, clinicians, researchers, gym owners in Germa
 
 | English | German |
 |---|---|
+| phone | Smartphone |
 | force plate / plate | Kraftmessplatte (first mention on a page), then Platte. Never "Board". |
 | FDT (Force Data Terminal) | FDT (Force Data Terminal) at first mention, then FDT. "das FDT". |
 | zero / tare (verb) | nullen; noun: Nullabgleich (Tara) at first mention, then Nullabgleich |
 | calibration | Kalibrierung |
 | Movetrics app | Movetrics-App |
+| working day | Arbeitstag (not Werktag) |
 | Movetrics Studio, Movetrics Cloud, Movetrics Play, Movetrics Gait, TRU Check, F1-3D, F1-3D S | unchanged (product names) |
 | guarantee (our Movetrics guarantee) | Garantie (it is the Movetrics TRU Check guarantee) |
 | statutory warranty | gesetzliche Gewährleistung |

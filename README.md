@@ -33,6 +33,10 @@ Text in plain English. Link other articles with absolute paths: [Zero the plates
 
 A subfolder becomes a group in the sidebar, named after the folder; give it a proper name in `src/routeData.ts` (for example `studio` shows as "Movetrics Studio").
 
+Every build also writes copies for AI assistants (`llms.txt`, one `.md` per article, the MCP index), made by `scripts/ai-export.mjs` from the same files, so write for both readers: full sentences, the product named where it matters, and descriptive link texts and image alt texts.
+
+When you rename a heading, its `#anchor` changes; `npm run check` finds links that still point to the old one.
+
 Images go in `public/img/` and are linked as `/img/name.webp`. Renaming or moving an article: add a line to `public/_redirects` so old links keep working.
 
 ## Build and check
@@ -40,7 +44,7 @@ Images go in `public/img/` and are linked as `/img/name.webp`. Renaming or movin
 ```sh
 npm ci
 npm run build     # builds dist/ and the search index
-npm run check     # fails on any broken internal link or image
+npm run check     # fails on any broken internal link, image or #anchor
 npm run dev       # local preview at http://localhost:4321
 ```
 
