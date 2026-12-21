@@ -77,6 +77,12 @@ Each one is a place where the site could not be made clearer without a fact we d
 4. **App version.** Where does the Movetrics app show its version on a phone? We now say: Android Settings > Apps > Movetrics; Mac: About in the menu. iPhone and iPad are not covered.
 5. **AI explanations.** apps/cloud-ai-and-mcp says the explanation is "built to work only from the measured values". The older text said it never invents numbers, which the site cannot promise. Is the new wording right?
 
+## Open questions from the app pictures and guide, 21 Dec 2026
+
+1. **Jump steps in newer Studio.** The Studio we photographed counts 7 steps for the countermovement jump and 6 for the squat jump and sit to stand; the older version on the site counted one fewer. What is the added countermovement jump step? *(measure/countermovement-jump)*
+2. **Apple screenshots.** App pictures are from Android only. Add iPhone, iPad and Mac pictures when those apps are final.
+3. **Studio and app guide (PDF).** public/downloads/ holds the English and German guide (edition December 2026, on its cover). Rebuild both when screens change.
+
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label), cables, the box contents.
@@ -94,6 +100,8 @@ Each one is a place where the site could not be made clearer without a fact we d
 - **DPA document.** In progress 4 Dec 2026 (own thread, German and English drafts in /mnt/project-files/support-site/dpa/). Draft the Movetrics Cloud data processing agreement (Auftragsverarbeitungsvertrag), so support can send it when asked.
 
 ## Done
+
+- 21 Dec 2026 (Marius): plates are calibrated in two ways: by Movetrics with reference weights, and by the user with their body weight in the app (the easiest way when a body scale is at hand). service/calibration describes both.
 
 - 21 Dec 2026 (weekly update): **Studio files in Cloud** (Cloud PR #132, live on beta): apps/cloud-import-files has a Studio section (upload all files of one examination together, any FDT port, F1-3D S pairs show both feet with the `-configuration.csv`, side files alone are refused with a hint, re-upload earlier Studio imports); apps/studio/export-import-delete and results/export-your-data name `-configuration.csv` ("newer Studio versions"; `-motion.csv` left out until we know which Studio version customers have); troubleshooting/cloud-problems has the "Studio export asks questions or shows one plate" entry. Note: Cloud PR #132 imports a `-channels.csv` alone without questions too (only the plate layout is missing), so the site does not say that a lone channels file causes unit or rate questions. Unit question for standing files shows the standing load per unit (Cloud #134). **Analyzer** 1.1.0 is live on movetrics.com: new article apps/analyzer (one file in the browser, Studio = open the `-channels.csv`, same engine as Cloud, no ratings). EN + DE.
 

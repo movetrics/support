@@ -9,14 +9,23 @@ Verwenden Sie diese Seite, wenn die Movetrics-App das FDT (Force Data Terminal) 
 
 ## In dieser Reihenfolge
 
-1. **FDT an und in der Nähe.** Schalten Sie es ein und halten Sie das Smartphone oder Tablet innerhalb weniger Meter, ohne große Gegenstände dazwischen.
+1. **FDT an und in der Nähe.** Schalten Sie es ein und halten Sie das Smartphone oder Tablet innerhalb weniger Meter, ohne große Gegenstände dazwischen. Nach 5 Minuten ohne Nutzung geht das FDT in den Ruhezustand: Schalten Sie es aus und wieder ein.
 2. **Bluetooth und Berechtigungen.** Bluetooth ist eingeschaltet, und die Movetrics-App darf es verwenden. Unter Android braucht sie auch „Geräte in der Nähe“ (bei älteren Android-Versionen „Standort“). Prüfen Sie das in den Einstellungen des Smartphones unter Apps, Movetrics, Berechtigungen.
 3. **Kein anderes Gerät im Weg.** Das FDT verbindet sich immer nur mit einem Gerät. Schließen Sie die Movetrics-App auf anderen Smartphones und Tablets und schließen Sie Studio oder Cloud auf Computern, die über USB verbunden sind.
-4. **Das richtige FDT.** Jedes FDT erscheint als **Movetrics-BLE**. Haben Sie mehrere, schalten Sie die anderen aus und verbinden Sie sich in der App auf der **Startseite** erneut.
+4. **Das richtige FDT.** Jedes FDT erscheint als **Movetrics-BLE** (die Android-App zeigt **F1-3D** und vier Zeichen). Haben Sie mehrere, schalten Sie die anderen aus und verbinden Sie sich in der App auf der **Startseite** erneut.
 5. **Koppeln.** Ein Smartphone, das noch nie verbunden war, muss gekoppelt werden: Drücken Sie **einmal die Reset-Taste** des FDT, verbinden Sie sich innerhalb von zwei Minuten und bestätigen Sie **Koppeln**. Das FDT merkt sich drei Geräte; wenn Sie ein viertes koppeln, vergisst es das älteste. [Verbindung über Bluetooth](/de/hardware/bluetooth/)
 6. **Eine veraltete Kopplung.** Führt das Smartphone Movetrics-BLE als gekoppelt, die App kann es aber nicht verwenden, entfernen Sie es in den Bluetooth-Einstellungen des Smartphones („Dieses Gerät ignorieren“), drücken Sie einmal die Reset-Taste und koppeln Sie neu.
 7. **Beide neu starten.** Schließen Sie die App vollständig, schalten Sie Bluetooth aus und wieder ein, schalten Sie das FDT aus und wieder ein und öffnen Sie dann die App.
 8. **Ganz von vorn beginnen.** Zweimaliges Drücken der Reset-Taste innerhalb von zehn Sekunden lässt das FDT alle Geräte vergessen. Entfernen Sie dann Movetrics-BLE auf jedem Smartphone und koppeln Sie jedes erneut, eines pro Tastendruck.
+
+## Meldungen in der Android-App
+
+Die App sagt auf der **Startseite** in Rot, was fehlt.
+
+<div class="mt-shots not-content">
+<figure><a href="/img/app/bluetooth-off_de.webp"><img src="/img/app/bluetooth-off_de.webp" alt="Startseite mit der Meldung: Bluetooth einschalten, dann noch einmal versuchen." width="618" height="864" loading="lazy" /></a><figcaption>Bluetooth einschalten, dann erneut auf Verbinden tippen</figcaption></figure>
+<figure><a href="/img/app/cannot-connect_de.webp"><img src="/img/app/cannot-connect_de.webp" alt="Startseite mit der Meldung: Verbindung zum F1-3D nicht möglich. Noch einmal versuchen." width="618" height="864" loading="lazy" /></a><figcaption>FDT mit leeren Platten aus- und einschalten, näher herangehen, erneut versuchen</figcaption></figure>
+</div>
 
 :::caution
 Drücken Sie die Reset-Taste nicht während einer Aufnahme: Sie startet das FDT neu und beendet die Aufnahme.

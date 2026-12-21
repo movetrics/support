@@ -9,6 +9,8 @@ Movetrics Studio is the Windows software for the F1-3D plates. The plates connec
 
 ![The plates connect to the FDT, and the FDT to a Windows computer with Movetrics Studio. In Studio you choose on Home, record on Measure, check on View and save on Report.](/img/diagrams/studio-overview.svg)
 
+For all screens in one file, to print or keep offline, download the [Studio and app guide (PDF, 4 MB)](/downloads/movetrics-studio-and-app-guide.pdf).
+
 ## The window at a glance
 
 Click any screenshot on this site to open it full size.

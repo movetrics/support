@@ -90,7 +90,7 @@ Schließen Sie den Editor nach einer Änderung, erscheint „The configuration '
 
 ## Calibrate ist für den Movetrics-Service
 
-Die Kalibrierung übernimmt Movetrics, bei der Auslieferung und bei jedem TRU Check. Das Fenster **Platform Calibration** hat Schaltflächen, die ändern, wie eine Platte ihr Sensorsignal in Kraft umrechnet; es gehört daher nicht zur normalen Nutzung.
+In Studio übernimmt Movetrics die Kalibrierung, bei der Auslieferung und bei jedem TRU Check. Das Fenster **Platform Calibration** hat Schaltflächen, die ändern, wie eine Platte ihr Sensorsignal in Kraft umrechnet; es gehört daher nicht zur normalen Nutzung.
 
 [![Das Fenster Platform Calibration mit Schaltflächen je Achse für Force X, Y und Z und drei Live-Diagrammen.](/img/studio/calibration-window.webp)](/img/studio/calibration-window.webp)
 

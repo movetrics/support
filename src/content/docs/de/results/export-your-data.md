@@ -13,6 +13,10 @@ Ihre Daten gehören Ihnen. Messen, die Kernberechnungen und der Export von Rohda
 | Movetrics-App | CSV, Diagramm als PNG, alles als ZIP | Öffnen Sie die Aufnahme, wählen Sie **Aufnahme teilen** und dann **Daten als CSV**, **Diagramm als Bild (PNG)** oder **Alles als ZIP**. Unter **Team** teilt **Als CSV teilen** die Tabelle. |
 | Movetrics Cloud | Ergebnis als PDF, CSV mit jedem Kennwert, die Originaldatei, das Movetrics-Format, die C3D Ihres Kamerasystems mit den Platten | Öffnen Sie die Aufnahme, klicken Sie auf **Download** und wählen Sie **Result as PDF**, **Numbers as CSV**, **Original file** (genau wie hochgeladen), **Movetrics format** (das bereinigte Signal, Ereignisse und Ergebnisse, für andere Software) oder **With your camera's C3D**. [Platten in die C3D-Datei eines Kamerasystems einfügen](/de/results/combine-with-camera-c3d/) |
 
+<div class="mt-shots not-content">
+<figure><a href="/img/app/share-recording_de.webp"><img src="/img/app/share-recording_de.webp" alt="Das Fenster Aufnahme teilen: Daten als CSV, Diagramm als Bild (PNG) und Alles als ZIP." width="618" height="1338" loading="lazy" /></a><figcaption>Movetrics-App (Android): Aufnahme teilen</figcaption></figure>
+</div>
+
 ## Welches Format wofür
 
 - **CSV** öffnet sich in Excel, Numbers, Google Sheets, Python, MATLAB und R. Es hat eine Spalte pro Kanal und eine Zeile pro Messwert, mit der Zeit. Aus Studio erhalten Sie eine `-channels.csv` mit den Werten, eine `-details.csv` mit den Angaben zur Untersuchung und in neueren Studio-Versionen eine `-configuration.csv` mit der Anordnung der Platten.

@@ -13,6 +13,10 @@ Your data is yours. Measuring, the core calculations and exporting raw data neve
 | Movetrics app | CSV, chart as PNG, everything as ZIP | Open the recording, choose **Share recording**, then **Data as CSV**, **Chart as image (PNG)** or **Everything as ZIP**. In **Team**, **Share as CSV** shares the table. |
 | Movetrics Cloud | PDF result, CSV of every measure, the original file, the Movetrics format, your camera system's C3D with the plates added | Open the recording, click **Download** and choose **Result as PDF**, **Numbers as CSV**, **Original file** (exactly as uploaded), **Movetrics format** (the clean signal, events and results, for other software) or **With your camera's C3D**. [Add your plates to a camera system's C3D](/results/combine-with-camera-c3d/) |
 
+<div class="mt-shots not-content">
+<figure><a href="/img/app/share-recording_en.webp"><img src="/img/app/share-recording_en.webp" alt="The Share recording sheet: Data as CSV, Chart as image (PNG) and Everything as ZIP." width="618" height="1338" loading="lazy" /></a><figcaption>Movetrics app (Android): Share recording</figcaption></figure>
+</div>
+
 ## Which format for what
 
 - **CSV** opens in Excel, Numbers, Google Sheets, Python, MATLAB and R. It has one column per channel and one row per sample, with the time. From Studio you get a `-channels.csv` with the values, a `-details.csv` with the examination details and, in newer Studio versions, a `-configuration.csv` with the plate layout.

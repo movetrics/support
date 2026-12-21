@@ -9,9 +9,13 @@ The person holds a still squat, then jumps straight up. Unlike the [countermovem
 
 In Studio, use the **Squat Jump** tile and a plate configuration with the two plates side by side. So that trials can be compared, keep the same squat depth and instructions.
 
-On screen, Studio guides you through 5 steps. Step 1 zeros the plates; step 2 says "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." [The guided steps of each test](/apps/studio/measurement-wizard/)
+On screen, Studio guides you through 6 steps (5 in older versions). Step 1 zeros the plates; step 2 says "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." [The guided steps of each test](/apps/studio/measurement-wizard/)
 
 ![Squat jump in four steps: stand still, squat and hold still, jump without dipping first, land and stand still.](/img/diagrams/protocol-squat-jump.svg)
+
+<div class="mt-shots mt-shots-wide not-content">
+<figure><a href="/img/studio/prompt-squat-jump.webp"><img src="/img/studio/prompt-squat-jump.webp" alt="The Subject Display in step 2 of the squat jump: Please step onto the platform, assume the squat position and keep still. Recording will start automatically." width="1200" height="587" loading="lazy" /></a><figcaption>What the person sees at step 2</figcaption></figure>
+</div>
 
 ## Before you start
 

@@ -9,7 +9,7 @@ The person makes one quick downward movement (the countermovement), jumps straig
 
 In Studio, use the **CMJ** tile and a plate configuration with the two plates side by side. The configuration decides which plate is under which foot.
 
-On screen, Studio guides you through 6 steps and runs the recording itself, so **Record** stays grey. Saved trials show the exam type **CMJ Analysis** in **View**.
+On screen, Studio guides you through 6 steps and runs the recording itself, so **Record** stays grey. Saved trials show the exam type **CMJ Analysis** in **View**. Newer versions of Studio count one step more than the table below; follow the prompt on screen.
 
 | Step | Studio says | The person |
 |---|---|---|

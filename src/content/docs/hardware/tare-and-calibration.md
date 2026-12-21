@@ -1,22 +1,22 @@
 ---
 title: "Zero and calibration: the difference"
-description: "You zero the plates before you measure; Movetrics calibrates them. What each one does and why."
+description: "Zero sets the starting point before you measure; calibration sets the scale. What each one does and why."
 sidebar:
   order: 13
 ---
 
-![Zero: with the plates empty, you set the reading to 0 N before each session; it takes seconds. Calibration: Movetrics calibrates the plates with reference loads at delivery and at every TRU Check.](/img/diagrams/zero-and-calibration.svg)
+![Zero: with the plates empty, you set the reading to 0 N before each session; it takes seconds. Calibration: Movetrics calibrates the plates with reference weights, or you calibrate with your body weight in the app.](/img/diagrams/zero-and-calibration.svg)
 
 | | Zero (tare) | Calibration |
 |---|---|---|
 | What it does | Sets the reading of the empty plates to zero | Sets how many newtons each sensor signal stands for (the scale) |
-| Who does it | You, before each test or session | Movetrics, at delivery and at every TRU Check |
-| How long | Seconds | Part of the TRU Check service |
+| Who does it | You, before each test or session | Movetrics with reference weights; you with your body weight, in the app |
+| When | Before each test or session | At delivery, at every TRU Check, and when you need it |
 | What it corrects | Small offsets caused by temperature, cables or moving the plate | The slow change of the sensors' scale over the years, and the effects of an overload or a drop |
 
 ## Calibration
 
-Every plate leaves us calibrated, with a certificate under its serial number. Sensors change slowly over the years, so we recalibrate every plate every two years at the [TRU Check](/service/tru-check/), and also after an overload, a drop or a fall. Calibration needs reference loads and special equipment, so it is never something you do yourself.
+Every plate leaves us calibrated, with a certificate under its serial number. Sensors change slowly over the years, so we recalibrate every plate every two years at the [TRU Check](/service/tru-check/), and also after an overload, a drop or a fall. We calibrate with reference weights. You can also calibrate with your body weight in the Movetrics app. [How to do it](/service/calibration/#calibrate-with-your-body-weight)
 
 ## Weigh-in
 

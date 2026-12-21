@@ -23,8 +23,12 @@ Zeroing (also called tare) tells the plates "this is nothing": everything they s
 3. Keep everything still until the software confirms it is done.
 4. Check: with the plates still empty, every force reads about zero.
 
+<div class="mt-shots not-content">
+<figure><a href="/img/app/zero-plates_en.webp"><img src="/img/app/zero-plates_en.webp" alt="The Zero the plates dialogue in the Lab, with Cancel and Zero now." width="618" height="1338" loading="lazy" /></a><figcaption>Movetrics app (Android): Lab, Zero plates, then Zero now</figcaption></figure>
+</div>
+
 ## Zero is not calibration
 
-Zero sets the starting point; calibration sets the scale, that is, how many newtons a sensor signal stands for. You zero, in seconds. We calibrate, at delivery and at every [TRU Check](/service/tru-check/). [Zero and calibration: the difference](/hardware/tare-and-calibration/)
+Zero sets the starting point; calibration sets the scale, that is, how many newtons a sensor signal stands for. You zero, in seconds. We calibrate at delivery and at every [TRU Check](/service/tru-check/), and you can [calibrate with your body weight](/service/calibration/#calibrate-with-your-body-weight) in the app. [Zero and calibration: the difference](/hardware/tare-and-calibration/)
 
 Not finishing? See [Zero does not finish](/troubleshooting/tare-does-not-finish/).

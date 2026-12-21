@@ -118,6 +118,6 @@ Changes in **Preferences** take effect after a restart. Click **Exit**, keep the
 **Preferences** › **Language** › choose English, Deutsch, Español de España, Français or Italiano › restart Studio. [Preferences](/apps/studio/preferences/)
 
 ### What is the Calibrate button for?
-Calibration is done by Movetrics, at delivery and at every TRU Check. If you open **Platform Calibration** by mistake, close it with its × without pressing anything else. [Plate configuration](/apps/studio/plate-configuration/#calibrate-is-for-movetrics-service)
+In Studio, calibration is done by Movetrics, at delivery and at every TRU Check. If you open **Platform Calibration** by mistake, close it with its × without pressing anything else. [Plate configuration](/apps/studio/plate-configuration/#calibrate-is-for-movetrics-service)
 
 Related: [Start here with Movetrics Studio](/apps/studio/start-here/) · [Find your problem](/troubleshooting/start-here/)

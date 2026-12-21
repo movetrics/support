@@ -9,7 +9,7 @@ Die Person macht eine schnelle Abwärtsbewegung (die Ausholbewegung), springt ge
 
 Verwenden Sie in Studio die Kachel **CMJ** und eine Plattenkonfiguration mit den beiden Kraftmessplatten nebeneinander. Die Konfiguration legt fest, welche Platte unter welchem Fuß liegt.
 
-Auf dem Bildschirm führt Studio Sie durch 6 Schritte und steuert die Aufnahme selbst, daher bleibt **Record** grau. Gespeicherte Versuche zeigen unter **View** die Untersuchungsart **CMJ Analysis**.
+Auf dem Bildschirm führt Studio Sie durch 6 Schritte und steuert die Aufnahme selbst, daher bleibt **Record** grau. Gespeicherte Versuche zeigen unter **View** die Untersuchungsart **CMJ Analysis**. Neuere Studio-Versionen zählen einen Schritt mehr als die Tabelle unten; folgen Sie der Anweisung auf dem Bildschirm.
 
 | Schritt | Studio zeigt | Die Person |
 |---|---|---|

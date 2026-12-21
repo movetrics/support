@@ -11,9 +11,13 @@ Studio records **one** stand-up. The guided sit to stand in the Movetrics app is
 
 In Studio, use the **Sit-to-Stand** tile, a plate configuration with the two plates side by side, and the same setup for every trial you want to compare.
 
-On screen, Studio guides you through 5 steps. Step 1 zeroes the plates; step 2 says "Please sit down on the chair and place your feet on the platform." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
+On screen, Studio guides you through 6 steps (5 in older versions). Step 1 zeroes the plates; step 2 says "Please sit down on the chair and place your feet on the platform." Studio runs the recording itself, so **Record** stays grey. [The guided steps of each test](/apps/studio/measurement-wizard/)
 
 ![Sit to stand in four steps: sit still with the feet on the plates, lean forward, stand up in one go, stand still.](/img/diagrams/protocol-sit-to-stand.svg)
+
+<div class="mt-shots mt-shots-wide not-content">
+<figure><a href="/img/studio/prompt-sit-to-stand.webp"><img src="/img/studio/prompt-sit-to-stand.webp" alt="The Subject Display in step 2 of sit to stand: Please sit down on the chair and place your feet on the platform." width="1200" height="587" loading="lazy" /></a><figcaption>What the person sees at step 2</figcaption></figure>
+</div>
 
 ## Before you start
 

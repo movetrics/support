@@ -245,11 +245,11 @@ def layouts(lang):
 # ---- 3. zero vs calibration -------------------------------------------------------------------
 T_ZERO = {
     'en': dict(title='Zero and calibration', z='Zero (tare)', c='Calibration', zwho=['You, before', 'each session'],
-               zhow='Plates empty, takes seconds', cwho=['Movetrics, at delivery', 'and every TRU Check'],
-               chow='With reference loads'),
+               zhow='Plates empty, takes seconds', cwho=['Movetrics, with', 'reference weights'],
+               chow='Or you, with your body weight'),
     'de': dict(title='Nullabgleich und Kalibrierung', z='Nullabgleich', c='Kalibrierung', zwho=['Sie, vor jeder', 'Messung'],
-               zhow='Platten leer, dauert Sekunden', cwho=['Movetrics, bei Lieferung', 'und bei jedem TRU Check'],
-               chow='Mit Referenzgewichten'),
+               zhow='Platten leer, dauert Sekunden', cwho=['Movetrics, mit', 'Referenzgewichten'],
+               chow='Oder Sie, mit Ihrem Körpergewicht'),
 }
 
 

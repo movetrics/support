@@ -35,7 +35,7 @@ sidebar:
 
 **Zero (tare).** Setting the reading of the empty plates to zero, so that only the person's forces count. [Zero the plates](/hardware/zero-the-plates/).
 
-**Calibration.** Setting how many newtons each sensor signal stands for. Movetrics does this, not you. [Zero and calibration](/hardware/tare-and-calibration/).
+**Calibration.** Setting how many newtons each sensor signal stands for. Movetrics does it with reference weights; you can also do it with your body weight in the app. [Zero and calibration](/hardware/tare-and-calibration/).
 
 **Trial.** One attempt at a task, for example one jump.
 

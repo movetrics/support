@@ -32,6 +32,8 @@ In the CMJ, Drop Jump and Balance tests, step 2 asks the person to step on and s
 | 5/6 | "Wait few seconds before stepping out the platform" | Stands still on the plates. |
 | 6/6 | "Exam finished." | Steps off. |
 
+Newer versions of Studio count 7 steps for the CMJ. Follow the prompt on screen.
+
 [Countermovement jump](/measure/countermovement-jump/)
 
 ### Drop Jump (6 steps)
@@ -73,9 +75,9 @@ Studio shows step 4 once the person is off the plates and waits there until they
 
 | Test | Steps | Step 2 says | How the recording starts |
 |---|---|---|---|
-| **Squat Jump** | 5 | "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." | Studio starts it when the person holds the squat still |
+| **Squat Jump** | 6 (older versions: 5) | "Please step onto the platform, assume the squat position and keep still. Recording will start automatically." | Studio starts it when the person holds the squat still |
 | **Gait** | 3 | "Walk!" | Studio starts it as soon as the tare ends |
-| **Sit-to-Stand** | 5 | "Please sit down on the chair and place your feet on the platform." | Studio starts it; **Record** stays grey |
+| **Sit-to-Stand** | 6 (older versions: 5) | "Please sit down on the chair and place your feet on the platform." | Studio starts it; **Record** stays grey |
 
 From step 3 on, the person follows each prompt as it appears: [Squat jump](/measure/squat-jump/) · [Gait](/measure/gait/) · [Sit to stand](/measure/sit-to-stand/)
 

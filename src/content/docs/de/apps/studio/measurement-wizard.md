@@ -32,6 +32,8 @@ In den Tests CMJ, Drop Jump und Balance verlangt Schritt 2, dass die Person auf 
 | 5/6 | „Wait few seconds before stepping out the platform“ | Steht still auf den Platten. |
 | 6/6 | „Exam finished.“ | Steigt ab. |
 
+Neuere Studio-Versionen zählen beim CMJ 7 Schritte. Folgen Sie der Anweisung auf dem Bildschirm.
+
 [Countermovement-Jump](/de/measure/countermovement-jump/)
 
 ### Drop Jump (6 Schritte)
@@ -73,9 +75,9 @@ Studio zeigt Schritt 4, sobald die Person von den Platten herunter ist, und wart
 
 | Test | Schritte | Schritt 2 lautet | So beginnt die Aufnahme |
 |---|---|---|---|
-| **Squat Jump** | 5 | „Please step onto the platform, assume the squat position and keep still. Recording will start automatically.“ | Studio startet sie, sobald die Person die Hocke ruhig hält |
+| **Squat Jump** | 6 (ältere Versionen: 5) | „Please step onto the platform, assume the squat position and keep still. Recording will start automatically.“ | Studio startet sie, sobald die Person die Hocke ruhig hält |
 | **Gait** | 3 | „Walk!“ | Studio startet sie, sobald der Nullabgleich endet |
-| **Sit-to-Stand** | 5 | „Please sit down on the chair and place your feet on the platform.“ | Studio startet sie; **Record** bleibt grau |
+| **Sit-to-Stand** | 6 (ältere Versionen: 5) | „Please sit down on the chair and place your feet on the platform.“ | Studio startet sie; **Record** bleibt grau |
 
 Ab Schritt 3 folgt die Person jeder Anweisung, sobald sie erscheint: [Squat-Jump](/de/measure/squat-jump/) · [Gang](/de/measure/gait/) · [Sit-to-Stand](/de/measure/sit-to-stand/)
 
