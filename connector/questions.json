@@ -1,5 +1,5 @@
 {
-  "note": "Real-life support questions for the connector's search. 'want' lists every article that answers the question (without the de/ prefix). Sets a, b and c were known while the search was tuned; set d was written last and scored before any further change. Add a question whenever a customer asks something the connector did not find.",
+  "note": "Real-life support questions for the connector's search. 'want' lists every article that answers the question (without the de/ prefix). Sets a, b and c were known while the search was tuned; set d was written last and scored before any further change. Set e comes from use of the live connector. Add a question whenever a customer asks something the connector did not find.",
   "questions": [
     {"set": "a", "q": "bluetooth pairing", "want": ["hardware/bluetooth", "troubleshooting/bluetooth-does-not-connect"]},
     {"set": "a", "q": "my iPad can't find the box", "want": ["troubleshooting/bluetooth-does-not-connect", "hardware/bluetooth", "troubleshooting/fdt-not-detected"]},
@@ -174,6 +174,9 @@
     {"set": "d", "q": "Garantie verlängern", "want": ["service/tru-check", "service/guarantee"]},
     {"set": "d", "q": "non riesco ad accedere al cloud password", "want": ["apps/cloud-sign-in"]},
     {"set": "d", "q": "la app no conecta con bluetooth", "want": ["troubleshooting/bluetooth-does-not-connect", "hardware/bluetooth"]},
-    {"set": "d", "q": "syncronisation with camaras", "want": ["hardware/sync-and-analog-outputs", "results/combine-with-camera-c3d"]}
+    {"set": "d", "q": "syncronisation with camaras", "want": ["hardware/sync-and-analog-outputs", "results/combine-with-camera-c3d"]},
+    {"set":"e","q":"My iPad does not find the FDT","want":["troubleshooting/bluetooth-does-not-connect"]},
+    {"set":"e","q":"How do I reach a person?","want":["contact/index"]},
+    {"set":"e","q":"Ich möchte mit einem Menschen sprechen","want":["contact/index"]}
   ]
 }

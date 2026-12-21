@@ -45,7 +45,7 @@ Images go in `public/img/` and are linked as `/img/name.webp`. Renaming or movin
 npm ci
 npm run build     # builds dist/ and the search index
 npm run check     # fails on any broken internal link, image or #anchor
-npm test          # after a build: tests the AI connector, including 174 customer questions
+npm test          # after a build: tests the AI connector, including 177 customer questions
 npm run dev       # local preview at http://localhost:4321
 ```
 
