@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Das FDT (Force Data Terminal) verbindet Ihre Kraftmessplatten, versorgt sie mit Strom, stellt alle Messwerte auf einen gemeinsamen Takt und sendet die Daten an Ihren Computer, Ihr Telefon oder Tablet. Es ist 27 × 21 × 14 cm groß, wiegt 1,75 kg und läuft mit seinem Akku oder dem 12-V-Netzteil.
+Das FDT (Force Data Terminal) ist das Gerät zwischen Ihren Kraftmessplatten und Ihrem Computer, Telefon oder Tablet. Es verbindet und versorgt die Platten, liest sie alle mit einem gemeinsamen Takt aus und sendet die Daten weiter. Es ist 27 × 21 × 14 cm groß, wiegt 1,75 kg und läuft mit seinem Akku oder dem 12-V-Netzteil.
 
 ## Vorderseite
 
@@ -13,10 +13,10 @@ Das FDT (Force Data Terminal) verbindet Ihre Kraftmessplatten, versorgt sie mit 
 
 | Teil | Wofür es da ist |
 |---|---|
-| **Statusleuchte** (Status) | Leuchtet, solange das FDT eingeschaltet ist, und ist aus, wenn es aus ist. Andere Zustände zeigt sie nicht. |
+| **Statusleuchte** (Status) | Leuchtet, solange das FDT eingeschaltet ist. Sonst zeigt sie nichts an. |
 | **Reset-Taste** (oben rechts) | Startet das FDT neu. Einmaliges Drücken öffnet außerdem für zwei Minuten die Bluetooth-Kopplung für ein neues Telefon oder Tablet. Drücken Sie sie nie während eines Tests: Das beendet die Aufnahme. [Bluetooth](/de/hardware/bluetooth/) |
 | **Force Plate Input** | Das Plattenkabel zu Platte 1 (RJ45). Daten und Strom über ein geschirmtes Netzwerkkabel; mit 25 m getestet. |
-| **Sync Out, Sync In 1, Sync In 2** | 3,5-mm-Buchsen für einen gemeinsamen Trigger mit anderen Laborgeräten: Sync In nimmt Logikpegel von 0 bis 5 V an (TTL), Sync Out gibt ihn mit 3,3 V weiter. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
+| **Sync Out, Sync In 1, Sync In 2** | 3,5-mm-Buchsen für ein gemeinsames Triggersignal mit anderen Laborgeräten. Ein Sync In nimmt Logikpegel von 0 bis 5 V an (TTL); Sync Out gibt das Signal mit 3,3 V weiter. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
 
 ## Rückseite
 
@@ -40,8 +40,8 @@ Das FDT (Force Data Terminal) verbindet Ihre Kraftmessplatten, versorgt sie mit 
 
 ## Gut zu wissen
 
-- Das FDT erfasst alle Platten mit einem gemeinsamen Takt, mit Zeitstempeln in Schritten von 0,1 ms, sodass links und rechts exakt übereinanderliegen.
-- Mit einer oder zwei Platten überträgt das FDT 2.000 Messwerte pro Sekunde und Platte; mit drei oder mehr 1.000.
+- Das FDT liest alle Platten mit einem gemeinsamen Takt aus und versieht jeden Messwert mit einem Zeitstempel auf 0,1 ms genau, sodass die Signale von links und rechts exakt übereinanderliegen.
+- Mit einer oder zwei Platten sendet das FDT 2.000 Messwerte pro Sekunde von jeder; mit drei oder mehr 1.000.
 - Nach 5 Minuten ohne verbundene App, und wenn es nicht aufnimmt, geht das FDT in den Ruhezustand: Es schaltet die Platten ab, um seinen Akku zu schonen. Eine geöffnete, verbundene Movetrics-App hält es wach. Über USB-C weckt es ein Verbindungsaufbau aus Ihrer Software. Über Bluetooth, oder wenn es nicht antwortet, schalten Sie es mit leeren Platten aus und wieder ein.
 - Firmware-Updates sind signiert und starten in einem Testmodus: Startet eine neue Version nicht richtig, kehrt das FDT von selbst zur vorherigen zurück. [Updates](/de/service/software-and-firmware-updates/)
 

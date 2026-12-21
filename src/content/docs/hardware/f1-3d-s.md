@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-The F1-3D S is the compact plate: 400 × 280 × 30 mm and 10 kg, so one person can carry it. It measures in all three directions: Fx, Fy, Fz and the moments Mx and My, which give the centre of pressure. A version with a measured Mz (all six components) is available on request.
+The F1-3D S is the compact plate, 400 × 280 × 30 mm and 10 kg, so one person can carry it to the athlete, the clinic or the classroom. It measures force in all three directions (Fx, Fy, Fz) and the moments Mx and My, from which the centre of pressure is calculated. A version that also measures Mz, the twisting moment, is available on request.
 
 | | F1-3D S |
 |---|---|
@@ -23,7 +23,7 @@ The F1-3D S is the compact plate: 400 × 280 × 30 mm and 10 kg, so one person c
 
 ## Two plates as one platform
 
-Two F1-3D S join into one 40 × 56 cm platform: they attach first with magnets, then with a mechanical clip. Use the joined platform for two-footed tests where both feet should stand on one surface; use them apart, one under each foot, for left and right.
+Two F1-3D S plates can be joined into one 40 × 56 cm platform: magnets hold them first, then a mechanical clip locks them. Join them when both feet should stand on one surface. Keep them apart, one under each foot, when you want to compare left and right.
 
 ## Under a treadmill
 

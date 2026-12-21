@@ -26,4 +26,4 @@ Display options in **Preferences** may be changed when your site allows it. They
 
 Stop before you change anything. Leave the configuration as it is and note what needs doing, on which system, and why, so it can be checked safely. Contact support if the change is one only Movetrics makes.
 
-Related: [Find the installed versions](/apps/studio/find-installed-versions/) · [Zero and calibration, what is different](/hardware/tare-and-calibration/)
+Related: [Find the installed versions](/apps/studio/find-installed-versions/) · [Zero and calibration: the difference](/hardware/tare-and-calibration/)

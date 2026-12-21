@@ -5,20 +5,20 @@ sidebar:
   order: 10
 ---
 
-Das FDT (Force Data Terminal) kommuniziert per Bluetooth LE mit der Movetrics-App auf einem Telefon oder Tablet: iPhone, iPad oder Android ab Version 8.0. Es verbindet sich immer nur mit einem Gerät.
+Die Movetrics-App kann sich ohne Kabel mit dem FDT (Force Data Terminal) verbinden, über Bluetooth Low Energy (LE), auf einem iPhone, iPad oder Android-Gerät ab Android 8.0. Das FDT verbindet sich immer nur mit einem Gerät.
 
 ## Beim ersten Mal: koppeln
 
-Aus Sicherheitsgründen nimmt das FDT Befehle nur von Telefonen und Tablets an, mit denen es gekoppelt ist. Koppeln ist jeweils zwei Minuten lang möglich:
+Aus Sicherheitsgründen nimmt das FDT Befehle nur von Telefonen und Tablets an, mit denen es gekoppelt ist. Eine neue Kopplung ist jeweils zwei Minuten lang möglich:
 
-- wenn das FDT startet und noch kein Gerät gekoppelt ist, oder
-- nach **einmaligem Drücken der Reset-Taste** am FDT.
+- nach dem Einschalten, wenn noch kein Gerät gekoppelt ist, oder
+- nach **einmaligem Drücken der Reset-Taste**.
 
 1. Schalten Sie das FDT in der Nähe Ihres Telefons oder Tablets ein, mit leeren Kraftmessplatten.
 2. Wenn vorher schon ein anderes Gerät gekoppelt war, drücken Sie **einmal die Reset-Taste** des FDT. Das FDT startet innerhalb weniger Sekunden neu und ist zwei Minuten lang zum Koppeln bereit.
 3. Schalten Sie Bluetooth ein, öffnen Sie die Movetrics-App und tippen Sie auf der **Startseite** auf **Bluetooth verwenden**. Wählen Sie das FDT aus der Liste (es erscheint als **Movetrics-BLE**).
 4. Wenn das Telefon fragt, ob es mit **Movetrics-BLE** gekoppelt werden soll, tippen Sie auf **Koppeln**.
-5. Die Live-Ansicht startet. Die Kopplung ist abgeschlossen; das Zeitfenster schließt sich.
+5. Die Live-Ansicht startet. Die Kopplung ist abgeschlossen.
 
 ## Bei jedem weiteren Mal
 
@@ -26,7 +26,7 @@ Schalten Sie das FDT ein und öffnen Sie die App. Sie verbindet sich ohne erneut
 
 ## Mehrere Telefone oder Tablets
 
-Ein FDT merkt sich **drei** Geräte. Koppeln Sie jedes einzeln: Schließen Sie die App auf den anderen Geräten, drücken Sie einmal die Reset-Taste und koppeln Sie das neue Gerät innerhalb von zwei Minuten. Wenn Sie ein viertes Gerät koppeln, vergisst das FDT das älteste, ohne Warnung.
+Ein FDT merkt sich **drei** Geräte. Um eines hinzuzufügen, schließen Sie die App auf den anderen Geräten, drücken Sie einmal die Reset-Taste und koppeln Sie das neue Gerät innerhalb von zwei Minuten. Wenn Sie ein viertes Gerät koppeln, vergisst das FDT ohne Hinweis das älteste.
 
 ## Ganz von vorn beginnen
 

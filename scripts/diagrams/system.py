@@ -193,10 +193,10 @@ def connect(lang):
 # ---- 2. plate layouts --------------------------------------------------------------------------
 T_LAYOUT = {
     'en': dict(title='Two plate layouts, seen from above', a='Side by side', a2='Jumps, balance, sit to stand',
-               b='In a line', b2='Walking over the plates', same=['Symbols point', 'the same way'],
+               b='Staggered', b2='Walking over the plates', same=['Symbols point', 'the same way'],
                gap='Small gap', walk='Walking direction', note='Left and right are set in the software, not by the plates.'),
     'de': dict(title='Zwei Plattenanordnungen, von oben gesehen', a='Nebeneinander', a2='Sprünge, Gleichgewicht, Aufstehen',
-               b='Hintereinander', b2='Über die Platten gehen', same=['Symbole zeigen in', 'dieselbe Richtung'],
+               b='Versetzt', b2='Über die Platten gehen', same=['Symbole zeigen in', 'dieselbe Richtung'],
                gap='Kleiner Abstand', walk='Gehrichtung', note='Links und rechts legen Sie in der Software fest, nicht an den Platten.'),
 }
 
@@ -226,14 +226,15 @@ def layouts(lang):
           f'stroke-linecap="round"/>')
     d.text(ca, ay + ph + 50, t['gap'], 'small')
 
-    # B: in a line, in walking direction
+    # B: staggered for walking: plate 1 left of the walking line, plate 2 right of it, one step further on
     by = 114
-    bx = cb - pw / 2
-    plate_top(d, bx, by + ph + gap, pw, ph, mark_rot=-90, num=1)
-    plate_top(d, bx, by, pw, ph, mark_rot=-90, num=2)
-    footprint(d, cb - 11, by + ph + gap + 58, 'left', scale=0.92)
-    footprint(d, cb + 11, by + 58, 'right', scale=0.92)
-    ax = cb + 70
+    plate_top(d, cb - pw - 2, by + ph + gap, pw, ph, mark_rot=-90, num=1)
+    plate_top(d, cb + 2, by, pw, ph, mark_rot=-90, num=2)
+    d.add(f'<path d="M{f(cb)} {f(by - 6)}V{f(by + 2 * ph + gap + 6)}" stroke="{CONTROL}" stroke-width="2" '
+          f'stroke-dasharray="6 6"/>')
+    footprint(d, cb - 20, by + ph + gap + 58, 'left', scale=0.92)
+    footprint(d, cb + 20, by + 58, 'right', scale=0.92)
+    ax = cb + 104
     arrow(d, ax, by + 2 * ph + gap, ax, by + 4, color=PETROL, w=3, head=10)
     d.text(ax, by + 2 * ph + gap + 30, t['walk'], 'small')
 

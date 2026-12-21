@@ -13,7 +13,7 @@ sidebar:
 4. Prüfen Sie bei weiterhin leeren Platten, dass jede Kraft etwa null anzeigt. Wenn nicht, [nullen Sie die Platten](/de/hardware/zero-the-plates/).
 
 :::tip[Warum leer?]
-Die Platten führen beim Start ihren Nullabgleich (Tara) durch. Steht jemand auf einer Platte, während das FDT startet, wird dieses Gewicht zu „null“, und jeder spätere Messwert ist um diesen Betrag zu niedrig.
+Die Platten setzen beim Start ihren Nullpunkt (Tara). Steht in diesem Moment jemand auf einer Platte, wird dieses Gewicht zur neuen „Null“, und jeder spätere Messwert ist um diesen Betrag zu niedrig.
 :::
 
 ## Ausschalten
@@ -21,7 +21,7 @@ Die Platten führen beim Start ihren Nullabgleich (Tara) durch. Steht jemand auf
 1. Beenden und speichern Sie die Aufnahme. Lassen Sie laufende Exporte, Uploads oder Berichte fertig werden.
 2. Schließen Sie die App oder Studio, oder trennen Sie die Verbindung in Cloud.
 3. Stellen Sie den Ein/Aus-Schalter des FDT auf **aus**.
-4. Ziehen Sie Kabel nur am Steckergehäuse ab, und nur, wenn das FDT aus ist.
+4. Ziehen Sie Kabel nur ab, wenn das FDT aus ist, und ziehen Sie am Stecker, nicht am Kabel.
 
 ## Ruhezustand
 
@@ -29,6 +29,6 @@ Nach 5 Minuten ohne verbundene App, und wenn es nicht aufnimmt, geht das FDT in 
 
 Um es über USB-C zu wecken, bauen Sie aus Ihrer Software eine Verbindung auf. Über Bluetooth, oder wenn es nicht antwortet, stellen Sie den Ein/Aus-Schalter bei leeren Platten auf aus und wieder auf ein: Die Platten führen beim Start einen neuen Nullabgleich durch.
 
-## Wenn etwas hängt
+## Wenn etwas nicht mehr reagiert
 
 Schließen Sie zuerst die App und öffnen Sie sie erneut. Reagiert das FDT selbst nicht, stellen Sie den Ein/Aus-Schalter auf aus, warten Sie fünf Sekunden und stellen Sie ihn wieder auf ein. Die Reset-Taste startet das FDT ebenfalls neu, aber einmaliges Drücken öffnet auch die Bluetooth-Kopplung, und zweimaliges Drücken innerhalb von zehn Sekunden lässt das FDT alle gekoppelten Telefone vergessen. Verwenden Sie sie deshalb nur, wenn Sie das wirklich wollen.

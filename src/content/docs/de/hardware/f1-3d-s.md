@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Die F1-3D S ist die kompakte Kraftmessplatte: 400 × 280 × 30 mm und 10 kg, sodass eine Person sie tragen kann. Sie misst in alle drei Richtungen: Fx, Fy, Fz und die Momente Mx und My, aus denen sich der Druckmittelpunkt (CoP) ergibt. Eine Version mit gemessenem Mz (alle sechs Komponenten) ist auf Anfrage erhältlich.
+Die F1-3D S ist die kompakte Kraftmessplatte: 400 × 280 × 30 mm und 10 kg, sodass eine Person sie zum Athleten, in die Praxis oder in den Unterrichtsraum tragen kann. Sie misst die Kraft in allen drei Richtungen (Fx, Fy, Fz) und die Momente Mx und My, aus denen der Druckmittelpunkt (CoP) berechnet wird. Eine Version, die zusätzlich Mz, das Drehmoment um die Hochachse, misst, ist auf Anfrage erhältlich.
 
 | | F1-3D S |
 |---|---|
@@ -23,7 +23,7 @@ Die F1-3D S ist die kompakte Kraftmessplatte: 400 × 280 × 30 mm und 10 kg, sod
 
 ## Zwei Platten als eine Plattform
 
-Zwei F1-3D S lassen sich zu einer Plattform von 40 × 56 cm verbinden: Sie halten zuerst mit Magneten zusammen, dann mit einer mechanischen Klammer. Nutzen Sie die verbundene Plattform für beidbeinige Tests, bei denen beide Füße auf einer Fläche stehen sollen; nutzen Sie die Platten getrennt, eine unter jedem Fuß, für links und rechts.
+Zwei F1-3D S lassen sich zu einer Plattform von 40 × 56 cm verbinden: Zuerst halten Magnete sie zusammen, dann verriegelt sie eine mechanische Klammer. Verbinden Sie sie, wenn beide Füße auf einer Fläche stehen sollen. Lassen Sie sie getrennt, eine unter jedem Fuß, wenn Sie links und rechts vergleichen möchten.
 
 ## Unter einem Laufband
 

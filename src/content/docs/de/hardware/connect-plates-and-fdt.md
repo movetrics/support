@@ -9,13 +9,15 @@ sidebar:
 
 ## Die Plattenkabel
 
-Jede Kraftmessplatte erhält ihre Daten und ihren Strom über ein geschirmtes Netzwerkkabel mit RJ45-Steckern. Die Platten sind in einer Kette (Daisy Chain) miteinander verbunden. **Nur Platte 1 wird mit dem FDT (Force Data Terminal) verbunden**; Platte 2 wird mit Platte 1 verbunden, Platte 3 mit Platte 2 und so weiter. Das FDT verbinden Sie dann mit dem USB-C-Kabel mit Ihrem Computer oder per Bluetooth mit einem Telefon oder Tablet.
+Ein geschirmtes Netzwerkkabel mit RJ45-Steckern versorgt eine Kraftmessplatte mit Strom und überträgt ihre Daten. Die Platten bilden eine Kette (Daisy Chain): **Nur Platte 1 wird mit dem FDT (Force Data Terminal) verbunden**, Platte 2 mit Platte 1, Platte 3 mit Platte 2 und so weiter. Das FDT verbinden Sie dann mit dem USB-C-Kabel mit Ihrem Computer oder per Bluetooth mit einem Telefon oder Tablet.
 
 1. Schalten Sie das FDT aus.
 2. Verbinden Sie ein Plattenkabel vom RJ45-Anschluss des FDT mit Platte 1.
 3. Verbinden Sie Platte 2 mit Platte 1, dann jede weitere Platte mit der vorherigen. Keine andere Platte wird mit dem FDT verbunden.
 4. Stecken Sie jeden Stecker ein, bis er einrastet. Ziehen Sie leicht am Steckergehäuse, nicht am Kabel, um zu prüfen, ob er hält.
-5. Verlegen Sie die Kabel flach, ohne Zug und ohne scharfe Knicke, abseits von Laufwegen und Landezonen. Ersatzkabel sind handelsübliche Netzwerkkabel, sie müssen aber **geschirmt** sein (gekennzeichnet mit STP, FTP oder S/FTP); die Gesamtlänge darf bis zu 25 m betragen.
+5. Verlegen Sie die Kabel flach, ohne Zug und ohne scharfe Knicke, abseits von Laufwegen und Landezonen.
+
+Als Ersatz eignet sich jedes handelsübliche Netzwerkkabel, es muss aber **geschirmt** sein (gekennzeichnet mit STP, FTP oder S/FTP). Die gesamte Kabellänge darf bis zu 25 m betragen.
 
 ## Das Gerät
 

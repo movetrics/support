@@ -31,4 +31,4 @@ You should now see tare finish once, with steady empty plates, and the wizard mo
 
 Stop using that setup. Note the plate, the configuration, the exact message, and which contacts you checked. Do not try an Fz calibration to get around tare.
 
-Related: [Zero and calibration, what is different](/hardware/tare-and-calibration/) · [Zero (tare) the plates](/hardware/zero-the-plates/)
+Related: [Zero and calibration: the difference](/hardware/tare-and-calibration/) · [Zero (tare) the plates](/hardware/zero-the-plates/)

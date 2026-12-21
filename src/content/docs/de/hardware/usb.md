@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-USB-C ist die schnellste und zuverlässigste Verbindung, und sie lädt das FDT (Force Data Terminal) gleichzeitig.
+Ein USB-C-Kabel ist die schnellste und zuverlässigste Verbindung und lädt das FDT (Force Data Terminal) gleichzeitig.
 
 | Gerät | Software |
 |---|---|
@@ -15,9 +15,9 @@ USB-C ist die schnellste und zuverlässigste Verbindung, und sie lädt das FDT (
 | Android-Telefon oder -Tablet mit USB OTG | Die Movetrics-App |
 | iPhone, iPad | Bluetooth mit der Movetrics-App verwenden |
 
-1. Verbinden Sie das mitgelieferte USB-C-Kabel mit dem USB-C-Anschluss des FDT und mit Ihrem Gerät. Verwenden Sie das mitgelieferte Kabel oder ein hochwertiges Datenkabel: Viele billige Kabel übertragen nur Strom.
+1. Verbinden Sie den USB-C-Anschluss des FDT mit dem mitgelieferten Kabel oder einem anderen guten Datenkabel mit Ihrem Gerät. Viele billige Kabel übertragen nur Strom.
 2. Schalten Sie das FDT mit leeren Kraftmessplatten ein.
-3. Öffnen Sie Ihre Software und verbinden Sie sich. Ein Browser fragt Sie einmalig, das Gerät auszuwählen und den Zugriff zu erlauben; wählen Sie das FDT.
+3. Öffnen Sie Ihre Software und verbinden Sie sich. Ein Webbrowser bittet Sie einmalig, das Gerät auszuwählen und den Zugriff zu erlauben: Wählen Sie das FDT.
 
 ## Gut zu wissen
 
