@@ -7,7 +7,7 @@ sidebar:
 
 Ihr KI-Assistent kann jeden Artikel dieser Seite lesen. Verbinden Sie ihn einmal und fragen Sie dann in Ihren eigenen Worten und in jeder Sprache: „Wie kopple ich ein zweites Tablet?“, „How do I charge the FDT?“, „Come esporto i dati in CSV?“. Der Assistent durchsucht unsere Artikel, antwortet daraus und verlinkt den verwendeten Artikel.
 
-Die Verbindung ist schreibgeschützt. Sie liest öffentliche Hilfeartikel und sonst nichts: keine Anmeldung, kein Zugriff auf Ihre Aufnahmen, und es werden keine Daten über Sie an uns gesendet.
+Die Verbindung ist schreibgeschützt und erreicht nur diese öffentlichen Hilfeartikel. Sie braucht keine Anmeldung, hat keinen Zugriff auf Ihre Aufnahmen, und es werden keine Daten über Sie an uns gesendet.
 
 **Adresse des Connectors:** `https://support.movetrics.com/mcp`
 

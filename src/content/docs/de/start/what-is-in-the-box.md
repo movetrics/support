@@ -18,9 +18,9 @@ Ein Movetrics-System besteht aus einem Satz Kraftmessplatten, einem FDT (Force D
 | Eine Kurzanleitung | Die Einrichtungsschritte auf einer Karte. |
 | Lizenzen | Movetrics Studio für Windows und die Movetrics-App, unbefristet, mit 24 Monaten Updates. |
 
-Einrichtungsunterstützung aus der Ferne und zwei Stunden Online-Schulung gehören zu jedem System. Triple-, Quattro-, Solo-, Quad- und Movetrics-Gait-Systeme enthalten mehr oder weniger Platten, mit demselben FDT.
+Zu jedem System gehören außerdem Einrichtungsunterstützung aus der Ferne und zwei Stunden Online-Schulung. Die anderen Systeme (Solo, Triple, Quattro, Quad und Movetrics Gait) unterscheiden sich in der Zahl der Platten und verwenden dasselbe FDT.
 
-Nicht im Lieferumfang: ein Transportkoffer, Rampen und Fußaufnahmen für Laufbänder. Fragen Sie uns, wenn Sie sie brauchen.
+**Nicht im Lieferumfang:** ein Transportkoffer, Rampen und Fußaufnahmen für Laufbänder. Fragen Sie uns, wenn Sie sie brauchen.
 
 ## Wenn die Lieferung ankommt
 
@@ -30,7 +30,7 @@ Nicht im Lieferumfang: ein Transportkoffer, Rampen und Fußaufnahmen für Laufb�
 4. **Bewahren Sie die Originalkartons auf.** Sie schützen die Platten, wenn sie zu einem [TRU Check](/de/service/tru-check/) oder einer Reparatur reisen.
 
 :::caution[Eine Platte zu zweit heben]
-Eine F1-3D wiegt 20 kg, und ihre Stahlkante ist dünn. Heben Sie sie zu zweit an den Seiten, halten Sie beim Absetzen die Finger von der Unterseite fern, und tragen Sie sie nie am Kabel.
+Eine F1-3D wiegt 20 kg, und ihre Stahlkante ist dünn. Heben Sie sie zu zweit an den Seiten. Halten Sie beim Absetzen die Finger nicht darunter und tragen Sie sie nie am Kabel.
 :::
 
 ## Nächster Schritt
