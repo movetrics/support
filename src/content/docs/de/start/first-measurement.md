@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-Nehmen Sie zuerst sich selbst auf, nicht einen Athleten oder Patienten. In wenigen Minuten sehen Sie, dass Platten, FDT und Software zusammenarbeiten und wie eine saubere Kraftkurve aussieht.
+Nehmen Sie zuerst sich selbst auf, nicht einen Athleten oder Kunden. In wenigen Minuten sehen Sie, dass Platten, FDT und Software zusammenarbeiten und wie eine saubere Kraftkurve aussieht.
 
 ## Aufnehmen
 

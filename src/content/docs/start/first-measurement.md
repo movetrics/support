@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-Record yourself first, not an athlete or a patient. In a few minutes you see that plates, FDT and software work together, and what a clean force curve looks like.
+Record yourself first, not an athlete or a client. In a few minutes you see that plates, FDT and software work together, and what a clean force curve looks like.
 
 ## Record
 

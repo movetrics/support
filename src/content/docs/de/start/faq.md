@@ -212,7 +212,7 @@ Kraftmessplatten: 2 Jahre, durch jeden bestandenen TRU Check verlängert, insges
 Unser Service alle zwei Jahre: Prüfung, Neukalibrierung und Inspektion, mit Zertifikat. Ein bestandener TRU Check verlängert die Garantie der Platten. [Der TRU Check](/de/service/tru-check/)
 
 ### Wie oft müssen die Platten kalibriert werden?
-Alle zwei Jahre beim TRU Check sowie nach einer Überlastung, einem Herunterfallen oder einem Sturz. [Kalibrierung](/de/service/calibration/)
+Alle zwei Jahre beim TRU Check. Bitten Sie uns außerdem um eine Überprüfung nach einer Überlastung, einem Herunterfallen oder einem Sturz. [Kalibrierung](/de/service/calibration/)
 
 ### Etwas ist kaputt. Was nun?
 Schreiben Sie dem Support mit der Seriennummer. Wir versuchen zuerst, es aus der Ferne zu lösen, und reparieren, wenn nötig. [Reparaturen und Rücksendungen](/de/service/repairs-and-returns/)

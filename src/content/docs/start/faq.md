@@ -212,7 +212,7 @@ Force plates: 2 years, renewed by each passed TRU Check up to 10 years in total.
 Our service every two years: test, recalibration and inspection, with a certificate. A passed TRU Check renews the guarantee on the plates. [The TRU Check](/service/tru-check/)
 
 ### How often do the plates need calibration?
-Every two years at the TRU Check, and after an overload, a drop or a fall. [Calibration](/service/calibration/)
+Every two years at the TRU Check. Also ask us for a check after an overload, a drop or a fall. [Calibration](/service/calibration/)
 
 ### Something is broken. What now?
 Write to support with the serial number. We try to solve it remotely first, and repair it if needed. [Repairs and returns](/service/repairs-and-returns/)
