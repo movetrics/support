@@ -11,7 +11,7 @@ Movetrics Gait misst das Gehen auf einem Laufband. Für jeden Schritt zeigt es d
 
 - Vier F1-3D S, eine unter jedem Fuß des Laufbands
 - Ein FDT (Force Data Terminal) für alle vier Kraftmessplatten
-- Die Movetrics-App auf einem Telefon oder Tablet
+- Die Movetrics-App auf einem Smartphone oder Tablet
 - Ein Laufband, dessen Füße vollständig auf den Platten stehen können
 
 ## Einrichten

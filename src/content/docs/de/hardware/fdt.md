@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Das FDT (Force Data Terminal) ist das Gerät zwischen Ihren Kraftmessplatten und Ihrem Computer, Telefon oder Tablet. Es verbindet und versorgt die Platten, liest sie alle mit einem gemeinsamen Takt aus und sendet die Daten weiter. Es ist 27 × 21 × 14 cm groß, wiegt 1,75 kg und läuft mit seinem Akku oder dem 12-V-Netzteil.
+Das FDT (Force Data Terminal) ist das Gerät zwischen Ihren Kraftmessplatten und Ihrem Computer, Smartphone oder Tablet. Es verbindet und versorgt die Platten, liest sie alle mit einem gemeinsamen Takt aus und sendet die Daten weiter. Es ist 27 × 21 × 14 cm groß, wiegt 1,75 kg und läuft mit seinem Akku oder dem 12-V-Netzteil.
 
 ## Vorderseite
 
@@ -14,7 +14,7 @@ Das FDT (Force Data Terminal) ist das Gerät zwischen Ihren Kraftmessplatten und
 | Teil | Wofür es da ist |
 |---|---|
 | **Statusleuchte** (Status) | Leuchtet, solange das FDT eingeschaltet ist. Sonst zeigt sie nichts an. |
-| **Reset-Taste** (oben rechts) | Startet das FDT neu. Einmaliges Drücken öffnet außerdem für zwei Minuten die Bluetooth-Kopplung für ein neues Telefon oder Tablet. Drücken Sie sie nie während eines Tests: Das beendet die Aufnahme. [Bluetooth](/de/hardware/bluetooth/) |
+| **Reset-Taste** (oben rechts) | Startet das FDT neu. Einmaliges Drücken öffnet außerdem für zwei Minuten die Bluetooth-Kopplung für ein neues Smartphone oder Tablet. Drücken Sie sie nie während eines Tests: Das beendet die Aufnahme. [Bluetooth](/de/hardware/bluetooth/) |
 | **Force Plate Input** | Das Plattenkabel zu Platte 1 (RJ45). Daten und Strom über ein geschirmtes Netzwerkkabel; mit 25 m getestet. |
 | **Sync Out, Sync In 1, Sync In 2** | 3,5-mm-Buchsen für ein gemeinsames Triggersignal mit anderen Laborgeräten. Ein Sync In nimmt Logikpegel von 0 bis 5 V an (TTL); Sync Out gibt das Signal mit 3,3 V weiter. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/) |
 
@@ -34,9 +34,9 @@ Das FDT (Force Data Terminal) ist das Gerät zwischen Ihren Kraftmessplatten und
 ## Verbindungen
 
 - **USB-C** zu Movetrics Studio unter Windows, zur Movetrics-App auf einem Mac, zu Movetrics Cloud in Chrome, Edge oder Firefox oder zu einem Android-Gerät mit USB OTG.
-- **Bluetooth LE** zur Movetrics-App auf einem Telefon oder Tablet, immer nur ein Gerät.
+- **Bluetooth LE** zur Movetrics-App auf einem Smartphone oder Tablet, immer nur ein Gerät.
 
-**Nutzen Sie immer nur eine Verbindung.** Während ein Gerät aufnimmt, kann ein anderes die Datenübertragung nicht übernehmen. Schließen Sie die App auf dem Telefon, bevor Sie am Computer aufnehmen, und umgekehrt.
+**Nutzen Sie immer nur eine Verbindung.** Während ein Gerät aufnimmt, kann ein anderes die Datenübertragung nicht übernehmen. Schließen Sie die App auf dem Smartphone, bevor Sie am Computer aufnehmen, und umgekehrt.
 
 ## Gut zu wissen
 

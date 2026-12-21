@@ -12,7 +12,7 @@ Ein USB-C-Kabel ist die schnellste und zuverlässigste Verbindung und lädt das 
 | Windows 10 oder 11 | Movetrics Studio oder Movetrics Cloud in Chrome, Edge oder Firefox |
 | Mac | Die Movetrics-App oder Movetrics Cloud in Chrome, Edge oder Firefox |
 | Linux, ChromeOS | Movetrics Cloud in Chrome, Edge oder Firefox |
-| Android-Telefon oder -Tablet mit USB OTG | Die Movetrics-App |
+| Android-Smartphone oder -Tablet mit USB OTG | Die Movetrics-App |
 | iPhone, iPad | Bluetooth mit der Movetrics-App verwenden |
 
 1. Verbinden Sie den USB-C-Anschluss des FDT mit dem mitgelieferten Kabel oder einem anderen guten Datenkabel mit Ihrem Gerät. Viele billige Kabel übertragen nur Strom.
@@ -23,6 +23,6 @@ Ein USB-C-Kabel ist die schnellste und zuverlässigste Verbindung und lädt das 
 
 - Schließen Sie das FDT direkt am Computer an, nicht über einen Hub ohne eigene Stromversorgung oder eine lange Verlängerung.
 - Unter Windows erscheint das FDT als serieller Anschluss (COM-Port). Windows installiert den Treiber beim ersten Mal selbst; lassen Sie die Installation abschließen, bevor Sie Studio öffnen.
-- Immer nur eine Verbindung: Schließen Sie die Movetrics-App auf jedem Telefon, bevor Sie über USB aufnehmen, und umgekehrt.
+- Immer nur eine Verbindung: Schließen Sie die Movetrics-App auf jedem Smartphone, bevor Sie über USB aufnehmen, und umgekehrt.
 
 Funktioniert es nicht? [Das FDT wird nicht erkannt](/de/troubleshooting/fdt-not-detected/).

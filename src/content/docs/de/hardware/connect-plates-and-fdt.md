@@ -5,11 +5,11 @@ sidebar:
   order: 4
 ---
 
-![Platte 1 ist mit einem geschirmten Netzwerkkabel mit dem FDT (Force Data Terminal) verbunden, Platte 2 mit Platte 1 und so weiter. Das FDT ist per USB-C mit einem Computer oder per Bluetooth mit einem Telefon oder Tablet verbunden.](/img/diagrams/connect-plates.de.svg)
+![Platte 1 ist mit einem geschirmten Netzwerkkabel mit dem FDT (Force Data Terminal) verbunden, Platte 2 mit Platte 1 und so weiter. Das FDT ist per USB-C mit einem Computer oder per Bluetooth mit einem Smartphone oder Tablet verbunden.](/img/diagrams/connect-plates.de.svg)
 
 ## Die Plattenkabel
 
-Ein geschirmtes Netzwerkkabel mit RJ45-Steckern versorgt eine Kraftmessplatte mit Strom und überträgt ihre Daten. Die Platten bilden eine Kette (Daisy Chain): **Nur Platte 1 wird mit dem FDT (Force Data Terminal) verbunden**, Platte 2 mit Platte 1, Platte 3 mit Platte 2 und so weiter. Das FDT verbinden Sie dann mit dem USB-C-Kabel mit Ihrem Computer oder per Bluetooth mit einem Telefon oder Tablet.
+Ein geschirmtes Netzwerkkabel mit RJ45-Steckern versorgt eine Kraftmessplatte mit Strom und überträgt ihre Daten. Die Platten bilden eine Kette (Daisy Chain): **Nur Platte 1 wird mit dem FDT (Force Data Terminal) verbunden**, Platte 2 mit Platte 1, Platte 3 mit Platte 2 und so weiter. Das FDT verbinden Sie dann mit dem USB-C-Kabel mit Ihrem Computer oder per Bluetooth mit einem Smartphone oder Tablet.
 
 1. Schalten Sie das FDT aus.
 2. Verbinden Sie ein Plattenkabel vom RJ45-Anschluss des FDT mit Platte 1.
@@ -22,7 +22,7 @@ Als Ersatz eignet sich jedes handelsübliche Netzwerkkabel, es muss aber **gesch
 ## Das Gerät
 
 - **Computer, Mac oder Android-Gerät per Kabel:** das mitgelieferte USB-C-Kabel vom USB-C-Anschluss des FDT zum Gerät.
-- **Telefon oder Tablet per Bluetooth:** kein Kabel. [Verbindung über Bluetooth](/de/hardware/bluetooth/).
+- **Smartphone oder Tablet per Bluetooth:** kein Kabel. [Verbindung über Bluetooth](/de/hardware/bluetooth/).
 
 ## Strom
 
