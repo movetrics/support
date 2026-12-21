@@ -1,41 +1,37 @@
 ---
 title: "Check the AI text before you share"
-description: "Check the AI-written text in a report, and remove anything wrong, unsupported or out of place."
+description: "The report's AI-written text can be wrong. Check it against the measured values before anyone uses or shares it."
 sidebar:
   order: 5
 ---
 
-Studio adds AI-written text to the report automatically. It can be wrong. A qualified practitioner must check it before anyone uses or shares the report.
-
-This page does not cover how the report service sends, stores, keeps, deletes or anonymises data.
+When you make a report, Movetrics Studio adds text written by AI. The AI can be wrong, so a qualified practitioner must check this text before anyone uses or shares the report. To see where report data goes, read [Privacy and where your data is stored](/results/privacy-and-where-data-is-stored/).
 
 ## Before you start
 
 - The trial itself is usable. [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)
-- Open the saved examination, metrics table, graphs, notes and the report side by side.
-- The person checking knows the protocol and the measured person's relevant context.
+- Have the saved examination, metrics table, graphs, notes and report open side by side.
+- The person checking knows the protocol and the relevant background of the person measured.
 
 ## Steps
 
-1. Look at the measured values, units, graphs and task notes before you read the AI text.
-2. Check every value the text mentions against the metrics table.
-3. Check every statement about timing, side, phase or movement against the selected configuration and the saved trace.
-4. Remove any formula, reference range, threshold or comparison that Movetrics' documentation for that report does not contain.
-5. Remove claims about causes, clinical conclusions, treatment instructions, risk ratings and unsupported advice.
-6. Add what the reader needs to know: how well the protocol was followed, the setup, anything that went differently, and how much repeat trials varied.
-7. If you cannot check a statement, leave it out. Do not rewrite it as a fact.
-8. The qualified practitioner decides what may be shared, and notes that decision.
+1. Read the measured values, units, graphs and notes **before** you read the AI text.
+2. Check every number the text mentions against the metrics table.
+3. Check every statement about timing, side, phase or movement against the plate configuration and the force curve.
+4. Reject any formula, reference range, threshold or comparison that you cannot find in Movetrics' documentation.
+5. Reject every statement about causes, medical conclusions, treatment, risk or advice that the measurements do not support.
+6. If you cannot check a statement, do not use it. Never repeat it as if it were a fact.
+7. Add what a reader needs to know: how well the protocol was followed, the setup, anything that went differently and how much repeat trials varied.
+8. The practitioner decides what may be shared and notes that decision.
 
-![Sanitized report pages used to compare AI-assisted text with tables, graphs, and examination context](/img/old/movetrics-support-v2-studio-report-details-d2bd25adedc5.webp)
+![Example report pages: the AI text is checked against the tables, graphs and examination details](/img/old/movetrics-support-v2-studio-report-details-d2bd25adedc5.webp)
 
-You should now have AI text, if you keep any, that agrees with the measured values, trace, protocol, configuration and the practitioner's judgement.
+## Do not share the report if
 
-## Stop and check if
-
-- The AI text contradicts a value, unit, graph, order of events, note, or what the person did.
+- The AI text contradicts a value, unit, graph, order of events, note or what the person did.
 - The person checking cannot confirm a statement from what is in front of them.
-- Someone wants to share the report before the practitioner has checked it.
+- A practitioner has not checked it yet.
 
-Then do not rely on the AI wording. Use only the checked measurements and factual notes. If you report an error to support, keep the original report unchanged.
+Then use only the checked measurements and your own factual notes. If you report a wrong AI statement to support, send the report unchanged.
 
 Related: [Understand the report layout](/results/report-layout/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/)

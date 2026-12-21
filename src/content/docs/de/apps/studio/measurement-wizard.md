@@ -134,6 +134,6 @@ Studio fragt bei keiner davon nach. Das Öffnen von **View** macht außerdem den
 
 ## Wenn ein Schritt nicht weitergeht
 
-Lesen Sie die Anweisung erneut und bringen Sie Platten und Person in den verlangten Zustand: leer für den Nullabgleich, stillstehend, wenn verlangt, von den Platten herunter, wenn der Drop Jump das Absteigen verlangt, in der Hocke beim Squat Jump. Bleibt er hängen, drücken Sie **Abort**, prüfen **Home** und starten erneut. [Der Messassistent geht nicht weiter](/de/troubleshooting/measurement-wizard-does-not-advance/)
+Lesen Sie die Anweisung erneut und bringen Sie Platten und Person in den verlangten Zustand: leer für den Nullabgleich, stillstehend, wenn verlangt, von den Platten herunter, wenn der Drop Jump das Absteigen verlangt, in der Hocke beim Squat Jump. Bleibt er hängen, drücken Sie **Abort**, prüfen **Home** und starten erneut. [Ein geführter Test geht nicht zum nächsten Schritt](/de/troubleshooting/measurement-wizard-does-not-advance/)
 
 Siehe auch: [Der Bildschirm Measure](/de/apps/studio/live-and-recording-views/) · [Das Fenster Subject Display](/de/apps/studio/subject-display/)

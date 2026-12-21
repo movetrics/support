@@ -11,7 +11,7 @@ Sie brauchen die Kraftmessplatten, das FDT (Force Data Terminal), die Kabel und 
 
 1. Wählen Sie einen ebenen, harten, trockenen Boden in einem Innenraum: Beton, Fliesen, einen Sportboden oder eine steife Plattform. Vermeiden Sie Teppich, Turnmatten und nachgebende Holzböden. [Warum der Boden wichtig ist](/de/hardware/floor-and-levelling/).
 2. Legen Sie die Platten nebeneinander mit einem kleinen Spalt hin, sodass sie sich weder gegenseitig noch etwas anderes berühren. Das Movetrics-Symbol auf jeder Platte zeigt ihre Ausrichtung; richten Sie alle gleich aus.
-3. Drücken Sie auf jede Ecke. Eine Platte darf nicht kippeln. Kippelt sie, stellen Sie sie an eine ebenere Stelle.
+3. Drücken Sie auf jede Ecke. Kippelt eine Platte, stellen Sie sie an eine ebenere Stelle.
 
 ## 2. Die Kabel anschließen
 
@@ -21,7 +21,7 @@ Sie brauchen die Kraftmessplatten, das FDT (Force Data Terminal), die Kabel und 
 
 ## 3. Bei leeren Platten einschalten
 
-Stellen Sie den Ein/Aus-Schalter des FDT auf Ein, **während niemand und nichts auf den Platten steht**. Die Platten nehmen beim Start ihren Nullpunkt; alles, was dann auf ihnen steht, zählt als null. [Mehr zum Nullabgleich](/de/hardware/zero-the-plates/).
+Stellen Sie den Ein/Aus-Schalter des FDT auf Ein, **während niemand und nichts auf den Platten steht**. Die Platten setzen in diesem Moment ihren Nullpunkt: Das Gewicht von allem, was dann auf ihnen liegt, gilt als „nichts“ und wird von jedem Messwert abgezogen. [Mehr zum Nullabgleich](/de/hardware/zero-the-plates/).
 
 ## 4. Ihr Gerät verbinden
 
@@ -32,6 +32,6 @@ Stellen Sie den Ein/Aus-Schalter des FDT auf Ein, **während niemand und nichts 
 
 ## 5. Prüfen, ob es funktioniert
 
-Stellen Sie sich auf die Platten, mit einem Fuß auf jeder. Die Live-Ansicht zeigt, wie sich Ihr Gewicht auf die Platten verteilt, und die Summe sollte Ihrem Körpergewicht entsprechen. Steigen Sie ab: Jeder Wert geht auf ungefähr null zurück. Falls nicht, lesen Sie [Das Gewicht sieht falsch aus](/de/troubleshooting/displayed-weight-looks-wrong/).
+Stellen Sie sich auf die Platten, mit einem Fuß auf jeder. Die Live-Ansicht zeigt, wie sich Ihr Gewicht auf die Platten verteilt, und beide zusammen sollten Ihrem Körpergewicht entsprechen (etwa 10 N je Kilogramm). Steigen Sie ab: Jeder Wert geht auf ungefähr null zurück. Falls nicht, lesen Sie [Das Gewicht sieht falsch aus](/de/troubleshooting/displayed-weight-looks-wrong/).
 
 Machen Sie jetzt Ihre [erste Messung](/de/start/first-measurement/).

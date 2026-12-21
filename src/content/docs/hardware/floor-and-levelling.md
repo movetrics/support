@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-A force plate measures what passes through it into the floor. A soft or springy floor lets the plate sink and rock, which adds movement and vibration to the signal. A hard, flat floor gives the cleanest data.
+A force plate measures the force that passes through it into the floor. On a soft or springy floor the plate sinks and rocks, which adds movement and vibration to the signal. A hard, flat floor gives the cleanest data.
 
 ## Good floors
 
@@ -17,19 +17,19 @@ Carpet, gym mats, foam, rubber tiles, raised wooden floors that bounce, and anyt
 
 ## Do I need to level the plates?
 
-The plates have no feet to adjust and need no spirit level on a normal flat floor: **zero them where they stand** and the empty reading is taken care of. What matters is that:
+Usually not. The plates have no feet to adjust, and on a normal flat floor you need no spirit level: **zero the plates where they stand**. What matters is that:
 
 - the plate **sits firmly** on the floor and **does not rock** (press each corner),
 - the floor is **flat**, not sloping visibly, and
 - every plate **touches only the floor**.
 
-Slight unevenness in the floor is compensated. To check a plate, press each corner, then try to slide a sheet of paper under its edge, all the way round. If the plate rocks, or the paper slides in somewhere, move the plate to a flatter spot.
+Slight unevenness is compensated. To check a plate, press each corner, then try to slide a sheet of paper under its edge, all the way round. If the plate rocks, or the paper slides under anywhere, move it to a flatter spot.
 
-A strong slope tilts the measuring axes: part of the body weight then appears as a horizontal force. On a visibly sloping floor, move the plates or use a level platform.
+On a sloping floor the plate's axes are tilted too, so part of the body weight shows up as a horizontal force. If you can see the slope, move the plates or use a level platform.
 
 ## Fixed installation
 
-Plates can also sit flush in the floor, in a recess frame designed for your room, so people walk on and off without an edge. We design the frame for your site; ask us at [contact@movetrics.com](mailto:contact@movetrics.com).
+Plates can also sit flush with the floor, in a recess frame that we design for your room, so that people walk on and off without stepping over an edge. Ask us at [contact@movetrics.com](mailto:contact@movetrics.com).
 
 ## Under a treadmill
 

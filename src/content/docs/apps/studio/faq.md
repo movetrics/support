@@ -101,7 +101,7 @@ You changed the examiner or the notes and selected another examination. Click **
 Hold Ctrl and click each examination in the list, then click **CSV** or **C3D**. [Export, import and delete](/apps/studio/export-import-delete/)
 
 ### Which files does an export create?
-A CSV export creates two files: one ending in `-channels.csv` with the measured values, and one ending in `-details.csv` with the examination details. A C3D export creates one `.c3d` file. [Export, import and delete](/apps/studio/export-import-delete/)
+A CSV export creates two or three files: one ending in `-channels.csv` with the measured values, one ending in `-details.csv` with the examination details and, in newer Studio versions, one ending in `-configuration.csv` with the plate layout. A C3D export creates one `.c3d` file. [Export, import and delete](/apps/studio/export-import-delete/)
 
 ### Why is Generate report grey?
 More than one examination is selected. Select one.

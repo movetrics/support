@@ -7,7 +7,7 @@ sidebar:
 
 ## Cleaning
 
-The plate top is steel with a textile-based anti-slip covering stuck on top. The covering takes up liquid like fabric does, so clean it with a cloth that is barely damp, never wet.
+The top of a plate is steel with a textile-based anti-slip covering glued on. The covering soaks up liquid like fabric, so clean it with a cloth that is barely damp, never wet.
 
 **Plates**
 
@@ -40,8 +40,8 @@ The plate top is steel with a textile-based anti-slip covering stuck on top. The
 - Use the original cartons, or a padded case, for every shipment. Damage from transport without suitable packaging is not covered by the guarantee.
 - In a car, lay the plates flat and secure them so they cannot slide or tip.
 - Let plates and FDT reach room temperature before use after cold transport, so no condensation forms.
-- Shipping the FDT by air or courier: it contains a rechargeable battery. Ask us before you ship it, so it travels with the right paperwork.
+- The FDT contains a rechargeable battery. Before you send it by air or courier, ask us, so that it travels with the right paperwork.
 
 ## Wear parts
 
-Cables, the anti-slip covering and cases wear with use. We replace them at list price. [Spare parts and wear parts](/service/spare-and-wear-parts/)
+Cables, the anti-slip covering and cases wear out with use. We replace them at list price. [Spare parts and wear parts](/service/spare-and-wear-parts/)

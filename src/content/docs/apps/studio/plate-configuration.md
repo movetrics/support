@@ -94,6 +94,6 @@ Calibration is done by Movetrics, at delivery and at every TRU Check. The **Plat
 
 [![The Platform Calibration window with per-axis buttons for Force X, Y and Z and three live plots.](/img/studio/calibration-window.webp)](/img/studio/calibration-window.webp)
 
-If you open it by mistake, close it with its × without pressing anything else, and tell us if you are unsure. [Zero and calibration, what is different](/hardware/tare-and-calibration/)
+If you open it by mistake, close it with its × without pressing anything else, and tell us if you are unsure. [Zero and calibration: the difference](/hardware/tare-and-calibration/)
 
 Related: [Position and orient the plates](/hardware/position-and-orient-the-plates/) · [Create or select a project and Subject](/apps/studio/project-and-subject/)

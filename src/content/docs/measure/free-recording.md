@@ -5,9 +5,9 @@ sidebar:
   order: 10
 ---
 
-Use **Free Recording** when no guided examination fits your task. These steps follow the workflow in Movetrics Studio. The Movetrics app and Movetrics Cloud use the same order: zero with empty plates, stand still, perform, stand still again.
+Use **Free Recording** when none of the guided examinations fits your task. These steps follow the workflow in Movetrics Studio. Recording with the Movetrics app or Movetrics Cloud instead? Keep the same order: zero with empty plates, stand still, perform, stand still again.
 
-A free recording is not a standard test. Compare it only with recordings made the same way.
+A free recording is not a standardised test, so compare it only with recordings made in exactly the same way.
 
 On screen, Studio guides you through 4 steps. Here you click **Record** (1) and **Stop** (2) yourself. Saved free recordings show the exam type **Free Run** in **View**.
 
@@ -30,8 +30,8 @@ On screen, Studio guides you through 4 steps. Here you click **Record** (1) and 
 
 ## Steps
 
-1. On **Home**, select the **Free Recording** tile (the plate with a signal and +). Studio also opens a Free Recording by itself when it starts.
-2. Keep every plate empty during the tare (step 1).
+1. On **Home**, select the **Free Recording** tile (the plate with a signal and a +). Studio also opens a Free Recording on its own when you start the program.
+2. Keep every plate empty while Studio zeroes them (step 1).
 3. Place the person and any equipment exactly as written. Nothing else may touch a plate.
 4. Check that the person, you and the spotter are ready.
 5. Select **Record** at the planned start point, not while you are still getting ready.
@@ -39,7 +39,7 @@ On screen, Studio guides you through 4 steps. Here you click **Record** (1) and 
 7. Select **Stop** at the planned stop point.
 8. Click **View** in the **Exam recorder** and check that the recording covers the whole task and nothing else.
 9. In the notes, record the task, cue, configuration, equipment, start and stop points, any help, anything that went differently, and why you repeated a trial.
-10. Export or use the recording only for its planned purpose, with a review that suits the task.
+10. Before you export or use the recording, review it against your written task, and use it only for the purpose you planned.
 
 [![A Free Recording at step 3: the running clock (1), the Subject Display saying Step 3/4 — Recording in progress. Press Stop to finish. (2), the Stop button mostly hidden behind the Subject Display (3), Abort (4) and Recording started in the status bar (5).](/img/studio/free-recording-step3.webp)](/img/studio/free-recording-step3.webp)
 
@@ -55,11 +55,11 @@ You should now see one saved recording that starts and stops at the written poin
 
 ## Repeat the trial if
 
-- The wrong configuration was selected, or tare was disturbed.
+- The wrong configuration was selected, or something disturbed the zeroing.
 - The task differed from what you wrote, started before the recording, or ended after it.
 - The start or stop was unclear, equipment moved unexpectedly, or something unsafe happened.
-- The saved trace does not match what you saw.
+- The saved force curve does not match what you saw.
 
-Do not fix an unclear recording with a description alone. Rewrite the task or the start and stop rule, set up again, tare when needed, and record a new trial when it is safe.
+A note cannot repair an unclear recording. Rewrite the task or the start and stop rule, set up again, zero the plates and, when it is safe, record a new trial.
 
 Related: [The Measure screen](/apps/studio/live-and-recording-views/) · [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/)

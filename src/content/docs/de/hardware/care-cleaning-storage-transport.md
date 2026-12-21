@@ -7,7 +7,7 @@ sidebar:
 
 ## Reinigung
 
-Die Oberseite der Kraftmessplatte besteht aus Stahl mit einem aufgeklebten Antirutschbelag auf Textilbasis. Der Belag nimmt Flüssigkeit auf wie Stoff. Reinigen Sie ihn deshalb mit einem kaum feuchten Tuch, nie nass.
+Die Oberseite einer Kraftmessplatte besteht aus Stahl mit einem aufgeklebten Antirutschbelag auf Textilbasis. Der Belag saugt Flüssigkeit auf wie Stoff. Reinigen Sie ihn deshalb mit einem kaum feuchten Tuch, nie nass.
 
 **Platten**
 
@@ -40,8 +40,8 @@ Die Oberseite der Kraftmessplatte besteht aus Stahl mit einem aufgeklebten Antir
 - Verwenden Sie für jeden Versand die Originalkartons oder einen gepolsterten Koffer. Schäden durch Transport ohne geeignete Verpackung sind nicht durch die Garantie abgedeckt.
 - Legen Sie die Platten im Auto flach hin und sichern Sie sie gegen Rutschen und Kippen.
 - Lassen Sie Platten und FDT nach einem Transport in der Kälte vor dem Gebrauch Raumtemperatur annehmen, damit sich kein Kondenswasser bildet.
-- Versand des FDT per Luftfracht oder Kurier: Es enthält einen Akku. Fragen Sie uns vor dem Versand, damit es mit den richtigen Papieren reist.
+- Das FDT enthält einen Akku. Fragen Sie uns, bevor Sie es per Luftfracht oder Kurier versenden, damit es mit den richtigen Papieren reist.
 
 ## Verschleißteile
 
-Kabel, der Antirutschbelag und Koffer nutzen sich im Gebrauch ab. Wir ersetzen sie zum Listenpreis. [Ersatz- und Verschleißteile](/de/service/spare-and-wear-parts/)
+Kabel, der Antirutschbelag und Koffer verschleißen im Gebrauch. Wir ersetzen sie zum Listenpreis. [Ersatz- und Verschleißteile](/de/service/spare-and-wear-parts/)

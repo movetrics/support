@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Movetrics Studio is the Windows software for guided tests, PDF reports and CSV and C3D export. Every Movetrics system includes a perpetual core licence and 24 months of updates.
+Movetrics Studio is the Windows software for guided tests, PDF reports and CSV and C3D export. Every Movetrics system includes a perpetual licence and 24 months of updates.
 
 ## What it needs
 

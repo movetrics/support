@@ -5,20 +5,20 @@ sidebar:
   order: 10
 ---
 
-The FDT talks Bluetooth LE to the Movetrics app on a phone or tablet: iPhone, iPad, or Android 8.0 and later. It connects to one device at a time.
+The Movetrics app can connect to the FDT without a cable, over Bluetooth Low Energy (LE), on an iPhone, an iPad or an Android device with Android 8.0 or later. The FDT connects to one device at a time.
 
 ## The first time: pair
 
-For security, the FDT accepts commands only from phones and tablets it has paired with. Pairing is possible for two minutes at a time:
+For security, the FDT accepts commands only from phones and tablets it has paired with. It allows a new pairing for two minutes:
 
-- when the FDT starts and no device has been paired yet, or
-- after **one press of the reset button** on the FDT.
+- after it is switched on, if no device has been paired yet, or
+- after **one press of its reset button**.
 
 1. Switch the FDT on near your phone or tablet, with the plates empty.
 2. If another device was paired before, press the FDT's **reset button once**. The FDT restarts within a few seconds and opens pairing for two minutes.
 3. Turn Bluetooth on, open the Movetrics app and tap **Use Bluetooth** on **Home**. Pick the FDT from the list (it appears as **Movetrics-BLE**).
 4. When the phone asks **"Pair with Movetrics-BLE?"**, tap **Pair**.
-5. The live view starts. Pairing is done; the window closes.
+5. The live view starts. Pairing is finished.
 
 ## Every time after that
 
@@ -26,7 +26,7 @@ Switch the FDT on and open the app. It reconnects to the FDT it knows, without a
 
 ## Several phones or tablets
 
-An FDT remembers **three** devices. Pair each one separately: close the app on the others, press the reset button once, and pair the new device within two minutes. Pairing a fourth device makes the FDT forget the oldest one, without a warning.
+An FDT remembers **three** devices. To add one, close the app on the others, press the reset button once, and pair the new device within two minutes. If you pair a fourth device, the FDT silently forgets the oldest.
 
 ## Start again from scratch
 

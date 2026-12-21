@@ -7,7 +7,7 @@ sidebar:
 
 Your AI assistant can read every article on this site. Connect it once, then ask in your own words and in any language: "How do I pair a second tablet?", "Wie lade ich das FDT?", "Come esporto i dati in CSV?". The assistant searches our articles, answers from them and links the article it used.
 
-The connection is read-only. It reads public help articles and nothing else: no sign-in, no access to your recordings, and nothing about you is sent to us.
+The connection is read-only and reaches only these public help articles. It needs no sign-in and has no access to your recordings, and nothing about you is sent to us.
 
 **Connector address:** `https://support.movetrics.com/mcp`
 

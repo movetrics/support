@@ -5,9 +5,9 @@ sidebar:
   order: 10
 ---
 
-Verwenden Sie **Free Recording**, wenn keine geführte Untersuchung zu Ihrer Aufgabe passt. Diese Schritte folgen dem Ablauf in Movetrics Studio. Die Movetrics-App und Movetrics Cloud verwenden dieselbe Reihenfolge: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
+Verwenden Sie **Free Recording**, wenn keine der geführten Untersuchungen zu Ihrer Aufgabe passt. Diese Schritte folgen dem Ablauf in Movetrics Studio. Nehmen Sie mit der Movetrics-App oder Movetrics Cloud auf? Dann behalten Sie dieselbe Reihenfolge bei: mit leeren Platten nullen, still stehen, ausführen, wieder still stehen.
 
-Eine freie Aufnahme ist kein Standardtest. Vergleichen Sie sie nur mit Aufnahmen, die auf dieselbe Weise entstanden sind.
+Eine freie Aufnahme ist kein standardisierter Test. Vergleichen Sie sie nur mit Aufnahmen, die auf genau dieselbe Weise entstanden sind.
 
 Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Hier klicken Sie selbst auf **Record** (1) und **Stop** (2). Gespeicherte freie Aufnahmen zeigen unter **View** die Untersuchungsart **Free Run**.
 
@@ -30,8 +30,8 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Hier klicken Sie selbst a
 
 ## Schritte
 
-1. Wählen Sie auf **Home** die Kachel **Free Recording** (die Platte mit Signal und +). Studio öffnet beim Start auch von selbst eine Free Recording.
-2. Halten Sie jede Platte während des Nullabgleichs (Tara, Schritt 1) leer.
+1. Wählen Sie auf **Home** die Kachel **Free Recording** (die Platte mit Signal und einem +). Beim Start des Programms öffnet Studio auch von selbst eine Free Recording.
+2. Halten Sie jede Platte leer, während Studio sie nullt (Schritt 1).
 3. Platzieren Sie die Person und die Ausrüstung genau wie beschrieben. Nichts anderes darf eine Platte berühren.
 4. Prüfen Sie, ob die Person, Sie selbst und die sichernde Person bereit sind.
 5. Wählen Sie **Record** am geplanten Startpunkt, nicht während Sie sich noch vorbereiten.
@@ -39,7 +39,7 @@ Auf dem Bildschirm führt Studio Sie durch 4 Schritte. Hier klicken Sie selbst a
 7. Wählen Sie **Stop** am geplanten Endpunkt.
 8. Klicken Sie im **Exam recorder** auf **View** und prüfen Sie, ob die Aufnahme die ganze Aufgabe abdeckt und nichts anderes.
 9. Notieren Sie Aufgabe, Anweisung, Konfiguration, Ausrüstung, Start- und Endpunkt, jede Hilfe, alles, was anders verlief, und warum Sie einen Versuch wiederholt haben.
-10. Exportieren oder verwenden Sie die Aufnahme nur für ihren geplanten Zweck, mit einer Prüfung, die zur Aufgabe passt.
+10. Bevor Sie die Aufnahme exportieren oder verwenden, prüfen Sie sie anhand Ihrer schriftlichen Aufgabe, und verwenden Sie sie nur für den geplanten Zweck.
 
 [![Eine Free Recording bei Schritt 3: die laufende Uhr (1), das Subject Display mit Step 3/4 — Recording in progress. Press Stop to finish. (2), die Schaltfläche Stop, größtenteils hinter dem Subject Display verdeckt (3), Abort (4) und Recording started in der Statusleiste (5).](/img/studio/free-recording-step3.webp)](/img/studio/free-recording-step3.webp)
 
@@ -58,8 +58,8 @@ Sie sehen jetzt eine gespeicherte Aufnahme, die an den schriftlich festgelegten 
 - die falsche Konfiguration gewählt war oder der Nullabgleich gestört wurde.
 - die Aufgabe von Ihrer Beschreibung abwich, vor der Aufnahme begann oder nach ihr endete.
 - Start oder Ende unklar waren, sich Ausrüstung unerwartet bewegt hat oder etwas Unsicheres passiert ist.
-- die gespeicherte Kurve nicht zu dem passt, was Sie gesehen haben.
+- die gespeicherte Kraftkurve nicht zu dem passt, was Sie gesehen haben.
 
-Retten Sie eine unklare Aufnahme nicht allein mit einer Beschreibung. Schreiben Sie die Aufgabe oder die Regel für Start und Ende neu, bauen Sie erneut auf, nullen Sie bei Bedarf und nehmen Sie einen neuen Versuch auf, sobald es sicher ist.
+Eine Notiz kann eine unklare Aufnahme nicht reparieren. Schreiben Sie die Aufgabe oder die Regel für Start und Ende neu, bauen Sie erneut auf, nullen Sie die Platten und nehmen Sie, sobald es sicher ist, einen neuen Versuch auf.
 
 Siehe auch: [Der Bildschirm Measure](/de/apps/studio/live-and-recording-views/) · [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)

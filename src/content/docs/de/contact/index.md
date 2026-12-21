@@ -19,20 +19,20 @@ Wir sind **täglich von 8:00 bis 18:00 Uhr** deutscher Zeit für Sie da und antw
 
 Schreiben Sie Folgendes in Ihre erste Nachricht, dann können wir meist ohne Rückfrage helfen:
 
-1. Die **Seriennummer** der betroffenen Kraftmessplatte oder ein Foto ihres Etiketts; beim FDT (Force Data Terminal) Ihre Bestellnummer
-2. **Was Sie gerade getan haben** und **was Sie sehen**, mit einem Foto oder Screenshot des Bildschirms
-3. **Welches Gerät und welche Software:** Smartphone, Tablet oder Computer, die App, Studio oder Cloud, und deren Versionen
-4. **Seit wann** es auftritt und ob sich etwas geändert hat: ein Umzug, ein Update, ein Sturz, ein neues Kabel
-5. Was Sie auf dieser Website **bereits versucht** haben
+1. Die **Seriennummer** der betroffenen Kraftmessplatte oder ein Foto ihres Etiketts. Das FDT (Force Data Terminal) hat keine Seriennummer: Nennen Sie Ihre Bestellnummer.
+2. **Was Sie gerade getan haben** und **was Sie sehen**, mit einem Foto oder Screenshot des Bildschirms.
+3. **Ihr Gerät und Ihre Software:** Smartphone, Tablet oder Computer; App, Studio oder Cloud; und die Versionen.
+4. **Seit wann** es auftritt und ob sich etwas geändert hat: ein Umzug, ein Update, ein Sturz, ein neues Kabel.
+5. Was Sie auf dieser Website **bereits versucht** haben.
 
 Mehr dazu: [Eine hilfreiche Support-Anfrage vorbereiten](/de/contact/prepare-a-support-request/).
 
 ## Hilfe aus der Ferne
 
-Wenn es hilft, sehen wir uns in einem Videoanruf gemeinsam mit Ihnen Ihren Bildschirm an, oder wir bitten Sie um eine kurze Aufnahme der leeren Platten und einer Person, die still steht. Senden Sie keine personenbezogenen Daten der Personen, die Sie messen, es sei denn, wir brauchen sie; verwenden Sie Codes statt Namen.
+Wenn es hilft, sehen wir uns in einem Videoanruf gemeinsam mit Ihnen Ihren Bildschirm an, oder wir bitten Sie um eine kurze Aufnahme der leeren Platten und einer Person, die still steht. Senden Sie keine personenbezogenen Daten der Personen, die Sie messen, es sei denn, wir brauchen sie. Verwenden Sie Codes statt Namen.
 
 ## Garantie, TRU Check, Reparaturen
 
-Schreiben Sie an support@movetrics.com mit der Seriennummer und „Garantie“, „TRU Check“ oder „Reparatur“. [Die Movetrics-Garantie](/de/service/guarantee/) · [Der TRU Check](/de/service/tru-check/) · [Reparaturen und Rücksendungen](/de/service/repairs-and-returns/)
+Schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com) mit der Seriennummer und dem Wort „Garantie“, „TRU Check“ oder „Reparatur“. [Die Movetrics-Garantie](/de/service/guarantee/) · [Der TRU Check](/de/service/tru-check/) · [Reparaturen und Rücksendungen](/de/service/repairs-and-returns/)
 
 Nur Engineering GmbH · Am Buchenbusch 63 · 47229 Duisburg · Deutschland

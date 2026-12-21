@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-All three read the same plates through the same FDT, and you can use more than one. Use one connection at a time: if the FDT streams to one device, another cannot take over in the middle of a recording.
+Three programs read your plates, all through the same FDT: the Movetrics app, Movetrics Studio and Movetrics Cloud. You can use more than one, but only one at a time: while the FDT sends data to one device, another cannot take over.
 
 | | Movetrics app | Movetrics Studio | Movetrics Cloud |
 |---|---|---|---|
@@ -15,7 +15,11 @@ All three read the same plates through the same FDT, and you can use more than o
 | Works offline | Yes | Yes, except PDF reports and Movetrics AI | No, it is a web service |
 | Cost | Included with every system | Included with every system | Free during the beta |
 
-**Short version:** on a phone or tablet, the Movetrics app. On a Windows PC that stays in the lab, Movetrics Studio. To keep everything together, share with colleagues, or work from any computer, Movetrics Cloud, alone or next to the others.
+**In short:**
+
+- **On a phone, tablet or Mac**, use the Movetrics app.
+- **On a Windows PC in your lab**, use Movetrics Studio.
+- **To keep everything in one place, share it with colleagues or work from any computer**, use Movetrics Cloud, on its own or next to the others.
 
 Building your own software, or bringing the data into Python, MATLAB or Excel? See [developers.movetrics.com](https://developers.movetrics.com/).
 

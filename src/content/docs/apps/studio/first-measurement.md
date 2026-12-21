@@ -52,7 +52,7 @@ On a single screen, minimise the Subject Display with its – button (3) to see 
 
 1. Open **View**. Your new examination is at the top of the **Exams** list; click it.
 2. Check **Exam Details**: Subject, date and time, duration, exam type, configuration and project.
-3. Click ▶ to replay, and compare the trace with what the person did.
+3. Click ▶ to replay, and compare the force curve with what the person did.
 4. Type the examiner into **Examinator** and your notes into the box below it.
 5. Click **Save Notes** in the toolbar left of the list. Studio confirms "Changes saved successfully."
 

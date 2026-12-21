@@ -21,7 +21,7 @@ Bei jedem Countermovement-Jump findet Movetrics Cloud den Beginn der Bewegung, d
 | Take-off and landing timing across contact thresholds | Absprung und Landung, gefunden bei 1, 5, 10 und 20 N, sollten übereinstimmen. |
 | Samples per second | Die Abtastrate der Aufnahme. |
 
-Eine Prüfung, die nicht besteht, ändert keine Zahl. Sie zeigt Ihnen, wo Sie hinschauen sollten. Die meisten Ursachen sind die fünf aus [Ihr Problem finden](/de/troubleshooting/start-here/): oft stand die Person nicht ruhig, oder die Platten waren beim Nullen nicht leer. Ist die Aufnahme selbst nicht brauchbar, nehmen Sie den Sprung erneut auf; siehe [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/).
+Eine Prüfung, die nicht besteht, ändert keine Zahl. Sie zeigt Ihnen, wo Sie hinschauen sollten. Die häufigsten Ursachen: Die Person stand vor dem Sprung nicht ruhig, oder beim Nullen war etwas auf einer Platte. Weitere Ursachen finden Sie unter [Ihr Problem finden](/de/troubleshooting/start-here/). Ist die Aufnahme selbst nicht brauchbar, nehmen Sie den Sprung erneut auf; siehe [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/).
 
 ## Start, Absprung oder Landung verschieben
 
@@ -43,4 +43,4 @@ Wenn Movetrics eine Aufnahme inzwischen besser auswertet als bei der ersten Ausw
 2. Wählen Sie **Update the result**. Die Datei und Ihre Notizen bleiben; nur die Zahlen werden neu berechnet.
 3. Inhaber und Administratoren des Workspace können **Update all older recordings** wählen, um die übrigen Aufnahmen des Workspace zu aktualisieren.
 
-Verwandt: [Dateien importieren](/de/apps/cloud-import-files/) · [Was Movetrics-Ergebnisse aussagen können und was nicht](/de/results/what-results-can-and-cannot-tell-you/) · [Ein Ergebnis wirkt unplausibel](/de/troubleshooting/result-looks-implausible/)
+Verwandt: [Dateien importieren](/de/apps/cloud-import-files/) · [Was Movetrics-Ergebnisse aussagen können und was nicht](/de/results/what-results-can-and-cannot-tell-you/) · [Ein Ergebnis sieht nicht richtig aus](/de/troubleshooting/result-looks-implausible/)

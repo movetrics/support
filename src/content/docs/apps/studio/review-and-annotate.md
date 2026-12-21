@@ -35,7 +35,7 @@ Use **View** straight after recording, before you make a report or export data.
 5. Choose **Platform 1** or **Platform 2** (7) to check that each plate took the foot you expect.
 6. To look closer, use + on the time axis (12), then ← and → to move. Click = to see the whole recording again.
 
-A usable trace shows what you saw: quiet standing, the movement, and steady standing at the end.
+A usable force curve shows what you saw: quiet standing, the movement, and steady standing at the end.
 
 :::caution[Selecting an examination changes the active Subject]
 The person of the examination you select becomes the active Subject, in the header and on **Home**. Before the next test, open **Home** and select the right Subject again.
@@ -68,7 +68,7 @@ Notes never change the recorded signal.
 ## Stop and check if
 
 - The Subject, exam type or configuration in **Exam Details** is wrong.
-- The trace, the plate under each foot or the standing weight does not make sense.
+- The force curve, the plate under each foot or the standing weight does not make sense.
 - The notes would include personal details nobody needs.
 
 Do not make a report from a trial you are unsure of. Keep the examination and note why in its notes.

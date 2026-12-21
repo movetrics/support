@@ -1,6 +1,6 @@
 ---
-title: "A result looks implausible"
-description: "Stop using the result, keep the examination it came from, and note exactly what does not fit."
+title: "A result does not look right"
+description: "Keep the examination, do not use the result, and write down exactly what does not fit."
 sidebar:
   order: 8
 ---
@@ -10,28 +10,25 @@ Use this page when a value, unit, phase, graph, plate label, description or AI s
 ## First
 
 - Do not share the result or base a decision on it.
-- Keep the examination, report and any export unchanged.
+- Keep the examination, the report and any export unchanged.
 - Open the examination in **View** and its report side by side.
 
-## Steps
+## Find out what does not fit
 
-1. Check that the report belongs to the right project, Subject, protocol and examination time.
+1. Check that the report belongs to the right project, Subject, test and time.
 2. Check that the selected configuration matches the plates on the floor during the recording.
-3. Go through tare, the standing weight, how the task was done, the contacts and the order of events, using the trace and your notes.
-4. Pin down exactly what looks wrong: its label, value, unit, place in the graph, phase, side, or sentence.
-5. Check whether the table, graph and text agree with each other.
+3. Go through the zeroing, standing weight, performance of the task, foot contacts and order of events, using the force curve and your notes.
+4. Pin down exactly what looks wrong: its label, value, unit, place in the graph, phase, side or sentence.
+5. Check whether table, graph and text agree with each other.
 6. Check whether the AI text repeats the measured values correctly and avoids conclusions the data do not support.
 7. Write down what you expected as a question or observation, not as a corrected result.
-8. Keep the original examination, a raw export if your role allows it, the report, the configuration name, the examiner notes and the installed versions.
-9. Do not use the result until the question is resolved.
+8. Keep together the original examination, a raw data export (if your role allows it), the report, the configuration name, the examiner notes and the installed versions.
 
-You should now have everything kept together, a precise description of what does not fit, and the result set aside.
+## Send it to us if
 
-## Contact support if
+- A value, unit, graph, phase, side or statement contradicts the force curve or another part of the report.
+- You are not sure about the task, zeroing, configuration or order of events.
 
-- A value, unit, graph, phase, side or statement contradicts the trace or another part of the report.
-- You are not sure about the task, tare, configuration or order of events.
-
-Do not repeat the measurement if it would put unnecessary load or risk on the person. Do not edit the PDF, recalculate values your own way, or pick a different value because it looks more likely. Keep the original files and send a [support request](/contact/prepare-a-support-request/) that names the problem exactly.
+Do not repeat the measurement if that would put unnecessary load or risk on the person. Do not edit the PDF, recalculate values your own way or choose a different value because it looks more likely. Send a [support request](/contact/prepare-a-support-request/) that names the problem exactly, with the original files.
 
 Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/)

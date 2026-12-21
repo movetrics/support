@@ -5,7 +5,7 @@ sidebar:
   order: 2
 ---
 
-Movetrics Studio ist die Windows-Software für geführte Tests, PDF-Berichte sowie den Export als CSV und C3D. Zu jedem Movetrics-System gehören eine unbefristete Basislizenz und 24 Monate Updates.
+Movetrics Studio ist die Windows-Software für geführte Tests, PDF-Berichte sowie den Export als CSV und C3D. Zu jedem Movetrics-System gehören eine unbefristete Lizenz und 24 Monate Updates.
 
 ## Was es braucht
 

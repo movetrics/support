@@ -5,7 +5,7 @@ sidebar:
   order: 7
 ---
 
-Eine Kraftmessplatte misst, was durch sie hindurch in den Boden geht. Ein weicher oder federnder Boden lässt die Platte einsinken und kippeln; das fügt dem Signal Bewegung und Vibration hinzu. Ein harter, ebener Boden liefert die saubersten Daten.
+Eine Kraftmessplatte misst die Kraft, die durch sie hindurch in den Boden geht. Auf einem weichen oder federnden Boden sinkt die Platte ein und kippelt, was das Signal mit Bewegung und Vibration überlagert. Ein harter, ebener Boden liefert die saubersten Daten.
 
 ## Gute Böden
 
@@ -17,19 +17,19 @@ Teppich, Turnmatten, Schaumstoff, Gummifliesen, federnde Holzböden mit Unterkon
 
 ## Muss ich die Platten nivellieren?
 
-Die Platten haben keine Füße zum Verstellen und brauchen auf einem normalen ebenen Boden keine Wasserwaage: **Nullen Sie sie dort, wo sie stehen**, dann ist der Leerwert berücksichtigt. Wichtig ist, dass:
+Meist nicht. Die Platten haben keine Füße zum Verstellen, und auf einem normalen ebenen Boden brauchen Sie keine Wasserwaage: **Nullen Sie die Platten dort, wo sie stehen**. Wichtig ist, dass:
 
 - die Platte **fest** auf dem Boden **aufliegt** und **nicht kippelt** (drücken Sie auf jede Ecke),
 - der Boden **eben** ist und kein sichtbares Gefälle hat, und
 - jede Platte **nur den Boden berührt**.
 
-Leichte Unebenheiten im Boden werden ausgeglichen. Um eine Platte zu prüfen, drücken Sie auf jede Ecke und versuchen Sie dann, ringsum ein Blatt Papier unter ihren Rand zu schieben. Kippelt die Platte oder lässt sich das Papier irgendwo darunterschieben, stellen Sie die Platte an eine ebenere Stelle.
+Leichte Unebenheiten im Boden werden ausgeglichen. Um eine Platte zu prüfen, drücken Sie auf jede Ecke und versuchen Sie dann, ringsum ein Blatt Papier unter ihren Rand zu schieben. Kippelt die Platte oder lässt sich das Papier irgendwo darunterschieben, stellen Sie sie an eine ebenere Stelle.
 
-Ein starkes Gefälle neigt die Messachsen: Ein Teil des Körpergewichts erscheint dann als Horizontalkraft. Auf einem sichtbar geneigten Boden stellen Sie die Platten um oder verwenden eine ebene Plattform.
+Auf einem geneigten Boden sind auch die Messachsen der Platte geneigt, sodass ein Teil des Körpergewichts als Horizontalkraft erscheint. Ist das Gefälle sichtbar, stellen Sie die Platten um oder verwenden Sie eine ebene Plattform.
 
 ## Fester Einbau
 
-Die Platten können auch bündig im Boden sitzen, in einem Einbaurahmen, der für Ihren Raum ausgelegt ist, sodass man ohne Kante auf- und absteigt. Wir planen den Rahmen für Ihren Standort; fragen Sie uns unter [contact@movetrics.com](mailto:contact@movetrics.com).
+Die Platten können auch bündig im Boden sitzen, in einem Einbaurahmen, den wir für Ihren Raum auslegen, sodass niemand über eine Kante steigen muss. Fragen Sie uns unter [contact@movetrics.com](mailto:contact@movetrics.com).
 
 ## Unter einem Laufband
 

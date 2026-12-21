@@ -18,9 +18,9 @@ A Movetrics system is a set of force plates, one FDT (Force Data Terminal) that 
 | A quick-start card | The setup steps on one card. |
 | Licences | Movetrics Studio for Windows and the Movetrics app, perpetual, with 24 months of updates. |
 
-Remote setup support and two hours of online training come with every system. Triple, Quattro, Solo, Quad and Movetrics Gait systems contain more or fewer plates, with the same FDT.
+Every system also comes with remote setup support and two hours of online training. The other systems (Solo, Triple, Quattro, Quad and Movetrics Gait) differ in the number of plates and use the same FDT.
 
-Not in the box: a transport case, ramps and treadmill foot cups. Ask us if you need them.
+**Not in the box:** a transport case, ramps and treadmill foot cups. Ask us if you need them.
 
 ## When the delivery arrives
 
@@ -30,7 +30,7 @@ Not in the box: a transport case, ramps and treadmill foot cups. Ask us if you n
 4. **Keep the original cartons.** They protect the plates when they travel for a [TRU Check](/service/tru-check/) or a repair.
 
 :::caution[Lift a plate with two people]
-An F1-3D weighs 20 kg and its steel edge is thin. Lift it by its sides with two people, keep fingers away from the underside when you put it down, and never carry it by its cable.
+An F1-3D weighs 20 kg and its steel edge is thin. Lift it with two people, by its sides. Keep your fingers out from under it when you put it down, and never carry it by its cable.
 :::
 
 ## Next step

@@ -5,15 +5,15 @@ sidebar:
   order: 7
 ---
 
-Wenn Ihr Labor Marker mit einem Kamerasystem aufnimmt, kann Movetrics Cloud die Kraftmessplatten des FDT (Force Data Terminal) in die C3D-Datei dieses Systems einfügen. Sie erhalten eine C3D mit den Markern der Kameras und Ihren Platten, jede Platte dort platziert, wo sie im Labor liegt, und zeitlich auf die Marker ausgerichtet. Bewegungsanalyse-Software wie OpenSim und Visual3D liest Kraft und Druckmittelpunkt (CoP) dann dort, wo die Platte tatsächlich liegt.
+Wenn Ihr Labor Marker mit einem Kamerasystem aufnimmt, kann Movetrics Cloud die Daten der Kraftmessplatten in die C3D-Datei dieses Systems einfügen. Sie erhalten eine C3D mit den Markern der Kameras und Ihren Kräften, jede Platte dort platziert, wo sie im Labor liegt, und zeitlich auf die Marker ausgerichtet. Bewegungsanalyse-Software wie OpenSim und Visual3D liest Kraft und Druckmittelpunkt (CoP) dann dort, wo die Platte tatsächlich liegt.
 
 ## Was Sie aufnehmen
 
 Planen Sie das vor der Sitzung. Die zusammengeführte Datei kann nur so gut sein wie das, was Sie aufgenommen haben.
 
-1. **Vier Marker auf den Ecken jeder Platte.** Cloud findet die Platten an diesen Markern.
-2. **Einige Stabtipper, einmal pro Laboraufbau.** Nehmen Sie einen Stab mit einem Marker an der Spitze, benennen Sie diesen Marker in Ihrer Kamera-Software `rod`, `tap`, `wand` oder `tip`, und tippen Sie jede Platte 3- bis 5-mal nahe verschiedener Ecken an. Die Tipper zeigen, wie herum jede Platte liegt, richten die Uhren aus und prüfen, ob der Druckmittelpunkt unter der Spitze liegt. Bewahren Sie die Plattenkonfiguration auf, die dieser Durchgang liefert (siehe unten), und verwenden Sie sie für die folgenden Durchgänge.
-3. **Eine Möglichkeit, die Uhren auszurichten.** Am besten: der Sync-Ausgang des Kamerasystems, verkabelt mit Sync In des FDT. Ohne Kabel richten die Stabtipper die Uhren aus. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/)
+1. **Ein Marker auf jeder der vier Ecken jeder Platte.** Cloud findet die Platten an diesen Markern.
+2. **Einige Stabtipper, einmal für jeden Laboraufbau.** Nehmen Sie einen Stab mit einem Marker an der Spitze, benennen Sie diesen Marker in Ihrer Kamera-Software `rod`, `tap`, `wand` oder `tip`, und tippen Sie jede Platte 3- bis 5-mal nahe verschiedener Ecken an. Die Tipper zeigen, wie herum jede Platte liegt, richten die beiden Uhren aus und prüfen, ob der Druckmittelpunkt unter die Spitze fällt. Dieser Durchgang liefert eine Plattenkonfiguration (siehe unten); bewahren Sie sie auf und verwenden Sie sie für spätere Durchgänge im selben Aufbau.
+3. **Eine Möglichkeit, die beiden Uhren auszurichten.** Am besten ist ein Kabel vom Sync-Ausgang des Kamerasystems zum Sync In des FDT. Ohne Kabel übernehmen das die Stabtipper. [Sync und Analogausgänge](/de/hardware/sync-and-analog-outputs/)
 4. **Bringen Sie die FDT-Aufnahme desselben Durchgangs in Cloud:** Nehmen Sie sie live in Cloud auf, oder nehmen Sie sie in der Movetrics-App auf und laden Sie sie hoch.
 
 ## Die beiden Dateien zusammenführen
@@ -33,7 +33,7 @@ Sie erhalten eine ZIP-Datei. Sie enthält:
 
 Der Dialog bleibt offen und meldet entweder **Combined. Every check passed.** oder **Combined with warnings. The report in the ZIP says what to look at.** Lesen Sie den Bericht, bevor Sie eine Datei mit Warnungen verwenden.
 
-Ihre Kameradatei wird nur für diesen Download gelesen. Cloud speichert sie nicht, und Ihre Aufnahme ändert sich nicht.
+Cloud liest Ihre Kameradatei nur, um diesen Download zu erstellen. Sie wird nicht gespeichert, und Ihre Aufnahme ändert sich nicht.
 
 ## Von Hand ausrichten
 

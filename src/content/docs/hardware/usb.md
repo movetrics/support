@@ -5,7 +5,7 @@ sidebar:
   order: 11
 ---
 
-USB-C is the fastest and most reliable link, and it charges the FDT at the same time.
+A USB-C cable is the fastest and most reliable connection, and it charges the FDT at the same time.
 
 | Device | Software |
 |---|---|
@@ -15,9 +15,9 @@ USB-C is the fastest and most reliable link, and it charges the FDT at the same 
 | Android phone or tablet with USB OTG | The Movetrics app |
 | iPhone, iPad | Use Bluetooth with the Movetrics app |
 
-1. Connect the supplied USB-C cable to the FDT's USB-C port and to your device. Use the supplied cable or a good-quality data cable: many cheap cables carry power only.
+1. Connect the FDT's USB-C port to your device with the supplied cable, or with another good data cable. Many cheap cables carry power only.
 2. Switch the FDT on with the plates empty.
-3. Open your software and connect. A browser asks you once to choose the device and allow access; pick the FDT.
+3. Open your software and connect. A web browser asks you once to choose the device and allow access: pick the FDT.
 
 ## Good to know
 

@@ -52,7 +52,7 @@ Mit nur einem Bildschirm minimieren Sie das Subject Display mit seiner Schaltfl�
 
 1. Öffnen Sie **View**. Ihre neue Untersuchung steht oben in der Liste **Exams**; klicken Sie darauf.
 2. Prüfen Sie **Exam Details**: Proband, Datum und Uhrzeit, Dauer, Untersuchungsart, Konfiguration und Projekt.
-3. Klicken Sie auf ▶, um abzuspielen, und vergleichen Sie die Kurve mit dem, was die Person getan hat.
+3. Klicken Sie auf ▶, um abzuspielen, und vergleichen Sie die Kraftkurve mit dem, was die Person getan hat.
 4. Tragen Sie den Untersucher unter **Examinator** ein und Ihre Notizen in das Feld darunter.
 5. Klicken Sie in der Werkzeugleiste links neben der Liste auf **Save Notes**. Studio bestätigt „Changes saved successfully.“
 

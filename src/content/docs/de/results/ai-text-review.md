@@ -1,41 +1,37 @@
 ---
 title: "KI-Text vor dem Teilen prüfen"
-description: "Den KI-generierten Text in einem Bericht prüfen und alles entfernen, was falsch, nicht belegt oder fehl am Platz ist."
+description: "Der KI-Text im Bericht kann falsch sein. Prüfen Sie ihn gegen die Messwerte, bevor jemand den Bericht verwendet oder teilt."
 sidebar:
   order: 5
 ---
 
-Studio fügt dem Bericht automatisch KI-generierten Text hinzu. Er kann falsch sein. Eine qualifizierte Fachperson muss ihn prüfen, bevor jemand den Bericht verwendet oder teilt.
-
-Diese Seite behandelt nicht, wie der Berichtsdienst Daten überträgt, speichert, aufbewahrt, löscht oder anonymisiert.
+Wenn Sie einen Bericht erstellen, fügt Movetrics Studio einen KI-generierten Text hinzu. Die KI kann sich irren, deshalb muss eine qualifizierte Fachperson diesen Text prüfen, bevor jemand den Bericht verwendet oder teilt. Wohin die Daten für den Bericht gehen, lesen Sie unter [Datenschutz und wo Ihre Daten gespeichert sind](/de/results/privacy-and-where-data-is-stored/).
 
 ## Bevor Sie beginnen
 
 - Der Versuch selbst ist verwendbar. [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/)
 - Öffnen Sie die gespeicherte Untersuchung, die Kennwerttabelle, die Diagramme, die Notizen und den Bericht nebeneinander.
-- Die prüfende Person kennt das Protokoll und den relevanten Kontext der gemessenen Person.
+- Die prüfende Person kennt das Protokoll und den relevanten Hintergrund der gemessenen Person.
 
 ## Schritte
 
-1. Sehen Sie sich die gemessenen Werte, Einheiten, Diagramme und Notizen zur Aufgabe an, bevor Sie den KI-Text lesen.
-2. Prüfen Sie jeden Wert, den der Text nennt, anhand der Kennwerttabelle.
-3. Prüfen Sie jede Aussage zu Zeitpunkt, Seite, Phase oder Bewegung anhand der gewählten Konfiguration und der gespeicherten Kurve.
-4. Entfernen Sie jede Formel, jeden Referenzbereich, Schwellenwert oder Vergleich, der in der Dokumentation von Movetrics zu diesem Bericht nicht enthalten ist.
-5. Entfernen Sie Aussagen zu Ursachen, klinische Schlussfolgerungen, Behandlungsanweisungen, Risikobewertungen und nicht belegte Ratschläge.
-6. Ergänzen Sie, was der Leser wissen muss: wie genau das Protokoll eingehalten wurde, den Aufbau, alles, was anders verlief, und wie stark Wiederholungsversuche voneinander abwichen.
-7. Wenn Sie eine Aussage nicht prüfen können, lassen Sie sie weg. Formulieren Sie sie nicht als Tatsache um.
-8. Die qualifizierte Fachperson entscheidet, was geteilt werden darf, und notiert diese Entscheidung.
+1. Lesen Sie die gemessenen Werte, Einheiten, Diagramme und Notizen, **bevor** Sie den KI-Text lesen.
+2. Prüfen Sie jede Zahl, die der Text nennt, anhand der Kennwerttabelle.
+3. Prüfen Sie jede Aussage zu Zeitpunkt, Seite, Phase oder Bewegung anhand der Plattenkonfiguration und der Kraftkurve.
+4. Verwerfen Sie jede Formel, jeden Referenzbereich, Schwellenwert oder Vergleich, den Sie nicht in der Dokumentation von Movetrics finden.
+5. Verwerfen Sie jede Aussage zu Ursachen, medizinischen Schlussfolgerungen, Behandlung, Risiko oder Ratschlägen, die die Messwerte nicht stützen.
+6. Eine Aussage, die Sie nicht prüfen können, verwenden Sie nicht. Geben Sie sie nie als Tatsache weiter.
+7. Ergänzen Sie, was der Leser wissen muss: wie genau das Protokoll eingehalten wurde, den Aufbau, alles, was anders verlief, und wie stark sich Wiederholungsversuche unterschieden.
+8. Die Fachperson entscheidet, was geteilt werden darf, und notiert diese Entscheidung.
 
-![Bereinigte Berichtsseiten, um KI-gestützten Text mit Tabellen, Diagrammen und dem Kontext der Untersuchung zu vergleichen](/img/old/movetrics-support-v2-studio-report-details-d2bd25adedc5.webp)
+![Beispiel für Berichtsseiten: Der KI-Text wird anhand der Tabellen, Diagramme und Angaben zur Untersuchung geprüft](/img/old/movetrics-support-v2-studio-report-details-d2bd25adedc5.webp)
 
-Sie haben jetzt, falls Sie KI-Text behalten, einen Text, der mit den gemessenen Werten, der Kurve, dem Protokoll, der Konfiguration und dem Urteil der Fachperson übereinstimmt.
-
-## Halten Sie inne und prüfen Sie, wenn
+## Teilen Sie den Bericht nicht, wenn
 
 - der KI-Text einem Wert, einer Einheit, einem Diagramm, der Reihenfolge der Ereignisse, einer Notiz oder dem widerspricht, was die Person getan hat.
-- die prüfende Person eine Aussage nicht anhand der vorliegenden Unterlagen bestätigen kann.
-- jemand den Bericht teilen möchte, bevor die Fachperson ihn geprüft hat.
+- die prüfende Person eine Aussage nicht anhand dessen bestätigen kann, was vor ihr liegt.
+- eine Fachperson ihn noch nicht geprüft hat.
 
-Verlassen Sie sich dann nicht auf die KI-Formulierungen. Verwenden Sie nur die geprüften Messwerte und sachlichen Notizen. Wenn Sie dem Support einen Fehler melden, lassen Sie den ursprünglichen Bericht unverändert.
+Verwenden Sie dann nur die geprüften Messwerte und Ihre eigenen sachlichen Notizen. Wenn Sie dem Support eine falsche KI-Aussage melden, senden Sie den Bericht unverändert.
 
 Siehe auch: [Den Aufbau des Berichts verstehen](/de/results/report-layout/) · [Was Movetrics-Ergebnisse aussagen können und was nicht](/de/results/what-results-can-and-cannot-tell-you/)

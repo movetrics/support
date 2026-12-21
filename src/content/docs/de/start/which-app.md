@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-Alle drei lesen dieselben Kraftmessplatten über dasselbe FDT (Force Data Terminal), und Sie können mehr als eine verwenden. Nutzen Sie immer nur eine Verbindung: Wenn das FDT Daten an ein Gerät überträgt, kann ein anderes nicht mitten in einer Aufnahme übernehmen.
+Drei Programme lesen Ihre Kraftmessplatten, alle über dasselbe FDT (Force Data Terminal): die Movetrics-App, Movetrics Studio und Movetrics Cloud. Sie können mehrere verwenden, aber immer nur eines gleichzeitig: Solange das FDT Daten an ein Gerät sendet, kann ein anderes nicht übernehmen.
 
 | | Movetrics-App | Movetrics Studio | Movetrics Cloud |
 |---|---|---|---|
@@ -15,7 +15,11 @@ Alle drei lesen dieselben Kraftmessplatten über dasselbe FDT (Force Data Termin
 | Funktioniert offline | Ja | Ja, außer PDF-Berichten und Movetrics AI | Nein, es ist ein Webdienst |
 | Kosten | Bei jedem System enthalten | Bei jedem System enthalten | Kostenlos während der Beta |
 
-**Kurz gesagt:** Auf einem Smartphone oder Tablet die Movetrics-App. Auf einem Windows-PC, der im Labor bleibt, Movetrics Studio. Um alles beisammenzuhalten, mit Kollegen zu teilen oder von jedem Computer aus zu arbeiten, Movetrics Cloud, allein oder neben den anderen.
+**Kurz gesagt:**
+
+- **Auf Smartphone, Tablet oder Mac** nutzen Sie die Movetrics-App.
+- **Auf einem Windows-PC im Labor** nutzen Sie Movetrics Studio.
+- **Um alles an einem Ort zu haben, es mit Kollegen zu teilen oder von jedem Computer aus zu arbeiten**, nutzen Sie Movetrics Cloud, allein oder zusätzlich zu den anderen.
 
 Sie entwickeln eigene Software oder möchten die Daten in Python, MATLAB oder Excel bringen? Siehe [developers.movetrics.com](https://developers.movetrics.com/).
 

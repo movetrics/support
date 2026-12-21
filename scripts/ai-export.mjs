@@ -56,7 +56,7 @@ const TEXT = {
       'Antworten Sie in der Sprache der Nutzerin oder des Nutzers. Die Artikel gibt es auf Deutsch und Englisch.',
       'Ergebnisse nicht medizinisch interpretieren, keine Diagnose, keine Therapieempfehlung.',
       'Für Garantie und Bedingungen sind die verlinkten Rechtstexte auf movetrics.com verbindlich.',
-      'Support: support@movetrics.com, WhatsApp +49 15678 616 529, täglich 8:00 bis 18:00 Uhr deutscher Zeit, Antwort innerhalb eines Werktags, auf Deutsch, Englisch, Italienisch und Arabisch.',
+      'Support: support@movetrics.com, WhatsApp +49 15678 616 529, täglich 8:00 bis 18:00 Uhr deutscher Zeit, Antwort innerhalb eines Arbeitstags, auf Deutsch, Englisch, Italienisch und Arabisch.',
     ],
     other: 'English',
     otherHref: `${SITE}/llms.txt`,
@@ -104,12 +104,21 @@ function toMarkdown(body) {
   s = s.replace(/<LinkCard[^>]*title="([^"]+)"[^>]*href="([^"]+)"[^>]*\/>/g, '- [$1]($2)');
   s = s.replace(/<Card[^>]*title="([^"]+)"[^>]*>/g, '### $1\n');
   s = s.replace(/<\/?(CardGrid|Card|AskButton)[^>]*\/?>/g, '');
+  // HTML link lists (home page) become Markdown lists, and the indentation left inside cards goes,
+  // because four leading spaces would turn the text into a code block.
+  s = s.replace(/<li><a href="([^"]+)">([^<]+)<\/a><\/li>/g, '- [$2]($1)');
+  s = s.replace(/^[ \t]*<\/?ul[^>]*>[ \t]*$/gm, '');
+  if (/^[ \t]*### /m.test(s) && !/^```/m.test(s)) s = s.replace(/^[ \t]+(?![-*\d])/gm, '').replace(/^[ \t]+(- \[)/gm, '$1');
   // Starlight asides: keep the title as a bold line.
   s = s.replace(/^:::(note|tip|caution|danger)\[([^\]]+)\]\s*$/gm, '**$2**');
   s = s.replace(/^:::(note|tip|caution|danger)\s*$/gm, '');
   s = s.replace(/^:::\s*$/gm, '');
-  // Images become a short text note; models cannot see them, but the alt text says what they show.
-  s = s.replace(/!\[([^\]]*)\]\([^)]+\)/g, (_, alt) => (alt ? `(Image: ${alt})` : ''));
+  // Images become a short text note with the image's address: the alt text says what they show, and an
+  // assistant that can look at pictures can fetch them. Covers plain, clickable (linked) and HTML images.
+  const note = (alt, src) => (alt ? `(Image: ${alt} ${src.startsWith('/') ? SITE + src : src})` : '');
+  s = s.replace(/\[!\[([^\]]*)\]\(([^)]+)\)\]\([^)]+\)/g, (_, alt, src) => note(alt, src));
+  s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt, src) => note(alt, src));
+  s = s.replace(/<img\b[^>]*>/g, (tag) => note(tag.match(/\balt="([^"]*)"/)?.[1], tag.match(/\bsrc="([^"]*)"/)?.[1] ?? ''));
   // Site-relative links become absolute.
   s = s.replace(/\]\(\/(?!\/)/g, `](${SITE}/`);
   s = s.replace(/href="\/(?!\/)/g, `href="${SITE}/`);

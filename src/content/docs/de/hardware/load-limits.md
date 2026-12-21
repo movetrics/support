@@ -5,7 +5,7 @@ sidebar:
   order: 16
 ---
 
-Die Kraftmessplatten sind für springende, landende, hebende und gehende Menschen gebaut. Dies sind die Grenzen für die Platte als Ganzes:
+Die Kraftmessplatten sind für Menschen gebaut, die springen, landen, heben und gehen. Die Tabelle nennt die Grenzen für eine ganze Platte. Der **Nennbereich** ist der Bereich, für den die Messung spezifiziert ist. Die zweite Zeile nennt, was die Platte ohne Schaden aushält.
 
 | | F1-3D | F1-3D S |
 |---|---|---|
@@ -17,19 +17,19 @@ Zum Vergleich: Eine Person mit 80 kg, die still steht, bringt etwa 785 N auf die
 
 ## Was eine Platte auch unterhalb dieser Werte beschädigen kann
 
-- **Punktlasten:** eine schwere Last auf einer kleinen Stelle, etwa eine fallen gelassene Kurzhantel oder Kettlebell, eine Hantelscheibe, die auf ihrer Kante abgestellt wird, oder ein schwerer Maschinenfuß auf einer Ecke.
-- **Stöße** durch herabfallende Gegenstände, und das Fallenlassen oder Umkippen der Platte selbst.
-- **Biegung:** eine Platte auf einen unebenen Untergrund stellen oder über eine Lücke legen und dann belasten.
+- **Lasten auf kleiner Fläche:** eine fallen gelassene Kurzhantel oder Kettlebell, eine auf der Kante abgestellte Hantelscheibe oder der Fuß einer schweren Maschine auf einer Ecke.
+- **Stöße:** Gegenstände, die auf die Platte fallen, oder das Fallenlassen oder Umkippen der Platte selbst.
+- **Biegung:** eine Platte belasten, die auf unebenem Untergrund liegt oder eine Lücke überbrückt.
 
 Beim Gewichtheben steht nur die hebende Person auf den Platten; Langhantel und Gewichte bleiben davon fern. Legen Sie die Hantel auf Heberplattformen oder Matten neben den Platten ab.
 
 ## Wenn ein Sensor seine Grenze erreicht
 
-Die Platte nimmt weiter auf, aber die Kurve **wird oben flach**: Werte oberhalb des Messbereichs eines Sensors werden nicht gemessen. Jede Platte hat mehrere Sensoren, und eine Last nahe einer Ecke oder einem Ende bringt den Großteil der Kraft auf einen davon. Dieser erreicht seine Grenze dann deutlich unterhalb des Gesamtwerts der Platte.
+Die Platte nimmt weiter auf, aber die Kraftkurve **wird oben flach**, weil ein Sensor über seinen Messbereich hinaus nicht messen kann. Jede Platte hat mehrere Sensoren. Eine Last nahe einer Ecke oder einem Ende ruht überwiegend auf einem davon, der seine Grenze dann deutlich unter der Grenze der ganzen Platte erreicht.
 
 - Halten Sie die Last nahe der Plattenmitte, mit den Füßen verteilt darauf.
-- Hat eine Kurve bei einem Sprung, einer Landung oder einem Heben eine flache Spitze, verwenden Sie diesen Versuch nicht. Wiederholen Sie ihn mit zentralerer Last.
+- Hat die Kurve bei einem Sprung, einer Landung oder einem Heben eine flache Spitze, verwenden Sie diesen Versuch nicht. Wiederholen Sie ihn mit der Last näher an der Mitte.
 
 ## Überlastung und die Garantie
 
-Schäden durch Lasten über dem Produktdatenblatt, durch Stöße, herabfallende Gegenstände oder Stürze der Ausrüstung sind nicht durch die [Garantie](/de/service/guarantee/) abgedeckt. Lassen Sie die Platte nach einer Überlastung, einem Herunterfallen oder einem Sturz **von uns prüfen**: Schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com) und geben Sie die Seriennummer an.
+Die [Garantie](/de/service/guarantee/) deckt keine Schäden durch Lasten über den Angaben im Produktdatenblatt, durch Stöße oder herabfallende Gegenstände oder durch einen Sturz der Ausrüstung. Lassen Sie die Platte nach einer Überlastung, einem Herunterfallen oder einem Sturz **von uns prüfen**: Schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com) und geben Sie die Seriennummer an.

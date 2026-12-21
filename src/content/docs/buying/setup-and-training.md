@@ -5,10 +5,21 @@ sidebar:
   order: 3
 ---
 
-- **Included with every system:** remote setup support and two hours of online training. We go through the setup with you on a video call, check the plates and the software together, and train your team on the tests you want to run.
+Every system includes help to set it up and to get your team started.
+
+## Included with every system
+
+Remote setup support and two hours of online training. In a video call we go through the setup with you, check the plates and the software together, and train your team on the tests you want to run.
+
+## Optional
+
 - **On site in the EU:** installation and team training at your premises, at a fixed price including travel. [Prices](https://movetrics.com/prices/)
 - **More training** later, by the hour: ask us.
 
-To book, write to [support@movetrics.com](mailto:support@movetrics.com) once your system has arrived. Have the plates, FDT and your computer or tablet ready, and tell us which tests you plan to run.
+## How to book
 
-For setup you provide what the product sheet needs: a suitable floor, a computer or mobile device that meets the system requirements, and internet access for setup and updates.
+1. Once your system has arrived, write to [support@movetrics.com](mailto:support@movetrics.com).
+2. Tell us which tests you plan to run.
+3. For the call, have the plates, the FDT (Force Data Terminal) and your computer or tablet ready.
+
+For setup you provide what the product sheet asks for: a suitable floor, a computer or mobile device that meets the system requirements, and internet access for setup and updates.

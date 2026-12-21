@@ -7,9 +7,9 @@ sidebar:
 
 ## KI-Erklärungen in Movetrics Cloud
 
-Movetrics Cloud kann ein Ergebnis in einfachen Worten erklären. Das ist optional und erfordert Ihre Einwilligung. Die Erklärung verwendet die gemessenen Werte. Sie erfindet keine Zahlen, und zu jedem Wert, den sie nennt, gibt sie die Methode an.
+Movetrics Cloud kann ein Ergebnis in einfachen Worten erklären. Das ist optional und erfordert Ihre Einwilligung. Sie ist darauf ausgelegt, nur mit den gemessenen Werten zu arbeiten, und zu jedem Wert, den sie nennt, gibt sie die Methode an. Prüfen Sie sie trotzdem: KI-Text kann falsch sein.
 
-KI-Erklärungen werden in den USA verarbeitet, und nur mit Ihrer Einwilligung. Ihre Aufnahmen selbst bleiben in der EU gespeichert. Eine KI-Erklärung beschreibt eine Messung. Sie ist keine Diagnose, keine Behandlungsempfehlung und keine fachliche Beratung. Lesen Sie sie kritisch, wie jeden anderen Text. [KI-Text vor dem Teilen prüfen](/de/results/ai-text-review/)
+KI-Erklärungen werden in den USA verarbeitet. Ihre Aufnahmen selbst bleiben in der EU gespeichert. Eine KI-Erklärung beschreibt eine Messung. Sie ist keine Diagnose, keine Behandlungsempfehlung und keine fachliche Beratung. Lesen Sie sie kritisch, wie jeden anderen Text. [KI-Text vor dem Teilen prüfen](/de/results/ai-text-review/)
 
 ## Eigenen KI-Assistenten verbinden (MCP)
 

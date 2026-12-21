@@ -5,13 +5,16 @@ sidebar:
   order: 6
 ---
 
-![Two layouts seen from above: two plates side by side, one foot on each, for jumps, balance and sit to stand; two plates in a line in the walking direction. The symbols on all plates point the same way. Left and right are set in the software.](/img/diagrams/plate-layouts.svg)
+![Two layouts seen from above: two plates side by side, one foot on each, for jumps, balance and sit to stand; for walking, two plates staggered in the walking direction, plate 1 under the left foot and plate 2 under the right foot one step further on. The symbols on all plates point the same way. Left and right are set in the software.](/img/diagrams/plate-layouts.svg)
 
-The software reads plate 1, plate 2 and so on. Which plate is "left" and which way is "forward" come from how you set the layout up, not from the plates themselves. A mix-up does not damage anything, but it swaps left and right in every result.
+The software knows the plates only as plate 1, plate 2 and so on. Which one is "left" and which way is "forward" depend on how you set up the layout in the software. A mix-up damages nothing, but it swaps left and right in every result.
 
-1. **Choose the layout.** For jumps, squats, balance and sit to stand: two plates side by side, one under each foot. For walking over plates: in a line, in walking direction. Under a treadmill: one plate under each foot of the treadmill.
-2. **Point them the same way.** The Movetrics symbol on each plate shows its axes. Turn every plate so the symbols point the same way, unless your layout says otherwise.
-3. **Leave a gap.** Plates must not touch each other, a wall, or furniture. A few millimetres are enough; a plate that touches something passes part of the force to it.
+1. **Choose the layout.**
+   - Jumps, squats, balance and sit to stand: two plates side by side, one under each foot.
+   - Walking over the plates: two plates staggered in the walking direction. Plate 1 lies left of the walking line for the left foot; plate 2 lies right of it, one step further on, for the right foot.
+   - Treadmill: one plate under each foot of the treadmill.
+2. **Point them the same way.** The Movetrics symbol on each plate shows its axes. Turn the plates so that all symbols point the same way, unless your layout says otherwise.
+3. **Leave a gap.** A plate must not touch another plate, a wall or furniture, or part of the force goes into what it touches. A few millimetres are enough.
 4. **Check the software.** In Movetrics Studio, select the plate configuration that matches the floor. In the Movetrics app, check which plate shows as left and right in the live view. In Cloud, check the plate layout of the recording.
 5. **Test it.** Stand with your weight on your left foot. The plate the software calls left must carry it. If not, swap the assignment in the software, not the cables.
 6. **Press each corner.** No plate may rock or slide.

@@ -5,9 +5,11 @@ sidebar:
   order: 8
 ---
 
+Wo eine Aufnahme liegt, hängt von der verwendeten Software ab. Kurz gesagt: auf Ihrem eigenen Gerät, solange Sie sie nicht exportieren, hochladen oder einen Bericht erstellen.
+
 ## Auf Ihren eigenen Geräten
 
-Die Movetrics-App und Movetrics Studio speichern Aufnahmen auf dem Gerät oder Computer, auf dem sie entstanden sind. Nichts verlässt es, es sei denn, Sie exportieren es, laden es in Movetrics Cloud hoch oder erstellen in Studio einen Bericht: Die Berichterstellung nutzt einen Onlinedienst, daher gehen die Daten für diesen Bericht an diesen Dienst. In der App aufgenommene Videos bleiben auf dem Gerät, solange Sie sie nicht exportieren.
+Die Movetrics-App und Movetrics Studio speichern Aufnahmen auf dem Gerät oder Computer, auf dem sie entstanden sind. Nichts verlässt es, es sei denn, Sie exportieren es, laden es in Movetrics Cloud hoch oder erstellen in Studio einen Bericht. Die Berichterstellung nutzt einen Onlinedienst, an den die Daten für diesen Bericht gesendet werden. In der App aufgenommene Videos bleiben auf dem Gerät, solange Sie sie nicht exportieren.
 
 ## In Movetrics Cloud
 
@@ -20,7 +22,7 @@ Die Einzelheiten stehen in der [Datenschutzerklärung von Movetrics](https://mov
 
 ## Ihre Verantwortung
 
-Wenn Sie andere Personen messen, entscheiden Sie, was aufgenommen wird und warum. Datenschutzrechtlich sind Sie daher in der Regel der Verantwortliche für deren Daten, und wir verarbeiten Cloud-Daten in Ihrem Auftrag. In der Praxis heißt das:
+Wenn Sie andere Personen messen, entscheiden Sie, was aufgenommen wird und warum. Datenschutzrechtlich sind Sie daher in der Regel der *Verantwortliche* für deren Daten, und bei Daten in Cloud sind wir Ihr *Auftragsverarbeiter*: Wir verarbeiten sie in Ihrem Auftrag. In der Praxis heißt das:
 
 - Sagen Sie den Personen, was Sie aufnehmen und warum, und holen Sie ihr Einverständnis ein, besonders bei Video.
 - Nehmen Sie nur auf, was Sie brauchen. Codes statt Namen funktionieren überall.
