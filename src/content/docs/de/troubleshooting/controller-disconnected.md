@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Studio nennt das FDT (Force Data Terminal) den **Controller**. Diese Meldung bedeutet, dass Studio die USB-Verbindung zum FDT verloren hat. Ihre gespeicherten Untersuchungen sind davon nicht betroffen.
+Studio nennt das FDT (Force Data Terminal) den **Controller**. Die Meldung **Controller Disconnected** bedeutet, dass Studio die USB-Verbindung zum FDT verloren hat. Ihre gespeicherten Untersuchungen sind davon nicht betroffen.
 
 [![Die Meldung Controller Disconnected: „The connection to the controller was lost: The I/O operation has been aborted because of either a thread exit or an application request. Please check the USB connection and press Reconnect, or close.“ Reconnect ist mit 1 markiert, Close mit 2.](/img/studio/message-controller-disconnected.webp)](/img/studio/message-controller-disconnected.webp)
 
@@ -22,19 +22,19 @@ Studio nennt das FDT (Force Data Terminal) den **Controller**. Diese Meldung bed
 
 ## Wenn nach Reconnect keine Daten kommen
 
-Verschwindet die Meldung, bleiben die Linien aber flach oder wird der Nullabgleich nicht abgeschlossen, starten Sie in dieser Reihenfolge neu:
+Verschwindet die Meldung, bleiben die Linien aber flach oder wird der Nullabgleich nicht abgeschlossen, starten Sie alles in dieser Reihenfolge neu:
 
 1. Drücken Sie **Abort**, wenn ein Test geöffnet ist.
 2. Klicken Sie oben rechts in Studio auf **Exit**.
 3. Schalten Sie das FDT aus, warten Sie fünf Sekunden und schalten Sie es mit leeren Platten wieder ein.
 4. Starten Sie Studio erneut und warten Sie, bis der Start abgeschlossen ist. Halten Sie die Platten leer.
-5. Wählen Sie unter **Home** Projekt, Konfiguration und Proband erneut aus. Studio behält Ihren Probanden über einen Neustart nicht bei.
+5. Wählen Sie unter **Home** Projekt, Konfiguration und Proband erneut aus (Studio behält Ihren Probanden nach einem Neustart nicht).
 6. Starten Sie den Test.
 
 ## Vorbeugen
 
 - Verwenden Sie das mitgelieferte USB-C-Kabel, direkt am Computer eingesteckt, nicht über einen Hub.
-- Lassen Sie das FDT während der ganzen Sitzung eingeschaltet und verbunden. [Das FDT wird nicht erkannt](/de/troubleshooting/fdt-not-detected/)
+- Lassen Sie das FDT während der ganzen Sitzung eingeschaltet und verbunden.
 
 ## Wenden Sie sich an den Support, wenn
 

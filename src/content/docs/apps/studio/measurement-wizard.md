@@ -134,6 +134,6 @@ Studio does not ask before any of them. Opening **View** also switches the activ
 
 ## If a step does not move on
 
-Read the prompt again and match the plates and the person to it: empty for the tare, standing still when asked, off the plates when the drop jump asks them to step down, in the squat for the squat jump. If it stays stuck, press **Abort**, check **Home**, and start once more. [The measurement wizard does not advance](/troubleshooting/measurement-wizard-does-not-advance/)
+Read the prompt again and match the plates and the person to it: empty for the tare, standing still when asked, off the plates when the drop jump asks them to step down, in the squat for the squat jump. If it stays stuck, press **Abort**, check **Home**, and start once more. [A guided test does not move to the next step](/troubleshooting/measurement-wizard-does-not-advance/)
 
 Related: [The Measure screen](/apps/studio/live-and-recording-views/) · [The Subject Display window](/apps/studio/subject-display/)

@@ -43,4 +43,4 @@ When Movetrics measures a recording better than it did when it was first analyse
 2. Choose **Update the result**. The file and your notes stay; only the numbers are worked out again.
 3. Workspace owners and admins can choose **Update all older recordings** to update the rest of the workspace.
 
-Related: [Import files](/apps/cloud-import-files/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/) · [A result looks implausible](/troubleshooting/result-looks-implausible/)
+Related: [Import files](/apps/cloud-import-files/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/) · [A result does not look right](/troubleshooting/result-looks-implausible/)

@@ -5,15 +5,13 @@ sidebar:
   order: 13
 ---
 
-When you start Movetrics Studio while it is already open, a small window titled "Attenzione" says "Movetrics Studio è già in esecuzione!". That is Italian for "Movetrics Studio is already running". The message is in Italian whatever language you use, and nothing is wrong.
+If you start Movetrics Studio while it is already open, a small window titled "Attenzione" says "Movetrics Studio è già in esecuzione!". That is Italian for "Movetrics Studio is already running", and the message is in Italian whatever language you use. Nothing is wrong. Only one Studio can run at a time, because only one program can use the FDT.
 
 ## Get the open window back
 
-1. Click **OK** in the message.
-2. In the Windows taskbar, click the Movetrics Studio button. The open Studio window comes to the front.
+1. Click **OK**.
+2. In the Windows taskbar, click the Movetrics Studio button to bring the open window to the front.
 3. If you do not see the button, press Alt+Tab and choose Movetrics Studio.
-
-Only one Studio can run at a time, because only one program can use the FDT at a time.
 
 ## If Studio is not visible at all
 

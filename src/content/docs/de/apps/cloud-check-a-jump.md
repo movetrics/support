@@ -43,4 +43,4 @@ Wenn Movetrics eine Aufnahme inzwischen besser auswertet als bei der ersten Ausw
 2. Wählen Sie **Update the result**. Die Datei und Ihre Notizen bleiben; nur die Zahlen werden neu berechnet.
 3. Inhaber und Administratoren des Workspace können **Update all older recordings** wählen, um die übrigen Aufnahmen des Workspace zu aktualisieren.
 
-Verwandt: [Dateien importieren](/de/apps/cloud-import-files/) · [Was Movetrics-Ergebnisse aussagen können und was nicht](/de/results/what-results-can-and-cannot-tell-you/) · [Ein Ergebnis wirkt unplausibel](/de/troubleshooting/result-looks-implausible/)
+Verwandt: [Dateien importieren](/de/apps/cloud-import-files/) · [Was Movetrics-Ergebnisse aussagen können und was nicht](/de/results/what-results-can-and-cannot-tell-you/) · [Ein Ergebnis sieht nicht richtig aus](/de/troubleshooting/result-looks-implausible/)

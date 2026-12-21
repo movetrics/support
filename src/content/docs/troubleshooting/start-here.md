@@ -5,7 +5,9 @@ sidebar:
   order: 1
 ---
 
-Most problems have one of five causes: the FDT is off or asleep, a second device holds the connection, something touches a plate, the plates were not empty when they were zeroed, or a cable is loose. Check those five first; they solve most cases in a minute.
+Most problems have one of five causes: the FDT is off or asleep; another device is using it; something is touching a plate; someone or something was on a plate when it was zeroed; or a cable is loose. Check these five first. They solve most cases in a minute.
+
+If none of them helps, find what you see in this table.
 
 | What you see | Go to |
 |---|---|
@@ -13,14 +15,14 @@ Most problems have one of five causes: the FDT is off or asleep, a second device
 | The phone or tablet does not find the FDT, or will not pair | [Bluetooth does not connect](/troubleshooting/bluetooth-does-not-connect/) |
 | The computer or browser does not find the FDT | [The FDT is not detected](/troubleshooting/fdt-not-detected/) |
 | Empty plates do not read zero, or the reading drifts | [Empty plates show a force](/troubleshooting/empty-plates-show-force/) |
-| Zero does not finish | [Zero does not finish](/troubleshooting/tare-does-not-finish/) |
-| Body weight is wrong, or one plate shows nothing | [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/) |
-| Lines stop, jump, or have gaps | [Gaps or jumps in the data](/troubleshooting/gaps-in-the-data/) |
-| A result or a report does not make sense | [A result looks implausible](/troubleshooting/result-looks-implausible/) |
-| The Studio wizard does not move on | [The measurement wizard does not advance](/troubleshooting/measurement-wizard-does-not-advance/) |
+| Zeroing (tare) does not finish | [Zero (tare) does not finish](/troubleshooting/tare-does-not-finish/) |
+| The body weight is wrong, or one plate shows nothing | [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/) |
+| Lines stop, jump or have gaps | [Gaps or jumps in the data](/troubleshooting/gaps-in-the-data/) |
+| A result or a report does not make sense | [A result does not look right](/troubleshooting/result-looks-implausible/) |
+| A Studio test does not move to the next step | [A guided test does not move to the next step](/troubleshooting/measurement-wizard-does-not-advance/) |
 | Studio says "Controller Disconnected" | [Studio says "Controller Disconnected"](/troubleshooting/controller-disconnected/) |
 | Studio shows "Controller not connected" or "Measure features require registration and controller connected" | [The FDT is not detected](/troubleshooting/fdt-not-detected/#what-studio-shows-without-an-fdt) |
-| A report does not generate or open, or Studio says "SSL handshake failed" | [The report does not generate](/troubleshooting/report-does-not-generate/) |
+| A report does not generate or open, or Studio says "SSL handshake failed" | [The report does not generate or open](/troubleshooting/report-does-not-generate/) |
 | Studio says "Movetrics Studio è già in esecuzione!" | [Studio says it is already running](/troubleshooting/studio-already-running/) |
 | A new Subject is missing on Studio's Home, or the Subject changed by itself | [Studio questions and answers](/apps/studio/faq/#projects-and-subjects) |
 | A big window with instructions covers Studio | [The Subject Display window](/apps/studio/subject-display/) |
@@ -31,4 +33,4 @@ Most problems have one of five causes: the FDT is off or asleep, a second device
 | Cloud says "Movetrics measures this better now." | [Update older results](/apps/cloud-check-a-jump/#update-older-results) |
 | Movetrics Cloud sign-in, upload or browser problems | [Movetrics Cloud problems](/troubleshooting/cloud-problems/) |
 
-Still stuck? [Contact support](/contact/) with the serial number, what you did, and what you see. A photo of the screen helps more than a description.
+Still stuck? [Contact support](/contact/) with a plate serial number or your order number, what you did and what you see. A photo of the screen says more than a description.
