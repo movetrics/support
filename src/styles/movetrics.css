@@ -166,6 +166,24 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 .mt-ask kbd { margin-left: auto; font-family: var(--sl-font-mono); font-size: 0.8rem; border: 1px solid var(--mt-border); border-radius: 4px; padding: 0 0.35rem; }
 @media (max-width: 40rem) { .mt-ask kbd { display: none; } }
 
+/* Home: connect your own AI. Sits above the search field, so it is the first thing to do on the page. */
+.mt-ai { max-width: 42.5rem; margin: 0 0 0.75rem; padding: 1.25rem; border: 1px solid var(--mt-link); border-radius: 6px; background: var(--mt-selected); }
+.mt-ai h2 { margin: 0 0 0.25rem; font-family: var(--mt-display); font-weight: 600; font-size: 1.5rem; line-height: 2rem; color: var(--mt-text); }
+.mt-ai p { margin: 0 0 0.875rem; color: var(--mt-text); }
+.mt-ai .mt-ai-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.mt-ai-actions button, .sl-markdown-content :is(.mt-ai-actions, .mt-add) a:not(.sl-link-button, .card-link) {
+  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin: 0; padding: 0 1rem;
+  border: 1px solid var(--mt-control); border-radius: 6px; background: var(--mt-surface); color: var(--mt-text);
+  font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; }
+.mt-ai-actions button:hover, .sl-markdown-content .mt-ai-actions a:not(.sl-link-button, .card-link):hover { background: var(--mt-raised); color: var(--mt-text); }
+.sl-markdown-content :is(.mt-ai-actions, .mt-add) a.primary:not(.sl-link-button, .card-link),
+.sl-markdown-content .mt-add a:not(.sl-link-button, .card-link) { border-color: var(--mt-action); background: var(--mt-action); color: var(--mt-on-action); }
+.sl-markdown-content :is(.mt-ai-actions, .mt-add) a.primary:not(.sl-link-button, .card-link):hover,
+.sl-markdown-content .mt-add a:not(.sl-link-button, .card-link):hover { background: var(--mt-action-hover); color: var(--mt-on-action); }
+.mt-ai .mt-ai-note { margin: 0.75rem 0 0; font-size: var(--sl-text-sm); color: var(--mt-muted); }
+.mt-ai-note a { color: var(--mt-link); }
+@media (max-width: 40rem) { .mt-ai-actions :is(a, button) { flex: 1 1 100%; } }
+
 /* Home: popular questions as a quiet two-column list. */
 .mt-popular { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.25rem 1.5rem; }
 .mt-popular li { margin: 0 !important; padding: 0.5rem 0; border-bottom: 1px solid var(--mt-border); }

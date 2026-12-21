@@ -1,0 +1,49 @@
+---
+// Home page: connect your own AI assistant to this site. "Add to Claude" is Claude's install link, which opens its
+// "Add custom connector" dialog with name and address filled in (claude.com/docs/connectors/building/directory-vs-custom).
+const de = Astro.locals.starlightRoute?.locale === 'de';
+const address = 'https://support.movetrics.com/mcp';
+const install = `https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=${encodeURIComponent(address)}`;
+const t = de
+  ? {
+      title: 'Fragen Sie Ihre eigene KI',
+      text: 'Verbinden Sie Ihren KI-Assistenten einmal mit dieser Seite. Fragen Sie dann in Ihren Worten und erhalten Sie die Antwort für Ihre Situation, mit Link zum Artikel.',
+      claude: 'Zu Claude hinzufügen', others: 'ChatGPT und andere', copy: 'Adresse kopieren', copied: 'Kopiert',
+      note: 'In Claude: Continue, dann Add. Ohne Anmeldung. Liest nur unsere öffentlichen Artikel.',
+      how: 'Anleitung', href: '/de/start/ask-ai/',
+    }
+  : {
+      title: 'Ask your own AI',
+      text: 'Connect your AI assistant to this site once. Then ask in your own words and get the answer for your situation, with a link to the article.',
+      claude: 'Add to Claude', others: 'ChatGPT and others', copy: 'Copy address', copied: 'Copied',
+      note: 'In Claude: Continue, then Add. No sign-in. It reads only our public articles.',
+      how: 'How it works', href: '/start/ask-ai/',
+    };
+---
+<section class="mt-ai not-content" aria-labelledby="mt-ai-title">
+  <h2 id="mt-ai-title">{t.title}</h2>
+  <p>{t.text}</p>
+  <div class="mt-ai-actions">
+    <a class="primary" href={install} target="_blank" rel="noopener">{t.claude}</a>
+    <a href={t.href}>{t.others}</a>
+    <button type="button" data-mt-copy={address} data-mt-copied={t.copied}>{t.copy}</button>
+  </div>
+  <p class="mt-ai-note">{t.note} <a href={t.href}>{t.how}</a></p>
+</section>
+<script>
+  document.querySelectorAll<HTMLButtonElement>('[data-mt-copy]').forEach((button) => {
+    const label = button.textContent;
+    button.addEventListener('click', async () => {
+      const address = button.dataset.mtCopy!;
+      try {
+        await navigator.clipboard.writeText(address);
+        button.textContent = button.dataset.mtCopied!;
+      } catch {
+        // No clipboard access: show the address so it can be copied by hand.
+        button.textContent = address;
+        return;
+      }
+      setTimeout(() => (button.textContent = label), 2000);
+    });
+  });
+</script>
