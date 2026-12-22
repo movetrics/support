@@ -99,9 +99,9 @@ h1#_top { font-size: 2.5rem; line-height: 3rem; letter-spacing: -0.025em; }
 .sl-markdown-content :is(h4, h5) { font-weight: 600; }
 .sl-markdown-content :is(td, th) { font-variant-numeric: tabular-nums lining-nums; }
 
-/* Links are distinct from text and underlined in running copy. */
-.sl-markdown-content a:not(.sl-link-button, .card-link) { color: var(--mt-link); text-decoration: underline; text-underline-offset: 3px; }
-.sl-markdown-content a:not(.sl-link-button, .card-link):hover { color: var(--mt-text); }
+/* Links are distinct from text and underlined in running copy; blocks marked .not-content style their own. */
+.sl-markdown-content a:not(.sl-link-button, .card-link, .not-content *) { color: var(--mt-link); text-decoration: underline; text-underline-offset: 3px; }
+.sl-markdown-content a:not(.sl-link-button, .card-link, .not-content *):hover { color: var(--mt-text); }
 
 /* Focus: 2 px outline in the focus colour with a 2 px gap. */
 :focus-visible { outline: 2px solid var(--mt-focus); outline-offset: 2px; }
@@ -129,11 +129,12 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 .sl-link-button.minimal { color: var(--mt-link); }
 
 /* Splash page: a quiet navy hero title, one citron rule as the only accent. */
-.hero { padding-block: 3rem 2rem; }
+.hero { padding-block: 2.5rem 0.5rem; }
 .hero h1 { font-size: 4rem; line-height: 4.25rem; letter-spacing: -0.035em; }
-.hero .tagline { color: var(--mt-muted); font-size: 1.25rem; line-height: 1.75rem; max-width: 42.5rem; }
+.hero .tagline { color: var(--mt-muted); font-size: 1.25rem; line-height: 1.75rem; max-width: 42.5rem; text-wrap: balance; }
 .hero h1::after { content: ''; display: block; width: 4rem; height: 4px; margin-top: 1.25rem; background: var(--mt-highlight); border-radius: 2px; }
-@media (max-width: 50rem) { .hero h1::after { margin-inline: auto; } }
+/* Phones too: the title lines up with the search field and the cards below it. */
+@media (max-width: 50rem) { .hero .stack { align-items: flex-start; } .hero .copy { align-items: flex-start; text-align: start; } }
 @media (max-width: 40rem) {
   .hero h1 { font-size: 2.5rem; line-height: 2.75rem; letter-spacing: -0.025em; }
   .site-title::after { display: none; }
@@ -158,7 +159,7 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 /* ---- Support-only additions ---- */
 
 /* Home: a search button as big as the question people arrive with. */
-.mt-ask { display: flex; align-items: center; gap: 0.75rem; width: 100%; max-width: 42.5rem; min-height: 56px; margin: 0.5rem 0 0;
+.mt-ask { display: flex; align-items: center; gap: 0.75rem; width: 100%; min-height: 56px; margin: 0;
   padding: 0 1rem; border: 1px solid var(--mt-control); border-radius: 6px; background: var(--mt-surface); color: var(--mt-muted);
   font: inherit; font-size: 1.125rem; text-align: left; cursor: pointer; }
 .mt-ask:hover { border-color: var(--mt-text); color: var(--mt-text); }
@@ -166,23 +167,102 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 .mt-ask kbd { margin-left: auto; font-family: var(--sl-font-mono); font-size: 0.8rem; border: 1px solid var(--mt-border); border-radius: 4px; padding: 0 0.35rem; }
 @media (max-width: 40rem) { .mt-ask kbd { display: none; } }
 
-/* Home: connect your own AI. Sits above the search field, so it is the first thing to do on the page. */
-.mt-ai { max-width: 42.5rem; margin: 0 0 0.75rem; padding: 1.25rem; border: 1px solid var(--mt-link); border-radius: 6px; background: var(--mt-selected); }
-.mt-ai h2 { margin: 0 0 0.25rem; font-family: var(--mt-display); font-weight: 600; font-size: 1.5rem; line-height: 2rem; color: var(--mt-text); }
-.mt-ai p { margin: 0 0 0.875rem; color: var(--mt-text); }
-.mt-ai .mt-ai-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-.mt-ai-actions button, .sl-markdown-content :is(.mt-ai-actions, .mt-add) a:not(.sl-link-button, .card-link) {
-  display: inline-flex; align-items: center; justify-content: center; min-height: 44px; margin: 0; padding: 0 1rem;
-  border: 1px solid var(--mt-control); border-radius: 6px; background: var(--mt-surface); color: var(--mt-text);
-  font: inherit; font-weight: 500; text-decoration: none; cursor: pointer; }
-.mt-ai-actions button:hover, .sl-markdown-content .mt-ai-actions a:not(.sl-link-button, .card-link):hover { background: var(--mt-raised); color: var(--mt-text); }
-.sl-markdown-content :is(.mt-ai-actions, .mt-add) a.primary:not(.sl-link-button, .card-link),
-.sl-markdown-content .mt-add a:not(.sl-link-button, .card-link) { border-color: var(--mt-action); background: var(--mt-action); color: var(--mt-on-action); }
-.sl-markdown-content :is(.mt-ai-actions, .mt-add) a.primary:not(.sl-link-button, .card-link):hover,
+/* Home: connect your own AI. The one navy surface on the page, in both modes, with the citron action.
+   --ai-* are the panel's own colours (the identity's dark values); the example inside it uses the page's. */
+.mt-ai { --ai-bg: #1A2A4C; --ai-line: #758AA6; --ai-hover: #2A3D63; --ai-text: #F5F7FA; --ai-muted: #BCC9DB;
+  display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 2.5rem; align-items: center;
+  margin: 1.5rem 0 0; padding: 2.5rem; border: 1px solid var(--ai-bg); border-radius: 6px; background: var(--ai-bg); color: var(--ai-text); }
+:root[data-theme='dark'] .mt-ai { --ai-bg: #172438; --ai-hover: #213249; border-color: var(--mt-border); }
+.mt-ai :focus-visible { outline-color: #8BCBFF; }
+.mt-ai p, .mt-ai ul, .mt-ai figure { margin: 0; padding: 0; }
+.mt-ai h2 { margin: 0; font-family: var(--mt-display); font-weight: 600; font-size: 2rem; line-height: 2.5rem; letter-spacing: -0.02em; color: inherit; }
+.mt-ai .mt-ai-text { margin-top: 0.5rem; font-size: 1.0625rem; line-height: 1.6rem; }
+.mt-ai-claude { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-top: 1.5rem; }
+.mt-ai-claude span, .mt-ai .mt-ai-note { font-size: var(--sl-text-sm); color: var(--ai-muted); }
+.mt-ai .mt-ai-add { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 1.5rem; border-radius: 6px;
+  background: #D8F757; color: #1A2A4C; font-size: 1.0625rem; font-weight: 600; text-decoration: none; }
+.mt-ai .mt-ai-add:hover { background: #E6FF82; }
+.mt-ai .mt-ai-label { margin-top: 1.5rem; font-weight: 500; }
+.mt-ai .mt-ai-others { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; list-style: none; }
+.mt-ai-others a { display: inline-flex; align-items: center; justify-content: center; width: 100%; min-height: 44px; padding: 0 0.875rem;
+  border: 1px solid var(--ai-line); border-radius: 6px; color: var(--ai-text); font-weight: 500; text-decoration: none; }
+.mt-ai-others a:hover { background: var(--ai-hover); border-color: var(--ai-text); }
+.mt-ai .mt-ai-note { margin-top: 1.5rem; }
+.mt-ai-note a { color: var(--ai-text); text-underline-offset: 3px; }
+
+.mt-ai-example { padding: 1.25rem !important; border-radius: 6px; background: var(--mt-surface); color: var(--mt-text); }
+:root[data-theme='dark'] .mt-ai-example { background: var(--mt-bg); }
+.mt-ai-example figcaption { font-size: var(--sl-text-sm); color: var(--mt-muted); }
+.mt-ai-example .mt-ai-q { width: fit-content; margin: 0.75rem 0 0 auto; max-width: 88%; padding: 0.75rem 1rem; border-radius: 6px; background: var(--mt-selected); }
+.mt-ai-example .mt-ai-a { margin-top: 1rem; }
+.mt-ai-a a { display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; margin-top: 0.75rem; padding: 0 0.875rem;
+  border: 1px solid var(--mt-border); border-radius: 6px; color: var(--mt-link); font-weight: 500; text-decoration: none; }
+.mt-ai-a a:hover { border-color: var(--mt-control); background: var(--mt-raised); }
+.mt-ai-a svg { flex: none; width: 1.125rem; height: 1.125rem; }
+
+@media (max-width: 60rem) { .mt-ai { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; } }
+@media (max-width: 40rem) {
+  .mt-ai { padding: 1.5rem 1rem 1rem; }
+  .mt-ai h2 { font-size: 1.75rem; line-height: 2.25rem; }
+  .mt-ai .mt-ai-add { width: 100%; }
+  .mt-ai .mt-ai-others { display: grid; grid-template-columns: 1fr 1fr; }
+  .mt-ai-others li:last-child { grid-column: 1 / -1; }
+}
+
+/* How-to for AI assistants: pick your assistant, see only its steps (src/components/Assistants.astro). */
+.mt-pick { margin-block: 1.75rem; border: 1px solid var(--mt-control); border-radius: 6px; background: var(--mt-surface); container-type: inline-size; }
+.mt-pick-head { padding: 1.25rem 1.5rem; border-bottom: 1px solid var(--mt-border); }
+.mt-pick-head p { margin: 0 0 0.75rem; font-weight: 600; color: var(--mt-text); }
+.mt-pick-tabs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; }
+@container (min-width: 36rem) { .mt-pick-tabs { grid-template-columns: repeat(6, auto); } }
+.mt-pick-tabs a { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 0.5rem; border: 1px solid var(--mt-control);
+  border-radius: 6px; color: var(--mt-text); font-size: 0.9375rem; font-weight: 500; white-space: nowrap; text-decoration: none; }
+.mt-pick-tabs a:hover { background: var(--mt-raised); }
+.mt-pick-tabs a[aria-selected='true'] { border-color: var(--mt-action); background: var(--mt-action); color: var(--mt-on-action); }
+/* No padding or border on the panel itself: hidden="until-found" hides what is in it, not its own box. */
+.sl-markdown-content .mt-pick .mt-pick-panel { margin: 0; }
+.mt-pick-panel > * { margin-inline: 1.5rem; }
+.mt-pick-panel::before, .mt-pick-panel::after { content: ''; display: block; height: 1.5rem; }
+.mt-pick-panel[hidden]::before, .mt-pick-panel[hidden]::after { display: none; }
+.mt-pick-panel > :nth-child(1) { margin-top: 0 !important; }
+.mt-pick h2 { scroll-margin-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height, 0px) + 10.5rem); }
+.mt-pick:not(.is-tabs) .mt-pick-panel + .mt-pick-panel { border-top: 1px solid var(--mt-border); }
+
+/* The steps: the number is what a reader looks for when coming back from the other window. */
+.sl-markdown-content .mt-pick-panel > ol { padding: 0; list-style-type: ''; counter-reset: step; }
+.sl-markdown-content .mt-pick-panel > ol > li { position: relative; margin: 0.75rem 0 0; padding-inline-start: 2.25rem; counter-increment: step; }
+.mt-pick-panel > ol > li::before { content: counter(step); position: absolute; inset: 0 auto auto 0; width: 1.5rem; height: 1.5rem; border-radius: 4px;
+  background: var(--mt-raised); color: var(--mt-text); font-size: var(--sl-text-sm); font-weight: 600; line-height: 1.5rem; text-align: center; }
+
+/* The one-click button. */
+.sl-markdown-content .mt-add a:not(.sl-link-button, .card-link) { display: inline-flex; align-items: center; justify-content: center; min-height: 48px;
+  padding: 0 1.25rem; border-radius: 6px; background: var(--mt-action); color: var(--mt-on-action); font-weight: 600; text-decoration: none; }
 .sl-markdown-content .mt-add a:not(.sl-link-button, .card-link):hover { background: var(--mt-action-hover); color: var(--mt-on-action); }
-.mt-ai .mt-ai-note { margin: 0.75rem 0 0; font-size: var(--sl-text-sm); color: var(--mt-muted); }
-.mt-ai-note a { color: var(--mt-link); }
-@media (max-width: 40rem) { .mt-ai-actions :is(a, button) { flex: 1 1 100%; } }
+
+/* Text to copy, with a button that says so. */
+.mt-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; margin-top: 0.5rem; }
+.sl-markdown-content .mt-copy > code { display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.75rem; border: 1px solid var(--mt-border); border-radius: 6px; font-size: 0.875rem; overflow-wrap: anywhere; }
+.mt-copy > button { min-height: 44px; margin: 0; padding: 0 1rem; border: 1px solid var(--mt-control); border-radius: 6px; background: var(--mt-surface);
+  color: var(--mt-text); font: inherit; font-size: 0.9375rem; font-weight: 500; cursor: pointer; }
+.mt-copy > button:hover { background: var(--mt-raised); }
+.mt-copy > button.is-done { border-color: var(--mt-link); background: var(--mt-selected); color: var(--mt-on-selected); }
+.mt-copy-block { display: block; margin-top: 1rem; }
+.mt-copy-block > button { margin-top: 0.75rem; border-color: var(--mt-action); background: var(--mt-action); color: var(--mt-on-action); }
+.mt-copy-block > button:hover { background: var(--mt-action-hover); }
+.mt-copy-block .expressive-code .copy { display: none; }
+@media (scripting: none) { .mt-copy > button { display: none; } }
+
+/* Example questions, as in the chat on the home page. */
+.sl-markdown-content .mt-questions ul { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; padding: 0; list-style: none; }
+.sl-markdown-content .mt-questions li { margin: 0; padding: 0.625rem 1rem; border-radius: 6px; background: var(--mt-selected); }
+
+@media (max-width: 40rem) {
+  .mt-pick-head { padding: 1rem; }
+  .sl-markdown-content .mt-copy:not(.mt-copy-block) > code { padding: 0 0.5rem; font-size: 0.75rem; white-space: nowrap; }
+  .mt-pick-panel > * { margin-inline: 1rem; }
+  .mt-pick h2 { scroll-margin-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height, 0px) + 13rem); }
+  .sl-markdown-content .mt-add a:not(.sl-link-button, .card-link) { width: 100%; }
+}
 
 /* Home: popular questions as a quiet two-column list. */
 .mt-popular { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 0.25rem 1.5rem; }
@@ -211,7 +291,7 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 @media (max-width: 50rem) {
   h1#_top { font-size: 2rem; line-height: 2.5rem; }
   .sl-markdown-content h2 { font-size: 1.5rem; line-height: 2rem; }
-  .hero { padding-block: 1.5rem 1rem; }
+  .hero { padding-block: 1rem 0; }
   .hero .tagline { font-size: 1.0625rem; line-height: 1.6rem; }
   .mt-ask { font-size: 1rem; }
   .mt-ask .mt-ask-long { display: none; }

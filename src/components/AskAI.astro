@@ -1,6 +1,8 @@
 ---
-// Home page: connect your own AI assistant to this site. "Add to Claude" is Claude's install link, which opens its
-// "Add custom connector" dialog with name and address filled in (claude.com/docs/connectors/building/directory-vs-custom).
+// Home page: connect your own AI assistant to this site. Left: pick your assistant. Right: what you get, as one example
+// whose answer comes from the linked article (hardware/battery-and-charging): change both together.
+// "Add to Claude" is Claude's install link, which opens its "Add custom connector" dialog with name and address filled in
+// (claude.com/docs/connectors/building/directory-vs-custom). The other links open the how-to with that assistant selected.
 const de = Astro.locals.starlightRoute?.locale === 'de';
 const address = 'https://support.movetrics.com/mcp';
 const install = `https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=${encodeURIComponent(address)}`;
@@ -8,42 +10,58 @@ const t = de
   ? {
       title: 'Fragen Sie Ihre eigene KI',
       text: 'Verbinden Sie Ihren KI-Assistenten einmal mit dieser Seite. Fragen Sie dann in Ihren Worten und erhalten Sie die Antwort für Ihre Situation, mit Link zum Artikel.',
-      claude: 'Zu Claude hinzufügen', others: 'ChatGPT und andere', copy: 'Adresse kopieren', copied: 'Kopiert',
-      note: 'In Claude: Continue, dann Add. Ohne Anmeldung. Liest nur unsere öffentlichen Artikel.',
-      how: 'Anleitung', href: '/de/start/ask-ai/',
+      claude: 'Zu Claude hinzufügen', then: 'In Claude: Continue, dann Add.',
+      others: 'Sie nutzen einen anderen Assistenten?', other: 'Andere KI', otherHash: 'ohne-verbindung-diese-frage-kopieren',
+      note: 'Die Verbindung braucht keine Anmeldung und liest nur unsere öffentlichen Artikel.',
+      how: 'So funktioniert es', href: '/de/start/ask-ai/',
+      example: 'Beispiel', you: 'Sie fragen:', ai: 'Ihre KI antwortet:',
+      question: 'Ich teste morgen zwei Stunden in einer Halle ohne Steckdose. Reicht der Akku?',
+      answer: 'Ja, wenn das FDT voll geladen ist: Eine Ladung reicht für etwa 4 Stunden Datenübertragung. Laden Sie es heute auf. Über USB-C dauert das je nach Anschluss etwa 1 bis 5 Stunden.',
+      article: 'Akku und Laden', articleHref: '/de/hardware/battery-and-charging/',
     }
   : {
       title: 'Ask your own AI',
       text: 'Connect your AI assistant to this site once. Then ask in your own words and get the answer for your situation, with a link to the article.',
-      claude: 'Add to Claude', others: 'ChatGPT and others', copy: 'Copy address', copied: 'Copied',
-      note: 'In Claude: Continue, then Add. No sign-in. It reads only our public articles.',
+      claude: 'Add to Claude', then: 'In Claude: Continue, then Add.',
+      others: 'Do you use another assistant?', other: 'Another AI', otherHash: 'no-connection-copy-this-question',
+      note: 'The connection needs no sign-in and reads only our public articles.',
       how: 'How it works', href: '/start/ask-ai/',
+      example: 'Example', you: 'You ask:', ai: 'Your AI answers:',
+      question: 'I test for two hours tomorrow in a hall without a socket. Will the battery last?',
+      answer: 'Yes, if the FDT is fully charged: a full charge lasts about 4 hours of streaming. Charge it today. Over USB-C that takes about 1 to 5 hours, depending on the port.',
+      article: 'Battery and charging', articleHref: '/hardware/battery-and-charging/',
     };
+const others = [
+  ['ChatGPT', 'chatgpt'],
+  ['Perplexity', 'perplexity'],
+  ['Mistral', 'mistral-le-chat-vibe'],
+  ['Gemini', 'gemini'],
+  [t.other, t.otherHash],
+];
 ---
 <section class="mt-ai not-content" aria-labelledby="mt-ai-title">
-  <h2 id="mt-ai-title">{t.title}</h2>
-  <p>{t.text}</p>
-  <div class="mt-ai-actions">
-    <a class="primary" href={install} target="_blank" rel="noopener">{t.claude}</a>
-    <a href={t.href}>{t.others}</a>
-    <button type="button" data-mt-copy={address} data-mt-copied={t.copied}>{t.copy}</button>
+  <div class="mt-ai-connect">
+    <h2 id="mt-ai-title">{t.title}</h2>
+    <p class="mt-ai-text">{t.text}</p>
+    <div class="mt-ai-claude">
+      <a class="mt-ai-add" href={install} target="_blank" rel="noopener">{t.claude}</a>
+      <span>{t.then}</span>
+    </div>
+    <p class="mt-ai-label" id="mt-ai-others">{t.others}</p>
+    <ul class="mt-ai-others" aria-labelledby="mt-ai-others">
+      {others.map(([name, hash]) => <li><a href={`${t.href}#${hash}`}>{name}</a></li>)}
+    </ul>
+    <p class="mt-ai-note">{t.note} <a href={t.href}>{t.how}</a></p>
   </div>
-  <p class="mt-ai-note">{t.note} <a href={t.href}>{t.how}</a></p>
+  <figure class="mt-ai-example">
+    <figcaption>{t.example}</figcaption>
+    <p class="mt-ai-q"><span class="sr-only">{t.you} </span>{t.question}</p>
+    <div class="mt-ai-a">
+      <p><span class="sr-only">{t.ai} </span>{t.answer}</p>
+      <a href={t.articleHref}>
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M9 12h6M9 16h6" stroke-linecap="round"/></svg>
+        {t.article}
+      </a>
+    </div>
+  </figure>
 </section>
-<script>
-  document.querySelectorAll<HTMLButtonElement>('[data-mt-copy]').forEach((button) => {
-    const label = button.textContent;
-    button.addEventListener('click', async () => {
-      const address = button.dataset.mtCopy!;
-      try {
-        await navigator.clipboard.writeText(address);
-        button.textContent = button.dataset.mtCopied!;
-      } catch {
-        // No clipboard access: show the address so it can be copied by hand.
-        button.textContent = address;
-        return;
-      }
-      setTimeout(() => (button.textContent = label), 2000);
-    });
-  });
-</script>

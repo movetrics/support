@@ -5,7 +5,15 @@ sidebar:
   order: 10
 ---
 
+import Assistants from '../../../components/Assistants.astro';
+import Assistant from '../../../components/Assistant.astro';
+import CopyText from '../../../components/CopyText.astro';
+
 Connect your AI assistant to this support site once. Then ask in your own words and in any language, and it answers from our articles for your situation, with a link to the article it used.
+
+<Assistants>
+
+<Assistant>
 
 ## Claude: one click
 
@@ -21,65 +29,99 @@ Do this once, in a web browser or the Claude desktop app. It then works in the C
 
 **Team or Enterprise plan:** an owner of your organisation [adds it for everyone](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=https%3A%2F%2Fsupport.movetrics.com%2Fmcp) first. You then select **Connect** under **Customize > Connectors**.
 
-**Nothing filled in?** Open **Customize > Connectors**, select **Add**, then **Add custom connector**, and paste the address.
+**Nothing filled in?** Open **Customize > Connectors**, select **Add**, then **Add custom connector**, and paste this address: <CopyText />
 
-## The address
+</Assistant>
 
-Every assistant below needs this address. Use the copy button.
-
-```text
-https://support.movetrics.com/mcp
-```
+<Assistant>
 
 ## ChatGPT
 
 OpenAI offers your own connections on Business, Enterprise and Edu plans, in ChatGPT in a web browser. On a Business plan, an admin or owner adds it.
 
+No **Add custom MCP server** on your plan? Use the [ready-made question](#no-connection-copy-this-question).
+
 1. Open [ChatGPT Plugins](https://chatgpt.com/plugins).
 2. Select **+**, then **Add custom MCP server**.
-3. Name it "Movetrics Support" and paste the address as the **Server URL**.
+3. Name it "Movetrics Support" and paste this address as the **Server URL**: <CopyText />
 4. Choose **No authentication**, read the notice and select **I understand and want to continue**.
 5. Select **Create as a plugin**, then install the plugin.
 6. In a chat, type **@** and select **Movetrics Support**.
 
-No **Add custom MCP server** on your plan? Use the [ready-made question](#no-connection-copy-this-question).
+</Assistant>
+
+<Assistant>
 
 ## Perplexity
 
+In an organisation, an admin must first allow members to add their own connectors.
+
 1. Open **Plugins** in the sidebar.
 2. Select **Add custom**, then **Add MCP connector**, then **Remote**.
-3. Name it "Movetrics Support" and paste the address.
+3. Name it "Movetrics Support" and paste this address: <CopyText />
 4. Under **Advanced**, set authentication to **None**.
 5. Confirm the notice and select **Add as plugin** (or **Add**).
 
-In an organisation, an admin must first allow members to add their own connectors.
+</Assistant>
+
+<Assistant>
 
 ## Mistral (Le Chat, Vibe)
 
+Only an admin of the account can do this. On Free and Pro, that is you.
+
 1. Open **Connectors** and select **+ Add Connector**.
 2. Open the **Custom MCP Connector** tab.
-3. Enter `movetrics` as the name (no spaces), paste the address and select **Connect**.
+3. Enter `movetrics` as the name (no spaces), paste this address and select **Connect**: <CopyText />
 
-Only an admin of the account can do this. On Free and Pro, that is you.
+</Assistant>
+
+<Assistant>
 
 ## Gemini
 
-Google offers this only to adults in the US with a personal Google account, in English. On gemini.google.com, open **Settings > Connected Apps**, select **Add a custom app**, paste the address and select **Next**.
+Google offers this only to adults in the US with a personal Google account, in English.
+
+Not available to you? Use the [ready-made question](#no-connection-copy-this-question).
+
+1. On gemini.google.com, open **Settings > Connected Apps**.
+2. Select **Add a custom app** and paste this address: <CopyText />
+3. Select **Next**.
+
+</Assistant>
+
+<Assistant>
 
 ## No connection: copy this question
 
 This works with any assistant that can open web pages, on any plan. Copy the text, paste it into the chat and add your question at the end.
 
+<CopyText>
+
 ```text wrap
 Answer my question about Movetrics from the help articles listed at https://support.movetrics.com/llms.txt. Open the articles that fit, answer only from them and link them. If you cannot open the link, tell me. My question:
 ```
 
+</CopyText>
+
+</Assistant>
+
+</Assistants>
+
+:::tip[Menus look different?]
+These products rename their menus from time to time. If a step does not match, search the product's help for "custom connector" or "custom MCP server". The address stays the same.
+:::
+
 ## Questions to try
+
+<div class="mt-questions">
 
 - My iPad does not find the FDT.
 - One plate shows 6 kg with nobody on it.
 - How long does the battery last?
 - Write a message to support for me.
+
+</div>
 
 ## Good to know
 
@@ -91,6 +133,8 @@ Answer my question about Movetrics from the help articles listed at https://supp
 - For the guarantee and the terms, the [legal texts on movetrics.com](https://movetrics.com/terms/) are binding.
 - If the articles do not answer your question, [contact us](/contact/). A person answers within one working day.
 
-:::tip[Menus look different?]
-These products rename their menus from time to time. If a step does not match, search the product's help for "custom connector" or "custom MCP server". The address stays the same.
-:::
+## The address
+
+Every connection uses this address.
+
+<CopyText />

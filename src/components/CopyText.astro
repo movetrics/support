@@ -1,0 +1,41 @@
+---
+// Something to copy, with a button that says so. Without a slot: the connector's address, small enough to sit inside a
+// step. With a slot: a code block, with the button below it. scripts/ai-export.mjs turns both back into Markdown.
+const de = Astro.locals.starlightRoute?.locale === 'de';
+const block = Astro.slots.has('default');
+const t = de
+  ? { copy: block ? 'Text kopieren' : 'Adresse kopieren', copied: 'Kopiert', select: 'Markiert, bitte kopieren' }
+  : { copy: block ? 'Copy text' : 'Copy address', copied: 'Copied', select: 'Selected, please copy' };
+const Tag = block ? 'div' : 'span';
+---
+<Tag class:list={['mt-copy', { 'mt-copy-block': block }]}>
+  {block ? <slot /> : <code>https://support.movetrics.com/mcp</code>}
+  <button type="button" data-copied={t.copied} data-select={t.select}>{t.copy}</button><span class="sr-only" role="status"></span>
+</Tag>
+<script>
+  document.querySelectorAll<HTMLElement>('.mt-copy').forEach((box) => {
+    const button = box.querySelector<HTMLButtonElement>(':scope > button')!;
+    const status = box.querySelector<HTMLElement>(':scope > [role="status"]')!;
+    const code = box.querySelector('code')!;
+    const label = button.textContent!;
+    let timer = 0;
+    button.addEventListener('click', async () => {
+      let said = button.dataset.copied!;
+      try {
+        await navigator.clipboard.writeText(code.textContent!.trim());
+      } catch {
+        // No clipboard access: select the text, so that it can be copied by hand.
+        getSelection()?.selectAllChildren(code);
+        said = button.dataset.select!;
+      }
+      button.textContent = status.textContent = said;
+      button.classList.add('is-done');
+      clearTimeout(timer);
+      timer = window.setTimeout(() => {
+        button.textContent = label;
+        status.textContent = '';
+        button.classList.remove('is-done');
+      }, 2500);
+    });
+  });
+</script>
