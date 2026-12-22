@@ -33,4 +33,6 @@ If none of them helps, find what you see in this table.
 | Cloud says "Movetrics measures this better now." | [Update older results](/apps/cloud-check-a-jump/#update-older-results) |
 | Movetrics Cloud sign-in, upload or browser problems | [Movetrics Cloud problems](/troubleshooting/cloud-problems/) |
 
+Your problem is not in the table, or the steps did not help? [How the system works, for troubleshooting](/troubleshooting/how-the-system-works/) helps you find the cause step by step.
+
 Still stuck? [Contact support](/contact/) with a plate serial number or your order number, what you did and what you see. A photo of the screen says more than a description.

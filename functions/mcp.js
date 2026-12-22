@@ -6,14 +6,16 @@
 //
 // It speaks both generations of the protocol on one address: the handshake versions (up to 2025-11-25) and the
 // stateless version 2026-07-28, where every request names its version in _meta and in the HTTP headers.
-// Nothing is logged or stored. Search: connector/search.mjs. Tests: `npm test`.
+// Nothing is logged or stored. Search: connector/search.mjs. How the assistant works a fault: connector/engineer.mjs.
+// Tests: `npm test`.
 import { search, prepare, near } from '../connector/search.mjs';
 import { SITE, CONTACT } from '../connector/facts.mjs';
+import { METHOD, GUIDE } from '../connector/engineer.mjs';
 
 const SERVER = {
   name: 'movetrics-support',
   title: 'Movetrics Support',
-  version: '2.0.0',
+  version: '2.1.0',
   description: 'Official help for Movetrics force plates, the FDT, the apps and Movetrics Cloud.',
   websiteUrl: SITE,
   icons: [
@@ -33,27 +35,69 @@ const MAX_BATCH = 20;
 // reaches us from the few addresses of Anthropic and OpenAI, so a low limit would lock out customers together.
 const RATE_LIMIT = 1200;
 
-// Some clients cut instructions after 2,000 characters: keep it shorter (tested).
-const INSTRUCTIONS = `Official support knowledge of Movetrics: force plates (F1-3D, F1-3D S), the FDT (Force Data Terminal, the box the plates plug into), the Movetrics app (phone, tablet, Mac), Movetrics Studio (Windows), Movetrics Cloud (browser), measuring, results, troubleshooting, guarantee, orders. It cannot see the user's recordings or account.
+// Some clients cut instructions after 2,000 characters: keep it shorter (tested). What does not fit here, how to work a
+// fault, comes with the troubleshoot tool, because every client passes on what a tool returns.
+const INSTRUCTIONS = `Official support knowledge of Movetrics: force plates (F1-3D, F1-3D S), the FDT (Force Data Terminal, the box the plates plug into), the Movetrics app (phone, tablet, Mac), Movetrics Studio (Windows), Movetrics Cloud (browser), measuring, results, guarantee, orders. It cannot see the user's recordings or account.
 
-How to help well:
-- Search before you answer, with English or German keywords or the exact on-screen message. Search again with other words if the results do not fit. Fetch the article before you give steps, numbers or terms.
-- If the fix depends on the device, the app or USB-C versus Bluetooth and the user has not said, ask that one question.
-- Answer in the user's language: the answer first, then short numbered steps, the likeliest fix first. Keep button names as the article writes them. Link the article.
-- Use only what the articles say. If they do not answer it, say so. Never guess numbers, prices, dates or features.
-- If the steps did not help, something is damaged, or the user wants a person: call get_support_contact and offer to write the message for them, with what they already told you.
+Act as an experienced support engineer, not as a search engine.
+- Something does not work, reads wrong or behaves oddly: call troubleshoot first. It returns the closest articles, how the system works and how to find a cause that no article names. Then think for yourself.
+- How-to, facts, terms: search in English or German, then fetch the article before you give steps or numbers.
+- Never guess facts about Movetrics (menus, numbers, prices, dates, features): they come from the articles. Do reason about causes, from physics and what you know about cables, computers and phones, and say when an idea is not in the documentation.
+- Answer in the user's language, briefly: the answer first, then numbered steps, the likeliest first. Keep button names as written. Link the article. Ask only what changes your next step.
+- Not solved, damaged, or the user wants a person: call get_support_contact and offer to write the message, with every test and its result.
 
 Limits:
-- Movetrics systems measure, calculate and display. They are not medical devices. Do not diagnose, judge a result as normal or abnormal, or advise treatment or training; that is the practitioner's decision.
-- If equipment is hot, smells, is wet, swollen or damaged: first tell them to stop using it and unplug it, then how to reach support.
-- Users should not share names or health data of the people they measure; codes are enough.
-- Terms and guarantee: the legal texts on movetrics.com are binding. Prices: movetrics.com/prices. Programming and data formats: developers.movetrics.com.`;
+- Only safe steps that can be undone. Never open devices, use Calibrate in Studio, change firmware or delete the app or data.
+- Hot, smelling, wet, swollen or damaged equipment: first tell them to stop using it and unplug it, then how to reach support.
+- Not medical devices: do not diagnose, judge a result as normal or abnormal, or advise treatment or training.
+- No names or health data of the people measured; codes are enough.
+- The legal texts on movetrics.com are binding. Prices: movetrics.com/prices. Programming: developers.movetrics.com.`;
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const LANGUAGE = { type: 'string', enum: ['en', 'de'] };
 const str = (description) => ({ type: 'string', description });
 
+const FOUND = {
+  type: 'array',
+  items: {
+    type: 'object',
+    properties: {
+      id: str('Article id for fetch.'),
+      title: str('Article title.'),
+      url: str('Link to the matching part of the article.'),
+      text: str('What the article covers, and the passage that matches.'),
+      language: str('en or de.'),
+      section: str('Section of the support site.'),
+    },
+    required: ['id', 'title', 'url', 'text'],
+  },
+};
+
 const TOOLS = [
+  {
+    name: 'troubleshoot',
+    title: 'Find the cause of a problem',
+    description:
+      'Start here when something does not work, reads wrong or behaves oddly with Movetrics plates, the FDT, the app, Studio or Cloud, and again when the documented steps did not help. Returns what a support engineer works with: the articles closest to the problem, how the system works from floor to result, what must always be true, safe tests that separate the possible causes, causes that are easy to miss, and what never to suggest. Use it to reason out the cause, also when no article names it. For how-to questions and facts use search.',
+    inputSchema: {
+      type: 'object',
+      properties: {
+        problem: str('The problem in a few words, in English or German: what the user sees, on what, and what they have tried. Example: "one plate reads 12 kg too low, already zeroed". No names or health data.'),
+        language: { ...LANGUAGE, description: 'Language of the articles to return. Leave out to follow the language of the problem; use "en" for users of any language other than German.' },
+      },
+      required: ['problem'],
+    },
+    outputSchema: {
+      type: 'object',
+      properties: {
+        method: str('How to work the fault, what is safe to suggest and what never to suggest. For you, not for the user.'),
+        articles: { ...FOUND, description: 'Documented problems closest to this one, best first. Read one in full with fetch before giving its steps. Empty if none fits.' },
+        how_it_works: str('The system from floor to result, what must always be true, tests that narrow a fault down, and causes that are easy to miss.'),
+        how_it_works_url: str('Link to the same page for the user.'),
+      },
+      required: ['method', 'articles', 'how_it_works', 'how_it_works_url'],
+    },
+  },
   {
     name: 'search',
     title: 'Search Movetrics support',
@@ -70,22 +114,8 @@ const TOOLS = [
     outputSchema: {
       type: 'object',
       properties: {
-        results: {
-          type: 'array',
-          items: {
-            type: 'object',
-            properties: {
-              id: str('Article id for fetch.'),
-              title: str('Article title.'),
-              url: str('Link to the matching part of the article.'),
-              text: str('What the article covers, and the passage that matches.'),
-              language: str('en or de.'),
-              section: str('Section of the support site.'),
-            },
-            required: ['id', 'title', 'url', 'text'],
-          },
-        },
-        note: str('Only when nothing was found: what to try next.'),
+        results: FOUND,
+        note: str('What to do next, when nothing was found or the question looks like a fault.'),
       },
       required: ['results'],
     },
@@ -356,9 +386,26 @@ async function callTool({ name, arguments: given }, request, env) {
   if (name === 'search') {
     if (typeof args.query !== 'string' || !args.query.trim()) return toolError('search needs "query": a short question, keywords or the exact on-screen message.');
     const results = search(index, args.query, language);
+    // Assistants that searched for a fault instead of calling troubleshoot, or that still hold an older tool list.
+    if (results.length && /(^|\/)troubleshooting\//.test(results[0].id)) {
+      return done({ results, note: `If these steps do not solve it, do not stop here: call troubleshoot (or fetch "${GUIDE}") and reason out the cause from how the system works.` });
+    }
     return done(results.length ? { results } : {
       results,
       note: 'No article matches. Try other English or German words, list_articles for the topics, or get_support_contact to reach a person.',
+    });
+  }
+  if (name === 'troubleshoot') {
+    // Without a problem the method and the page are still worth having.
+    const problem = typeof args.problem === 'string' ? args.problem : '';
+    const articles = search(index, problem, language, 5).filter((r) => !r.id.endsWith(GUIDE));
+    const guide = index.byId.get(GUIDE); // always English: it goes with the method, and the user gets the link
+    const german = language === 'de' || (!language && articles[0]?.language === 'de');
+    return done({
+      method: METHOD,
+      articles,
+      how_it_works: guide.text,
+      how_it_works_url: (german && index.byId.get(`de/${GUIDE}`)?.url) || guide.url,
     });
   }
   if (typeof args.id !== 'string' || !args.id.trim()) return toolError('fetch needs "id": an article id from search, or an article link on support.movetrics.com.');
@@ -451,7 +498,7 @@ export function contact(now) {
       'Device and software: phone, tablet or computer; app, Studio or Cloud; USB-C or Bluetooth; the versions',
       'What the user did, what they expected, and what they see, with a photo or screenshot and the exact message',
       'When it started and what changed before: a move, a drop, an update, a new cable',
-      'What they already tried',
+      'What they already tried, and what each check showed',
     ],
     leave_out: ['Names, birth dates, health information or video of the people measured: use codes', 'Passwords and sign-in codes'],
     sales: 'contact@movetrics.com',

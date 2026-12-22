@@ -162,11 +162,11 @@ test('stateless protocol version 2026-07-28', async () => {
 
 test('tools are described the way Claude and ChatGPT expect', async () => {
   const { tools } = (await rpc('tools/list')).result;
-  assert.deepEqual(tools.map((t) => t.name), ['search', 'fetch', 'list_articles', 'get_support_contact']);
+  assert.deepEqual(tools.map((t) => t.name), ['troubleshoot', 'search', 'fetch', 'list_articles', 'get_support_contact']);
   for (const t of tools) {
     assert.ok(t.title && t.outputSchema && t.annotations.readOnlyHint === true && t.annotations.destructiveHint === false);
   }
-  for (const [name, args] of [['search', { query: 'tare' }], ['fetch', { id: 'start/faq' }], ['list_articles', {}], ['get_support_contact', {}]]) {
+  for (const [name, args] of [['troubleshoot', { problem: 'one plate reads too low' }], ['search', { query: 'bluetooth does not connect' }], ['search', { query: 'tare' }], ['fetch', { id: 'start/faq' }], ['list_articles', {}], ['get_support_contact', {}]]) {
     const r = await call(name, args);
     assert.deepEqual(JSON.parse(r.content[0].text), r.structuredContent);
     assert.ok(r.content[0].text.length < 40000, `${name} answers with ${r.content[0].text.length} characters`);
@@ -174,6 +174,27 @@ test('tools are described the way Claude and ChatGPT expect', async () => {
     for (const key of schema.required) assert.ok(key in r.structuredContent, `${name}: ${key}`);
     for (const key of Object.keys(r.structuredContent)) assert.ok(key in schema.properties, `${name}: ${key} is not in its schema`);
   }
+});
+
+test('a fault comes with the engineer\'s method, the system page and the closest articles', async () => {
+  const get = async (args) => (await call('troubleshoot', args)).structuredContent;
+  const en = await get({ problem: 'one plate shows 6 kg with nobody on it' });
+  assert.equal(en.articles[0].id, 'troubleshooting/empty-plates-show-force');
+  assert.equal(en.how_it_works, articles.find((a) => a.id === 'troubleshooting/how-the-system-works').text);
+  assert.ok(!en.articles.some((a) => a.id.endsWith('how-the-system-works')), 'the page is not listed twice');
+  const de = await get({ problem: 'Eine Platte zeigt 6 kg an, obwohl niemand darauf steht' });
+  assert.equal(de.articles[0].id, 'de/troubleshooting/empty-plates-show-force');
+  assert.equal(de.how_it_works_url, `${SITE}/de/troubleshooting/how-the-system-works/`);
+  for (const args of [undefined, {}, { problem: 5 }, { problem: 'qqqqxyz' }]) {
+    const r = await get(args);
+    assert.deepEqual(r.articles, []);
+    assert.ok(r.method && r.how_it_works, 'the method is worth having without a match');
+  }
+  // What must never be suggested stays in the text the assistant gets.
+  for (const never of ['Opening a plate', '**Calibrate** in Studio', 'firmware', 'Uninstalling the app', 'plate cables while the FDT is on', 'registry', 'Any judgement about the person']) assert.ok(en.method.includes(never), never);
+  // Someone who searched for a fault is pointed on; someone with a how-to question is not.
+  assert.match((await call('search', { query: 'plates show 5 kg with nobody on them' })).structuredContent.note, /troubleshoot/);
+  assert.equal((await call('search', { query: 'battery life' })).structuredContent.note, undefined);
 });
 
 test('contact facts match the contact article', () => {

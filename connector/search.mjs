@@ -240,7 +240,7 @@ export function search(index, rawQuery, language, limit = 6) {
     const base = a.id.replace(/^de\//, '');
     if (base === 'index' || (base === 'start/ask-ai' && !aboutAi)) continue;
     let score = s * (0.4 + (0.6 * covered) / total[a.lang]); // articles that match every word come first
-    if (/(^|\/)faq$|start-here$|screen-tour$/.test(base)) score *= 0.75; // overview pages mention everything
+    if (/(^|\/)faq$|start-here$|screen-tour$|how-the-system-works$/.test(base)) score *= 0.75; // overview pages mention everything
     if (index.docs[d].name === q.join(' ')) score *= 1.4; // "FDT", "bluetooth": the article of that name
     if (a.lang !== lang) score *= 0.8;
     if (score > (best.get(base) || 0)) best.set(base, score);

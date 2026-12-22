@@ -36,7 +36,8 @@ const TEXT = {
       'Help for Movetrics force plates (F1-3D, F1-3D S), the FDT (Force Data Terminal), the Movetrics app, Movetrics Studio and Movetrics Cloud: set-up, measurements, results, troubleshooting, guarantee, orders and contact.',
     intended: INTENDED_USE,
     notes: [
-      'Answer from these articles and link the article you used. If they do not answer the question, say so and point to the contact page; do not guess numbers or features.',
+      'Take facts about Movetrics from these articles and link the article you used. Never guess numbers, menus or features; if the articles do not have a fact, say so and point to the contact page.',
+      `If something does not work and no article solves it, do not stop there: read ${SITE}/troubleshooting/how-the-system-works.md, work out the likely cause, and suggest safe checks that can be undone. Say that this goes beyond the documentation.`,
       'Answer in the language the user writes in. The articles exist in English and German.',
       'Do not interpret results medically, and do not diagnose or give treatment advice.',
       'For the guarantee and the terms, the linked legal texts on movetrics.com are binding.',
@@ -54,7 +55,8 @@ const TEXT = {
     intended:
       'Movetrics-Systeme messen Kräfte und Momente, berechnen Kennwerte und zeigen sie an, für Sport, Forschung, Lehre sowie fachlich angeleitetes Training und Rehabilitation. Sie sind keine Medizinprodukte. Sie diagnostizieren, behandeln, überwachen oder prognostizieren keine Krankheiten oder Zustände, und ihre Ergebnisse ersetzen nicht das fachliche Urteil.',
     notes: [
-      'Antworten Sie aus diesen Artikeln und verlinken Sie den verwendeten Artikel. Beantworten die Artikel die Frage nicht, sagen Sie das und verweisen Sie auf die Kontaktseite; raten Sie keine Zahlen oder Funktionen.',
+      'Entnehmen Sie Fakten zu Movetrics diesen Artikeln und verlinken Sie den verwendeten Artikel. Raten Sie nie Zahlen, Menüs oder Funktionen; fehlt eine Angabe in den Artikeln, sagen Sie das und verweisen Sie auf die Kontaktseite.',
+      `Funktioniert etwas nicht und kein Artikel löst es, hören Sie dort nicht auf: Lesen Sie ${SITE}/de/troubleshooting/how-the-system-works.md, überlegen Sie die wahrscheinliche Ursache und schlagen Sie sichere Prüfungen vor, die sich rückgängig machen lassen. Sagen Sie, dass das über die Dokumentation hinausgeht.`,
       'Antworten Sie in der Sprache der Nutzerin oder des Nutzers. Die Artikel gibt es auf Deutsch und Englisch.',
       'Ergebnisse nicht medizinisch interpretieren, keine Diagnose, keine Therapieempfehlung.',
       'Für Garantie und Bedingungen sind die verlinkten Rechtstexte auf movetrics.com verbindlich.',

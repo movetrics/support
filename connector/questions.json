@@ -177,6 +177,9 @@
     {"set": "d", "q": "syncronisation with camaras", "want": ["hardware/sync-and-analog-outputs", "results/combine-with-camera-c3d"]},
     {"set":"e","q":"My iPad does not find the FDT","want":["troubleshooting/bluetooth-does-not-connect"]},
     {"set":"e","q":"How do I reach a person?","want":["contact/index"]},
-    {"set":"e","q":"Ich möchte mit einem Menschen sprechen","want":["contact/index"]}
+    {"set":"e","q":"Ich möchte mit einem Menschen sprechen","want":["contact/index"]},
+    {"set": "e", "q": "I tried everything and nothing helps, how do I find the cause", "want": ["troubleshooting/how-the-system-works", "troubleshooting/start-here"]},
+    {"set": "e", "q": "Wie finde ich die Ursache, wenn kein Artikel hilft?", "want": ["troubleshooting/how-the-system-works", "troubleshooting/start-here"]},
+    {"set": "e", "q": "which USB-C port on the back of the FDT goes to the computer", "want": ["hardware/fdt", "troubleshooting/fdt-not-detected", "hardware/usb"]}
   ]
 }

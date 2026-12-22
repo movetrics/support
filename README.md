@@ -57,11 +57,14 @@ People connect it to Claude, ChatGPT or another assistant, which then answers fr
 
 | File | What it does |
 |---|---|
-| `functions/mcp.js` | The server: instructions for the assistant, the four tools (`search`, `fetch`, `list_articles`, `get_support_contact`), the protocol |
+| `functions/mcp.js` | The server: instructions for the assistant, the five tools (`troubleshoot`, `search`, `fetch`, `list_articles`, `get_support_contact`), the protocol |
+| `connector/engineer.mjs` | How the assistant works a fault: think in causes, what is safe to suggest, what never. The `troubleshoot` tool returns it with the article `troubleshooting/how-the-system-works` |
 | `connector/search.mjs` | The search; the build writes its index to `/ai/search.json` |
 | `connector/keywords.json` | For each article, words customers use that the article does not ("warranty", "crash", "Handy"). **A new article needs a line here** |
 | `connector/questions.json` | Customer questions and the articles that answer them; `npm test` asks them all |
 | `connector/facts.mjs` | Phone, email, opening hours; the tests compare them with the contact article |
+
+The assistant never guesses facts about Movetrics, but it does reason about causes. What it knows about the system for that is the article `troubleshooting/how-the-system-works`: when we learn a new non-obvious cause or a better test, add it there (EN and DE).
 
 When a customer's question finds the wrong article: add it to `questions.json`, add their words to `keywords.json`, then build and test. Every question in the FAQ and every row of "Find your problem" already counts for the article it links to.
 
