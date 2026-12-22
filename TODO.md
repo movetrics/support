@@ -90,12 +90,8 @@ Each one is a place where the site could not be made clearer without a fact we d
 
 ## Open questions from the troubleshooting page for people and AI, 22 Dec 2026
 
-For **Saad**. The page troubleshooting/how-the-system-works (EN + DE) and connector/engineer.mjs rest on these. The page states them as we know them from the firmware and the bench; correct it if the shipped firmware behaves differently.
+Answered by Marius 22 Dec 2026: a plate keeps its number wherever it sits in the chain; its line stays at the last value when its cable comes loose; with the FDT off, users may run one plate alone and swap cables or plate order; a loose cable end in the last plate can cause noise but should not on customer systems (the page lists it last, as rare). Still open:
 
-- **Plate number.** Does a plate keep its number wherever it sits in the cable chain? (The site says yes.)
-- **Frozen line.** If a plate's cable comes loose while measuring, does its line stay at the last value on screen? (The site says yes.)
-- **Loose cable end.** Does a cable that is plugged into the last plate, with its other end free, still cause noise with current firmware? (Seen on the bench in October; the site says unplug it.)
-- **Self-made tests.** With the FDT switched off, may a user connect one plate alone, and swap the plate cables or the plates' order? Is anything else needed at the end of the chain? (The site says they may.)
 - **When to send a plate in.** By how much may one weight read differently on two plates, or in the middle and at the edge of one plate, before a user should contact us? (The site gives no number.)
 
 ## B. Work for us
