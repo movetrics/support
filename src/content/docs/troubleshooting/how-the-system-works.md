@@ -98,11 +98,11 @@ If it happens only at certain times, on certain days or with certain people, ask
 
 **The lines tremble, drift or freeze**
 
-- A cable is plugged into the last plate and its other end hangs loose. Unplug it, with the FDT off.
 - Someone walks past on a wooden floor, or a fan, treadmill, washing machine or road traffic shakes it.
 - Sun, a heater, underfloor heating or an open window changes the temperature of one plate.
 - A plate stops at the value it had when its cable came loose, and stays there after the person has stepped off.
 - A plate is missing because the recording started within seconds of switching on. Wait ten seconds and start again.
+- Rarely: a spare cable is plugged into the last plate and its other end hangs loose. Unplug it, with the FDT off.
 
 **Left and right, or forward and back, look wrong**
 

@@ -98,11 +98,11 @@ Tritt es nur zu bestimmten Zeiten, an bestimmten Tagen oder bei bestimmten Perso
 
 **Die Linien zittern, driften oder frieren ein**
 
-- In der letzten Platte steckt ein Kabel, dessen anderes Ende lose liegt. Ziehen Sie es ab, bei ausgeschaltetem FDT.
 - Jemand geht auf einem Holzboden vorbei, oder ein Ventilator, ein Laufband, eine Waschmaschine oder der Straßenverkehr lässt ihn schwingen.
 - Sonne, eine Heizung, eine Fußbodenheizung oder ein offenes Fenster ändert die Temperatur einer Platte.
 - Eine Platte bleibt bei dem Wert stehen, den sie hatte, als sich ihr Kabel löste, auch nachdem die Person heruntergestiegen ist.
 - Eine Platte fehlt, weil die Aufnahme wenige Sekunden nach dem Einschalten begonnen hat. Warten Sie zehn Sekunden und starten Sie erneut.
+- Selten: In der letzten Platte steckt ein übriges Kabel, dessen anderes Ende lose liegt. Ziehen Sie es ab, bei ausgeschaltetem FDT.
 
 **Links und rechts oder vorne und hinten sehen falsch aus**
 
