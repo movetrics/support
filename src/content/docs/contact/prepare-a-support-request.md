@@ -14,7 +14,7 @@ A good support request lets us reproduce the problem without asking back.
 - **What you did**, step by step, and **what you expected**.
 - **What happened instead**, with a photo or screenshot of the screen and the exact wording of any message.
 - **When it started** and what changed before: a move, a drop, an update, a new computer, a new cable.
-- **What you have already tried.**
+- **What you have already tried**, and what each check showed.
 - For a measurement problem: a short **recording of the empty plates** (10 seconds) and of **a person standing still** (10 seconds), exported as CSV. [Export your data](/results/export-your-data/)
 
 ## Do not send

@@ -33,4 +33,6 @@ Hilft keiner davon, suchen Sie in dieser Tabelle, was Sie sehen.
 | Cloud meldet „Movetrics measures this better now.“ | [Ältere Ergebnisse aktualisieren](/de/apps/cloud-check-a-jump/#ältere-ergebnisse-aktualisieren) |
 | Probleme bei Anmeldung, Upload oder im Browser mit Movetrics Cloud | [Probleme mit Movetrics Cloud](/de/troubleshooting/cloud-problems/) |
 
+Ihr Problem steht nicht in der Tabelle, oder die Schritte haben nicht geholfen? [So funktioniert das System: Ursachen finden](/de/troubleshooting/how-the-system-works/) führt Sie Schritt für Schritt zur Ursache.
+
 Kommen Sie nicht weiter? [Wenden Sie sich an den Support](/de/contact/) und nennen Sie die Seriennummer einer Platte oder Ihre Bestellnummer, was Sie getan haben und was Sie sehen. Ein Foto des Bildschirms sagt mehr als eine Beschreibung.

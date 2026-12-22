@@ -88,6 +88,16 @@ Each one is a place where the site could not be made clearer without a fact we d
 1. **Hot, wet or swollen FDT.** No article says what to do when the FDT gets hot, smells, was splashed or its battery swells. The connector tells people to stop using it, unplug it and contact support. Confirm, then add it to start/safety. *(start/safety, hardware/battery-and-charging)*
 2. **Pacemaker, pregnancy.** People will ask whether someone with a pacemaker or a pregnant person may stand on the plates. The site says nothing, so the connector points to support. *(start/safety)*
 
+## Open questions from the troubleshooting page for people and AI, 22 Dec 2026
+
+For **Saad**. The page troubleshooting/how-the-system-works (EN + DE) and connector/engineer.mjs rest on these. The page states them as we know them from the firmware and the bench; correct it if the shipped firmware behaves differently.
+
+- **Plate number.** Does a plate keep its number wherever it sits in the cable chain? (The site says yes.)
+- **Frozen line.** If a plate's cable comes loose while measuring, does its line stay at the last value on screen? (The site says yes.)
+- **Loose cable end.** Does a cable that is plugged into the last plate, with its other end free, still cause noise with current firmware? (Seen on the bench in October; the site says unplug it.)
+- **Self-made tests.** With the FDT switched off, may a user connect one plate alone, and swap the plate cables or the plates' order? Is anything else needed at the end of the chain? (The site says they may.)
+- **When to send a plate in.** By how much may one weight read differently on two plates, or in the middle and at the edge of one plate, before a user should contact us? (The site gives no number.)
+
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label), cables, the box contents.

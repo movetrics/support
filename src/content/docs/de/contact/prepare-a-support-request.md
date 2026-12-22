@@ -14,7 +14,7 @@ Eine gute Support-Anfrage lässt uns das Problem nachvollziehen, ohne zurückfra
 - **Was Sie getan haben**, Schritt für Schritt, und **was Sie erwartet haben**.
 - **Was stattdessen passiert ist**, mit einem Foto oder Screenshot des Bildschirms und dem genauen Wortlaut jeder Meldung.
 - **Seit wann** es auftritt und was sich vorher geändert hat: ein Umzug, ein Sturz, ein Update, ein neuer Computer, ein neues Kabel.
-- **Was Sie bereits versucht** haben.
+- **Was Sie bereits versucht** haben und was jede Prüfung ergeben hat.
 - Bei einem Messproblem: eine kurze **Aufnahme der leeren Platten** (10 Sekunden) und **einer Person, die still steht** (10 Sekunden), als CSV exportiert. [Daten exportieren](/de/results/export-your-data/)
 
 ## Senden Sie nicht
