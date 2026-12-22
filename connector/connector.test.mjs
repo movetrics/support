@@ -62,6 +62,15 @@ test('answers come in the language of the question', async () => {
   assert.equal(await lang({ query: 'quanto dura la batteria', language: 'it' }), 'en');
 });
 
+test('search results already carry the first steps and the contact details', async () => {
+  const top = async (query) => (await call('search', { query })).structuredContent.results[0].text;
+  for (const q of ['How do I reach a person?', 'phone number', 'Wie erreiche ich einen Menschen?']) {
+    const text = await top(q);
+    assert.ok(text.includes(CONTACT.email) && text.includes(CONTACT.phone), q);
+  }
+  assert.match(await top('My iPad does not find the FDT'), /1\. /);
+});
+
 test('search links open on the matching heading', async () => {
   for (const query of ['pair a second tablet', 'which version do I have', 'Transport der Platten']) {
     for (const r of (await call('search', { query })).structuredContent.results) {
