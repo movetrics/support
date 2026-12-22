@@ -1,0 +1,91 @@
+---
+// How-to article: "Which AI assistant do you use?" shows one assistant's steps at a time.
+// Without JavaScript the names are plain jump links and every assistant's steps are on the page. With it they become
+// tabs, and any link to a heading inside (from the home page, "On this page" or the text) opens the right one.
+// A hidden assistant is still found by the browser's own page search where hidden="until-found" is supported.
+// The hashes are the slugs of the headings in ask-ai.mdx, in the same order as its <Assistant> blocks.
+const de = Astro.locals.starlightRoute?.locale === 'de';
+const label = de ? 'Welchen KI-Assistenten nutzen Sie?' : 'Which AI assistant do you use?';
+const items = [
+  ['Claude', de ? 'claude-ein-klick' : 'claude-one-click'],
+  ['ChatGPT', 'chatgpt'],
+  ['Perplexity', 'perplexity'],
+  ['Mistral', 'mistral-le-chat-vibe'],
+  ['Gemini', 'gemini'],
+  [de ? 'Andere KI' : 'Another AI', de ? 'ohne-verbindung-diese-frage-kopieren' : 'no-connection-copy-this-question'],
+];
+---
+<div class="mt-pick">
+  <div class="mt-pick-head not-content">
+    <p id="mt-pick-label">{label}</p>
+    <nav class="mt-pick-tabs" aria-labelledby="mt-pick-label">
+      {items.map(([name, hash]) => <a href={`#${hash}`}>{name}</a>)}
+    </nav>
+  </div>
+  <slot />
+</div>
+{/* Inline, straight after the block, so the page never shows all assistants first and then jumps. */}
+<script is:inline>
+  (() => {
+    const root = document.currentScript.previousElementSibling;
+    const list = root.querySelector('.mt-pick-tabs');
+    const tabs = [...list.children];
+    const panels = [...root.querySelectorAll('.mt-pick-panel')];
+    const indexOf = (hash) => {
+      const target = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
+      return target ? panels.findIndex((panel) => panel.contains(target)) : -1;
+    };
+    const show = (index) => {
+      tabs.forEach((tab, i) => {
+        tab.setAttribute('aria-selected', String(i === index));
+        tab.tabIndex = i === index ? 0 : -1;
+        if (i === index) panels[i].removeAttribute('hidden');
+        else panels[i].setAttribute('hidden', 'until-found');
+      });
+    };
+    const pick = (index) => {
+      show(index);
+      history.replaceState(history.state, '', tabs[index].hash);
+    };
+
+    list.setAttribute('role', 'tablist');
+    tabs.forEach((tab, i) => {
+      tab.id = `mt-pick-tab-${i}`;
+      tab.setAttribute('role', 'tab');
+      panels[i].id = `mt-pick-panel-${i}`;
+      tab.setAttribute('aria-controls', panels[i].id);
+      panels[i].setAttribute('role', 'tabpanel');
+      panels[i].setAttribute('aria-labelledby', tab.id);
+      panels[i].addEventListener('beforematch', () => show(i));
+      tab.addEventListener('click', (event) => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+        event.preventDefault();
+        pick(i);
+      });
+      tab.addEventListener('keydown', (event) => {
+        const last = tabs.length - 1;
+        const next = { ArrowRight: i === last ? 0 : i + 1, ArrowLeft: i ? i - 1 : last, Home: 0, End: last, ' ': i }[event.key];
+        if (next === undefined || event.ctrlKey || event.metaKey || event.altKey) return;
+        event.preventDefault();
+        pick(next);
+        tabs[next].focus();
+      });
+    });
+    root.classList.add('is-tabs');
+    show(Math.max(0, indexOf(location.hash)));
+
+    // Open the right assistant before the browser jumps to a heading inside it.
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('a[href^="#"]');
+      if (!link || tabs.includes(link)) return;
+      const index = indexOf(link.hash);
+      if (index >= 0) show(index);
+    });
+    addEventListener('hashchange', () => {
+      const index = indexOf(location.hash);
+      if (index < 0) return;
+      show(index);
+      document.getElementById(decodeURIComponent(location.hash.slice(1))).scrollIntoView();
+    });
+  })();
+</script>

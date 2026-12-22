@@ -105,7 +105,10 @@ function toMarkdown(body) {
   s = s.replace(/^import .*$/gm, '');
   s = s.replace(/<LinkCard[^>]*title="([^"]+)"[^>]*href="([^"]+)"[^>]*\/>/g, '- [$1]($2)');
   s = s.replace(/<Card[^>]*title="([^"]+)"[^>]*>/g, '### $1\n');
-  s = s.replace(/<\/?(CardGrid|Card|AskButton)[^>]*\/?>/g, '');
+  s = s.replace(/<\/?(CardGrid|Card|AskButton|AskAI)[^>]*\/?>/g, '');
+  // The how-to for AI assistants: every assistant's steps stay, the address to copy becomes code.
+  s = s.replace(/<CopyText \/>/g, `\`${SITE}/mcp\``);
+  s = s.replace(/^<\/?(Assistants|Assistant|CopyText)>$/gm, '');
   // HTML link lists (home page) become Markdown lists, and the indentation left inside cards goes,
   // because four leading spaces would turn the text into a code block.
   s = s.replace(/<li><a href="([^"]+)">([^<]+)<\/a><\/li>/g, '- [$2]($1)');
@@ -120,10 +123,12 @@ function toMarkdown(body) {
   const note = (alt, src) => (alt ? `(Image: ${alt} ${src.startsWith('/') ? SITE + src : src})` : '');
   s = s.replace(/\[!\[([^\]]*)\]\(([^)]+)\)\]\([^)]+\)/g, (_, alt, src) => note(alt, src));
   s = s.replace(/!\[([^\]]*)\]\(([^)]+)\)/g, (_, alt, src) => note(alt, src));
-  // Screenshot rows (.mt-shots): keep the picture note and the caption, drop the wrappers.
+  // Screenshot rows (.mt-shots): keep the picture note and the caption, drop the wrappers (and the one of .mt-questions).
   s = s.replace(/<figure><a href="[^"]*">(<img\b[^>]*>)<\/a><figcaption>(.*?)<\/figcaption><\/figure>/g, '- $2 $1');
-  s = s.replace(/^<div class="mt-shots[^"]*">\n|^<\/div>$/gm, '');
+  s = s.replace(/^<div class="mt-(?:shots|questions)[^"]*">\n|^<\/div>$/gm, '');
   s = s.replace(/<img\b[^>]*>/g, (tag) => note(tag.match(/\balt="([^"]*)"/)?.[1], tag.match(/\bsrc="([^"]*)"/)?.[1] ?? ''));
+  // The "Add to Claude" button of the how-to article becomes a plain link.
+  s = s.replace(/<p class="mt-add"><a href="([^"]+)"[^>]*>([^<]+)<\/a><\/p>/g, '[$2]($1)');
   // Site-relative links become absolute.
   s = s.replace(/\]\(\/(?!\/)/g, `](${SITE}/`);
   s = s.replace(/href="\/(?!\/)/g, `href="${SITE}/`);

@@ -35,6 +35,8 @@ A subfolder becomes a group in the sidebar, named after the folder; give it a pr
 
 Every build also writes copies for AI assistants (`llms.txt`, one `.md` per article, the MCP index), made by `scripts/ai-export.mjs` from the same files, so write for both readers: full sentences, the product named where it matters, and descriptive link texts and image alt texts.
 
+The how-to for AI assistants (`start/ask-ai.mdx`) shows one assistant at a time: its headings are listed in `src/components/Assistants.astro`, and the home page links to them from `src/components/AskAI.astro`. Rename a heading there and change both, in both languages.
+
 When you rename a heading, its `#anchor` changes; `npm run check` finds links that still point to the old one.
 
 Images go in `public/img/` and are linked as `/img/name.webp`. Renaming or moving an article: add a line to `public/_redirects` so old links keep working.
