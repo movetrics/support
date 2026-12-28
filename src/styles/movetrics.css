@@ -177,9 +177,10 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 .mt-ai p, .mt-ai ul, .mt-ai figure { margin: 0; padding: 0; }
 .mt-ai h2 { margin: 0; font-family: var(--mt-display); font-weight: 600; font-size: 2rem; line-height: 2.5rem; letter-spacing: -0.02em; color: inherit; }
 .mt-ai .mt-ai-text { margin-top: 0.5rem; font-size: 1.0625rem; line-height: 1.6rem; }
-.mt-ai-claude { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; margin-top: 1.5rem; }
-.mt-ai-claude span, .mt-ai .mt-ai-note { font-size: var(--sl-text-sm); color: var(--ai-muted); }
-.mt-ai .mt-ai-add { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 1.5rem; border-radius: 6px;
+.mt-ai-main { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; }
+.mt-ai-main span { display: block; margin-top: 0.5rem; }
+.mt-ai-main span, .mt-ai .mt-ai-note { font-size: var(--sl-text-sm); color: var(--ai-muted); }
+.mt-ai .mt-ai-add { display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 0.75rem; text-align: center; border-radius: 6px;
   background: #D8F757; color: #1A2A4C; font-size: 1.0625rem; font-weight: 600; text-decoration: none; }
 .mt-ai .mt-ai-add:hover { background: #E6FF82; }
 .mt-ai .mt-ai-label { margin-top: 1.5rem; font-weight: 500; }
@@ -188,7 +189,7 @@ header.header { border-bottom: 1px solid var(--mt-border); }
   border: 1px solid var(--ai-line); border-radius: 6px; color: var(--ai-text); font-weight: 500; text-decoration: none; }
 .mt-ai-others a:hover { background: var(--ai-hover); border-color: var(--ai-text); }
 .mt-ai .mt-ai-note { margin-top: 1.5rem; }
-.mt-ai-note a { color: var(--ai-text); text-underline-offset: 3px; }
+.mt-ai-note a { color: var(--ai-text); white-space: nowrap; text-underline-offset: 3px; }
 
 .mt-ai-example { padding: 1.25rem !important; border-radius: 6px; background: var(--mt-surface); color: var(--mt-text); }
 :root[data-theme='dark'] .mt-ai-example { background: var(--mt-bg); }
@@ -204,9 +205,9 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 @media (max-width: 40rem) {
   .mt-ai { padding: 1.5rem 1rem 1rem; }
   .mt-ai h2 { font-size: 1.75rem; line-height: 2.25rem; }
-  .mt-ai .mt-ai-add { width: 100%; }
+  .mt-ai-main { grid-template-columns: 1fr; }
   .mt-ai .mt-ai-others { display: grid; grid-template-columns: 1fr 1fr; }
-  .mt-ai-others li:last-child { grid-column: 1 / -1; }
+  .mt-ai-others li:first-child { grid-column: 1 / -1; }
 }
 
 /* How-to for AI assistants: pick your assistant, see only its steps (src/components/Assistants.astro). */
@@ -226,6 +227,7 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 .mt-pick-panel[hidden]::before, .mt-pick-panel[hidden]::after { display: none; }
 .mt-pick-panel > :nth-child(1) { margin-top: 0 !important; }
 .mt-pick h2 { scroll-margin-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height, 0px) + 10.5rem); }
+.mt-pick h3 { scroll-margin-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height, 0px) + 1.5rem); }
 .mt-pick:not(.is-tabs) .mt-pick-panel + .mt-pick-panel { border-top: 1px solid var(--mt-border); }
 
 /* The steps: the number is what a reader looks for when coming back from the other window. */

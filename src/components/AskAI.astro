@@ -1,18 +1,25 @@
 ---
 // Home page: connect your own AI assistant to this site. Left: pick your assistant. Right: what you get, as one example
 // whose answer comes from the linked article (hardware/battery-and-charging): change both together.
+// "Ask ChatGPT" opens the visitor's ChatGPT with our request already in the message box; they add their question. ChatGPT has
+// no link that adds a connector (28 Dec 2026: only plugins in OpenAI's own directory have one). The request names the HTML
+// site, not llms.txt: ChatGPT opens only addresses it was given or found as links on a web page, so it could read the list in
+// llms.txt but none of the articles in it. The same request stands in ask-ai.mdx, twice; scripts/check-content.mjs compares them.
 // "Add to Claude" is Claude's install link, which opens its "Add custom connector" dialog with name and address filled in
 // (claude.com/docs/connectors/building/directory-vs-custom). The other links open the how-to with that assistant selected.
 const locale = Astro.locals.starlightRoute?.locale;
 const address = 'https://support.movetrics.com/mcp';
 const install = `https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=${encodeURIComponent(address)}`;
+const chatgpt = (request: string) => `https://chatgpt.com/?q=${encodeURIComponent(`${request} `)}`;
 const t = locale === 'de'
   ? {
       title: 'Fragen Sie Ihre eigene KI',
-      text: 'Verbinden Sie Ihren KI-Assistenten einmal mit dieser Seite. Fragen Sie dann in Ihren Worten und erhalten Sie die Antwort für Ihre Situation, mit Link zum Artikel.',
+      text: 'Fragen Sie in Ihren Worten und erhalten Sie die Antwort für Ihre Situation aus unseren Artikeln, mit Link zum Nachlesen.',
+      ask: 'ChatGPT fragen', askThen: 'Frage ans Ende schreiben, senden.',
+      request: 'Beantworte meine Frage zu Movetrics aus den Hilfeartikeln auf https://support.movetrics.com/de/ (dort stehen alle Artikel im Menü). Öffne die passenden Artikel, antworte nur daraus und verlinke sie. Wenn du sie nicht öffnen kannst, sag es mir. Meine Frage:',
       claude: 'Zu Claude hinzufügen', then: 'In Claude: Continue, dann Add.',
-      others: 'Sie nutzen einen anderen Assistenten?', other: 'Andere KI', otherHash: 'ohne-verbindung-diese-frage-kopieren',
-      note: 'Die Verbindung braucht keine Anmeldung und liest nur unsere öffentlichen Artikel.',
+      others: 'Weitere Möglichkeiten', add: 'Zu ChatGPT hinzufügen', addHash: 'dauerhaft-zu-chatgpt-hinzufügen', other: 'Andere KI', otherHash: 'ohne-verbindung-diese-frage-kopieren',
+      note: 'Ihr Assistent liest nur unsere öffentlichen Artikel, nicht Ihre Messungen.',
       how: 'So funktioniert es', href: '/de/start/ask-ai/',
       example: 'Beispiel', you: 'Sie fragen:', ai: 'Ihre KI antwortet:',
       question: 'Ich teste morgen zwei Stunden in einer Halle ohne Steckdose. Reicht der Akku?',
@@ -22,10 +29,12 @@ const t = locale === 'de'
   : locale === 'es'
   ? {
       title: 'Pregunta a tu propia IA',
-      text: 'Conecta tu asistente de IA a esta web una sola vez. Después pregunta con tus palabras y recibe la respuesta para tu caso, con un enlace al artículo.',
+      text: 'Pregunta con tus palabras y recibe la respuesta para tu caso a partir de nuestros artículos, con un enlace para leer más.',
+      ask: 'Preguntar a ChatGPT', askThen: 'Escribe tu pregunta al final y envía.',
+      request: 'Responde a mi pregunta sobre Movetrics con los artículos de ayuda de https://support.movetrics.com/es/ (el menú los muestra todos). Abre los artículos que correspondan, responde solo con lo que dicen y enlázalos. Si no puedes abrirlos, dímelo. Mi pregunta:',
       claude: 'Añadir a Claude', then: 'En Claude: Continue y luego Add.',
-      others: '¿Usas otro asistente?', other: 'Otra IA', otherHash: 'sin-conexión-copia-esta-pregunta',
-      note: 'No hace falta iniciar sesión, y la conexión solo lee nuestros artículos públicos.',
+      others: 'Más opciones', add: 'Añadir a ChatGPT', addHash: 'añadirlo-a-chatgpt-de-forma-permanente', other: 'Otra IA', otherHash: 'sin-conexión-copia-esta-pregunta',
+      note: 'Tu asistente solo lee nuestros artículos públicos, no tus mediciones.',
       how: 'Cómo funciona', href: '/es/start/ask-ai/',
       example: 'Ejemplo', you: 'Tú preguntas:', ai: 'Tu IA responde:',
       question: 'Mañana mido durante dos horas en un pabellón sin enchufes. ¿Aguantará la batería?',
@@ -34,10 +43,12 @@ const t = locale === 'de'
     }
   : {
       title: 'Ask your own AI',
-      text: 'Connect your AI assistant to this site once. Then ask in your own words and get the answer for your situation, with a link to the article.',
+      text: 'Ask in your own words and get the answer for your situation from our articles, with a link to read more.',
+      ask: 'Ask ChatGPT', askThen: 'Type your question at the end and send.',
+      request: 'Answer my question about Movetrics from the help articles on https://support.movetrics.com/ (its menu lists every article). Open the articles that fit, answer only from them and link them. If you cannot open them, tell me. My question:',
       claude: 'Add to Claude', then: 'In Claude: Continue, then Add.',
-      others: 'Do you use another assistant?', other: 'Another AI', otherHash: 'no-connection-copy-this-question',
-      note: 'The connection needs no sign-in and reads only our public articles.',
+      others: 'More options', add: 'Add to ChatGPT', addHash: 'add-it-to-chatgpt-permanently', other: 'Another AI', otherHash: 'no-connection-copy-this-question',
+      note: 'Your assistant reads only our public articles, not your measurements.',
       how: 'How it works', href: '/start/ask-ai/',
       example: 'Example', you: 'You ask:', ai: 'Your AI answers:',
       question: 'I test for two hours tomorrow in a hall without a socket. Will the battery last?',
@@ -45,7 +56,7 @@ const t = locale === 'de'
       article: 'Battery and charging', articleHref: '/hardware/battery-and-charging/',
     };
 const others = [
-  ['ChatGPT', 'chatgpt'],
+  [t.add, t.addHash],
   ['Perplexity', 'perplexity'],
   ['Mistral', 'mistral-le-chat-vibe'],
   ['Gemini', 'gemini'],
@@ -56,9 +67,15 @@ const others = [
   <div class="mt-ai-connect">
     <h2 id="mt-ai-title">{t.title}</h2>
     <p class="mt-ai-text">{t.text}</p>
-    <div class="mt-ai-claude">
-      <a class="mt-ai-add" href={install} target="_blank" rel="noopener">{t.claude}</a>
-      <span>{t.then}</span>
+    <div class="mt-ai-main">
+      <div>
+        <a class="mt-ai-add" href={chatgpt(t.request)} target="_blank" rel="noopener">{t.ask}</a>
+        <span>{t.askThen}</span>
+      </div>
+      <div>
+        <a class="mt-ai-add" href={install} target="_blank" rel="noopener">{t.claude}</a>
+        <span>{t.then}</span>
+      </div>
     </div>
     <p class="mt-ai-label" id="mt-ai-others">{t.others}</p>
     <ul class="mt-ai-others" aria-labelledby="mt-ai-others">

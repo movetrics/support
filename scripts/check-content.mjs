@@ -1,6 +1,7 @@
 // Checks the built site (run `npm run build` first): every internal link and image points to a page or file that exists,
 // either directly or through public/_redirects, and every #anchor on a page exists on that page.
-// Run with `npm run check`. Exits 1 on any broken link or anchor.
+// It also checks that the ChatGPT buttons and the text to copy carry the same request, in every language.
+// Run with `npm run check`. Exits 1 on any broken link, anchor or request that differs.
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 
@@ -45,4 +46,13 @@ for (const f of files) {
   }
 }
 console.log(`${files.length} pages checked, ${broken} broken links or anchors`);
+
+// The ready-made request stands in three places per language: the home page, the how-to's button and its text to copy.
+for (const lang of ['', 'de/', 'es/']) {
+  const requestIn = (html) => new URL(html.match(/href="(https:\/\/chatgpt\.com\/\?q=[^"]+)"/)?.[1] ?? 'x:').searchParams.get('q')?.trim();
+  const home = requestIn(readFileSync(join(dist, lang, 'index.html'), 'utf8'));
+  const button = requestIn(readFileSync(join(dist, lang, 'start/ask-ai/index.html'), 'utf8'));
+  const copy = readFileSync(`src/content/docs/${lang}start/ask-ai.mdx`, 'utf8').match(/```text wrap\n(.*)\n```/)?.[1];
+  if (!copy || home !== copy || button !== copy) { console.log(`REQUEST DIFFERS /${lang}start/ask-ai/`); broken++; }
+}
 process.exit(broken ? 1 : 0);

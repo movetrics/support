@@ -11,8 +11,8 @@ const text = {
 };
 const t = text[Astro.locals.starlightRoute?.locale as keyof typeof text] ?? text.en;
 const items = [
-  ['Claude', t.claude],
   ['ChatGPT', 'chatgpt'],
+  ['Claude', t.claude],
   ['Perplexity', 'perplexity'],
   ['Mistral', 'mistral-le-chat-vibe'],
   ['Gemini', 'gemini'],

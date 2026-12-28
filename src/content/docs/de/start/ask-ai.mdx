@@ -1,6 +1,6 @@
 ---
 title: "Ihre eigene KI zu Movetrics fragen"
-description: "Verbinden Sie Claude, ChatGPT oder einen anderen KI-Assistenten mit dieser Support-Seite. Fragen Sie in Ihren Worten und erhalten Sie die Antwort für Ihre Situation, mit Link zum Artikel."
+description: "Nutzen Sie ChatGPT, Claude oder einen anderen KI-Assistenten mit dieser Support-Seite. Fragen Sie in Ihren Worten und erhalten Sie die Antwort für Ihre Situation, mit Link zum Artikel."
 sidebar:
   order: 10
 ---
@@ -9,9 +9,37 @@ import Assistants from '../../../../components/Assistants.astro';
 import Assistant from '../../../../components/Assistant.astro';
 import CopyText from '../../../../components/CopyText.astro';
 
-Verbinden Sie Ihren KI-Assistenten einmal mit dieser Support-Seite. Fragen Sie dann in Ihren eigenen Worten und in jeder Sprache: Er antwortet aus unseren Artikeln, passend zu Ihrer Situation, und verlinkt den verwendeten Artikel.
+Fragen Sie ChatGPT, Claude oder einen anderen KI-Assistenten in Ihren eigenen Worten und in jeder Sprache. Er antwortet aus unseren Artikeln, passend zu Ihrer Situation, und verlinkt den verwendeten Artikel.
 
 <Assistants>
+
+<Assistant>
+
+## ChatGPT
+
+<p class="mt-add"><a href="https://chatgpt.com/?q=Beantworte%20meine%20Frage%20zu%20Movetrics%20aus%20den%20Hilfeartikeln%20auf%20https%3A%2F%2Fsupport.movetrics.com%2Fde%2F%20%28dort%20stehen%20alle%20Artikel%20im%20Men%C3%BC%29.%20%C3%96ffne%20die%20passenden%20Artikel%2C%20antworte%20nur%20daraus%20und%20verlinke%20sie.%20Wenn%20du%20sie%20nicht%20%C3%B6ffnen%20kannst%2C%20sag%20es%20mir.%20Meine%20Frage%3A%20" target="_blank" rel="noopener">ChatGPT fragen</a></p>
+
+Sie müssen nichts einrichten. Ihr ChatGPT öffnet sich, und die Bitte, unsere Artikel zu nutzen, steht schon im Textfeld.
+
+1. Wählen Sie **ChatGPT fragen** und melden Sie sich an, falls ChatGPT danach fragt.
+2. Schreiben Sie Ihre Frage ans Ende des Textes und senden Sie ihn ab.
+3. Stellen Sie weitere Fragen im selben Chat. Für einen neuen Chat nutzen Sie wieder diesen Button.
+
+**Das Textfeld ist leer?** Nutzen Sie die [fertige Frage](#ohne-verbindung-diese-frage-kopieren).
+
+### Dauerhaft zu ChatGPT hinzufügen
+
+Danach können Sie in jedem Chat ohne diesen Button fragen. Das geht in ChatGPT im Browser. Nicht jeder Tarif zeigt **Add custom MCP server**. Im Business-Tarif fügt ein Admin oder Owner die Verbindung hinzu.
+
+1. Öffnen Sie [ChatGPT Plugins](https://chatgpt.com/plugins).
+2. Wählen Sie **Add** und dann **Add custom MCP server**.
+3. Nennen Sie ihn „Movetrics Support“ und fügen Sie diese Adresse unter **Connection** ein: <CopyText />
+4. Wählen Sie unter **Authentication** die Option **No authentication**.
+5. Lesen Sie den Hinweis und setzen Sie den Haken bei **I understand and want to continue**.
+6. Wählen Sie **Create as a plugin** und installieren Sie das Plugin.
+7. Tippen Sie in einem Chat **@** und wählen Sie **Movetrics Support**.
+
+</Assistant>
 
 <Assistant>
 
@@ -30,23 +58,6 @@ Das machen Sie einmal, im Browser oder in der Claude-App für den Computer. Dana
 **Team- oder Enterprise-Tarif:** Zuerst [fügt ein Owner Ihrer Organisation den Connector für alle hinzu](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=https%3A%2F%2Fsupport.movetrics.com%2Fmcp). Danach wählen Sie unter **Customize > Connectors** die Option **Connect**.
 
 **Nichts ausgefüllt?** Öffnen Sie **Customize > Connectors**, wählen Sie **Add**, dann **Add custom connector**, und fügen Sie diese Adresse ein: <CopyText />
-
-</Assistant>
-
-<Assistant>
-
-## ChatGPT
-
-OpenAI bietet eigene Verbindungen in den Tarifen Business, Enterprise und Edu an, in ChatGPT im Browser. Im Business-Tarif fügt ein Admin oder Owner sie hinzu.
-
-Ihr Tarif zeigt **Add custom MCP server** nicht? Nutzen Sie die [fertige Frage](#ohne-verbindung-diese-frage-kopieren).
-
-1. Öffnen Sie [ChatGPT Plugins](https://chatgpt.com/plugins).
-2. Wählen Sie **+** und dann **Add custom MCP server**.
-3. Nennen Sie ihn „Movetrics Support“ und fügen Sie diese Adresse als **Server URL** ein: <CopyText />
-4. Wählen Sie **No authentication**, lesen Sie den Hinweis und wählen Sie **I understand and want to continue**.
-5. Wählen Sie **Create as a plugin** und installieren Sie das Plugin.
-6. Tippen Sie in einem Chat **@** und wählen Sie **Movetrics Support**.
 
 </Assistant>
 
@@ -99,7 +110,7 @@ Das funktioniert mit jedem Assistenten, der Webseiten öffnen kann, in jedem Tar
 <CopyText>
 
 ```text wrap
-Beantworte meine Frage zu Movetrics aus den Hilfeartikeln, die unter https://support.movetrics.com/de/llms.txt aufgelistet sind. Öffne die passenden Artikel, antworte nur daraus und verlinke sie. Wenn du den Link nicht öffnen kannst, sag es mir. Meine Frage:
+Beantworte meine Frage zu Movetrics aus den Hilfeartikeln auf https://support.movetrics.com/de/ (dort stehen alle Artikel im Menü). Öffne die passenden Artikel, antworte nur daraus und verlinke sie. Wenn du sie nicht öffnen kannst, sag es mir. Meine Frage:
 ```
 
 </CopyText>
