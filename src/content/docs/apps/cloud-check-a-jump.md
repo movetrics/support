@@ -28,7 +28,7 @@ A check that does not pass changes no number. It tells you where to look. The mo
 You can do this on a countermovement jump that starts with the person standing still, if you can edit the recording.
 
 1. On the **Graphs** tab, under **Phases of the jump**, choose **Move the phases**.
-2. Drag the start, the take-off or the landing on the curve. For fine steps, select one and use the arrow keys: one press moves it 1 ms, with Shift 10 ms.
+2. Enter the start, the take-off or the landing in seconds, as they stand under the curve. For fine steps, click into a field and use the up and down arrow keys: one press moves it 1 ms, with Shift 10 ms.
 3. Choose **Save and work it out again**. To leave without saving, choose **Cancel**.
 
 Braking and propulsion are not moved by hand: they follow from the force, so Cloud works them out again from your new times. Each time you moved shows the detected time beside it ("found … s"), and the detected times are kept. To undo your change, choose **Back to the detected times**.

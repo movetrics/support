@@ -31,7 +31,7 @@ Find your symptom below. Most Cloud problems are about sign-in, the connection t
 
 **"Readings are missing" or "The plates have gone quiet".** Over Bluetooth, go closer to the FDT or use the cable. With the cable, check the plugs of the plates. [Gaps or jumps in the data](/troubleshooting/gaps-in-the-data/)
 
-**A recording is not in Cloud.** Recordings stay in the browser they were made in until they are sent. Open Capture on the same computer, in the same browser and signed in with the same account, then open the recording under **Recordings** and choose **Send to Cloud**.
+**A recording is not in Cloud.** Recordings stay in the browser they were made in until they are sent. Open Capture on the same computer, in the same browser and signed in with the same account, then find the recording under **Recordings** and choose **Send**. If it says **Stays on this computer**, it cannot go to Cloud, for example because the camera alone made it: save it as a file.
 
 ## Uploading and importing
 

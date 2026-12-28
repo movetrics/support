@@ -21,8 +21,8 @@ Wo Sie löschen, hängt davon ab, wo die Daten liegen. Eine exportierte Kopie od
 ## Movetrics Cloud
 
 - **Eine Aufnahme:** **Move to trash**. Sie bleibt 30 Tage im **Trash**; dort stellt **Put back** sie wieder her und **Delete now…** löscht sie endgültig.
-- **Eine Aufnahme aus Capture:** Sie liegt auch in dem Browser, mit dem Sie gemessen haben. Öffnen Sie dort Capture und dann **Aufnahmen** und löschen Sie sie. Das lässt sich nicht rückgängig machen und löscht die Kopie in Cloud nicht.
-- **Ihr Konto:** Sichern Sie zuerst Ihre Daten mit **Download my account records**. Öffnen Sie dann **Account**, wählen Sie **Delete your account** und **Delete…** und bestätigen Sie mit dem angezeigten Text und dem Anmeldecode, den Cloud Ihnen per E-Mail schickt. Das lässt sich nicht rückgängig machen.
+- **Eine Aufnahme aus Capture:** Sie liegt auch in dem Browser, mit dem Sie gemessen haben. Öffnen Sie dort Capture, dann die Aufnahme unter **Aufnahmen**, und wählen Sie **Löschen** (den Papierkorb). Für mehrere wählen Sie **Auswählen**, dann **Von diesem Computer löschen**. Das lässt sich nicht rückgängig machen und löscht die Kopie in Cloud nicht. Umgekehrt löscht **In den Papierkorb** (**Move to trash**) die Kopie auf dem Computer nicht.
+- **Ihr Konto:** Sichern Sie zuerst Ihre Daten mit **Download my account records**. Öffnen Sie dann in Ihrem Kontomenü **Account and members**, wählen Sie **Delete your account** und **Delete…** und bestätigen Sie mit dem angezeigten Text und dem Anmeldecode, den Cloud Ihnen per E-Mail schickt. Das lässt sich nicht rückgängig machen.
 - **Ein ganzer Workspace:** Schreiben Sie an [support@movetrics.com](mailto:support@movetrics.com).
 
 ## Wenn jemand die Löschung seiner Daten verlangt

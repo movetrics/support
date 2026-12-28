@@ -32,9 +32,20 @@ Once a day it asks **Is everything placed as last time?** Choose **No, show it a
 1. Under **Tests**, choose a test: for example a jump, a balance or strength test, a squat, sit to stand, or **Free recording** for anything else.
 2. Choose **Add a person** and enter a name or a code, or measure without a name.
 3. Step on and follow the large instructions. The test starts, counts and ends by itself. If a try did not count, Capture says why. A **Free recording** is different: press **Record** to start and **Stop** to end.
-4. Read the result. **Report (PDF)** makes a report. **Download** gives you an Excel workbook, the force table (CSV) or the raw data (ZIP).
+4. Read the result: the main number comes first, and the reason if there is none. **Report (PDF)** makes a report. **Download** gives you an Excel workbook, the force table (CSV) or the raw data (ZIP).
 
-Every recording is listed under **Recordings**. **Live** shows the force without a test.
+**Live** shows the force without a test.
+
+## Look closer at a result
+
+- **Play the movement.** Below the answer, press **Play**, or press one part of the movement, such as the push of a jump, to see only that one.
+- **Compare.** **Compare with …** lays another try, or an earlier visit of the same person, beside it.
+- **See all six channels.** Open **All forces and turning moments**.
+- **See everything at once.** Switch on **PRO** at the top. The same page then shows every channel, every try and all numbers. PRO needs a wide window.
+
+## Find a recording
+
+**Recordings** is one list. It shows what is on this computer and, when you are signed in, what is in Movetrics Cloud. Search it, or choose a person, a test or a period. With **Select** you can send, download or delete several at once.
 
 ## Send recordings to Cloud
 
@@ -43,7 +54,7 @@ When you are signed in, Capture asks once whether every finished test should go 
 A recording is saved in this browser first. A closed tab or a lost connection does not lose what was already recorded. It also stays in this browser after it has been sent, so on a shared computer, delete it there when you are done. The copy in Cloud stays.
 
 :::caution[Not everything is in Cloud]
-Only a recording marked **In Movetrics Cloud** is in Cloud. With **On this computer**, **Waits for Cloud** or **Not in Cloud**, do not rely on a copy in Cloud, and a browser may clear its data when the disk gets full. Send such recordings, or save them as files. Do not use a private window: it forgets everything.
+Only a recording marked **In Movetrics Cloud**, or **In Cloud** in the list, is in Cloud. With any other mark, such as **On this computer**, **Not sent yet** or **Waits for Cloud**, do not rely on a copy in Cloud, and a browser may clear its data when the disk gets full. Send such recordings, or save them as files. Do not use a private window: it forgets everything.
 :::
 
 ## Measure without internet

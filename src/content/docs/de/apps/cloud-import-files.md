@@ -11,7 +11,7 @@ Movetrics Cloud liest Aufnahmen von Movetrics und von den meisten anderen Kraftm
 - Excel: XLS und XLSX
 - C3D
 
-1. Öffnen Sie Movetrics Cloud und wählen Sie **Import** (oder ziehen Sie die Dateien auf die Seite).
+1. Öffnen Sie Movetrics Cloud und wählen Sie oben **Upload** (oder ziehen Sie die Dateien auf die Seite).
 2. Wählen Sie eine oder mehrere Dateien aus.
 3. Prüfen Sie, was Cloud erkannt hat: die Platten, die Kanäle, die Einheiten und die Abtastrate. Achsen und Vorzeichen legt Cloud anhand der Kräfte fest, wenn physikalisch nur eine Lesart passt, und fragt Sie nur, was die Datei nicht verrät. Wo möglich, empfiehlt Cloud die richtige Antwort; wählen Sie diese, sofern Sie es nicht besser wissen. Fragt Cloud nach der Krafteinheit, zeigt jede Option, was die stehende Person in dieser Einheit wiegen würde, zum Beispiel „Newtons (N), standing load 66 kg“; wählen Sie die Option mit dem tatsächlichen Gewicht der Person.
 4. Ordnen Sie die Aufnahme einer Person und einem Test zu.
@@ -34,7 +34,7 @@ Hat eine Datei eines anderen Herstellers nach einem früheren Import kein Ergebn
 Ein CSV-Export aus Studio schreibt je Untersuchung mehrere Dateien, die alle mit demselben Namen beginnen. Laden Sie sie zusammen hoch, dann liest Cloud sie als eine Aufnahme:
 
 1. Exportieren Sie die Untersuchung in Studio als CSV. [Aus Studio exportieren](/de/apps/studio/export-import-delete/#als-csv-exportieren)
-2. Wählen Sie in Cloud **Import** und markieren Sie **alle Dateien dieser Untersuchung** auf einmal: die `-channels.csv` und dazu die `-details.csv` sowie die `-configuration.csv`, falls Ihr Studio eine geschrieben hat.
+2. Wählen Sie in Cloud **Upload** und markieren Sie **alle Dateien dieser Untersuchung** auf einmal: die `-channels.csv` und dazu die `-details.csv` sowie die `-configuration.csv`, falls Ihr Studio eine geschrieben hat.
 3. Cloud fasst sie zu einer Aufnahme zusammen und stellt keine Fragen zur Einrichtung. Die Abtastrate liest Cloud aus den Dateien, die Anordnung der Platten aus der `-configuration.csv`.
 
 - Es spielt keine Rolle, an welchen Anschlüssen des FDT die Platten hingen.

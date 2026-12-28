@@ -96,14 +96,14 @@ Answered by Marius 22 Dec 2026: a plate keeps its number wherever it sits in the
 
 ## Open questions from the weekly update, 28 Dec 2026 (Capture in the browser)
 
-Capture's articles are apps/cloud-live-capture and apps/cloud-second-screen. Labels were read on the live page, with the simulated plates, and in movetrics/cloud main b0eef5d.
+Capture's articles are apps/cloud-live-capture and apps/cloud-second-screen. Labels were read on the live page, with the simulated plates, and in movetrics/cloud main 9eb59f65 (checked again on 28 Dec 2026, after the new result page, PRO view and menu went live).
 
 1. **Capture on an Android phone.** Capture's own message names "Chrome on an Android phone", but nobody has confirmed it with a real FDT. The site says "on a computer". Does it work? *(apps/cloud-live-capture, start/which-app)*
 2. **movetrics.com still says "Chrome, Edge or Firefox" and USB only** (/fdt/ and /cloud/). The support site now says Chrome, Edge or Brave, as Marius decided on 26 Dec 2026. Change the product pages too.
 3. **Walking across the plates.** Live in Capture; left and right still need one push by hand on real plates, and speed and step length with real plates wait for the plate setup page. The site does not describe this test yet. Add it to measure/gait when both are done.
 4. **Treadmill steps in the app.** Merged on 27 Dec 2026: the time of a step now has the name of the foot that lands at its end. Installed apps still use the old naming. Add it to hardware/movetrics-gait when the new app build is with customers. *(hardware/movetrics-gait)*
 5. **Check of the plates.** Capture can even out small differences within a plate (menu of the plates > Check) and says that more than 5 % in the middle is worth a call to the service. Is 5 % also the answer to "When to send a plate in" above? Then add both to service/calibration.
-6. **When Capture changes** (PRO view, result page, plate setup are being built): check the labels in both articles again.
+6. **When Capture changes** (plate setup and the system check are being built): check the labels in both articles again.
 
 ## B. Work for us
 

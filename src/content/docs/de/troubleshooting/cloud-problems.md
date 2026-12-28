@@ -31,7 +31,7 @@ Suchen Sie unten Ihr Symptom. Die meisten Probleme mit Cloud betreffen die Anmel
 
 **„Es fehlen Messwerte“ oder „Die Platten senden nichts mehr“.** Gehen Sie bei Bluetooth näher an das FDT, oder nehmen Sie das Kabel. Prüfen Sie beim Kabel die Stecker der Platten. [Lücken oder Sprünge in den Daten](/de/troubleshooting/gaps-in-the-data/)
 
-**Eine Aufnahme ist nicht in der Cloud.** Aufnahmen bleiben in dem Browser, in dem sie entstanden sind, bis sie gesendet werden. Öffnen Sie Capture auf demselben Computer, im selben Browser und mit demselben Konto, öffnen Sie dann die Aufnahme unter **Aufnahmen** und wählen Sie **An Cloud senden**.
+**Eine Aufnahme ist nicht in der Cloud.** Aufnahmen bleiben in dem Browser, in dem sie entstanden sind, bis sie gesendet werden. Öffnen Sie Capture auf demselben Computer, im selben Browser und mit demselben Konto, suchen Sie dann die Aufnahme unter **Aufnahmen** und wählen Sie **Senden**. Steht dort **Bleibt auf diesem Computer**, kann sie nicht in die Cloud, zum Beispiel weil sie nur mit der Kamera entstanden ist: Speichern Sie sie als Datei.
 
 ## Hochladen und Importieren
 

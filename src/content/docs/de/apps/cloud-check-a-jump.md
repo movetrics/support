@@ -28,7 +28,7 @@ Eine Prüfung, die nicht besteht, ändert keine Zahl. Sie zeigt Ihnen, wo Sie hi
 Das geht bei einem Countermovement-Jump, der damit beginnt, dass die Person ruhig steht, wenn Sie die Aufnahme bearbeiten dürfen.
 
 1. Wählen Sie auf dem Tab **Graphs** unter **Phases of the jump** die Schaltfläche **Move the phases**.
-2. Ziehen Sie den Start, den Absprung oder die Landung auf der Kurve. Für feine Schritte wählen Sie einen Zeitpunkt aus und verwenden die Pfeiltasten: ein Druck verschiebt ihn um 1 ms, mit Umschalt um 10 ms.
+2. Geben Sie den Start, den Absprung oder die Landung in Sekunden ein, so wie sie unter der Kurve stehen. Für feine Schritte klicken Sie in ein Feld und verwenden die Pfeiltasten nach oben und unten: ein Druck verschiebt den Zeitpunkt um 1 ms, mit Umschalt um 10 ms.
 3. Wählen Sie **Save and work it out again**. Um ohne Speichern abzubrechen, wählen Sie **Cancel**.
 
 Bremsen und Abdruck verschieben Sie nicht von Hand: Sie ergeben sich aus der Kraft, daher berechnet Cloud sie aus Ihren neuen Zeitpunkten neu. Neben jedem verschobenen Zeitpunkt steht der erkannte ("found … s"), und die erkannten Zeitpunkte bleiben erhalten. Um Ihre Änderung zurückzunehmen, wählen Sie **Back to the detected times**.

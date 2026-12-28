@@ -32,9 +32,20 @@ Einmal am Tag fragt Capture **Liegt alles wie beim letzten Mal?** Wählen Sie **
 1. Wählen Sie unter **Tests** einen Test: zum Beispiel einen Sprung, einen Gleichgewichts- oder Krafttest, eine Kniebeuge, Aufstehen vom Stuhl oder **Freie Aufnahme** für alles andere.
 2. Wählen Sie **Person angeben** und geben Sie einen Namen oder einen Code ein, oder messen Sie ohne Namen.
 3. Die Person steigt auf die Platten und folgt den großen Anweisungen. Der Test beginnt, zählt und endet von selbst. Zählt ein Versuch nicht, nennt Capture den Grund. Bei der **Freien Aufnahme** ist es anders: Starten Sie mit **Aufnehmen** und beenden Sie mit **Stopp**.
-4. Lesen Sie das Ergebnis. **Bericht (PDF)** erstellt einen Bericht. **Herunterladen** gibt Ihnen eine Excel-Datei, die Krafttabelle (CSV) oder die Rohdaten (ZIP).
+4. Lesen Sie das Ergebnis: Die wichtigste Zahl steht zuerst, oder der Grund, wenn es keine gibt. **Bericht (PDF)** erstellt einen Bericht. **Herunterladen** gibt Ihnen eine Excel-Datei, die Krafttabelle (CSV) oder die Rohdaten (ZIP).
 
-Alle Aufnahmen stehen unter **Aufnahmen**. **Live** zeigt die Kraft ohne Test.
+**Live** zeigt die Kraft ohne Test.
+
+## Ein Ergebnis genauer ansehen
+
+- **Die Bewegung abspielen.** Drücken Sie unter der Antwort auf **Abspielen**, oder drücken Sie auf einen Teil der Bewegung, zum Beispiel den Abdruck eines Sprungs, um nur ihn zu sehen.
+- **Vergleichen.** **Vergleichen mit …** legt einen anderen Versuch oder einen früheren Besuch derselben Person daneben.
+- **Alle sechs Kanäle sehen.** Öffnen Sie **Alle Kräfte und Drehmomente**.
+- **Alles auf einmal sehen.** Schalten Sie oben **PRO** ein. Dieselbe Seite zeigt dann jeden Kanal, jeden Versuch und alle Zahlen. PRO braucht ein breites Fenster.
+
+## Eine Aufnahme finden
+
+**Aufnahmen** ist eine einzige Liste. Sie zeigt, was auf diesem Computer liegt, und, wenn Sie angemeldet sind, auch, was in der Movetrics Cloud liegt. Suchen Sie darin, oder wählen Sie eine Person, einen Test oder einen Zeitraum. Mit **Auswählen** können Sie mehrere auf einmal senden, herunterladen oder löschen.
 
 ## Aufnahmen an die Cloud senden
 
@@ -43,7 +54,7 @@ Sind Sie angemeldet, fragt Capture einmal, ob jeder beendete Test von selbst an 
 Jede Aufnahme wird zuerst in diesem Browser gespeichert. Ein geschlossener Tab oder eine unterbrochene Verbindung löscht nicht, was schon aufgenommen ist. Sie bleibt auch nach dem Senden in diesem Browser; löschen Sie sie deshalb auf einem gemeinsam genutzten Computer, wenn Sie fertig sind. Die Kopie in der Cloud bleibt.
 
 :::caution[Nicht alles ist in der Cloud]
-Nur eine Aufnahme mit dem Hinweis **In der Movetrics Cloud** ist in der Cloud. Steht dort **Auf diesem Computer**, **Wartet auf die Cloud** oder **Nicht in der Cloud**, verlassen Sie sich nicht auf eine Kopie in der Cloud. Ein Browser kann seine Daten löschen, wenn die Festplatte voll wird. Senden Sie solche Aufnahmen, oder speichern Sie sie als Dateien. Verwenden Sie kein privates Fenster: Es vergisst alles.
+Nur eine Aufnahme mit dem Hinweis **In der Movetrics Cloud**, in der Liste **In der Cloud**, ist in der Cloud. Steht dort etwas anderes, zum Beispiel **Auf diesem Computer**, **Noch nicht gesendet** oder **Wartet auf die Cloud**, verlassen Sie sich nicht auf eine Kopie in der Cloud. Ein Browser kann seine Daten löschen, wenn die Festplatte voll wird. Senden Sie solche Aufnahmen, oder speichern Sie sie als Dateien. Verwenden Sie kein privates Fenster: Es vergisst alles.
 :::
 
 ## Ohne Internet messen
