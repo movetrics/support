@@ -9,7 +9,7 @@ Find your symptom below. Most Cloud problems are about sign-in, the connection t
 
 ## Sign-in
 
-**The sign-in code does not arrive.** Look in spam and other tabs, check the email address and request a new code; only the newest code works. Your IT department may need to allow mail from movetrics.com. [Sign in](/apps/cloud-sign-in/)
+**The sign-in code does not arrive.** Look in spam and other tabs, check the email address and request a new code; only the newest code works. If none comes, the address may not have access yet: [ask for access](/apps/cloud-sign-in/#access). Your IT department may need to allow mail from movetrics.com. [Sign in](/apps/cloud-sign-in/)
 
 **The code is rejected.** A code works once and for 10 minutes. Request a new one.
 

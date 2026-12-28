@@ -103,7 +103,8 @@ Capture's articles are apps/cloud-live-capture and apps/cloud-second-screen. Lab
 3. **Walking across the plates.** Live in Capture; left and right still need one push by hand on real plates, and speed and step length with real plates wait for the plate setup page. The site does not describe this test yet. Add it to measure/gait when both are done.
 4. **Treadmill steps in the app.** Merged on 27 Dec 2026: the time of a step now has the name of the foot that lands at its end. Installed apps still use the old naming. Add it to hardware/movetrics-gait when the new app build is with customers. *(hardware/movetrics-gait)*
 5. **Check of the plates.** Capture can even out small differences within a plate (menu of the plates > Check) and says that more than 5 % in the middle is worth a call to the service. Is 5 % also the answer to "When to send a plate in" above? Then add both to service/calibration.
-6. **When Capture changes** (plate setup and the system check are being built): check the labels in both articles again.
+6. **When Capture changes:** check the labels in both articles again. Plate setup: done 28 Dec 2026 (movetrics/cloud main 04612f82). Still to come: the system check and "Something is wrong" (release 2).
+7. **When the Cloud beta ends** (Marius 28 Dec 2026: during the beta we invite buyers and partners; afterwards everybody can sign up, free or paid): rewrite apps/cloud-sign-in and buying/cloud-plans.
 
 ## B. Work for us
 

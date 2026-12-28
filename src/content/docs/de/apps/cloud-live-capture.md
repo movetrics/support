@@ -7,7 +7,7 @@ sidebar:
 
 **Capture** ist die Messseite von Movetrics Cloud. Sie führt die Person durch den Test, nullt die Kraftmessplatten und wiegt die Person von selbst und zeigt sofort das Ergebnis. Capture läuft auf einem Computer in **Chrome, Edge oder Brave**.
 
-Öffnen Sie [beta.movetrics.com/capture](https://beta.movetrics.com/capture), oder wählen Sie im Menü von Movetrics Cloud **Capture**. Sie können ohne Konto messen. Melden Sie sich an, wenn Ihre Aufnahmen in Movetrics Cloud gespeichert werden sollen.
+Öffnen Sie [beta.movetrics.com/capture](https://beta.movetrics.com/capture), oder wählen Sie im Menü von Movetrics Cloud **Capture**. Sie können ohne Konto messen: Ihre Aufnahmen bleiben dann in diesem Browser, und Sie können sie als Dateien speichern. Um sie in Movetrics Cloud zu behalten oder eine C3D-Datei zu bekommen, brauchen Sie [Zugang zu Movetrics Cloud](/de/apps/cloud-sign-in/#zugang).
 
 Keine Platten zur Hand? Wählen Sie **Ohne Platten ausprobieren**. Eine simulierte Person zeigt Ihnen dann jeden Schritt. Simulierte Ergebnisse sind gekennzeichnet und gehen nie an die Cloud.
 
@@ -23,9 +23,18 @@ Nehmen Sie das Kabel, wann immer es geht. Es ist die stabilste Verbindung und l�
 
 ## Capture einmal die Platten zeigen
 
-Beim ersten Mal fragt Capture, wie Ihre Platten liegen und worauf sie stehen. Antworten Sie, und steigen Sie dann auf jede Platte, wenn die Seite Sie dazu auffordert: So erfährt Capture, welche Platte links und welche rechts liegt und wo vorne ist. Capture merkt sich das für den Ort, an dem Sie messen.
+Legen Sie die Platten dorthin, wo Sie messen. Beim ersten Mal fragt Capture nach der Größe, **Groß** (35 × 60 cm) oder **Klein** (28 × 40 cm), und wie die Platten liegen. Bei zwei Platten wählen Sie zwischen:
 
-Einmal am Tag fragt Capture **Liegt alles wie beim letzten Mal?** Wählen Sie **Nein, neu zeigen**, wenn links und rechts vertauscht sind oder eine Platte umgedreht wurde. Hat sich der Abstand oder die Anordnung geändert, öffnen Sie oben das Menü der Platten, wählen Sie neben **Der Boden** die Schaltfläche **Ändern** und dann **Die Platten wurden verschoben**.
+- **Nebeneinander:** für Sprünge, Kniebeugen und Stehen.
+- **Hintereinander:** zum Gehen.
+- **Versetzt:** zum Gehen, wenn immer der linke Fuß zuerst kommt.
+- **Die Platten liegen anders:** gedreht oder auf Stufen. Sie zeichnen sie.
+
+Bei den ersten drei messen Sie den Abstand von Kante zu Kante, geben ihn ein und wählen **So liegen sie**. Bei **Versetzt** geben Sie auch ein, wie weit die vordere Platte seitlich liegt. Geben Sie dann an, worauf die Platten stehen, und steigen Sie auf jede Platte, wenn die Seite Sie dazu auffordert. So erfährt Capture, welche Platte welche ist. Capture merkt sich das für den Ort, an dem Sie messen.
+
+Haben Sie die Platten für einen Gehtest umgelegt? Vor dem nächsten Sprung bittet Capture Sie, sie wieder nebeneinander zu legen.
+
+Einmal am Tag fragt Capture **Liegt alles wie beim letzten Mal?** Wählen Sie **Nein, neu einrichten**, wenn links und rechts vertauscht sind oder eine Platte umgedreht wurde. Hat sich der Abstand oder die Anordnung geändert, öffnen Sie oben das Menü der Platten, wählen Sie neben **Der Boden** die Schaltfläche **Ändern** und dann **Die Platten wurden verschoben**.
 
 ## Einen Test machen
 

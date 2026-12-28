@@ -7,7 +7,7 @@ sidebar:
 
 **Capture** is the measuring page of Movetrics Cloud. It guides the person through a test, zeroes the plates and weighs the person by itself, and shows the result straight away. It runs on a computer in **Chrome, Edge or Brave**.
 
-Open it at [beta.movetrics.com/capture](https://beta.movetrics.com/capture), or choose **Capture** in the menu of Movetrics Cloud. You can measure without an account. Sign in if you want your recordings in Movetrics Cloud.
+Open it at [beta.movetrics.com/capture](https://beta.movetrics.com/capture), or choose **Capture** in the menu of Movetrics Cloud. You can measure without an account: your recordings then stay in this browser, and you can save them as files. To keep them in Movetrics Cloud, or to get a C3D file, you need [access to Movetrics Cloud](/apps/cloud-sign-in/#access).
 
 No plates at hand? Choose **Try it without plates**. A simulated person then shows you every step. Simulated results are marked and never sent to Cloud.
 
@@ -23,9 +23,18 @@ Use the cable when you can. It is the steadiest connection, and it charges the F
 
 ## Show Capture your plates, once
 
-The first time, Capture asks how your plates lie and what they stand on. Answer, then step on each plate when the page tells you to: this is how it learns which plate is left, which is right and where the front is. Capture keeps this for the place where you measure.
+Put the plates down where you will measure. The first time, Capture asks for their size, **Large** (35 × 60 cm) or **Small** (28 × 40 cm), and how they are placed. With two plates you choose from:
 
-Once a day it asks **Is everything placed as last time?** Choose **No, show it again** if left and right were swapped or a plate was turned round. If the distance or the arrangement changed, open the menu of the plates at the top, choose **Change** beside **The floor**, then **The plates were moved**.
+- **Side by side:** for jumps, squats and standing.
+- **One behind the other:** for walking.
+- **Staggered:** for walking, if the left foot always comes first.
+- **They lie in another way:** turned, or on stairs. You draw them.
+
+For the first three, measure the distance from edge to edge and type it in, then choose **Like this**. With **Staggered**, also type in how far the front plate lies to the side. Then say what the plates stand on and step on each plate when the page tells you to. This is how Capture learns which plate is which. It keeps this for the place where you measure.
+
+Changed the plates for a walking test? Capture asks you to lay them side by side again before the next jump.
+
+Once a day it asks **Is everything placed as last time?** Choose **No, set up again** if left and right were swapped or a plate was turned round. If the distance or the arrangement changed, open the menu of the plates at the top, choose **Change** beside **The floor**, then **The plates were moved**.
 
 ## Run a test
 
