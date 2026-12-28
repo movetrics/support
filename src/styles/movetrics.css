@@ -207,6 +207,7 @@ header.header { border-bottom: 1px solid var(--mt-border); }
   .mt-ai h2 { font-size: 1.75rem; line-height: 2.25rem; }
   .mt-ai-main { grid-template-columns: 1fr; }
   .mt-ai .mt-ai-others { display: grid; grid-template-columns: 1fr 1fr; }
+  .mt-ai-others li:first-child { grid-column: 1 / -1; }
 }
 
 /* How-to for AI assistants: pick your assistant, see only its steps (src/components/Assistants.astro). */
@@ -226,6 +227,7 @@ header.header { border-bottom: 1px solid var(--mt-border); }
 .mt-pick-panel[hidden]::before, .mt-pick-panel[hidden]::after { display: none; }
 .mt-pick-panel > :nth-child(1) { margin-top: 0 !important; }
 .mt-pick h2 { scroll-margin-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height, 0px) + 10.5rem); }
+.mt-pick h3 { scroll-margin-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height, 0px) + 1.5rem); }
 .mt-pick:not(.is-tabs) .mt-pick-panel + .mt-pick-panel { border-top: 1px solid var(--mt-border); }
 
 /* The steps: the number is what a reader looks for when coming back from the other window. */
