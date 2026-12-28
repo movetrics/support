@@ -61,7 +61,6 @@ Einige Tests gehen auch mit der Kamera des Computers, mit oder ohne Platten: Cap
 - **Lassen Sie den Tab offen**, solange Sie aufnehmen. Wechselt der Computer in den Ruhezustand, endet die Aufnahme.
 - **Messwerte pro Sekunde.** 1.000 passt für jeden Test in Capture. 2.000 gehen mit einer oder zwei Platten.
 - **Fehlen über Bluetooth Messwerte?** Gehen Sie näher an das FDT, oder nehmen Sie das Kabel. Ist die Verbindung zu langsam, nutzt Capture beim nächsten Verbinden weniger Messwerte und sagt es Ihnen.
-- **Brave bietet kein Bluetooth an?** Nehmen Sie das Kabel, oder öffnen Sie Capture in Chrome oder Edge.
 - **Andere Browser.** Safari und alle Browser auf iPhone und iPad können sich nicht mit dem FDT verbinden. Verwenden Sie auf iPhone und iPad die Movetrics-App.
 - **Sprache.** Capture gibt es auf Deutsch und Englisch: **Einstellungen**, dann **Sprache**. Auf Deutsch heißt die Seite oben **Messen**.
 

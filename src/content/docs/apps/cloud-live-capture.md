@@ -61,7 +61,6 @@ Some tests also work with the computer's camera, with or without plates: Capture
 - **Keep the tab open** while you record. A computer that goes to sleep ends the recording.
 - **Samples per second.** 1,000 is right for every test in Capture. 2,000 works with one or two plates.
 - **Readings are missing over Bluetooth?** Go closer to the FDT, or use the cable. If the connection is too slow, Capture uses fewer readings the next time it connects, and says so.
-- **Brave does not offer Bluetooth?** Use the cable, or open Capture in Chrome or Edge.
 - **Other browsers.** Safari, and every browser on iPhone and iPad, cannot connect to the FDT. On iPhone and iPad, use the Movetrics app.
 - **Language.** Capture is in English and German: **Settings**, then **Language**.
 
