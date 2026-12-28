@@ -41,7 +41,7 @@ test('customers find the right article', async () => {
   for (const { q, want } of questions) {
     for (const w of want) assert.ok(ids.has(w), `questions.json names a missing article: ${w}`);
     const { results } = (await call('search', { query: q })).structuredContent;
-    const at = results.findIndex((r) => want.includes(r.id.replace(/^de\//, '')));
+    const at = results.findIndex((r) => want.includes(r.id.replace(/^(de|es)\//, '')));
     if (at === 0) first++;
     if (at < 0 || at > 2) missed.push(`${q} (place ${at + 1 || 'none'})`);
   }
@@ -59,6 +59,9 @@ test('answers come in the language of the question', async () => {
   assert.equal(await lang({ query: 'Bluetooth' }), 'en');
   assert.equal(await lang({ query: 'battery', language: 'de' }), 'de');
   assert.equal(await lang({ query: 'battery', language: 'de-DE' }), 'de');
+  assert.equal(await lang({ query: '¿Cuánto dura la batería?' }), 'es');
+  assert.equal(await lang({ query: 'plataforma no detectada' }), 'es');
+  assert.equal(await lang({ query: 'battery', language: 'es-ES' }), 'es');
   assert.equal(await lang({ query: 'quanto dura la batteria', language: 'it' }), 'en');
 });
 
@@ -102,6 +105,8 @@ test('fetch takes the forms people and assistants use', async () => {
   assert.equal(await id(`${SITE}/de/contact/`), 'de/contact/index');
   assert.equal(await id(SITE), 'index');
   assert.equal(await id(`${SITE}/de/`), 'de/index');
+  assert.equal(await id(`${SITE}/es/hardware/bluetooth/`), 'es/hardware/bluetooth');
+  assert.equal(await id(`${SITE}/es/`), 'es/index');
   assert.equal(await id('prepare-a-useful-support-request'), 'contact/prepare-a-support-request'); // old WordPress address
   const near = await call('fetch', { id: 'hardware/bluetoth' });
   assert.ok(near.isError && near.content[0].text.includes('hardware/bluetooth'));
@@ -184,6 +189,9 @@ test('a fault comes with the engineer\'s method, the system page and the closest
   assert.ok(!en.articles.some((a) => a.id.endsWith('how-the-system-works')), 'the page is not listed twice');
   const de = await get({ problem: 'Eine Platte zeigt 6 kg an, obwohl niemand darauf steht' });
   assert.equal(de.articles[0].id, 'de/troubleshooting/empty-plates-show-force');
+  const es = await get({ problem: 'Una plataforma marca 6 kg sin nadie encima' });
+  assert.equal(es.articles[0].id, 'es/troubleshooting/empty-plates-show-force');
+  assert.equal(es.how_it_works_url, `${SITE}/es/troubleshooting/how-the-system-works/`);
   assert.equal(de.how_it_works_url, `${SITE}/de/troubleshooting/how-the-system-works/`);
   for (const args of [undefined, {}, { problem: 5 }, { problem: 'qqqqxyz' }]) {
     const r = await get(args);
@@ -213,5 +221,6 @@ test('a person who opens the address in a browser gets the how-to page', async (
   const en = await open({ Accept: 'text/html,*/*' });
   assert.deepEqual([en.status, en.headers.get('Location')], [302, '/start/ask-ai/']);
   assert.equal((await open({ Accept: 'text/html', 'Accept-Language': 'de-DE,de;q=0.9' })).headers.get('Location'), '/de/start/ask-ai/');
+  assert.equal((await open({ Accept: 'text/html', 'Accept-Language': 'es-ES,es;q=0.9' })).headers.get('Location'), '/es/start/ask-ai/');
   assert.equal((await open({ Accept: 'text/event-stream' })).status, 405);
 });

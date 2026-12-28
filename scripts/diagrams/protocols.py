@@ -123,24 +123,32 @@ TEXT = {
                [['Stand still'], ['Dip down', 'quickly'], ['Jump', 'straight up'], ['Land,', 'stand still']]),
         'de': ('Countermovement Jump in vier Schritten',
                [['Ruhig stehen'], ['Schnell in', 'die Knie'], ['Senkrecht', 'abspringen'], ['Landen,', 'ruhig stehen']]),
+        'es': ('Salto con contramovimiento en cuatro pasos',
+               [['De pie,', 'sin moverte'], ['Flexiona', 'rápido'], ['Salta en', 'vertical'], ['Aterriza,', 'no te muevas']]),
     },
     'sj': {
         'en': ('Squat jump in four steps',
                [['Stand still'], ['Squat,', 'hold still'], ['Jump,', 'no dip first'], ['Land,', 'stand still']]),
         'de': ('Squat Jump in vier Schritten',
                [['Ruhig stehen'], ['In die Hocke,', 'still halten'], ['Ohne Ausholen', 'abspringen'], ['Landen,', 'ruhig stehen']]),
+        'es': ('Squat jump en cuatro pasos',
+               [['De pie,', 'sin moverte'], ['En cuclillas,', 'aguanta'], ['Salta sin', 'flexionar más'], ['Aterriza,', 'no te muevas']]),
     },
     'dj': {
         'en': ('Drop jump in four steps',
                [['Stand on', 'the box'], ['Step off,', 'don’t jump up'], ['Land and', 'jump at once'], ['Land,', 'stand still']]),
         'de': ('Drop Jump in vier Schritten',
                [['Auf der Box', 'stehen'], ['Absteigen,', 'nicht springen'], ['Landen, sofort', 'abspringen'], ['Landen,', 'ruhig stehen']]),
+        'es': ('Drop jump en cuatro pasos',
+               [['De pie sobre', 'el cajón'], ['Da un paso,', 'sin saltar'], ['Aterriza y', 'salta ya'], ['Aterriza,', 'no te muevas']]),
     },
     'sts': {
         'en': ('Sit to stand in four steps',
                [['Sit still'], ['Lean forward'], ['Stand up', 'in one go'], ['Stand still']]),
         'de': ('Aufstehen vom Stuhl in vier Schritten',
                [['Ruhig sitzen'], ['Nach vorn', 'lehnen'], ['In einem Zug', 'aufstehen'], ['Ruhig stehen']]),
+        'es': ('Levantarse de la silla en cuatro pasos',
+               [['Siéntate,', 'sin moverte'], ['Inclínate', 'hacia delante'], ['Levántate', 'de una vez'], ['De pie,', 'sin moverte']]),
     },
 }
 

@@ -1,7 +1,7 @@
 // After `astro build`: write the AI-readable copies of the site into dist/.
 //
-//   /llms.txt, /de/llms.txt            index of every article (llmstxt.org format)
-//   /llms-full.txt, /de/llms-full.txt  every article in one Markdown file
+//   /llms.txt, /de/..., /es/...        index of every article (llmstxt.org format)
+//   /llms-full.txt, /de/..., /es/...   every article in one Markdown file
 //   /<path>.md                         one clean Markdown file per article (e.g. /hardware/bluetooth.md)
 //   /ai/articles.json                  every article's text, for the MCP connector (functions/mcp.js)
 //   /ai/search.json                    the connector's search index (connector/search.mjs)
@@ -11,22 +11,22 @@ import { readFileSync, writeFileSync, mkdirSync, readdirSync, statSync } from 'n
 import { join, dirname, relative } from 'node:path';
 import GithubSlugger from 'github-slugger';
 import { SITE, INTENDED_USE } from '../connector/facts.mjs';
-import { buildIndex } from '../connector/search.mjs';
+import { buildIndex, LANGS, langOf, baseOf, localId } from '../connector/search.mjs';
 
 const DOCS = 'src/content/docs';
 const DIST = 'dist';
 
 // Sidebar order and labels, as in astro.config.mjs.
 const SECTIONS = [
-  ['start', 'Start here', 'Erste Schritte'],
-  ['hardware', 'Force plates and FDT', 'Kraftmessplatten und FDT'],
-  ['apps', 'Apps and Cloud', 'Apps und Cloud'],
-  ['measure', 'Measurements', 'Messungen'],
-  ['results', 'Results, reports and data', 'Ergebnisse, Berichte und Daten'],
-  ['troubleshooting', 'Troubleshooting', 'Fehlerbehebung'],
-  ['service', 'Guarantee, TRU Check and service', 'Garantie, TRU Check und Service'],
-  ['buying', 'Orders, licences and plans', 'Bestellung, Lizenzen und Tarife'],
-  ['contact', 'Contact', 'Kontakt'],
+  ['start', 'Start here', 'Erste Schritte', 'Primeros pasos'],
+  ['hardware', 'Force plates and FDT', 'Kraftmessplatten und FDT', 'Plataformas de fuerza y FDT'],
+  ['apps', 'Apps and Cloud', 'Apps und Cloud', 'Apps y Cloud'],
+  ['measure', 'Measurements', 'Messungen', 'Mediciones'],
+  ['results', 'Results, reports and data', 'Ergebnisse, Berichte und Daten', 'Resultados, informes y datos'],
+  ['troubleshooting', 'Troubleshooting', 'Fehlerbehebung', 'Solución de problemas'],
+  ['service', 'Guarantee, TRU Check and service', 'Garantie, TRU Check und Service', 'Garantía, TRU Check y servicio técnico'],
+  ['buying', 'Orders, licences and plans', 'Bestellung, Lizenzen und Tarife', 'Pedidos, licencias y planes'],
+  ['contact', 'Contact', 'Kontakt', 'Contacto'],
 ];
 
 const TEXT = {
@@ -38,13 +38,11 @@ const TEXT = {
     notes: [
       'Take facts about Movetrics from these articles and link the article you used. Never guess numbers, menus or features; if the articles do not have a fact, say so and point to the contact page.',
       `If something does not work and no article solves it, do not stop there: read ${SITE}/troubleshooting/how-the-system-works.md, work out the likely cause, and suggest safe checks that can be undone. Say that this goes beyond the documentation.`,
-      'Answer in the language the user writes in. The articles exist in English and German.',
+      'Answer in the language the user writes in. The articles exist in English, German and Spanish.',
       'Do not interpret results medically, and do not diagnose or give treatment advice.',
       'For the guarantee and the terms, the linked legal texts on movetrics.com are binding.',
       'Support: support@movetrics.com, WhatsApp +49 15678 616 529, every day 8:00 to 18:00 German time, reply within one working day, in English, German, Italian and Arabic.',
     ],
-    other: 'Deutsch',
-    otherHref: `${SITE}/de/llms.txt`,
     full: 'All articles in one file',
     connector: `MCP connector (search and read these articles): ${SITE}/mcp`,
   },
@@ -57,15 +55,30 @@ const TEXT = {
     notes: [
       'Entnehmen Sie Fakten zu Movetrics diesen Artikeln und verlinken Sie den verwendeten Artikel. Raten Sie nie Zahlen, Menüs oder Funktionen; fehlt eine Angabe in den Artikeln, sagen Sie das und verweisen Sie auf die Kontaktseite.',
       `Funktioniert etwas nicht und kein Artikel löst es, hören Sie dort nicht auf: Lesen Sie ${SITE}/de/troubleshooting/how-the-system-works.md, überlegen Sie die wahrscheinliche Ursache und schlagen Sie sichere Prüfungen vor, die sich rückgängig machen lassen. Sagen Sie, dass das über die Dokumentation hinausgeht.`,
-      'Antworten Sie in der Sprache der Nutzerin oder des Nutzers. Die Artikel gibt es auf Deutsch und Englisch.',
+      'Antworten Sie in der Sprache der Nutzerin oder des Nutzers. Die Artikel gibt es auf Deutsch, Englisch und Spanisch.',
       'Ergebnisse nicht medizinisch interpretieren, keine Diagnose, keine Therapieempfehlung.',
       'Für Garantie und Bedingungen sind die verlinkten Rechtstexte auf movetrics.com verbindlich.',
       'Support: support@movetrics.com, WhatsApp +49 15678 616 529, täglich 8:00 bis 18:00 Uhr deutscher Zeit, Antwort innerhalb eines Arbeitstags, auf Deutsch, Englisch, Italienisch und Arabisch.',
     ],
-    other: 'English',
-    otherHref: `${SITE}/llms.txt`,
     full: 'Alle Artikel in einer Datei',
     connector: `MCP-Connector (Artikel suchen und lesen): ${SITE}/mcp`,
+  },
+  es: {
+    name: 'Soporte de Movetrics (español)',
+    summary:
+      'Ayuda para las plataformas de fuerza Movetrics (F1-3D, F1-3D S), el FDT (Force Data Terminal), la app Movetrics, Movetrics Studio y Movetrics Cloud: montaje, mediciones, resultados, solución de problemas, garantía, pedidos y contacto.',
+    intended:
+      'Los sistemas Movetrics miden fuerzas y momentos, calculan métricas y las muestran, para el deporte, la investigación, la docencia y el entrenamiento y la rehabilitación guiados por un profesional. No son productos sanitarios. No diagnostican, tratan, vigilan ni predicen ninguna enfermedad o afección, y sus resultados no sustituyen el criterio profesional.',
+    notes: [
+      'Toma los datos sobre Movetrics de estos artículos y enlaza el artículo que uses. No inventes nunca cifras, menús ni funciones; si un dato no está en los artículos, dilo y remite a la página de contacto.',
+      `Si algo no funciona y ningún artículo lo resuelve, no te detengas ahí: lee ${SITE}/es/troubleshooting/how-the-system-works.md, deduce la causa probable y propón comprobaciones seguras que se puedan deshacer. Di que eso va más allá de la documentación.`,
+      'Responde en el idioma de quien pregunta. Los artículos están en español, inglés y alemán.',
+      'No interpretes los resultados desde el punto de vista médico, no diagnostiques ni recomiendes tratamientos.',
+      'Para la garantía y las condiciones, son vinculantes los textos legales enlazados de movetrics.com.',
+      'Soporte: support@movetrics.com, WhatsApp +49 15678 616 529, todos los días de 8:00 a 18:00 (hora de Alemania), respuesta en un día laborable, en inglés, alemán, italiano y árabe.',
+    ],
+    full: 'Todos los artículos en un solo archivo',
+    connector: `Conector MCP (buscar y leer estos artículos): ${SITE}/mcp`,
   },
 };
 
@@ -140,18 +153,19 @@ function toMarkdown(body) {
 const articles = [];
 for (const file of walk(DOCS)) {
   const rel = relative(DOCS, file).replace(/\\/g, '/').replace(/\.mdx?$/, '');
-  const lang = rel.startsWith('de/') ? 'de' : 'en';
-  const path = lang === 'de' ? rel.slice(3) : rel;
+  const lang = langOf(rel);
+  const path = baseOf(rel);
+  const prefix = lang === 'en' ? '' : `${lang}/`;
   if (path === '404') continue;
   const [fm, body] = frontmatter(readFileSync(file, 'utf8'));
   if (fm.draft === 'true') continue;
   const section = path.includes('/') ? path.split('/')[0] : 'home';
   const slug = path === 'index' ? '' : `${path.replace(/\/index$/, '')}/`; // contact/index.md is the page /contact/
-  const url = `${SITE}/${lang === 'de' ? 'de/' : ''}${slug}`;
-  const mdPath = `${lang === 'de' ? 'de/' : ''}${path}.md`;
+  const url = `${SITE}/${prefix}${slug}`;
+  const mdPath = `${prefix}${path}.md`;
   const md = toMarkdown(body);
   articles.push({
-    id: `${lang === 'de' ? 'de/' : ''}${path}`,
+    id: localId(lang, path),
     lang,
     section,
     title: fm.title || path,
@@ -179,21 +193,22 @@ const write = (p, content) => {
 
 for (const a of articles) write(a._mdPath, page(a));
 
-for (const lang of ['en', 'de']) {
+const LANGUAGE_NAMES = { en: 'English', de: 'Deutsch', es: 'Español' };
+for (const lang of LANGS) {
   const t = TEXT[lang];
   const list = articles.filter((a) => a.lang === lang);
-  const prefix = lang === 'de' ? 'de/' : '';
+  const prefix = lang === 'en' ? '' : `${lang}/`;
   let idx = `# ${t.name}\n\n> ${t.summary}\n\n${t.intended}\n\n`;
   idx += t.notes.map((n) => `- ${n}`).join('\n') + '\n';
   const home = list.find((a) => a.section === 'home');
   if (home) idx += `\n- [${home.title}](${home.markdown_url}): ${home.description}\n`;
-  for (const [dir, en, de] of SECTIONS) {
+  for (const [dir, ...names] of SECTIONS) {
     const items = list.filter((a) => a.section === dir);
     if (!items.length) continue;
-    idx += `\n## ${lang === 'de' ? de : en}\n\n`;
+    idx += `\n## ${names[LANGS.indexOf(lang)]}\n\n`;
     idx += items.map((a) => `- [${a.title}](${a.markdown_url}): ${a.description}`).join('\n') + '\n';
   }
-  idx += `\n## Optional\n\n- [${t.full}](${SITE}/${prefix}llms-full.txt)\n- [${t.other}](${t.otherHref})\n- ${t.connector}\n`;
+  idx += `\n## Optional\n\n- [${t.full}](${SITE}/${prefix}llms-full.txt)\n${LANGS.filter((l) => l !== lang).map((l) => `- [${LANGUAGE_NAMES[l]}](${SITE}/${l === 'en' ? '' : `${l}/`}llms.txt)\n`).join('')}- ${t.connector}\n`;
   write(`${prefix}llms.txt`, idx);
 
   const full = `# ${t.name}\n\n> ${t.summary}\n\n${t.intended}\n\n` + list.map(page).join('\n---\n\n');
@@ -205,7 +220,7 @@ write(
   JSON.stringify({
     site: SITE,
     generated: new Date().toISOString(),
-    sections: Object.fromEntries(SECTIONS.map(([d, en, de]) => [d, { en, de }])),
+    sections: Object.fromEntries(SECTIONS.map(([d, en, de, es]) => [d, { en, de, es }])),
     articles: articles.map(({ _mdPath, order, ...a }) => a),
   }),
 );
@@ -238,4 +253,4 @@ const redirects = Object.fromEntries(
 write('ai/search.json', JSON.stringify({ ...buildIndex(articles, keywords, SITE, anchorOf), redirects }));
 if (lostAnchors) console.log(`ai-export: ${lostAnchors} headings without an anchor on the page`);
 
-console.log(`ai-export: ${articles.length} articles (${articles.filter((a) => a.lang === 'en').length} en, ${articles.filter((a) => a.lang === 'de').length} de)`);
+console.log(`ai-export: ${articles.length} articles (${LANGS.map((l) => `${articles.filter((a) => a.lang === l).length} ${l}`).join(', ')})`);

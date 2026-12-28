@@ -136,3 +136,12 @@ Capture's articles are apps/cloud-live-capture and apps/cloud-second-screen. Lab
 
 - 22 Nov 2026: site moved from WordPress to Cloudflare Pages (repo movetrics/support), DNS switched at OVH, 43 old articles migrated with redirects, about 50 new articles written.
 - 6 Dec 2026 (Marius): one Status light, on or off only; no serial label on the FDT today (serial article, FAQ, contact pages ask for a plate number or order number instead); plate cable tested with 25 m; reset button top right on the front. FDT article rebuilt from his front and back photos (Status, Reset, Force Plate Input, Sync Out / In 1 / In 2; Power switch, Analog Out, Wi-Fi, Service, PC / COM, Power Input 12 V). Sit to stand: app five times and Studio one rise are both right.
+
+## Found while writing the Spanish pages (28 Dec 2026): English pages to check
+
+- FDT under guarantee: `service/repairs-and-returns` says it "is replaced", `service/guarantee` says repair or replace, at our choice.
+- A plate whose cable fails: `gaps-in-the-data` says it reads zero, `how-the-system-works` says it freezes at its last value.
+- `measure/drop-jump`: "recording runs from step 3 on", but the saved curve starts with the weighing (step 2).
+- `faq`: "Which tests are there?" leaves out Capture, "Can I make a report?" names only Studio.
+- Studio can be set to Spanish: does its Spanish show other button names? The pages use the English ones.
+- `end-of-life` lets people ship an FDT with its battery without the shipping instructions that `repairs-and-returns` asks for.

@@ -4,20 +4,24 @@
 // tabs, and any link to a heading inside (from the home page, "On this page" or the text) opens the right one.
 // A hidden assistant is still found by the browser's own page search where hidden="until-found" is supported.
 // The hashes are the slugs of the headings in ask-ai.mdx, in the same order as its <Assistant> blocks.
-const de = Astro.locals.starlightRoute?.locale === 'de';
-const label = de ? 'Welchen KI-Assistenten nutzen Sie?' : 'Which AI assistant do you use?';
+const text = {
+  en: { label: 'Which AI assistant do you use?', claude: 'claude-one-click', other: 'Another AI', otherHash: 'no-connection-copy-this-question' },
+  de: { label: 'Welchen KI-Assistenten nutzen Sie?', claude: 'claude-ein-klick', other: 'Andere KI', otherHash: 'ohne-verbindung-diese-frage-kopieren' },
+  es: { label: '¿Qué asistente de IA usas?', claude: 'claude-un-clic', other: 'Otra IA', otherHash: 'sin-conexión-copia-esta-pregunta' },
+};
+const t = text[Astro.locals.starlightRoute?.locale as keyof typeof text] ?? text.en;
 const items = [
-  ['Claude', de ? 'claude-ein-klick' : 'claude-one-click'],
+  ['Claude', t.claude],
   ['ChatGPT', 'chatgpt'],
   ['Perplexity', 'perplexity'],
   ['Mistral', 'mistral-le-chat-vibe'],
   ['Gemini', 'gemini'],
-  [de ? 'Andere KI' : 'Another AI', de ? 'ohne-verbindung-diese-frage-kopieren' : 'no-connection-copy-this-question'],
+  [t.other, t.otherHash],
 ];
 ---
 <div class="mt-pick">
   <div class="mt-pick-head not-content">
-    <p id="mt-pick-label">{label}</p>
+    <p id="mt-pick-label">{t.label}</p>
     <nav class="mt-pick-tabs" aria-labelledby="mt-pick-label">
       {items.map(([name, hash]) => <a href={`#${hash}`}>{name}</a>)}
     </nav>

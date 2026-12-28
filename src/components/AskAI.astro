@@ -3,10 +3,10 @@
 // whose answer comes from the linked article (hardware/battery-and-charging): change both together.
 // "Add to Claude" is Claude's install link, which opens its "Add custom connector" dialog with name and address filled in
 // (claude.com/docs/connectors/building/directory-vs-custom). The other links open the how-to with that assistant selected.
-const de = Astro.locals.starlightRoute?.locale === 'de';
+const locale = Astro.locals.starlightRoute?.locale;
 const address = 'https://support.movetrics.com/mcp';
 const install = `https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=${encodeURIComponent(address)}`;
-const t = de
+const t = locale === 'de'
   ? {
       title: 'Fragen Sie Ihre eigene KI',
       text: 'Verbinden Sie Ihren KI-Assistenten einmal mit dieser Seite. Fragen Sie dann in Ihren Worten und erhalten Sie die Antwort für Ihre Situation, mit Link zum Artikel.',
@@ -18,6 +18,19 @@ const t = de
       question: 'Ich teste morgen zwei Stunden in einer Halle ohne Steckdose. Reicht der Akku?',
       answer: 'Ja, wenn das FDT voll geladen ist: Eine Ladung reicht für etwa 4 Stunden Datenübertragung. Laden Sie es heute auf. Über USB-C dauert das je nach Anschluss etwa 1 bis 5 Stunden.',
       article: 'Akku und Laden', articleHref: '/de/hardware/battery-and-charging/',
+    }
+  : locale === 'es'
+  ? {
+      title: 'Pregunta a tu propia IA',
+      text: 'Conecta tu asistente de IA a esta web una sola vez. Después pregunta con tus palabras y recibe la respuesta para tu caso, con un enlace al artículo.',
+      claude: 'Añadir a Claude', then: 'En Claude: Continue y luego Add.',
+      others: '¿Usas otro asistente?', other: 'Otra IA', otherHash: 'sin-conexión-copia-esta-pregunta',
+      note: 'No hace falta iniciar sesión, y la conexión solo lee nuestros artículos públicos.',
+      how: 'Cómo funciona', href: '/es/start/ask-ai/',
+      example: 'Ejemplo', you: 'Tú preguntas:', ai: 'Tu IA responde:',
+      question: 'Mañana mido durante dos horas en un pabellón sin enchufes. ¿Aguantará la batería?',
+      answer: 'Sí, si el FDT está completamente cargado: una carga dura unas 4 horas de transmisión. Cárgalo hoy. Por USB-C tarda entre 1 y 5 horas, según el puerto.',
+      article: 'Batería y carga', articleHref: '/es/hardware/battery-and-charging/',
     }
   : {
       title: 'Ask your own AI',

@@ -11,12 +11,13 @@ export default defineConfig({
   integrations: [
     starlight({
       title: 'Movetrics Support',
-      // English stays at the root (no /en/ in links); German lives under /de/, one file per English file in src/content/docs/de/.
-      // A page without a German file falls back to the English one.
+      // English stays at the root (no /en/ in links); German lives under /de/, Spanish under /es/, one file per English file in src/content/docs/de/ and es/.
+      // A page without a translated file falls back to the English one.
       defaultLocale: 'root',
       locales: {
         root: { label: 'English', lang: 'en' },
         de: { label: 'Deutsch', lang: 'de' },
+        es: { label: 'Español', lang: 'es' },
       },
       description: 'Help for Movetrics force plates, the FDT, the apps and Movetrics Cloud: set up, measure, fix and get in touch.',
       logo: { light: './src/assets/lockup-primary.svg', dark: './src/assets/lockup-inverse.svg', alt: 'Movetrics', replacesTitle: true },
@@ -41,16 +42,16 @@ export default defineConfig({
       // Proper names for subfolder groups in the sidebar (apps/studio/ -> "Movetrics Studio"): see src/routeData.ts.
       routeMiddleware: './src/routeData.ts',
       sidebar: [
-        { label: 'Start here', translations: { de: 'Erste Schritte' }, items: [{ autogenerate: { directory: 'start' } }] },
-        { label: 'Force plates and FDT', translations: { de: 'Kraftmessplatten und FDT' }, items: [{ autogenerate: { directory: 'hardware' } }] },
-        { label: 'Apps and Cloud', translations: { de: 'Apps und Cloud' }, items: [{ autogenerate: { directory: 'apps' } }] },
-        { label: 'Measurements', translations: { de: 'Messungen' }, items: [{ autogenerate: { directory: 'measure' } }] },
-        { label: 'Results, reports and data', translations: { de: 'Ergebnisse, Berichte und Daten' }, items: [{ autogenerate: { directory: 'results' } }] },
-        { label: 'Troubleshooting', translations: { de: 'Fehlerbehebung' }, items: [{ autogenerate: { directory: 'troubleshooting' } }] },
-        { label: 'Guarantee, TRU Check and service', translations: { de: 'Garantie, TRU Check und Service' }, items: [{ autogenerate: { directory: 'service' } }] },
-        { label: 'Orders, licences and plans', translations: { de: 'Bestellung, Lizenzen und Tarife' }, items: [{ autogenerate: { directory: 'buying' } }] },
-        { label: 'Contact', translations: { de: 'Kontakt' }, items: [{ autogenerate: { directory: 'contact' } }] },
-        { label: 'For developers', translations: { de: 'Für Entwickler' }, link: 'https://developers.movetrics.com/', attrs: { target: '_self' } },
+        { label: 'Start here', translations: { de: 'Erste Schritte', es: 'Primeros pasos' }, items: [{ autogenerate: { directory: 'start' } }] },
+        { label: 'Force plates and FDT', translations: { de: 'Kraftmessplatten und FDT', es: 'Plataformas de fuerza y FDT' }, items: [{ autogenerate: { directory: 'hardware' } }] },
+        { label: 'Apps and Cloud', translations: { de: 'Apps und Cloud', es: 'Apps y Cloud' }, items: [{ autogenerate: { directory: 'apps' } }] },
+        { label: 'Measurements', translations: { de: 'Messungen', es: 'Mediciones' }, items: [{ autogenerate: { directory: 'measure' } }] },
+        { label: 'Results, reports and data', translations: { de: 'Ergebnisse, Berichte und Daten', es: 'Resultados, informes y datos' }, items: [{ autogenerate: { directory: 'results' } }] },
+        { label: 'Troubleshooting', translations: { de: 'Fehlerbehebung', es: 'Solución de problemas' }, items: [{ autogenerate: { directory: 'troubleshooting' } }] },
+        { label: 'Guarantee, TRU Check and service', translations: { de: 'Garantie, TRU Check und Service', es: 'Garantía, TRU Check y servicio técnico' }, items: [{ autogenerate: { directory: 'service' } }] },
+        { label: 'Orders, licences and plans', translations: { de: 'Bestellung, Lizenzen und Tarife', es: 'Pedidos, licencias y planes' }, items: [{ autogenerate: { directory: 'buying' } }] },
+        { label: 'Contact', translations: { de: 'Kontakt', es: 'Contacto' }, items: [{ autogenerate: { directory: 'contact' } }] },
+        { label: 'For developers', translations: { de: 'Für Entwickler', es: 'Para desarrolladores' }, link: 'https://developers.movetrics.com/', attrs: { target: '_self' } },
       ],
     }),
   ],

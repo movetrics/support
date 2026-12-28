@@ -21,6 +21,12 @@
 /de/llms-full.txt
   Content-Type: text/plain; charset=utf-8
   Access-Control-Allow-Origin: *
+/es/llms.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+/es/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
 /ai/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300

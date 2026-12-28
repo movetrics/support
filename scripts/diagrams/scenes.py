@@ -26,6 +26,10 @@ TEXT = {
                    target=['Blickpunkt auf', 'Augenhöhe'],
                    person=['Ruhig stehen,', 'ein Fuß pro Platte'],
                    spotter=['Sicherung,', 'neben den Platten']),
+        'es': dict(title='Equilibrio: la preparación',
+                   target=['Punto a la altura', 'de los ojos'],
+                   person=['De pie y quieto,', 'un pie por plataforma'],
+                   spotter=['Persona de apoyo,', 'fuera de ellas']),
     },
     'gait': {
         'en': dict(title='Gait: walking over the plates',
@@ -36,6 +40,10 @@ TEXT = {
                    start=['Hier starten'],
                    middle=['Normal gehen, nicht', 'auf die Platten zielen'],
                    end=['Hinter den Platten', 'weitergehen']),
+        'es': dict(title='Marcha: caminar sobre las plataformas',
+                   start=['Empieza aquí'],
+                   middle=['Camina normal, sin', 'apuntar a las plataformas'],
+                   end=['Sigue andando', 'al pasarlas']),
     },
 }
 
