@@ -137,6 +137,10 @@ Capture's articles are apps/cloud-live-capture and apps/cloud-second-screen. Lab
 - 22 Nov 2026: site moved from WordPress to Cloudflare Pages (repo movetrics/support), DNS switched at OVH, 43 old articles migrated with redirects, about 50 new articles written.
 - 6 Dec 2026 (Marius): one Status light, on or off only; no serial label on the FDT today (serial article, FAQ, contact pages ask for a plate number or order number instead); plate cable tested with 25 m; reset button top right on the front. FDT article rebuilt from his front and back photos (Status, Reset, Force Plate Input, Sync Out / In 1 / In 2; Power switch, Analog Out, Wi-Fi, Service, PC / COM, Power Input 12 V). Sit to stand: app five times and Studio one rise are both right.
 
+## ChatGPT (28 Dec 2026)
+
+- ChatGPT has no link that adds a connector with name and address filled in, as Claude has; only a plugin in OpenAI's public directory has its own page with an install button (`chatgpt.com/plugins/plugin_...`). To get one, submit Movetrics Support at platform.openai.com/plugins (verified business, five positive and three negative test cases, a video). Then **Ask ChatGPT** can become **Add to ChatGPT**.
+
 ## Found while writing the Spanish pages (28 Dec 2026): English pages to check
 
 - FDT under guarantee: `service/repairs-and-returns` says it "is replaced", `service/guarantee` says repair or replace, at our choice.
