@@ -1,0 +1,140 @@
+---
+title: "Pregunta a tu propia IA sobre Movetrics"
+description: "Conecta Claude, ChatGPT u otro asistente de IA a esta web de soporte. Pregunta con tus palabras y recibe la respuesta para tu caso, con un enlace al artículo."
+sidebar:
+  order: 10
+---
+
+import Assistants from '../../../../components/Assistants.astro';
+import Assistant from '../../../../components/Assistant.astro';
+import CopyText from '../../../../components/CopyText.astro';
+
+Conecta tu asistente de IA a esta web de soporte una sola vez. A partir de ahí, pregunta con tus palabras y en cualquier idioma: te responderá para tu caso a partir de nuestros artículos, con un enlace al que haya usado.
+
+<Assistants>
+
+<Assistant>
+
+## Claude: un clic
+
+<p class="mt-add"><a href="https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=https%3A%2F%2Fsupport.movetrics.com%2Fmcp" target="_blank" rel="noopener">Añadir a Claude</a></p>
+
+1. Elige **Añadir a Claude** e inicia sesión si Claude te lo pide.
+2. Claude muestra el nombre y la dirección ya rellenados. Elige **Continue**.
+3. Si Claude pregunta cómo iniciar sesión, elige **No sign-in** (sin inicio de sesión). Después, elige **Add**.
+4. En un chat, elige **+** y luego **Connectors**, y comprueba que **Movetrics Support** está activado.
+5. Haz tu pregunta.
+
+Solo tienes que hacerlo una vez, en un navegador o en la app de Claude para ordenador. Después funciona también en la app de Claude del móvil. Con el plan Free puedes añadir un solo conector propio.
+
+**Plan Team o Enterprise:** primero, un propietario (owner) de tu organización [lo añade para todo el mundo](https://claude.ai/admin-settings/connectors?modal=add-custom-connector&connectorName=Movetrics%20Support&connectorUrl=https%3A%2F%2Fsupport.movetrics.com%2Fmcp). Después, elige **Connect** en **Customize > Connectors**.
+
+**¿No aparece nada rellenado?** Abre **Customize > Connectors**, elige **Add** y luego **Add custom connector**, y pega esta dirección: <CopyText />
+
+</Assistant>
+
+<Assistant>
+
+## ChatGPT
+
+OpenAI permite añadir conexiones propias en los planes Business, Enterprise y Edu, en ChatGPT desde el navegador. En el plan Business, las añade un administrador o propietario.
+
+¿Tu plan no muestra **Add custom MCP server**? Usa la [pregunta ya preparada](#sin-conexión-copia-esta-pregunta).
+
+1. Abre [ChatGPT Plugins](https://chatgpt.com/plugins).
+2. Elige **+** y luego **Add custom MCP server**.
+3. Ponle el nombre «Movetrics Support» y pega esta dirección en **Server URL**: <CopyText />
+4. Elige **No authentication** (sin autenticación), lee el aviso y elige **I understand and want to continue** (lo entiendo y quiero continuar).
+5. Elige **Create as a plugin** (crear como plugin) e instala el plugin.
+6. En un chat, escribe **@** y elige **Movetrics Support**.
+
+</Assistant>
+
+<Assistant>
+
+## Perplexity
+
+En una organización, un administrador tiene que permitir antes que los miembros añadan sus propios conectores.
+
+1. Abre **Plugins** en la barra lateral.
+2. Elige **Add custom**, después **Add MCP connector** y por último **Remote**.
+3. Ponle el nombre «Movetrics Support» y pega esta dirección: <CopyText />
+4. En **Advanced**, pon la autenticación en **None** (ninguna).
+5. Confirma el aviso y elige **Add as plugin** (o **Add**).
+
+</Assistant>
+
+<Assistant>
+
+## Mistral (Le Chat, Vibe)
+
+Solo puede hacerlo un administrador de la cuenta. En Free y Pro, eres tú.
+
+1. Abre **Connectors** y elige **+ Add Connector**.
+2. Abre la pestaña **Custom MCP Connector**.
+3. Escribe `movetrics` como nombre (sin espacios), pega esta dirección y elige **Connect**: <CopyText />
+
+</Assistant>
+
+<Assistant>
+
+## Gemini
+
+Google solo lo ofrece a personas adultas en Estados Unidos con una cuenta personal de Google, y en inglés.
+
+¿No está disponible para ti? Usa la [pregunta ya preparada](#sin-conexión-copia-esta-pregunta).
+
+1. En gemini.google.com, abre **Settings > Connected Apps**.
+2. Elige **Add a custom app** y pega esta dirección: <CopyText />
+3. Elige **Next**.
+
+</Assistant>
+
+<Assistant>
+
+## Sin conexión: copia esta pregunta
+
+Funciona con cualquier asistente que pueda abrir páginas web, en cualquier plan. Copia el texto, pégalo en el chat y añade tu pregunta al final.
+
+<CopyText>
+
+```text wrap
+Responde a mi pregunta sobre Movetrics con los artículos de ayuda que figuran en https://support.movetrics.com/es/llms.txt. Abre los artículos que correspondan, responde solo con lo que dicen y enlázalos. Si no puedes abrir el enlace, dímelo. Mi pregunta:
+```
+
+</CopyText>
+
+</Assistant>
+
+</Assistants>
+
+:::tip[¿Los menús no coinciden?]
+Estos productos cambian de vez en cuando los nombres de sus menús. Si un paso no coincide, busca «custom connector» o «custom MCP server» en la ayuda del producto. La dirección sigue siendo la misma.
+:::
+
+## Preguntas para probar
+
+<div class="mt-questions">
+
+- Mi iPad no encuentra el FDT.
+- Una plataforma marca 6 kg sin nadie encima.
+- ¿Cuánto dura la batería?
+- Escríbeme un mensaje para soporte en inglés.
+
+</div>
+
+## Conviene saber
+
+- La conexión solo lee nuestros artículos de ayuda públicos. No requiere iniciar sesión y no puede ver tus grabaciones ni tu cuenta.
+- Las palabras que busca tu asistente llegan a nuestro servidor para que pueda encontrar el artículo. El conector no las guarda. Tu chat se queda en tu proveedor de IA.
+- No incluyas nombres ni datos de salud de las personas a las que mides. Basta con un código como A-07.
+- Aun así, el asistente puede equivocarse. Para todo lo que sea importante, abre el artículo enlazado.
+- No interpreta tus resultados desde el punto de vista médico. Los sistemas Movetrics miden fuerzas y momentos, calculan métricas y las muestran, para el deporte, la investigación, la docencia y el entrenamiento y la rehabilitación guiados por un profesional. No son productos sanitarios. No diagnostican, tratan, vigilan ni predicen ninguna enfermedad o afección, y sus resultados no sustituyen el criterio profesional.
+- En lo relativo a la garantía y las condiciones, son vinculantes los [textos legales de movetrics.com](https://movetrics.com/terms/).
+- Si los artículos no responden a tu pregunta, [escríbenos o llámanos](/es/contact/). Te responderá una persona en el plazo de un día laborable.
+
+## La dirección
+
+Todas las conexiones usan esta dirección.
+
+<CopyText />

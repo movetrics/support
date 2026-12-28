@@ -1,10 +1,12 @@
 ---
 // Something to copy, with a button that says so. Without a slot: the connector's address, small enough to sit inside a
 // step. With a slot: a code block, with the button below it. scripts/ai-export.mjs turns both back into Markdown.
-const de = Astro.locals.starlightRoute?.locale === 'de';
+const locale = Astro.locals.starlightRoute?.locale;
 const block = Astro.slots.has('default');
-const t = de
+const t = locale === 'de'
   ? { copy: block ? 'Text kopieren' : 'Adresse kopieren', copied: 'Kopiert', select: 'Markiert, bitte kopieren' }
+  : locale === 'es'
+  ? { copy: block ? 'Copiar texto' : 'Copiar dirección', copied: 'Copiado', select: 'Seleccionado: cópialo' }
   : { copy: block ? 'Copy text' : 'Copy address', copied: 'Copied', select: 'Selected, please copy' };
 const Tag = block ? 'div' : 'span';
 ---

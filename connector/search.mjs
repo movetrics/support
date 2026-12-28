@@ -18,8 +18,16 @@ const CUTOFF = 0.4; // results scoring below this share of the best one are nois
 
 const EN_WORDS = 'the an and or of to in on for is are be with my how what why when do does did can cannot could it its this that not from at by as your you we our me there have has had if no into out about than then which who where will would should i don doesn won isn aren didn get got need want keep keeps please use using work works ve ll re am while during before after someone somebody something everything anything now just also very still today yesterday way does make makes'.split(' ');
 const DE_WORDS = 'der die das und oder ein eine einen einem einer ist sind wie was warum wann mit von zu im auf fuer nicht ich es den dem des bei kann koennen mein meine meinen wir sie ihr ihre man wird werden sich nur auch noch wo welche welcher welches lange bitte habe hat haben muss soll beim zum zur kein keine keinen waehrend vor nach jemand etwas alles jetzt heute gestern sehr dann wenn als aber so mal schon muessen darf'.split(' ');
-const EN = new Set(EN_WORDS), DE = new Set(DE_WORDS);
-const STOP = new Set([...EN_WORDS, ...DE_WORDS]);
+const ES_WORDS = 'el la los las un una unos unas y o de del en con por para que como cuando donde cual cuales cuanto cuanta cuantos cuantas no se es son esta estan este esto mi mis tu tus su sus lo al me te si hay ha han he puedo puede pueden tengo tiene hago hacer ni ya mas muy pero porque desde hasta sobre entre nos'.split(' ');
+const EN = new Set(EN_WORDS), DE = new Set(DE_WORDS), ES = new Set(ES_WORDS);
+const STOP = new Set([...EN_WORDS, ...DE_WORDS, ...ES_WORDS]);
+
+// The site's languages. English articles have no prefix, the others start with "de/" or "es/".
+export const LANGS = ['en', 'de', 'es'];
+export const langOf = (id) => id.match(/^(de|es)(?=\/|$)/)?.[1] ?? 'en';
+export const baseOf = (id) => id.replace(/^(de|es)\//, '');
+export const localId = (lang, base) => (lang === 'en' ? base : `${lang}/${base}`);
+const perLanguage = () => Object.fromEntries(LANGS.map((l) => [l, 0]));
 
 export function norm(s) {
   return s
@@ -30,7 +38,7 @@ export function norm(s) {
 
 const words = (s) => norm(s).split(/[^a-z0-9]+/).filter(Boolean);
 
-// Light stemmer for English and German together: only the endings that separate a question from an article.
+// Light stemmer for all languages together: only the endings that separate a question from an article.
 const ENDINGS = /(ierungen|ierung|ieren|ations|ation|ating|ated|ates|ate|ungen|ung|ments|ment|ings|ing|ions|ion|iert|ern|en|er|es|em|ed|e|s|n)$/;
 export function stem(w) {
   if (w.length < 4 || /\d/.test(w)) return w;
@@ -72,7 +80,7 @@ export function sections(text) {
 export function buildIndex(articles, keywords, site, anchorOf) {
   const id = (url) => url.replace(site, '').replace(/#.*$/, '').replace(/^\/|\/$/g, '');
   const byPath = new Map(articles.map((a) => [id(a.url), a]));
-  const asked = new Map(articles.map((a) => [a.id, [keywords[a.id.replace(/^de\//, '')] || '']]));
+  const asked = new Map(articles.map((a) => [a.id, [keywords[baseOf(a.id)] || '', (a.lang !== 'en' && keywords[a.id]) || '']]));
   const link = (from, words, url) => {
     const target = byPath.get(id(url));
     if (target && target.id !== from.id) asked.get(target.id).push(words);
@@ -128,10 +136,10 @@ export function prepare(data, idx) {
   data.terms = new Map(Object.entries(idx.terms));
   data.byId = new Map(data.articles.map((a) => [a.id, a]));
   data.redirects = idx.redirects || {};
-  const count = { en: 0, de: 0 }, len = { en: 0, de: 0 };
+  const count = perLanguage(), len = perLanguage();
   data.articles.forEach((a, d) => { count[a.lang]++; len[a.lang] += idx.docs[d].len; });
   data.count = count;
-  data.avg = { en: len.en / count.en, de: len.de / count.de };
+  data.avg = Object.fromEntries(LANGS.map((l) => [l, len[l] / count[l]]));
   return data;
 }
 
@@ -172,22 +180,29 @@ function expand(terms, t) {
   return out;
 }
 
+// English unless German or Spanish words, letters or articles say otherwise.
 export function guessLanguage(query, groups, index) {
-  let score = /[äöüß]/i.test(query) ? 2 : 0;
-  for (const w of words(query)) {
-    if (DE.has(w) && !EN.has(w)) score += 1;
-    if (EN.has(w) && !DE.has(w)) score -= 1;
-  }
-  // Which language's articles use these words more?
-  for (const group of groups) {
-    const df = { en: 0, de: 0 };
-    for (const [t, weight] of group) {
-      const p = index.terms.get(t);
-      for (let i = 0; i < p.length; i += 3) if (p[i + 1]) df[index.articles[p[i]].lang] += weight;
+  const against = (lang, own, letters) => {
+    let score = letters.test(query) ? 2 : 0;
+    for (const w of words(query)) {
+      if (own.has(w) && !EN.has(w)) score += 1;
+      if (EN.has(w) && !own.has(w)) score -= 1;
     }
-    score += Math.max(-1, Math.min(1, Math.log((df.de + 0.5) / (df.en + 0.5)) / 2));
-  }
-  return score > 0.3 ? 'de' : 'en';
+    // Which language's articles use these words more?
+    for (const group of groups) {
+      const df = perLanguage();
+      for (const [t, weight] of group) {
+        const p = index.terms.get(t);
+        for (let i = 0; i < p.length; i += 3) if (p[i + 1]) df[index.articles[p[i]].lang] += weight;
+      }
+      score += Math.max(-1, Math.min(1, Math.log((df[lang] + 0.5) / (df.en + 0.5)) / 2));
+    }
+    return score;
+  };
+  const de = against('de', DE, /[äöüß]/i);
+  const es = against('es', ES, /[ñ¿¡áéíóú]/i);
+  if (Math.max(de, es) <= 0.3) return 'en';
+  return es > de ? 'es' : 'de';
 }
 
 export function search(index, rawQuery, language, limit = 6) {
@@ -199,14 +214,14 @@ export function search(index, rawQuery, language, limit = 6) {
   // The connector how-to quotes sample questions; keep it out unless the question is about AI assistants.
   const aboutAi = /\b(ai|ki|claude|chatgpt|gemini|copilot|openai|mcp|connector|assistants?|llms?)\b/i.test(query);
 
-  // Both languages are scored, so a word that only one language's article knows still finds the right page;
+  // All languages are scored, so a word that only one language's article knows still finds the right page;
   // the answer is then given in the language of the question.
   const scores = new Map();
-  const total = { en: 0, de: 0 };
+  const total = perLanguage();
   const value = new Map(); // index word -> how much it says about the question, for choosing the passage
   for (const group of groups) {
     const hit = new Map();
-    const df = { en: 0, de: 0 };
+    const df = perLanguage();
     const k = 1.2, b = 0.6;
     for (const [t, weight] of group) {
       const p = index.terms.get(t);
@@ -222,7 +237,7 @@ export function search(index, rawQuery, language, limit = 6) {
       }
     }
     const idf = {};
-    for (const l of ['en', 'de']) {
+    for (const l of LANGS) {
       idf[l] = df[l] ? Math.log(1 + (index.count[l] - df[l] + 0.5) / (df[l] + 0.5)) : 0;
       total[l] += idf[l];
     }
@@ -237,7 +252,7 @@ export function search(index, rawQuery, language, limit = 6) {
   const best = new Map(); // article without its language -> score
   for (const [d, [s, covered]] of scores) {
     const a = index.articles[d];
-    const base = a.id.replace(/^de\//, '');
+    const base = baseOf(a.id);
     if (base === 'index' || (base === 'start/ask-ai' && !aboutAi)) continue;
     let score = s * (0.4 + (0.6 * covered) / total[a.lang]); // articles that match every word come first
     if (/(^|\/)faq$|start-here$|screen-tour$|how-the-system-works$/.test(base)) score *= 0.75; // overview pages mention everything
@@ -250,7 +265,7 @@ export function search(index, rawQuery, language, limit = 6) {
     .filter(([, s]) => s >= ranked[0][1] * CUTOFF)
     .slice(0, limit)
     .map(([base]) => {
-      const a = index.byId.get(lang === 'de' ? `de/${base}` : base) || index.byId.get(base) || index.byId.get(`de/${base}`);
+      const a = index.byId.get(localId(lang, base)) || index.byId.get(base) || LANGS.map((l) => index.byId.get(localId(l, base))).find(Boolean);
       const { heading, anchor, passage } = bestSection(index, a, value);
       return {
         id: a.id,

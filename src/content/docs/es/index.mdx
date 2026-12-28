@@ -1,0 +1,67 @@
+---
+title: "¿En qué te ayudamos?"
+description: "Ayuda para las plataformas de fuerza Movetrics, el FDT, la app Movetrics, Movetrics Studio y Movetrics Cloud: ponlo todo en marcha, mide, resuelve un problema o habla con una persona."
+template: splash
+hero:
+  tagline: Pon en marcha tu sistema, mide, resuelve un problema o habla con quienes fabrican tus plataformas de fuerza.
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import AskAI from '../../../components/AskAI.astro';
+import AskButton from '../../../components/AskButton.astro';
+
+<AskButton />
+
+<AskAI />
+
+## Quiero…
+
+<CardGrid>
+  <Card title="Poner en marcha un sistema nuevo" icon="rocket">
+    Desembala, coloca las plataformas, conecta el FDT y mira tu primera curva de fuerza. [Todo listo en 15 minutos](/es/start/set-up/)
+  </Card>
+  <Card title="Conectar un móvil, una tablet o un ordenador" icon="laptop">
+    Por USB-C o Bluetooth, y qué app usar en cada dispositivo. [¿Qué app necesito?](/es/start/which-app/)
+  </Card>
+  <Card title="Hacer una prueba" icon="seti:pipeline">
+    Saltos, levantarse de la silla, equilibrio, marcha, levantamientos y grabaciones libres, paso a paso. [Mediciones](/es/measure/before-every-measurement/)
+  </Card>
+  <Card title="Entender un resultado" icon="document">
+    Qué significa cada valor, qué no puede decirte y cómo obtener informes y datos brutos. [Resultados e informes](/es/results/what-results-can-and-cannot-tell-you/)
+  </Card>
+  <Card title="Resolver un problema" icon="warning">
+    Bluetooth no conecta, no llegan datos, el peso no parece correcto o un informe no se abre. [Solución de problemas](/es/troubleshooting/start-here/)
+  </Card>
+  <Card title="Garantía y TRU Check" icon="approve-check">
+    Hasta 10 años de garantía en las plataformas, que se renueva con el TRU Check cada dos años. [Cómo funciona](/es/service/guarantee/)
+  </Card>
+  <Card title="Movetrics Cloud" icon="external">
+    Inicia sesión, graba en el navegador, importa archivos, invita a tu equipo y conecta tu propio asistente de IA. [Movetrics Cloud](/es/apps/cloud/)
+  </Card>
+  <Card title="Hablar con una persona" icon="comment-alt">
+    Por correo electrónico, teléfono o WhatsApp, en inglés, alemán, italiano o árabe. [Contactar con soporte](/es/contact/)
+  </Card>
+</CardGrid>
+
+## Lo más consultado
+
+<ul class="mt-popular">
+  <li><a href="/es/troubleshooting/bluetooth-does-not-connect/">Bluetooth no conecta</a></li>
+  <li><a href="/es/troubleshooting/displayed-weight-looks-wrong/">El peso no parece correcto</a></li>
+  <li><a href="/es/hardware/zero-the-plates/">¿Cuándo y cómo pongo a cero (tara) las plataformas?</a></li>
+  <li><a href="/es/hardware/battery-and-charging/">¿Cómo cargo el FDT y cuánto dura la batería?</a></li>
+  <li><a href="/es/hardware/floor-and-levelling/">¿Qué suelo necesitan las plataformas? ¿Hay que nivelarlas?</a></li>
+  <li><a href="/es/service/tru-check/">¿Qué es el TRU Check y cuándo toca?</a></li>
+  <li><a href="/es/results/export-your-data/">¿Cómo obtengo mis datos brutos?</a></li>
+  <li><a href="/es/results/privacy-and-where-data-is-stored/">¿Dónde se guardan mis datos?</a></li>
+  <li><a href="/es/start/faq/">Todas las preguntas en una página</a></li>
+</ul>
+
+## Antes de medir a nadie
+
+Los sistemas Movetrics miden fuerzas y momentos, calculan métricas y las muestran, para el deporte, la investigación, la docencia y el entrenamiento y la rehabilitación guiados por un profesional. No son productos sanitarios. No diagnostican, tratan, vigilan ni predicen ninguna enfermedad o afección, y sus resultados no sustituyen el criterio profesional. Antes de compartir un resultado por primera vez, lee [Qué dicen y qué no dicen los resultados de Movetrics](/es/results/what-results-can-and-cannot-tell-you/).
+
+<CardGrid>
+  <LinkCard title="Contactar con soporte" description="support@movetrics.com · +49 15678 616 529 · respondemos en el plazo de un día laborable" href="/es/contact/" />
+  <LinkCard title="Para desarrolladores" description="Protocolo abierto, SDK, API y conector MCP en developers.movetrics.com" href="https://developers.movetrics.com/" />
+</CardGrid>

@@ -2,13 +2,19 @@
 // Starlight's own footer, plus a help box on every page except the home page, and the legal links.
 import Default from '@astrojs/starlight/components/Footer.astro';
 const isHome = Astro.locals.starlightRoute.entry.data.template === 'splash';
-const de = Astro.locals.starlightRoute.locale === 'de';
-const t = de ? {
+const locale = Astro.locals.starlightRoute.locale;
+const t = locale === 'de' ? {
   stuck: 'Noch nicht gelöst?',
   write: 'Schreiben Sie uns, was Sie sehen, mit der Seriennummer einer Platte oder Ihrer Bestellnummer. Wir antworten innerhalb eines Arbeitstags, auf Deutsch, Englisch, Italienisch oder Arabisch.',
   contact: 'Support kontaktieren', contactHref: '/de/contact/',
   legal: 'Movetrics-Systeme messen Kräfte und Momente, berechnen Kennwerte und zeigen sie an. Sie sind keine Medizinprodukte.',
   terms: 'Verkaufsbedingungen', termsHref: 'https://movetrics.com/terms/#de', guarantee: 'Garantie', guaranteeHref: 'https://movetrics.com/guarantee/#de', privacy: 'Datenschutz',
+} : locale === 'es' ? {
+  stuck: '¿Sigue sin funcionar?',
+  write: 'Cuéntanos qué ves e incluye el número de serie de una plataforma o tu número de pedido. Respondemos en un día laborable, en inglés, alemán, italiano o árabe.',
+  contact: 'Contactar con soporte', contactHref: '/es/contact/',
+  legal: 'Los sistemas Movetrics miden fuerzas y momentos, calculan métricas y las muestran. No son productos sanitarios.',
+  terms: 'Condiciones de venta (en inglés)', termsHref: 'https://movetrics.com/terms/', guarantee: 'Garantía (en inglés)', guaranteeHref: 'https://movetrics.com/guarantee/', privacy: 'Privacidad',
 } : {
   stuck: 'Still stuck?',
   write: 'Tell us what you see, with the serial number of a plate or your order number. We answer within one working day, in English, German, Italian or Arabic.',

@@ -1,7 +1,7 @@
 # Diagram mapping: old images to new diagrams
 
 New diagrams are hand-built SVGs in the Movetrics Vector style (navy, petrol, citron accent; Manrope and IBM Plex Sans).
-Each one exists in English (`name.svg`) and German (`name.de.svg`). Link them like any image:
+Each one exists in English (`name.svg`) German (`name.de.svg`) and Spanish (`name.es.svg`). Link them like any image:
 
 ```markdown
 ![Alt text from the table below](/img/diagrams/connect-plates.svg)

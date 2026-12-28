@@ -8,7 +8,7 @@
 // stateless version 2026-07-28, where every request names its version in _meta and in the HTTP headers.
 // Nothing is logged or stored. Search: connector/search.mjs. How the assistant works a fault: connector/engineer.mjs.
 // Tests: `npm test`.
-import { search, prepare, near } from '../connector/search.mjs';
+import { search, prepare, near, LANGS, langOf, baseOf, localId } from '../connector/search.mjs';
 import { SITE, CONTACT } from '../connector/facts.mjs';
 import { METHOD, GUIDE } from '../connector/engineer.mjs';
 
@@ -41,7 +41,7 @@ const INSTRUCTIONS = `Official support knowledge of Movetrics: force plates (F1-
 
 Act as an experienced support engineer, not as a search engine.
 - Something does not work, reads wrong or behaves oddly: call troubleshoot first. It returns the closest articles, how the system works and how to find a cause that no article names. Then think for yourself.
-- How-to, facts, terms: search in English or German, then fetch the article before you give steps or numbers.
+- How-to, facts, terms: search in English, German or Spanish, then fetch the article before you give steps or numbers.
 - Never guess facts about Movetrics (menus, numbers, prices, dates, features): they come from the articles. Do reason about causes, from physics and what you know about cables, computers and phones, and say when an idea is not in the documentation.
 - Answer in the user's language, briefly: the answer first, then numbered steps, the likeliest first. Keep button names as written. Link the article. Ask only what changes your next step.
 - Not solved, damaged, or the user wants a person: call get_support_contact and offer to write the message, with every test and its result.
@@ -54,7 +54,7 @@ Limits:
 - The legal texts on movetrics.com are binding. Prices: movetrics.com/prices. Programming: developers.movetrics.com.`;
 
 const READ_ONLY = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
-const LANGUAGE = { type: 'string', enum: ['en', 'de'] };
+const LANGUAGE = { type: 'string', enum: LANGS };
 const str = (description) => ({ type: 'string', description });
 
 const FOUND = {
@@ -66,7 +66,7 @@ const FOUND = {
       title: str('Article title.'),
       url: str('Link to the matching part of the article.'),
       text: str('What the article covers, and the passage that matches.'),
-      language: str('en or de.'),
+      language: str('en, de or es.'),
       section: str('Section of the support site.'),
     },
     required: ['id', 'title', 'url', 'text'],
@@ -82,8 +82,8 @@ const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        problem: str('The problem in a few words, in English or German: what the user sees, on what, and what they have tried. Example: "one plate reads 12 kg too low, already zeroed". No names or health data.'),
-        language: { ...LANGUAGE, description: 'Language of the articles to return. Leave out to follow the language of the problem; use "en" for users of any language other than German.' },
+        problem: str('The problem in a few words, in English, German or Spanish: what the user sees, on what, and what they have tried. Example: "one plate reads 12 kg too low, already zeroed". No names or health data.'),
+        language: { ...LANGUAGE, description: 'Language of the articles to return. Leave out to follow the language of the problem; use "en" for users of any language other than German or Spanish.' },
       },
       required: ['problem'],
     },
@@ -106,8 +106,8 @@ const TOOLS = [
     inputSchema: {
       type: 'object',
       properties: {
-        query: str('A short question, keywords, or the exact on-screen message, in English or German.'),
-        language: { ...LANGUAGE, description: 'Language of the articles to return. Leave out to follow the language of the query; use "en" for users of any language other than German.' },
+        query: str('A short question, keywords, or the exact on-screen message, in English, German or Spanish.'),
+        language: { ...LANGUAGE, description: 'Language of the articles to return. Leave out to follow the language of the query; use "en" for users of any language other than German or Spanish.' },
       },
       required: ['query'],
     },
@@ -124,7 +124,7 @@ const TOOLS = [
     name: 'fetch',
     title: 'Read a Movetrics support article',
     description:
-      'Return the full text (Markdown) of one Movetrics support article: steps, numbers, limits and links. Accepts the id from search (e.g. "hardware/bluetooth", German "de/hardware/bluetooth") or any article link on support.movetrics.com, such as the links inside an article.',
+      'Return the full text (Markdown) of one Movetrics support article: steps, numbers, limits and links. Accepts the id from search (e.g. "hardware/bluetooth", German "de/hardware/bluetooth", Spanish "es/hardware/bluetooth") or any article link on support.movetrics.com, such as the links inside an article.',
     inputSchema: {
       type: 'object',
       properties: { id: str('Article id from search, or an article link on support.movetrics.com.') },
@@ -140,9 +140,9 @@ const TOOLS = [
         metadata: {
           type: 'object',
           properties: {
-            language: str('en or de.'),
+            language: str('en, de or es.'),
             section: str('Section of the support site.'),
-            other_language_id: str('Id of the same article in the other language.'),
+            other_language_ids: { type: 'array', items: { type: 'string' }, description: 'Ids of the same article in the other languages.' },
           },
         },
       },
@@ -156,12 +156,12 @@ const TOOLS = [
       'List every Movetrics support article by section, with id, title and one line on what it covers. For an overview of the topics; to answer a question, search is faster.',
     inputSchema: {
       type: 'object',
-      properties: { language: { ...LANGUAGE, description: 'en (default) or de.' } },
+      properties: { language: { ...LANGUAGE, description: 'en (default), de or es.' } },
     },
     outputSchema: {
       type: 'object',
       properties: {
-        language: str('en or de.'),
+        language: str('en, de or es.'),
         sections: {
           type: 'object',
           description: 'Section name to its articles.',
@@ -249,10 +249,10 @@ export async function onRequest({ request, env }) {
 // Someone opened the connector address in a browser: show them how to connect it. Clients get the plain 405.
 function visitor(request) {
   if ((request.headers.get('Accept') || '').includes('text/html')) {
-    const german = /^\s*de\b/i.test(request.headers.get('Accept-Language') || '');
+    const lang = (request.headers.get('Accept-Language') || '').match(/^\s*(de|es)\b/i)?.[1].toLowerCase();
     return new Response(null, {
       status: 302,
-      headers: { ...CORS, Location: `${german ? '/de' : ''}/start/ask-ai/`, Vary: 'Accept, Accept-Language', 'Cache-Control': 'no-store' },
+      headers: { ...CORS, Location: `${lang ? `/${lang}` : ''}/start/ask-ai/`, Vary: 'Accept, Accept-Language', 'Cache-Control': 'no-store' },
     });
   }
   return new Response(`Movetrics Support MCP server. Add this address to your AI assistant: ${SITE}/mcp\nHow to: ${SITE}/start/ask-ai/\n`, {
@@ -379,8 +379,9 @@ async function callTool({ name, arguments: given }, request, env) {
   } catch {
     return toolError(`The support articles cannot be read right now. Try once more; if it fails again, the articles are at ${SITE} and support is at ${CONTACT.email}.`);
   }
-  // "de-DE", "DE" and languages we do not have are not worth an error: follow the query instead.
-  const language = ['en', 'de'].find((l) => String(args.language ?? '').toLowerCase().split(/[-_]/)[0] === l);
+  // "de-DE" and "DE" are German; a language we do not have gets English; none given: the query decides.
+  const wanted = String(args.language ?? '').toLowerCase().split(/[-_]/)[0];
+  const language = LANGS.includes(wanted) ? wanted : wanted ? 'en' : undefined;
 
   if (name === 'list_articles') return done(list(index, language || 'en'));
   if (name === 'search') {
@@ -392,7 +393,7 @@ async function callTool({ name, arguments: given }, request, env) {
     }
     return done(results.length ? { results } : {
       results,
-      note: 'No article matches. Try other English or German words, list_articles for the topics, or get_support_contact to reach a person.',
+      note: 'No article matches. Try other English, German or Spanish words, list_articles for the topics, or get_support_contact to reach a person.',
     });
   }
   if (name === 'troubleshoot') {
@@ -400,12 +401,12 @@ async function callTool({ name, arguments: given }, request, env) {
     const problem = typeof args.problem === 'string' ? args.problem : '';
     const articles = search(index, problem, language, 5).filter((r) => !r.id.endsWith(GUIDE));
     const guide = index.byId.get(GUIDE); // always English: it goes with the method, and the user gets the link
-    const german = language === 'de' || (!language && articles[0]?.language === 'de');
+    const lang = language || articles[0]?.language || 'en';
     return done({
       method: METHOD,
       articles,
       how_it_works: guide.text,
-      how_it_works_url: (german && index.byId.get(`de/${GUIDE}`)?.url) || guide.url,
+      how_it_works_url: index.byId.get(localId(lang, GUIDE))?.url || guide.url,
     });
   }
   if (typeof args.id !== 'string' || !args.id.trim()) return toolError('fetch needs "id": an article id from search, or an article link on support.movetrics.com.');
@@ -446,7 +447,7 @@ function article(index, id, request) {
   if (!a && Object.hasOwn(index.redirects, key)) a = find(clean(index.redirects[key]));
   if (!a) {
     // First the same or nearly the same last part of the address, then what a search for its words finds.
-    const lang = key.startsWith('de/') ? 'de' : 'en';
+    const lang = langOf(key);
     const name = (x) => x.split('/').pop();
     const same = index.articles.filter((x) => x.lang === lang && near(name(key), name(x.id), 2));
     const like = [...new Set([...same, ...search(index, name(key).replace(/[_-]+/g, ' '), lang, 3).map((r) => index.byId.get(r.id))])].slice(0, 3);
@@ -456,8 +457,7 @@ function article(index, id, request) {
         : `There is no article "${path}". Use search or list_articles to find one.`,
     );
   }
-  const base = a.id.replace(/^de\//, '');
-  const other = index.byId.get(a.lang === 'de' ? base : `de/${base}`);
+  const others = LANGS.filter((l) => l !== a.lang).map((l) => localId(l, baseOf(a.id))).filter((x) => index.byId.has(x));
   return done({
     id: a.id,
     title: a.title,
@@ -465,8 +465,8 @@ function article(index, id, request) {
     url: a.url,
     metadata: {
       language: a.lang,
-      section: index.sections[a.section]?.[a.lang] || (a.lang === 'de' ? 'Startseite' : 'Home'),
-      ...(other ? { other_language_id: other.id } : {}),
+      section: index.sections[a.section]?.[a.lang] || { en: 'Home', de: 'Startseite', es: 'Inicio' }[a.lang],
+      ...(others.length ? { other_language_ids: others } : {}),
     },
   });
 }

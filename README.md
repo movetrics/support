@@ -35,11 +35,18 @@ A subfolder becomes a group in the sidebar, named after the folder; give it a pr
 
 Every build also writes copies for AI assistants (`llms.txt`, one `.md` per article, the MCP index), made by `scripts/ai-export.mjs` from the same files, so write for both readers: full sentences, the product named where it matters, and descriptive link texts and image alt texts.
 
-The how-to for AI assistants (`start/ask-ai.mdx`) shows one assistant at a time: its headings are listed in `src/components/Assistants.astro`, and the home page links to them from `src/components/AskAI.astro`. Rename a heading there and change both, in both languages.
+The how-to for AI assistants (`start/ask-ai.mdx`) shows one assistant at a time: its headings are listed in `src/components/Assistants.astro`, and the home page links to them from `src/components/AskAI.astro`. Rename a heading there and change both, in every language.
 
 When you rename a heading, its `#anchor` changes; `npm run check` finds links that still point to the old one.
 
 Images go in `public/img/` and are linked as `/img/name.webp`. Renaming or moving an article: add a line to `public/_redirects` so old links keep working.
+
+## Languages
+
+English is the source. German (`src/content/docs/de/`, rules in `TRANSLATION.md`) and Spanish (`src/content/docs/es/`, rules, terms and page
+titles in `TRANSLATION.es.md`) have one file per English file, at the same path. Every English change goes into both. A page without a translated
+file shows the English one. A new language also needs: `astro.config.mjs`, the texts in `src/components/`, `LANGS` and the stop words in
+`connector/search.mjs`, `scripts/ai-export.mjs`, `public/_headers` and the texts in `scripts/diagrams/`.
 
 ## Build and check
 
@@ -64,7 +71,7 @@ People connect it to Claude, ChatGPT or another assistant, which then answers fr
 | `connector/questions.json` | Customer questions and the articles that answer them; `npm test` asks them all |
 | `connector/facts.mjs` | Phone, email, opening hours; the tests compare them with the contact article |
 
-The assistant never guesses facts about Movetrics, but it does reason about causes. What it knows about the system for that is the article `troubleshooting/how-the-system-works`: when we learn a new non-obvious cause or a better test, add it there (EN and DE).
+The assistant never guesses facts about Movetrics, but it does reason about causes. What it knows about the system for that is the article `troubleshooting/how-the-system-works`: when we learn a new non-obvious cause or a better test, add it there (EN, DE and ES).
 
 When a customer's question finds the wrong article: add it to `questions.json`, add their words to `keywords.json`, then build and test. Every question in the FAQ and every row of "Find your problem" already counts for the article it links to.
 

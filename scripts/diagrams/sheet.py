@@ -1,7 +1,7 @@
 import sys, glob, os
 from PIL import Image
 d = sys.argv[1]; tag = sys.argv[2]; out = sys.argv[3]; lang = sys.argv[4] if len(sys.argv) > 4 else 'en'
-files = sorted(f for f in glob.glob(f'{d}/*-{tag}.png') if (('.de-' in f) == (lang == 'de')) and 'arms' not in f)
+files = sorted(f for f in glob.glob(f'{d}/*-{tag}.png') if next((l for l in ('de', 'es') if f'.{l}-' in f), 'en') == lang and 'arms' not in f)
 ims = [Image.open(f) for f in files]
 cols = 2
 w = max(i.width for i in ims)

@@ -142,6 +142,9 @@ T_CONNECT = {
     'de': dict(title='So werden Platten, FDT und Gerät verbunden', p='Platte', only=['Nur Platte 1 wird mit', 'dem FDT verbunden'],
                cable='Geschirmtes Netzwerkkabel (RJ45)', usb='USB-C', bt='Bluetooth', computer='Computer', orr='oder',
                phone=['Telefon oder', 'Tablet']),
+    'es': dict(title='Cómo se conectan las plataformas, el FDT y tu dispositivo', p='Plataforma', only=['Al FDT solo se conecta', 'la plataforma 1'],
+               cable='Cable de red apantallado (RJ45)', usb='USB-C', bt='Bluetooth', computer='Ordenador', orr='o',
+               phone=['Móvil o tablet']),
 }
 
 
@@ -198,6 +201,9 @@ T_LAYOUT = {
     'de': dict(title='Zwei Plattenanordnungen, von oben gesehen', a='Nebeneinander', a2='Sprünge, Gleichgewicht, Aufstehen',
                b='Versetzt', b2='Über die Platten gehen', same=['Symbole zeigen in', 'dieselbe Richtung'],
                gap='Kleiner Abstand', walk='Gehrichtung', note='Links und rechts legen Sie in der Software fest, nicht an den Platten.'),
+    'es': dict(title='Dos disposiciones de las plataformas, vistas desde arriba', a='Una al lado de la otra', a2='Saltos, equilibrio, levantarse',
+               b='Escalonadas', b2='Caminar sobre ellas', same=['Símbolos en el', 'mismo sentido'],
+               gap='Poca separación', walk='Sentido al andar', note='Izquierda y derecha se eligen en el software, no en las plataformas.'),
 }
 
 
@@ -250,6 +256,9 @@ T_ZERO = {
     'de': dict(title='Nullabgleich und Kalibrierung', z='Nullabgleich', c='Kalibrierung', zwho=['Sie, vor jeder', 'Messung'],
                zhow='Platten leer, dauert Sekunden', cwho=['Movetrics, mit', 'Referenzgewichten'],
                chow='Oder Sie, mit Ihrem Körpergewicht'),
+    'es': dict(title='Puesta a cero y calibración', z='Puesta a cero', c='Calibración', zwho=['Tú, antes de', 'cada sesión'],
+               zhow='Sin nada encima, en segundos', cwho=['Movetrics, con', 'pesas de referencia'],
+               chow='O tú, con tu peso corporal'),
 }
 
 
@@ -288,6 +297,9 @@ T_OVERVIEW = {
     'de': dict(title='Movetrics Studio: die Teile und der Ablauf', plates='Platten', fdt='FDT', pc='Windows-Computer',
                studio='MOVETRICS STUDIO', tabs=[('Home', 'Auswählen'), ('Measure', 'Messen'), ('View', 'Prüfen'),
                                                 ('Report', 'Speichern')]),
+    'es': dict(title='Movetrics Studio: las partes y el recorrido', plates='Plataformas', fdt='FDT', pc='Ordenador Windows',
+               studio='MOVETRICS STUDIO', tabs=[('Home', 'Elegir'), ('Measure', 'Grabar'), ('View', 'Revisar'),
+                                                ('Report', 'Guardar')]),
 }
 
 
@@ -337,6 +349,9 @@ T_OFFLINE = {
     'de': dict(title='Was in Movetrics Studio offline funktioniert', off='Funktioniert offline', on='Braucht Internet',
                tabs=['Home', 'Database', 'Measure', 'View', 'Preferences'], gen='Generate report',
                note=['Keine Verbindung? Die Messung bleibt gespeichert.', 'Versuchen Sie es später erneut.']),
+    'es': dict(title='Qué funciona sin conexión en Movetrics Studio', off='Funciona sin conexión', on='Con internet',
+               tabs=['Home', 'Database', 'Measure', 'View', 'Preferences'], gen='Generate report',
+               note=['¿Sin conexión? El examen queda guardado.', 'Inténtalo más tarde.']),
 }
 
 
@@ -384,6 +399,11 @@ T_ROLES = {
                       (['Betreut', 'Studio'], ['Projekte,', 'Subjects, Berichte']),
                       (['Fachperson'], ['Prüft Ergebnisse', 'vor dem Erklären']),
                       (['Movetrics'], ['Kalibrierung,', 'Lizenzen,', 'Firmware'])]),
+    'es': dict(title='Quién hace qué en Studio', team='TU EQUIPO', mt='MOVETRICS',
+               roles=[(['Quien', 'mide'], ['Prepara, graba', 'y comprueba']),
+                      (['Quien lleva', 'Studio'], ['Proyectos,', 'Subjects, informes']),
+                      (['Profesional'], ['Revisa antes', 'de explicar']),
+                      (['Movetrics'], ['Calibración,', 'licencias,', 'firmware'])]),
 }
 
 
@@ -416,6 +436,9 @@ T_RESULTS = {
     'de': dict(title='Was Movetrics macht und was Sie machen', mt='MOVETRICS', you='SIE',
                steps=[['Misst', 'Kräfte'], ['Berechnet', 'Kennwerte'], ['Zeigt sie', 'an']],
                judge=['Bewerten sie,', 'mit Kontext und', 'Fachurteil']),
+    'es': dict(title='Qué hace Movetrics y qué haces tú', mt='MOVETRICS', you='TÚ',
+               steps=[['Mide', 'fuerzas'], ['Calcula', 'métricas'], ['Las', 'muestra']],
+               judge=['Las interpretas,', 'con contexto y', 'criterio propio']),
 }
 
 

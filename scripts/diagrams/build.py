@@ -1,4 +1,4 @@
-"""Write every diagram in English and German, then render them for review.
+"""Write every diagram in English, German and Spanish, then render them for review.
 
 usage: python3 scripts/diagrams/build.py [name ...]   (needs fonttools; renders go to /tmp/diagram-renders)
 """
@@ -37,8 +37,8 @@ def main(names):
     for name, fn in DIAGRAMS.items():
         if names and name not in names:
             continue
-        for lang in ('en', 'de'):
-            path = os.path.join(OUT, f'{name}.svg' if lang == 'en' else f'{name}.de.svg')
+        for lang in ('en', 'de', 'es'):
+            path = os.path.join(OUT, f'{name}.svg' if lang == 'en' else f'{name}.{lang}.svg')
             with open(path, 'w', encoding='utf-8') as fh:
                 fh.write(fn(lang).svg())
             written.append(path)
