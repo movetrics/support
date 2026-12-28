@@ -216,6 +216,9 @@
     {"set": "es", "q": "actualizar el firmware", "want": ["service/software-and-firmware-updates"]},
     {"set": "es", "q": "faltan datos en la grabación", "want": ["troubleshooting/gaps-in-the-data"]},
     {"set": "es", "q": "la altura del salto no parece correcta", "want": ["troubleshooting/result-looks-implausible", "apps/cloud-check-a-jump"]},
-    {"set": "es", "q": "más de dos plataformas", "want": ["hardware/multiple-plates"]}
+    {"set": "es", "q": "más de dos plataformas", "want": ["hardware/multiple-plates"]},
+    {"set": "es", "q": "¿Cómo conecto las plataformas al FDT?", "want": ["hardware/connect-plates-and-fdt"]},
+    {"set": "b", "q": "How do I connect the plates to the FDT?", "want": ["hardware/connect-plates-and-fdt"]},
+    {"set": "b", "q": "Wie schließe ich die Platten an das FDT an?", "want": ["hardware/connect-plates-and-fdt"]}
   ]
 }
