@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-You need the plates, the FDT, the cables, and one device: a Windows computer with Movetrics Studio, a phone, tablet or Mac with the Movetrics app, or any computer with Chrome, Edge or Firefox for Movetrics Cloud. Not sure which? See [Which app do I use?](/start/which-app/)
+You need the plates, the FDT, the cables, and one device: a Windows computer with Movetrics Studio, a phone, tablet or Mac with the Movetrics app, or any computer with Chrome, Edge or Brave for Movetrics Cloud. Not sure which? See [Which app do I use?](/start/which-app/)
 
 ## 1. Place the plates
 
@@ -28,7 +28,7 @@ Set the FDT's power switch to on **with nobody and nothing on the plates**. The 
 - **Windows computer:** connect the USB-C cable, then open Movetrics Studio. [Movetrics Studio](/apps/studio/start-here/)
 - **Phone or tablet:** open the Movetrics app and choose Bluetooth, or USB-C on Android devices that support it. The first Bluetooth connection asks you to pair. [Connect over Bluetooth](/hardware/bluetooth/)
 - **Mac:** connect the USB-C cable and open the Movetrics app.
-- **Browser:** connect the USB-C cable, open Movetrics Cloud in Chrome, Edge or Firefox and start a live recording. [Record in the browser](/apps/cloud-live-capture/)
+- **Browser:** connect the USB-C cable, open [beta.movetrics.com/capture](https://beta.movetrics.com/capture) in Chrome, Edge or Brave and choose **Connect the plates**. [Measure in the browser with Capture](/apps/cloud-live-capture/)
 
 ## 5. Check it works
 

@@ -9,10 +9,10 @@ Three programs read your plates, all through the same FDT: the Movetrics app, Mo
 
 | | Movetrics app | Movetrics Studio | Movetrics Cloud |
 |---|---|---|---|
-| Runs on | iPhone, iPad, Mac, Android phones and tablets | Windows 10 and 11 | Any computer, in Chrome, Edge or Firefox |
-| Connects by | Bluetooth LE, or USB-C (Mac, Android with OTG) | USB-C | USB-C (live capture); any file for import |
-| Best for | Live view, guided tests, Lift, video beside the force curve, Movetrics Gait | Every guided workflow, PDF reports, CSV and C3D | All recordings and results in one place, your team, your AI |
-| Works offline | Yes | Yes, except PDF reports and Movetrics AI | No, it is a web service |
+| Runs on | iPhone, iPad, Mac, Android phones and tablets | Windows 10 and 11 | Any computer, in Chrome, Edge or Brave |
+| Connects by | Bluetooth LE, or USB-C (Mac, Android with OTG) | USB-C | USB-C or Bluetooth LE (live measuring); any file for import |
+| Best for | Live view, guided tests, Lift, video beside the force curve, Movetrics Gait | Every guided workflow, PDF reports, CSV and C3D | Guided tests in the browser, all recordings and results in one place, your team, your AI |
+| Works offline | Yes | Yes, except PDF reports and Movetrics AI | Measuring yes, once Capture has been opened with internet; results and team no |
 | Cost | Included with every system | Included with every system | Free during the beta |
 
 **In short:**

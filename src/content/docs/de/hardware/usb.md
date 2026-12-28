@@ -9,9 +9,9 @@ Ein USB-C-Kabel ist die schnellste und zuverlässigste Verbindung und lädt das 
 
 | Gerät | Software |
 |---|---|
-| Windows 10 oder 11 | Movetrics Studio oder Movetrics Cloud in Chrome, Edge oder Firefox |
-| Mac | Die Movetrics-App oder Movetrics Cloud in Chrome, Edge oder Firefox |
-| Linux, ChromeOS | Movetrics Cloud in Chrome, Edge oder Firefox |
+| Windows 10 oder 11 | Movetrics Studio oder Movetrics Cloud in Chrome, Edge oder Brave |
+| Mac | Die Movetrics-App oder Movetrics Cloud in Chrome, Edge oder Brave |
+| Linux, ChromeOS | Movetrics Cloud in Chrome, Edge oder Brave |
 | Android-Smartphone oder -Tablet mit USB OTG | Die Movetrics-App |
 | iPhone, iPad | Bluetooth mit der Movetrics-App verwenden |
 

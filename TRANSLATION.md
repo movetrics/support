@@ -62,6 +62,7 @@ Intended-use sentence, wherever the English has it, use exactly:
   Known: Home = Startseite, Lab = Labor, Use USB-C = USB-C verwenden, Use Bluetooth = Bluetooth verwenden, Zero plates = Platten nullen, Zero now = Jetzt nullen, Share recording = Aufnahme teilen, Data as CSV = Daten als CSV, Chart as image (PNG) = Diagramm als Bild (PNG), Everything as ZIP = Alles als ZIP, Share as CSV = Als CSV teilen, Delete with all data = Mit allen Daten löschen, Team = Team.
   If a label is not in the files, keep the English label in bold.
 - **Movetrics Studio** and **Movetrics Cloud** labels (View, Database, Account, Members, Invite, Move to trash, Trash, Put back, Delete now…, Download, Delete your account, …) are English on screen: keep them in English, in bold, exactly as written.
+- **Capture** (the measuring page of Cloud) has German labels: take them from movetrics/cloud `apps/web/lib/capture/*words.ts` (each text stands there as English, German). In German running text the page is called Capture.
 - Phone/OS texts in quotes ("Pair with Movetrics-BLE?", "Forget this device", "Nearby devices") : write the German OS wording if you are sure of it (iOS/Android German: "Dieses Gerät ignorieren", "Geräte in der Nähe", "Koppeln"), else keep the English in quotes.
 
 ## Numbers and units

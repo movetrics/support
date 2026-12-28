@@ -11,7 +11,7 @@ Alles in Movetrics Cloud gehört zu einem Workspace: Ihrem Verein, Ihrer Praxis,
 
 ## Kolleginnen und Kollegen einladen
 
-Gehen Sie zu **Account**, dann zu **Members**, und wählen Sie **Invite**. Ihre Kolleginnen und Kollegen erhalten eine E-Mail und melden sich mit ihrer eigenen E-Mail-Adresse an. Wenn sie gehen, entfernen Sie sie an derselben Stelle.
+Öffnen Sie oben rechts Ihr Kontomenü, wählen Sie **Account and members**, dann **Members**, und wählen Sie **Invite**. Ihre Kolleginnen und Kollegen erhalten eine E-Mail und melden sich mit ihrer eigenen E-Mail-Adresse an. Wenn sie gehen, entfernen Sie sie an derselben Stelle.
 
 Partner und Händler sehen Ihre Daten nur, wenn Sie sie in Ihren Workspace einladen.
 
@@ -23,4 +23,4 @@ Partner und Händler sehen Ihre Daten nur, wenn Sie sie in Ihren Workspace einla
 
 ## Papierkorb und Rückgängig
 
-**Move to trash** verschiebt eine Aufnahme in den Papierkorb. Dort bleibt sie 30 Tage. Öffnen Sie **Trash** im Menü und wählen Sie **Put back**, um sie wiederherzustellen, oder **Delete now…**, um sie endgültig zu löschen. Änderungen, die ein KI-Assistent vorgenommen hat, lassen sich rückgängig machen.
+**Move to trash** verschiebt eine Aufnahme in den Papierkorb. Dort bleibt sie 30 Tage. Öffnen Sie **Trash** in Ihrem Kontomenü und wählen Sie **Put back**, um sie wiederherzustellen, oder **Delete now…**, um sie endgültig zu löschen. Änderungen, die ein KI-Assistent vorgenommen hat, lassen sich rückgängig machen.

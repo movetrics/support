@@ -11,6 +11,8 @@ Wo eine Aufnahme liegt, hängt von der verwendeten Software ab. Kurz gesagt: auf
 
 Die Movetrics-App und Movetrics Studio speichern Aufnahmen auf dem Gerät oder Computer, auf dem sie entstanden sind. Nichts verlässt es, es sei denn, Sie exportieren es, laden es in Movetrics Cloud hoch oder erstellen in Studio einen Bericht. Die Berichterstellung nutzt einen Onlinedienst, an den die Daten für diesen Bericht gesendet werden. In der App aufgenommene Videos bleiben auf dem Gerät, solange Sie sie nicht exportieren.
 
+Aufnahmen, die Sie mit Capture im Browser machen, bleiben in diesem Browser. Sie gehen an Movetrics Cloud, wenn Sie sie senden, oder von selbst, wenn Sie das so gewählt haben, und die Kopie im Browser bleibt, bis Sie sie löschen. Kamerabilder werden weder gespeichert noch gesendet. Ein zweiter Bildschirm bekommt das Live-Bild verschlüsselt, ohne Namen und Körpergewicht, es sei denn, Sie schalten sie für Ihren eigenen Computer ein. [Mit Capture im Browser messen](/de/apps/cloud-live-capture/)
+
 ## In Movetrics Cloud
 
 - Ihre Daten werden in Rechenzentren in der EU gespeichert, mit verschlüsselten nächtlichen Backups in der EU.

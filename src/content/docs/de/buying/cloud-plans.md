@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-Movetrics Cloud ist während der Beta kostenlos. Der Zugang erfolgt auf Einladung: Bewerben Sie sich unter [beta.movetrics.com](https://beta.movetrics.com).
+Movetrics Cloud ist während der Beta kostenlos. Der Zugang erfolgt auf Einladung: Bewerben Sie sich unter [beta.movetrics.com/request-access](https://beta.movetrics.com/request-access).
 
 Messen, die Kernberechnungen und der Export Ihrer Rohdaten brauchen nie ein Abonnement, ob Sie die App, Studio oder Cloud verwenden.
 

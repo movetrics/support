@@ -33,8 +33,8 @@ Das FDT (Force Data Terminal) ist das Gerät zwischen Ihren Kraftmessplatten und
 
 ## Verbindungen
 
-- **USB-C** zu Movetrics Studio unter Windows, zur Movetrics-App auf einem Mac, zu Movetrics Cloud in Chrome, Edge oder Firefox oder zu einem Android-Gerät mit USB OTG.
-- **Bluetooth LE** zur Movetrics-App auf einem Smartphone oder Tablet, immer nur ein Gerät.
+- **USB-C** zu Movetrics Studio unter Windows, zur Movetrics-App auf einem Mac, zu Movetrics Cloud in Chrome, Edge oder Brave oder zu einem Android-Gerät mit USB OTG.
+- **Bluetooth LE** zur Movetrics-App auf einem Smartphone oder Tablet oder zu Movetrics Cloud in Chrome, Edge oder Brave auf einem Computer, immer nur ein Gerät.
 
 **Nutzen Sie immer nur eine Verbindung.** Während ein Gerät aufnimmt, kann ein anderes die Datenübertragung nicht übernehmen. Schließen Sie die App auf dem Smartphone, bevor Sie am Computer aufnehmen, und umgekehrt.
 

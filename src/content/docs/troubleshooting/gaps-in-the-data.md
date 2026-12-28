@@ -5,13 +5,14 @@ sidebar:
   order: 7
 ---
 
-Use this page when a curve stops, jumps or the software reports missing samples. The FDT numbers every sample. When samples are lost on the way to your device, Movetrics software shows the gap instead of filling it in, so you can see it and repeat the trial.
+Use this page when a curve stops, jumps or the software reports missing samples. The FDT numbers every sample. When samples are lost on the way to your device, the raw data keep the gap and Movetrics software tells you, so you can repeat the trial.
 
 ## Over Bluetooth
 
 - Keep the phone close to the FDT, with a clear line and no people in between.
 - Keep the app in front and the screen on, and turn battery saving off for the Movetrics app.
 - Close other apps that use Bluetooth heavily, such as audio streaming to headphones.
+- On a computer, measuring with Capture: go closer to the FDT, or change to the cable.
 - With three or more plates, use USB-C where possible.
 
 ## Over USB-C

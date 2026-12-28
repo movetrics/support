@@ -7,6 +7,8 @@ sidebar:
 
 Die Movetrics-App kann sich ohne Kabel mit dem FDT (Force Data Terminal) verbinden, über Bluetooth Low Energy (LE), auf einem iPhone, iPad oder Android-Gerät ab Android 8.0. Das FDT verbindet sich immer nur mit einem Gerät.
 
+Sie messen am Computer? Auch Movetrics Cloud verbindet sich über Bluetooth, in Chrome, Edge oder Brave. [Mit Capture im Browser messen](/de/apps/cloud-live-capture/#die-platten-verbinden)
+
 ## Beim ersten Mal: koppeln
 
 Aus Sicherheitsgründen nimmt das FDT Befehle nur von Smartphones und Tablets an, mit denen es gekoppelt ist. Eine neue Kopplung ist jeweils zwei Minuten lang möglich:

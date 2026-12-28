@@ -180,6 +180,12 @@
     {"set":"e","q":"Ich möchte mit einem Menschen sprechen","want":["contact/index"]},
     {"set": "e", "q": "I tried everything and nothing helps, how do I find the cause", "want": ["troubleshooting/how-the-system-works", "troubleshooting/start-here"]},
     {"set": "e", "q": "Wie finde ich die Ursache, wenn kein Artikel hilft?", "want": ["troubleshooting/how-the-system-works", "troubleshooting/start-here"]},
-    {"set": "e", "q": "which USB-C port on the back of the FDT goes to the computer", "want": ["hardware/fdt", "troubleshooting/fdt-not-detected", "hardware/usb"]}
+    {"set": "e", "q": "which USB-C port on the back of the FDT goes to the computer", "want": ["hardware/fdt", "troubleshooting/fdt-not-detected", "hardware/usb"]},
+    {"set": "e", "q": "show the instructions on a phone or TV while I measure", "want": ["apps/cloud-second-screen"]},
+    {"set": "e", "q": "Kann mein Kollege live zusehen?", "want": ["apps/cloud-second-screen"]},
+    {"set": "e", "q": "can I measure in the browser without internet", "want": ["apps/cloud-live-capture"]},
+    {"set": "e", "q": "connect the FDT over bluetooth to my laptop in Chrome", "want": ["apps/cloud-live-capture", "hardware/bluetooth"]},
+    {"set": "e", "q": "This browser cannot reach the plates", "want": ["troubleshooting/cloud-problems"]},
+    {"set": "e", "q": "my browser recording is not in cloud", "want": ["troubleshooting/cloud-problems", "apps/cloud-live-capture"]}
   ]
 }

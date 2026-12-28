@@ -9,10 +9,10 @@ Drei Programme lesen Ihre Kraftmessplatten, alle über dasselbe FDT (Force Data 
 
 | | Movetrics-App | Movetrics Studio | Movetrics Cloud |
 |---|---|---|---|
-| Läuft auf | iPhone, iPad, Mac, Android-Smartphones und -Tablets | Windows 10 und 11 | Jedem Computer, in Chrome, Edge oder Firefox |
-| Verbindung über | Bluetooth LE oder USB-C (Mac, Android mit OTG) | USB-C | USB-C (Live-Aufnahme); beliebige Datei für den Import |
-| Am besten für | Live-Ansicht, geführte Tests, Lift, Video neben der Kraftkurve, Movetrics Gait | Alle geführten Abläufe, PDF-Berichte, CSV und C3D | Alle Aufnahmen und Ergebnisse an einem Ort, Ihr Team, Ihre KI |
-| Funktioniert offline | Ja | Ja, außer PDF-Berichten und Movetrics AI | Nein, es ist ein Webdienst |
+| Läuft auf | iPhone, iPad, Mac, Android-Smartphones und -Tablets | Windows 10 und 11 | Jedem Computer, in Chrome, Edge oder Brave |
+| Verbindung über | Bluetooth LE oder USB-C (Mac, Android mit OTG) | USB-C | USB-C oder Bluetooth LE (Messen im Browser); beliebige Datei für den Import |
+| Am besten für | Live-Ansicht, geführte Tests, Lift, Video neben der Kraftkurve, Movetrics Gait | Alle geführten Abläufe, PDF-Berichte, CSV und C3D | Geführte Tests im Browser, alle Aufnahmen und Ergebnisse an einem Ort, Ihr Team, Ihre KI |
+| Funktioniert offline | Ja | Ja, außer PDF-Berichten und Movetrics AI | Messen ja, sobald Capture einmal mit Internet geöffnet wurde; Ergebnisse und Team nein |
 | Kosten | Bei jedem System enthalten | Bei jedem System enthalten | Kostenlos während der Beta |
 
 **Kurz gesagt:**

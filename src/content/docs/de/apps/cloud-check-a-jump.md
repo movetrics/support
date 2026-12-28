@@ -28,7 +28,7 @@ Eine Prüfung, die nicht besteht, ändert keine Zahl. Sie zeigt Ihnen, wo Sie hi
 Das geht bei einem Countermovement-Jump, der damit beginnt, dass die Person ruhig steht, wenn Sie die Aufnahme bearbeiten dürfen.
 
 1. Wählen Sie auf dem Tab **Graphs** unter **Phases of the jump** die Schaltfläche **Move the phases**.
-2. Ziehen Sie den Start, den Absprung oder die Landung auf der Kurve. Für feine Schritte wählen Sie einen Zeitpunkt aus und verwenden die Pfeiltasten: ein Druck verschiebt ihn um 1 ms, mit Umschalt um 10 ms.
+2. Geben Sie den Start, den Absprung oder die Landung in Sekunden ein, so wie sie unter der Kurve stehen. Für feine Schritte klicken Sie in ein Feld und verwenden die Pfeiltasten nach oben und unten: ein Druck verschiebt den Zeitpunkt um 1 ms, mit Umschalt um 10 ms.
 3. Wählen Sie **Save and work it out again**. Um ohne Speichern abzubrechen, wählen Sie **Cancel**.
 
 Bremsen und Abdruck verschieben Sie nicht von Hand: Sie ergeben sich aus der Kraft, daher berechnet Cloud sie aus Ihren neuen Zeitpunkten neu. Neben jedem verschobenen Zeitpunkt steht der erkannte ("found … s"), und die erkannten Zeitpunkte bleiben erhalten. Um Ihre Änderung zurückzunehmen, wählen Sie **Back to the detected times**.
@@ -42,5 +42,7 @@ Wenn Movetrics eine Aufnahme inzwischen besser auswertet als bei der ersten Ausw
 1. Wählen Sie **See what changes**, um zu lesen, was die Aktualisierung ändert.
 2. Wählen Sie **Update the result**. Die Datei und Ihre Notizen bleiben; nur die Zahlen werden neu berechnet.
 3. Inhaber und Administratoren des Workspace können **Update all older recordings** wählen, um die übrigen Aufnahmen des Workspace zu aktualisieren.
+
+Vergleichen Sie die Ergebnisse einer Person über die Zeit erst, wenn Sie die älteren aktualisiert haben. Eine Aktualisierung kann ändern, was eine Zahl bedeutet. Zum Beispiel ist die Spitzenkraft eines Squat Jumps oder Drop Jumps jetzt die höchste Kraft vor dem Absprung; die Landekraft ist ein eigener Wert.
 
 Verwandt: [Dateien importieren](/de/apps/cloud-import-files/) · [Was Movetrics-Ergebnisse aussagen können und was nicht](/de/results/what-results-can-and-cannot-tell-you/) · [Ein Ergebnis sieht nicht richtig aus](/de/troubleshooting/result-looks-implausible/)

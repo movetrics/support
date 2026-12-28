@@ -5,14 +5,15 @@ sidebar:
   order: 10
 ---
 
-Movetrics Cloud keeps your recordings and results in one place, in any modern browser, with nothing to install. It records live from the FDT over USB, reads files from most force plates, and shows for every result the method and version that computed it.
+Movetrics Cloud keeps your recordings and results in one place, in any modern browser, with nothing to install. It measures live from the FDT over USB-C or Bluetooth, reads files from most force plates, and shows for every result the method and version that computed it.
 
 Movetrics Cloud runs as a beta at [beta.movetrics.com](https://beta.movetrics.com). It is free during the beta. Measuring and exporting your raw data never need a subscription.
 
 ## In this section
 
 - [Sign in](/apps/cloud-sign-in/): no password, a code by email
-- [Record live in the browser](/apps/cloud-live-capture/): FDT over USB in Chrome, Edge or Firefox
+- [Measure in the browser with Capture](/apps/cloud-live-capture/): guided tests in Chrome, Edge or Brave, also without internet
+- [Use a second screen](/apps/cloud-second-screen/): show the instructions on a phone, a TV or another computer
 - [Import files](/apps/cloud-import-files/): from Movetrics and from other force plates
 - [Check and correct a jump](/apps/cloud-check-a-jump/): checks beside every countermovement jump, start, take-off and landing by hand, updating older results
 - [Team, workspace and people](/apps/cloud-team-and-people/): invite colleagues, keep people apart
@@ -21,4 +22,4 @@ Movetrics Cloud runs as a beta at [beta.movetrics.com](https://beta.movetrics.co
 
 ## What you need
 
-Chrome, Edge or Firefox on a desktop computer (Windows, macOS, Linux, ChromeOS) for live capture; any modern browser, also on a phone or tablet, for results. On iPhone and iPad, record with the Movetrics app and upload.
+Chrome, Edge or Brave on a desktop computer (Windows, macOS, Linux, ChromeOS) for measuring; any modern browser, also on a phone or tablet, for results. On iPhone and iPad, record with the Movetrics app and upload.

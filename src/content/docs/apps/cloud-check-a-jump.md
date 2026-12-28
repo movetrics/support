@@ -28,7 +28,7 @@ A check that does not pass changes no number. It tells you where to look. The mo
 You can do this on a countermovement jump that starts with the person standing still, if you can edit the recording.
 
 1. On the **Graphs** tab, under **Phases of the jump**, choose **Move the phases**.
-2. Drag the start, the take-off or the landing on the curve. For fine steps, select one and use the arrow keys: one press moves it 1 ms, with Shift 10 ms.
+2. Enter the start, the take-off or the landing in seconds, as they stand under the curve. For fine steps, click into a field and use the up and down arrow keys: one press moves it 1 ms, with Shift 10 ms.
 3. Choose **Save and work it out again**. To leave without saving, choose **Cancel**.
 
 Braking and propulsion are not moved by hand: they follow from the force, so Cloud works them out again from your new times. Each time you moved shows the detected time beside it ("found … s"), and the detected times are kept. To undo your change, choose **Back to the detected times**.
@@ -42,5 +42,7 @@ When Movetrics measures a recording better than it did when it was first analyse
 1. Choose **See what changes** to read what the update changes.
 2. Choose **Update the result**. The file and your notes stay; only the numbers are worked out again.
 3. Workspace owners and admins can choose **Update all older recordings** to update the rest of the workspace.
+
+Compare a person's results over time only after you have updated the older ones. An update can change what a number means. For example, the peak force of a squat jump or drop jump is now the highest force before take-off; the landing force is a value of its own.
 
 Related: [Import files](/apps/cloud-import-files/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/) · [A result does not look right](/troubleshooting/result-looks-implausible/)
