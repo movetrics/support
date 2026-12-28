@@ -5,7 +5,7 @@ sidebar:
   order: 3
 ---
 
-Sie brauchen die Kraftmessplatten, das FDT (Force Data Terminal), die Kabel und ein Gerät: einen Windows-Computer mit Movetrics Studio, ein Smartphone, Tablet oder einen Mac mit der Movetrics-App oder einen beliebigen Computer mit Chrome, Edge oder Firefox für Movetrics Cloud. Unsicher, welches? Lesen Sie [Welche App verwende ich?](/de/start/which-app/)
+Sie brauchen die Kraftmessplatten, das FDT (Force Data Terminal), die Kabel und ein Gerät: einen Windows-Computer mit Movetrics Studio, ein Smartphone, Tablet oder einen Mac mit der Movetrics-App oder einen beliebigen Computer mit Chrome, Edge oder Brave für Movetrics Cloud. Unsicher, welches? Lesen Sie [Welche App verwende ich?](/de/start/which-app/)
 
 ## 1. Die Platten aufstellen
 
@@ -28,7 +28,7 @@ Stellen Sie den Ein/Aus-Schalter des FDT auf Ein, **während niemand und nichts 
 - **Windows-Computer:** Schließen Sie das USB-C-Kabel an und öffnen Sie dann Movetrics Studio. [Erste Schritte mit Movetrics Studio](/de/apps/studio/start-here/)
 - **Smartphone oder Tablet:** Öffnen Sie die Movetrics-App und wählen Sie Bluetooth, oder USB-C auf Android-Geräten, die das unterstützen. Bei der ersten Bluetooth-Verbindung werden Sie zum Koppeln aufgefordert. [Verbindung über Bluetooth](/de/hardware/bluetooth/)
 - **Mac:** Schließen Sie das USB-C-Kabel an und öffnen Sie die Movetrics-App.
-- **Browser:** Schließen Sie das USB-C-Kabel an, öffnen Sie Movetrics Cloud in Chrome, Edge oder Firefox und starten Sie eine Live-Aufnahme. [Live im Browser aufnehmen](/de/apps/cloud-live-capture/)
+- **Browser:** Schließen Sie das USB-C-Kabel an, öffnen Sie [beta.movetrics.com/capture](https://beta.movetrics.com/capture) in Chrome, Edge oder Brave und wählen Sie **Platten verbinden**. [Mit Capture im Browser messen](/de/apps/cloud-live-capture/)
 
 ## 5. Prüfen, ob es funktioniert
 

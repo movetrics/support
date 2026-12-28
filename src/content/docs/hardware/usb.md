@@ -9,9 +9,9 @@ A USB-C cable is the fastest and most reliable connection, and it charges the FD
 
 | Device | Software |
 |---|---|
-| Windows 10 or 11 | Movetrics Studio, or Movetrics Cloud in Chrome, Edge or Firefox |
-| Mac | The Movetrics app, or Movetrics Cloud in Chrome, Edge or Firefox |
-| Linux, ChromeOS | Movetrics Cloud in Chrome, Edge or Firefox |
+| Windows 10 or 11 | Movetrics Studio, or Movetrics Cloud in Chrome, Edge or Brave |
+| Mac | The Movetrics app, or Movetrics Cloud in Chrome, Edge or Brave |
+| Linux, ChromeOS | Movetrics Cloud in Chrome, Edge or Brave |
 | Android phone or tablet with USB OTG | The Movetrics app |
 | iPhone, iPad | Use Bluetooth with the Movetrics app |
 

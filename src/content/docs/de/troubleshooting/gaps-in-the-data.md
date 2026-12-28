@@ -5,13 +5,14 @@ sidebar:
   order: 7
 ---
 
-Verwenden Sie diese Seite, wenn eine Kurve abbricht, springt oder die Software fehlende Messwerte meldet. Das FDT (Force Data Terminal) nummeriert jeden Messwert. Gehen auf dem Weg zu Ihrem Gerät Messwerte verloren, zeigt die Movetrics-Software die Lücke, statt sie aufzufüllen, damit Sie sie sehen und den Versuch wiederholen können.
+Verwenden Sie diese Seite, wenn eine Kurve abbricht, springt oder die Software fehlende Messwerte meldet. Das FDT (Force Data Terminal) nummeriert jeden Messwert. Gehen auf dem Weg zu Ihrem Gerät Messwerte verloren, behalten die Rohdaten die Lücke, und die Movetrics-Software weist Sie darauf hin, damit Sie den Versuch wiederholen können.
 
 ## Über Bluetooth
 
 - Halten Sie das Smartphone nah am FDT, mit freier Sicht und ohne Personen dazwischen.
 - Lassen Sie die App im Vordergrund und den Bildschirm an, und schalten Sie den Energiesparmodus für die Movetrics-App aus.
 - Schließen Sie andere Apps, die Bluetooth stark nutzen, etwa Audiowiedergabe über Kopfhörer.
+- Am Computer mit Capture: Gehen Sie näher an das FDT, oder wechseln Sie zum Kabel.
 - Bei drei oder mehr Platten verwenden Sie nach Möglichkeit USB-C.
 
 ## Über USB-C

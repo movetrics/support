@@ -13,6 +13,7 @@ Run this check before every guided examination and every free recording. It take
 |---|---|---|
 | Movetrics Studio (Windows) | [Countermovement jump](/measure/countermovement-jump/), [squat jump](/measure/squat-jump/), [drop jump](/measure/drop-jump/), [balance](/measure/balance/), [sit to stand](/measure/sit-to-stand/), [gait](/measure/gait/) | [Free Recording](/measure/free-recording/) |
 | [Movetrics app](/apps/movetrics-app/) | [Countermovement jump and sit to stand](/measure/guided-tests-in-the-app/); also [Lift](/apps/lift/) and [Movetrics Gait](/hardware/movetrics-gait/) | Live recording |
+| [Movetrics Cloud (Capture)](/apps/cloud-live-capture/) | Jumps, balance, strength, squat, sit to stand and more | **Free recording** |
 
 ## Before you start
 

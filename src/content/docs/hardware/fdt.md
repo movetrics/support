@@ -33,8 +33,8 @@ The FDT (Force Data Terminal) is the box between your plates and your computer, 
 
 ## Connections
 
-- **USB-C** to Movetrics Studio on Windows, the Movetrics app on a Mac, Movetrics Cloud in Chrome, Edge or Firefox, or an Android device with USB OTG.
-- **Bluetooth LE** to the Movetrics app on a phone or tablet, one device at a time.
+- **USB-C** to Movetrics Studio on Windows, the Movetrics app on a Mac, Movetrics Cloud in Chrome, Edge or Brave, or an Android device with USB OTG.
+- **Bluetooth LE** to the Movetrics app on a phone or tablet, or to Movetrics Cloud in Chrome, Edge or Brave on a computer, one device at a time.
 
 **Use one connection at a time.** While one device records, another cannot take over the stream. Close the app on the phone before you record on the computer, and the other way round.
 

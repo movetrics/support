@@ -13,6 +13,7 @@ Führen Sie diese Prüfung vor jeder geführten Untersuchung und jeder freien Au
 |---|---|---|
 | Movetrics Studio (Windows) | [Countermovement-Jump](/de/measure/countermovement-jump/), [Squat-Jump](/de/measure/squat-jump/), [Drop-Jump](/de/measure/drop-jump/), [Gleichgewicht](/de/measure/balance/), [Sit-to-Stand](/de/measure/sit-to-stand/), [Gang](/de/measure/gait/) | [Free Recording](/de/measure/free-recording/) |
 | [Movetrics-App](/de/apps/movetrics-app/) | [Countermovement-Jump und Sit-to-Stand](/de/measure/guided-tests-in-the-app/); außerdem [Lift](/de/apps/lift/) und [Movetrics Gait](/de/hardware/movetrics-gait/) | Live-Aufnahme |
+| [Movetrics Cloud (Capture)](/de/apps/cloud-live-capture/) | Sprünge, Gleichgewicht, Kraft, Kniebeuge, Aufstehen vom Stuhl und mehr | **Freie Aufnahme** |
 
 ## Bevor Sie beginnen
 

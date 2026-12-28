@@ -1,22 +1,68 @@
 ---
-title: "Record live in the browser"
-description: "Connect the FDT by USB-C and record straight into Movetrics Cloud, with no app to install."
+title: "Measure in the browser with Capture"
+description: "Connect the FDT by USB-C or Bluetooth, set up your plates once, and run a guided test in Chrome, Edge or Brave, with nothing to install."
 sidebar:
   order: 12
 ---
 
-1. Connect the FDT to the computer with the USB-C cable and switch it on with the plates empty.
-2. Open Movetrics Cloud in **Chrome, Edge or Firefox** on a desktop computer, and sign in.
-3. Start a live recording and choose **Connect**. The browser lists the serial devices it sees: choose the FDT and allow access. The browser remembers this choice.
-4. Choose the person and the test, zero with the plates empty, and record.
-5. Stop: the recording uploads and the results appear.
+**Capture** is the measuring page of Movetrics Cloud. It guides the person through a test, zeroes the plates and weighs the person by itself, and shows the result straight away. It runs on a computer in **Chrome, Edge or Brave**.
+
+Open it at [beta.movetrics.com/capture](https://beta.movetrics.com/capture), or choose **Capture** in the menu of Movetrics Cloud. You can measure without an account. Sign in if you want your recordings in Movetrics Cloud.
+
+No plates at hand? Choose **Try it without plates**. A simulated person then shows you every step. Simulated results are marked and never sent to Cloud.
+
+## Connect the plates
+
+1. Switch the FDT (Force Data Terminal) on with the plates empty. Close Studio, and the Movetrics app on every phone: only one device can use the FDT at a time.
+2. In Capture, choose **Connect the plates**, then how the FDT is connected:
+   - **With the cable:** plug in the USB-C cable and choose **Connect with the cable**. In the browser's list, pick the FDT. It is usually the only entry, for example "USB Serial Port" or "FT232R USB UART". The browser remembers this choice.
+   - **Over Bluetooth:** stay near the FDT and choose **Connect over Bluetooth**. In the browser's list, pick **Movetrics-BLE**. Capture then asks you to press on one of your plates with your hand. If the number follows, it is your FDT: choose **Yes, it follows**.
+3. If Capture says "The FDT does not know this computer yet", press the FDT's reset button once and choose **Try now** within two minutes. If the computer asks about pairing, say yes.
+
+Use the cable when you can. It is the steadiest connection, and it charges the FDT.
+
+## Show Capture your plates, once
+
+The first time, Capture asks how your plates lie and what they stand on. Answer, then step on each plate when the page tells you to: this is how it learns which plate is left, which is right and where the front is. Capture keeps this for the place where you measure.
+
+Once a day it asks **Is everything placed as last time?** Choose **No, show it again** if left and right were swapped or a plate was turned round. If the distance or the arrangement changed, open the menu of the plates at the top, choose **Change** beside **The floor**, then **The plates were moved**.
+
+## Run a test
+
+1. Under **Tests**, choose a test: for example a jump, a balance or strength test, a squat, sit to stand, or **Free recording** for anything else.
+2. Choose **Add a person** and enter a name or a code, or measure without a name.
+3. Step on and follow the large instructions. The test starts, counts and ends by itself. If a try did not count, Capture says why. A **Free recording** is different: press **Record** to start and **Stop** to end.
+4. Read the result. **Report (PDF)** makes a report. **Download** gives you an Excel workbook, the force table (CSV) or the raw data (ZIP).
+
+Every recording is listed under **Recordings**. **Live** shows the force without a test.
+
+## Send recordings to Cloud
+
+When you are signed in, Capture asks once whether every finished test should go to your workspace by itself: **Yes, always**, or **Only when I press send**. You can change this later in **Settings**, under **Send every recording to Cloud**.
+
+A recording is saved in this browser first. A closed tab or a lost connection does not lose what was already recorded. It also stays in this browser after it has been sent, so on a shared computer, delete it there when you are done. The copy in Cloud stays.
+
+:::caution[Not everything is in Cloud]
+Only a recording marked **In Movetrics Cloud** is in Cloud. With **On this computer**, **Waits for Cloud** or **Not in Cloud**, do not rely on a copy in Cloud, and a browser may clear its data when the disk gets full. Send such recordings, or save them as files. Do not use a private window: it forgets everything.
+:::
+
+## Measure without internet
+
+Open Capture once with internet and leave it open for a moment. When **Settings** says "Capture is on this computer", it opens and measures without internet. Recordings wait on the computer and are sent once the internet is back and Capture is open.
+
+If **Install** appears in **Settings**, it puts Capture beside your other programs, so that it opens like an app.
+
+## Measure with the camera
+
+Some tests also work with the computer's camera, with or without plates: Capture then shows movement, such as joint angles, each with its estimated error. Choose **Turn on the camera**. No picture or video is kept or sent. This browser keeps where 33 points of the body were, the body height you entered and what was worked out from them. This movement data is not sent to Cloud, and a recording made with the camera alone stays in this browser. Save what you need as a file.
 
 ## Good to know
 
-- Up to 2,000 samples per second per plate, the same as the other apps.
-- Safari, and every browser on iPhone and iPad, cannot talk to USB or Bluetooth devices. Use Chrome, Edge or Firefox on a computer, or the Movetrics app on iPhone and iPad.
-- One connection at a time: close the Movetrics app on any phone, and close Studio, before you record in the browser.
-- Keep the browser tab open and in front while recording. A computer that goes to sleep stops the recording.
-- A recording needs internet to upload. If the connection drops, keep the tab open until it is back.
+- **Keep the tab open** while you record. A computer that goes to sleep ends the recording.
+- **Samples per second.** 1,000 is right for every test in Capture. 2,000 works with one or two plates.
+- **Readings are missing over Bluetooth?** Go closer to the FDT, or use the cable. If the connection is too slow, Capture uses fewer readings the next time it connects, and says so.
+- **Brave does not offer Bluetooth?** Use the cable, or open Capture in Chrome or Edge.
+- **Other browsers.** Safari, and every browser on iPhone and iPad, cannot connect to the FDT. On iPhone and iPad, use the Movetrics app.
+- **Language.** Capture is in English and German: **Settings**, then **Language**.
 
-Not connecting? [The FDT is not detected](/troubleshooting/fdt-not-detected/).
+Show the instructions on a phone or a TV: [Use a second screen](/apps/cloud-second-screen/). Not connecting? [Movetrics Cloud problems](/troubleshooting/cloud-problems/#measuring-in-the-browser).

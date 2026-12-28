@@ -14,7 +14,7 @@ Use this page when Studio, the Mac app, an Android device or the browser does no
 3. **Is it the right socket and cable?** The FDT has three USB-C sockets on its back: use the one marked **PC / COM**. Use the supplied USB-C cable, plugged straight into the computer, not through a hub. Many USB-C cables carry power only. Try another USB port.
 4. **Restart in the right order.** Close the software, switch the FDT off, wait five seconds, switch it on with the plates empty, then open the software.
 5. **Windows (Studio):** the first time, Windows installs a USB driver for the FDT; wait for it to finish. While connected, the FDT appears in Device Manager under **Ports (COM & LPT)** as a USB serial port. If it has a warning sign, unplug, wait, and plug it in again with the internet on, so that Windows can fetch the driver.
-6. **Browser (Cloud):** use Chrome, Edge or Firefox on a desktop computer. Safari and browsers on iPhone or iPad cannot use USB devices. When the browser asks, choose the FDT and allow access. If you clicked **Cancel** before, start the connection again.
+6. **Browser (Cloud):** use Chrome, Edge or Brave on a desktop computer. Safari and browsers on iPhone or iPad cannot use USB devices. When the browser asks, choose the FDT and allow access. If you clicked **Cancel** before, start the connection again.
 7. **Android:** the phone or tablet must support USB OTG. Allow the Movetrics app to use the USB device when Android asks. Many phones cannot power the FDT for long, so charge it first.
 8. **Mac:** use a USB-C port on the Mac itself, and allow the Movetrics app access when macOS asks.
 

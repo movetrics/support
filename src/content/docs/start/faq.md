@@ -26,7 +26,7 @@ About 15 minutes the first time, and under a minute once you know it. [Set up in
 On a phone, tablet or Mac, the Movetrics app. On a Windows PC, Movetrics Studio. In the browser on any computer, Movetrics Cloud. [Which app do I use?](/start/which-app/)
 
 ### Do I need internet?
-Not to measure with the Movetrics app or Studio. You need it for Movetrics Cloud, for Studio's PDF reports and AI text, and for setup and updates.
+Not to measure with the Movetrics app or Studio. Movetrics Cloud also measures without internet, once you have opened Capture with internet. You need internet for your results in Cloud, for Studio's PDF reports and AI text, and for setup and updates.
 
 ### Do I need a subscription?
 No. Measuring, core calculations and exporting your raw data never need one. Movetrics Cloud is free during the beta. [Software licence and updates](/buying/software-licence-and-updates/)
@@ -120,7 +120,7 @@ No, the FDT talks to one device at a time. [FDT](/hardware/fdt/)
 Yes, with the Movetrics app over Bluetooth. Web browsers on iPhone and iPad cannot connect to the FDT. [The Movetrics app](/apps/movetrics-app/)
 
 ### Does it work with a Mac?
-Yes, with the Movetrics app over USB-C, or with Movetrics Cloud in Chrome, Edge or Firefox. Movetrics Studio is for Windows only. [Connect by USB-C](/hardware/usb/)
+Yes, with the Movetrics app over USB-C, or with Movetrics Cloud in Chrome, Edge or Brave. Movetrics Studio is for Windows only. [Connect by USB-C](/hardware/usb/)
 
 ### Which USB-C cable can I use?
 The supplied one, or another good data cable. A cable that only charges will not work. [Connect by USB-C](/hardware/usb/)
@@ -189,7 +189,7 @@ Yes, CSV files open in Excel. [Export your data](/results/export-your-data/)
 You do. We acquire no rights to your measurement data.
 
 ### Where is my data stored?
-On your own device with the app and Studio, and in EU data centres with Movetrics Cloud. [Privacy and where your data is stored](/results/privacy-and-where-data-is-stored/)
+On your own device with the app and Studio, and in EU data centres with Movetrics Cloud. Recordings made in the browser with Capture are kept in that browser, and also in Cloud once they are sent. [Privacy and where your data is stored](/results/privacy-and-where-data-is-stored/)
 
 ### Can I delete a person's data?
 Yes, in the app, in Studio and in Cloud. [Delete your data](/results/delete-your-data/)

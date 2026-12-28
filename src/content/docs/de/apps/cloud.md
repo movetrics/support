@@ -5,14 +5,15 @@ sidebar:
   order: 10
 ---
 
-Movetrics Cloud hält Ihre Aufnahmen und Ergebnisse an einem Ort, in jedem modernen Browser, ohne Installation. Movetrics Cloud nimmt live vom FDT (Force Data Terminal) über USB auf, liest Dateien der meisten Kraftmessplatten und zeigt zu jedem Ergebnis die Methode und die Version, mit der es berechnet wurde.
+Movetrics Cloud hält Ihre Aufnahmen und Ergebnisse an einem Ort, in jedem modernen Browser, ohne Installation. Movetrics Cloud misst live mit dem FDT (Force Data Terminal) über USB-C oder Bluetooth, liest Dateien der meisten Kraftmessplatten und zeigt zu jedem Ergebnis die Methode und die Version, mit der es berechnet wurde.
 
 Movetrics Cloud läuft als Beta unter [beta.movetrics.com](https://beta.movetrics.com). Während der Beta ist Movetrics Cloud kostenlos. Für das Messen und den Export Ihrer Rohdaten brauchen Sie nie ein Abonnement.
 
 ## In diesem Bereich
 
 - [Anmelden](/de/apps/cloud-sign-in/): kein Passwort, ein Code per E-Mail
-- [Live im Browser aufnehmen](/de/apps/cloud-live-capture/): FDT über USB in Chrome, Edge oder Firefox
+- [Mit Capture im Browser messen](/de/apps/cloud-live-capture/): geführte Tests in Chrome, Edge oder Brave, auch ohne Internet
+- [Einen zweiten Bildschirm verwenden](/de/apps/cloud-second-screen/): die Anweisungen auf Smartphone, Fernseher oder einem anderen Computer zeigen
 - [Dateien importieren](/de/apps/cloud-import-files/): von Movetrics und von anderen Kraftmessplatten
 - [Einen Sprung prüfen und korrigieren](/de/apps/cloud-check-a-jump/): Prüfungen neben jedem Countermovement-Jump, Start, Absprung und Landung von Hand, ältere Ergebnisse aktualisieren
 - [Team, Workspace und Personen](/de/apps/cloud-team-and-people/): Kolleginnen und Kollegen einladen, Personen getrennt halten
@@ -21,4 +22,4 @@ Movetrics Cloud läuft als Beta unter [beta.movetrics.com](https://beta.movetric
 
 ## Was Sie brauchen
 
-Für Live-Aufnahmen Chrome, Edge oder Firefox auf einem Desktop-Computer (Windows, macOS, Linux, ChromeOS). Für Ergebnisse jeden modernen Browser, auch auf Smartphone oder Tablet. Auf iPhone und iPad nehmen Sie mit der Movetrics-App auf und laden die Aufnahmen hoch.
+Zum Messen Chrome, Edge oder Brave auf einem Desktop-Computer (Windows, macOS, Linux, ChromeOS). Für Ergebnisse jeden modernen Browser, auch auf Smartphone oder Tablet. Auf iPhone und iPad nehmen Sie mit der Movetrics-App auf und laden die Aufnahmen hoch.

@@ -31,6 +31,8 @@ Hilft keiner davon, suchen Sie in dieser Tabelle, was Sie sehen.
 | Cloud führt die C3D Ihres Kamerasystems nicht zusammen, oder das Ergebnis hat Warnungen | [Platten in die C3D-Datei eines Kamerasystems einfügen](/de/results/combine-with-camera-c3d/#wenn-cloud-den-durchgang-ablehnt) |
 | Cloud zeigt **Look** neben einem Sprung, oder Absprung oder Landung liegen an der falschen Stelle | [Einen Sprung in Cloud prüfen und korrigieren](/de/apps/cloud-check-a-jump/) |
 | Cloud meldet „Movetrics measures this better now.“ | [Ältere Ergebnisse aktualisieren](/de/apps/cloud-check-a-jump/#ältere-ergebnisse-aktualisieren) |
+| Capture meldet „Dieser Browser erreicht die Platten nicht“, „Das FDT ist gerade belegt“ oder „Es fehlen Messwerte“ | [Messen im Browser](/de/troubleshooting/cloud-problems/#messen-im-browser) |
+| Eine im Browser gemachte Aufnahme ist nicht in der Cloud | [Messen im Browser](/de/troubleshooting/cloud-problems/#messen-im-browser) |
 | Probleme bei Anmeldung, Upload oder im Browser mit Movetrics Cloud | [Probleme mit Movetrics Cloud](/de/troubleshooting/cloud-problems/) |
 
 Ihr Problem steht nicht in der Tabelle, oder die Schritte haben nicht geholfen? [So funktioniert das System: Ursachen finden](/de/troubleshooting/how-the-system-works/) führt Sie Schritt für Schritt zur Ursache.

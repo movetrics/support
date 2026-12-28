@@ -21,9 +21,10 @@ Where you delete depends on where the data is. A copy you exported, or a report 
 ## Movetrics Cloud
 
 - **One recording:** **Move to trash**. It stays in the **Trash** for 30 days, where **Put back** restores it and **Delete now…** deletes it for good.
+- **A recording made with Capture:** it is also in the browser you measured with. Open Capture there, then **Recordings**, and delete it. This cannot be undone, and it does not delete the copy in Cloud.
 - **Your account:** first save your records with **Download my account records**. Then open **Account**, choose **Delete your account** and **Delete…**, and confirm with the text shown and the sign-in code Cloud emails you. This cannot be undone.
 - **A whole workspace:** write to [support@movetrics.com](mailto:support@movetrics.com).
 
 ## When someone asks you to delete their data
 
-If a person you measured asks you to delete their data, delete every copy you keep: on each device, in Cloud, and in exported files and saved reports.
+If a person you measured asks you to delete their data, delete every copy you keep: on each device, in the browser you measured with, in Cloud, and in exported files and saved reports.

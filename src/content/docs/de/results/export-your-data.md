@@ -12,6 +12,7 @@ Ihre Daten gehören Ihnen. Messen, die Kernberechnungen und der Export von Rohda
 | Movetrics Studio | CSV, C3D, PDF-Bericht | Wählen Sie in **View** eine oder mehrere Untersuchungen, klicken Sie auf **CSV** oder **C3D** und wählen Sie einen Ordner. Der PDF-Bericht hat eine eigene Speichern-Schaltfläche. Ein CSV-Export erzeugt mehrere Dateien: Bewahren Sie sie zusammen auf (siehe unten). [Exportieren, importieren und löschen in Studio](/de/apps/studio/export-import-delete/) |
 | Movetrics-App | CSV, Diagramm als PNG, alles als ZIP | Öffnen Sie die Aufnahme, wählen Sie **Aufnahme teilen** und dann **Daten als CSV**, **Diagramm als Bild (PNG)** oder **Alles als ZIP**. Unter **Team** teilt **Als CSV teilen** die Tabelle. |
 | Movetrics Cloud | Ergebnis als PDF, CSV mit jedem Kennwert, die Originaldatei, das Movetrics-Format, die C3D Ihres Kamerasystems mit den Platten | Öffnen Sie die Aufnahme, klicken Sie auf **Download** und wählen Sie **Result as PDF**, **Numbers as CSV**, **Original file** (genau wie hochgeladen), **Movetrics format** (das bereinigte Signal, Ereignisse und Ergebnisse, für andere Software) oder **With your camera's C3D**. [Platten in die C3D-Datei eines Kamerasystems einfügen](/de/results/combine-with-camera-c3d/) |
+| Capture (Messen im Browser) | PDF-Bericht, Excel-Datei, CSV, Rohdaten als ZIP | Öffnen Sie die Aufnahme unter **Aufnahmen** und wählen Sie **Bericht (PDF)** oder **Herunterladen**. C3D: Senden Sie die Aufnahme an die Cloud und laden Sie sie dort herunter. [Mit Capture im Browser messen](/de/apps/cloud-live-capture/) |
 
 <div class="mt-shots not-content">
 <figure><a href="/img/app/share-recording_de.webp"><img src="/img/app/share-recording_de.webp" alt="Das Fenster Aufnahme teilen: Daten als CSV, Diagramm als Bild (PNG) und Alles als ZIP." width="618" height="1338" loading="lazy" /></a><figcaption>Movetrics-App (Android): Aufnahme teilen</figcaption></figure>
@@ -26,7 +27,7 @@ Ihre Daten gehören Ihnen. Messen, die Kernberechnungen und der Export von Rohda
 
 ## Einheiten und Achsen
 
-Kräfte in Newton (N), Momente in Newtonmetern (N·m), Druckmittelpunkt (CoP) in Metern ab der Plattenmitte, Zeit in Sekunden nach der eigenen Uhr des FDT (Force Data Terminal). Gingen unterwegs Daten verloren, bleibt die Lücke sichtbar; sie wird nie aufgefüllt. Details für Analysten: [Namen, Einheiten und Achsen](https://developers.movetrics.com/concepts/units-and-axes/).
+Kräfte in Newton (N), Momente in Newtonmetern (N·m), Druckmittelpunkt (CoP) in Metern ab der Plattenmitte, Zeit in Sekunden nach der eigenen Uhr des FDT (Force Data Terminal). Gingen unterwegs Daten verloren, behalten die Rohdaten die Lücke. Movetrics Cloud und Capture können eine sehr kurze Lücke für ein Ergebnis oder eine C3D-Datei überbrücken und weisen darauf hin. Details für Analysten: [Namen, Einheiten und Achsen](https://developers.movetrics.com/concepts/units-and-axes/).
 
 ## Excel, Python, MATLAB
 

@@ -94,6 +94,18 @@ Answered by Marius 22 Dec 2026: a plate keeps its number wherever it sits in the
 
 - **When to send a plate in.** By how much may one weight read differently on two plates, or in the middle and at the edge of one plate, before a user should contact us? (The site gives no number.)
 
+## Open questions from the weekly update, 28 Dec 2026 (Capture in the browser)
+
+Capture's articles are apps/cloud-live-capture and apps/cloud-second-screen. Labels were read on the live page, with the simulated plates, and in movetrics/cloud main b0eef5d.
+
+1. **Capture on an Android phone.** Capture's own message names "Chrome on an Android phone", but nobody has confirmed it with a real FDT. The site says "on a computer". Does it work? *(apps/cloud-live-capture, start/which-app)*
+2. **movetrics.com still says "Chrome, Edge or Firefox" and USB only** (/fdt/ and /cloud/). The support site now says Chrome, Edge or Brave, as Marius decided on 26 Dec 2026. Change the product pages too.
+3. **Walking across the plates.** Live in Capture; left and right still need one push by hand on real plates, and speed and step length with real plates wait for the plate setup page. The site does not describe this test yet. Add it to measure/gait when both are done.
+4. **Treadmill steps in the app.** Merged on 27 Dec 2026: the time of a step now has the name of the foot that lands at its end. Installed apps still use the old naming. Add it to hardware/movetrics-gait when the new app build is with customers. *(hardware/movetrics-gait)*
+5. **Check of the plates.** Capture can even out small differences within a plate (menu of the plates > Check) and says that more than 5 % in the middle is worth a call to the service. Is 5 % also the answer to "When to send a plate in" above? Then add both to service/calibration.
+6. **Bluetooth in Brave.** Marius uses it without trouble. Does a fresh Brave offer it, or does it have to be switched on first? The site only says: if Brave does not offer Bluetooth, use the cable, Chrome or Edge. *(apps/cloud-live-capture)*
+7. **When Capture changes** (PRO view, result page, plate setup are being built): check the labels in both articles again.
+
 ## B. Work for us
 
 1. **Photos.** Marius sends them (4 Dec 2026). Needed: FDT (front, back, ports, power switch, reset button, any lights), a plate (top, underside label), cables, the box contents.
@@ -111,6 +123,8 @@ Answered by Marius 22 Dec 2026: a plate keeps its number wherever it sits in the
 - **DPA document.** In progress 4 Dec 2026 (own thread, German and English drafts in /mnt/project-files/support-site/dpa/). Draft the Movetrics Cloud data processing agreement (Auftragsverarbeitungsvertrag), so support can send it when asked.
 
 ## Done
+
+- 28 Dec 2026 (weekly update): **Capture** (Cloud PRs #168 to #201, live on beta): apps/cloud-live-capture rewritten (cable or Bluetooth, plate setup, guided tests, sending, offline, camera), new article apps/cloud-second-screen, Capture's messages in troubleshooting/cloud-problems, browsers now Chrome, Edge or Brave everywhere. Cloud results: older sway values and peak forces need "Update the result". EN + DE.
 
 - 21 Dec 2026 (Marius): plates are calibrated in two ways: by Movetrics with reference weights, and by the user with their body weight in the app (the easiest way when a body scale is at hand). service/calibration describes both.
 
