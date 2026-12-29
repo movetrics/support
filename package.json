@@ -9,10 +9,10 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/ai-export.mjs",
+    "build": "node fdt/release.mjs check --offline && astro build && node scripts/ai-export.mjs",
     "preview": "astro preview",
-    "check": "node scripts/check-content.mjs",
-    "test": "node --test connector/connector.test.mjs"
+    "check": "node scripts/check-content.mjs && node fdt/release.mjs check",
+    "test": "node --test connector/connector.test.mjs fdt/release.test.mjs"
   },
   "dependencies": {
     "@astrojs/markdown-remark": "7.3.2",

@@ -1,0 +1,3 @@
+# One changed line end breaks a signature.
+public/fdt/** -text
+*.command text eol=lf

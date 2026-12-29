@@ -53,8 +53,8 @@ file shows the English one. A new language also needs: `astro.config.mjs`, the t
 ```sh
 npm ci
 npm run build     # builds dist/ and the search index
-npm run check     # fails on any broken internal link, image or #anchor
-npm test          # after a build: tests the AI connector, including 177 customer questions
+npm run check     # fails on any broken internal link, image or #anchor, and on a wrong FDT update list
+npm test          # after a build: tests the AI connector, including 177 customer questions, and the tool for the FDT updates
 npm run dev       # local preview at http://localhost:4321
 ```
 
@@ -74,6 +74,10 @@ People connect it to Claude, ChatGPT or another assistant, which then answers fr
 The assistant never guesses facts about Movetrics, but it does reason about causes. What it knows about the system for that is the article `troubleshooting/how-the-system-works`: when we learn a new non-obvious cause or a better test, add it there (EN, DE and ES).
 
 When a customer's question finds the wrong article: add it to `questions.json`, add their words to `keywords.json`, then build and test. Every question in the FAQ and every row of "Find your problem" already counts for the article it links to.
+
+## Updates for the FDT (`public/fdt/1/`)
+
+The Movetrics app reads its signed update lists and packages from this folder. Nothing in it is written by hand: `fdt/release.mjs` makes, signs and checks it, and a wrong list stops the build. This repository is public, so **a pushed branch with a package has published it**. All steps: [`fdt/README.md`](fdt/README.md).
 
 ## Rules for content
 

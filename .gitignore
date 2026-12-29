@@ -2,3 +2,5 @@ node_modules/
 dist/
 .astro/
 .DS_Store
+# Prepared FDT updates: not signed and not public yet
+fdt/.work/
