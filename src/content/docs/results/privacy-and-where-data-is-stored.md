@@ -11,7 +11,7 @@ Where a recording is kept depends on the software you used. In short: on your ow
 
 The Movetrics app and Movetrics Studio keep recordings on the device or computer they were made on. Nothing leaves it unless you export it, upload it to Movetrics Cloud or make a report in Studio. Making a report uses an online service, so the data for that report is sent to it. Video recorded in the app stays on the device unless you export it.
 
-Recordings you make in the browser with Capture are kept in that browser. They go to Movetrics Cloud when you send them, or by themselves if you chose that, and the copy in the browser stays until you delete it. Pictures from the camera are not stored or sent. A second screen receives the live picture encrypted, without names or body weights unless you switch them on for your own computer. [Measure in the browser with Capture](/apps/cloud-live-capture/)
+Recordings you make in the browser with Capture are kept in that browser. They go to Movetrics Cloud when you send them, or by themselves if you chose that, and the copy in the browser stays until you delete it. Pictures from the camera are not sent and not kept, unless you switch on “Film for a clip”: then the film stays in the open window until you choose the next person or close the page, and at most 30 minutes after the last jump. A second screen receives the live picture encrypted, without names or body weights unless you switch them on for your own computer. [Measure in the browser with Capture](/apps/cloud-live-capture/)
 
 ## In Movetrics Cloud
 

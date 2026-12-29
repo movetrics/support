@@ -74,7 +74,7 @@ If **Install** appears in **Settings**, it puts Capture beside your other progra
 
 ## Measure with the camera
 
-Some tests also work with the computer's camera, with or without plates: Capture then shows movement, such as joint angles, each with its estimated error. Choose **Turn on the camera**. No picture or video is kept or sent. This browser keeps where 33 points of the body were, the body height you entered and what was worked out from them. This movement data is not sent to Cloud, and a recording made with the camera alone stays in this browser. Save what you need as a file.
+Some tests also work with the computer's camera, with or without plates: Capture then shows movement, such as joint angles, each with its estimated error. Choose **Turn on the camera**. Pictures are not sent and not kept, unless you switch on **Film for a clip** and the person agrees: then the film stays in the open window until you choose the next person or close the page, and at most 30 minutes after the last jump. A clip you save is a file on your computer. This browser keeps where 33 points of the body were, the body height you entered and what was worked out from them. This movement data is not sent to Cloud, and a recording made with the camera alone stays in this browser. Save what you need as a file.
 
 ## Good to know
 

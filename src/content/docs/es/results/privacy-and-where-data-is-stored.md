@@ -11,7 +11,7 @@ El lugar donde se guarda una grabación depende del software que hayas usado. En
 
 La app Movetrics y Movetrics Studio guardan las grabaciones en el dispositivo o el ordenador en el que se hicieron. Nada sale de ahí a menos que lo exportes, lo subas a Movetrics Cloud o generes un informe en Studio. Los informes se generan con un servicio en línea, así que los datos del informe se envían a ese servicio. El vídeo grabado en la app se queda en el dispositivo, salvo que lo exportes.
 
-Las grabaciones que haces en el navegador con Capture se guardan en ese navegador. Llegan a Movetrics Cloud cuando las envías, o de forma automática si así lo has elegido, y la copia del navegador se conserva hasta que la elimines. Las imágenes de la cámara no se guardan ni se envían. Si usas una segunda pantalla, recibe la imagen en directo cifrada, sin nombres ni pesos corporales, a menos que los actives para tu propio ordenador. [Medir en el navegador con Capture](/es/apps/cloud-live-capture/)
+Las grabaciones que haces en el navegador con Capture se guardan en ese navegador. Llegan a Movetrics Cloud cuando las envías, o de forma automática si así lo has elegido, y la copia del navegador se conserva hasta que la elimines. Las imágenes de la cámara no se envían ni se conservan, salvo que actives «Film for a clip»: en ese caso, el vídeo permanece en la ventana abierta hasta que elijas a la siguiente persona o cierres la página, y como máximo 30 minutos después del último salto. Si usas una segunda pantalla, recibe la imagen en directo cifrada, sin nombres ni pesos corporales, a menos que los actives para tu propio ordenador. [Medir en el navegador con Capture](/es/apps/cloud-live-capture/)
 
 ## En Movetrics Cloud
 
