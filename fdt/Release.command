@@ -4,6 +4,8 @@
 # Everything stands in one function, because the branch (and with it this file) changes while it runs.
 main() {
   cd "$(dirname "$0")/.." || exit 1
+  # Ctrl+C ends the question, not this script: it still puts the folder back.
+  trap : INT
   export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
   echo "FDT updates"
   echo
@@ -19,7 +21,7 @@ main() {
     back
     end "Nothing was uploaded."
   fi
-  git add public/fdt fdt/list-key.pub.pem
+  git add public/fdt fdt/list-key.pub.pem fdt/history.json
   if ! git commit --quiet -F fdt/.work/message.txt; then
     git reset --quiet
     back

@@ -50,7 +50,16 @@ If the key is lost, a new one needs a new version of the app.
 node fdt/release.mjs add <folder>
 ```
 
-It refuses a package that is damaged, not signed with the release key, or would allow an older version later, and versions to come from that do not fit. What is prepared lies in `fdt/.work/`, which git ignores. Nothing is public yet.
+It refuses
+
+- a package that is damaged, not signed with the release key, or would allow an older version later, and versions to come from that do not fit;
+- FDT software that would also take software signed on the bench. Build it with `build.py --release`: an FDT that has a bench build keeps that door open until a newer version closes it;
+- FDT or Bluetooth software that does not know the release key: it could never take another release;
+- the build for digital use only and the one with made-up forces (`_digital`, `_synthetic` in the file's name). Nothing else tells them apart, so do not rename the files;
+- a release name or a version that was given out before with other contents, and a version older than one that was given out, also when it was withdrawn since;
+- a folder inside this repository.
+
+What is prepared lies in `fdt/.work/`, which git ignores. Nothing is public yet.
 
 **1. Our own FDTs.** Double click `fdt/Release.command`, read what will be signed, type the passphrase. It opens a draft pull request. Merging puts it live. Measure with it for some days.
 
@@ -61,11 +70,15 @@ It refuses a package that is damaged, not signed with the release key, or would 
 1. Double click `fdt/Release.command` and choose "Withdraw everywhere".
 2. Type the passphrase and merge the pull request.
 
+**Never use GitHub's "Revert" for this.** The number of a list only goes up. Phones ignore a list with a lower number than the one they have, so a revert withdraws nothing, and the next real list may not reach them.
+
+`fdt/history.json` remembers every release that was ever signed, with the checksums of its packages. The tool writes it; nobody edits it. A withdrawn package may come back unchanged under a new name.
+
 Phones that ask from then on no longer offer it and delete the package. A phone without internet can still install it for up to 30 days after it last asked. FDTs that already have it need a newer version.
 
 ## Checks
 
-`node fdt/release.mjs check` opens both lists as strictly as the app does and compares every package with its list. It also finds packages that no list names, a release for customers that is not in our own list, and a list that is older than the live one. It runs in `npm run check`. `npm run build` runs it without asking the live site, so a wrong list stops the build and is not published.
+`node fdt/release.mjs check` opens both lists as strictly as the app does and compares every package with its list. It also finds packages that no list names, a release for customers that is not in our own list, a release that `history.json` does not know, and a list that is older than the live one. It runs in `npm run check`. `npm run build` runs it without asking the live site, so a wrong list stops the build and is not published.
 
 `npm test` tries the tool with keys and packages invented in that run.
 

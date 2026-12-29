@@ -4,3 +4,8 @@ dist/
 .DS_Store
 # Prepared FDT updates: not signed and not public yet
 fdt/.work/
+# This repository is public: a package gets in only through the tool, a private key never
+*.mtfw
+!public/fdt/1/files/*.mtfw
+*.pem
+!fdt/list-key.pub.pem

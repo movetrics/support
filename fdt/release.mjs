@@ -18,6 +18,8 @@ import { fileURLToPath } from 'node:url';
 /** Public half of the key that signs the packages (Ed25519, number 2). Every FDT carries it and checks each package with it. */
 const RELEASE_KEY = '77e072154a881477f16eb26c7e67a0f49f951f02152d4a6446d32109918a4efd';
 const RELEASE_KEY_NUMBER = 2;
+/** Public halves of the bench's and the developer's key. An FDT whose software knows them takes software signed on the bench, and an update can't take that back. */
+const BENCH_KEYS = ['9131023d8aebc3c7b39caa2d7458084a759018954b8bc20c6752d8494e550a90', '147878011718bd2fe64f88dfe709a2450374a98b3c11a6942986fd918107966f'];
 const HEAD = 'MOVETRICS-FDT-LIST 1';
 const CHANNELS = { own: 'our own FDTs', customers: 'customers' };
 const PARTS = { fdt: { code: 0x37303446, name: 'FDT' }, pads: { code: 0x31333047, name: 'plates' }, bridge: { code: 0x33535345, name: 'Bluetooth part' } };
@@ -132,6 +134,11 @@ export function readPackage(bytes, releaseKey = RELEASE_KEY) {
   if (!verify(null, bytes.subarray(16, 88), key, bytes.subarray(88, 152))) stop('its signature does not fit the release key');
   const version = dotted(bytes.readUInt32LE(24));
   if (bytes.readUInt32LE(28) !== bytes.readUInt32LE(24)) stop(`its oldest allowed version is ${dotted(bytes.readUInt32LE(28))}, not its own (${version})`);
+  // The key lies in the software as it is. The plates check no signature, the FDT does that for them.
+  const knows = (key) => image.includes(Buffer.from(key, 'hex'));
+  if (part !== 'pads' && !knows(releaseKey)) stop('its software does not know the release key, so it could never take another release');
+  // The Bluetooth part always knows the bench's key; that is known and decided in the firmware.
+  if (part === 'fdt' && BENCH_KEYS.some(knows)) stop('it is a bench build: it would take software signed on the bench. Build it with "build.py --release"');
   const sum = sha256(bytes);
   return { part, version, file: `files/${part}-${version}-${sum.slice(0, 12)}.mtfw`, bytes: bytes.length, sha256: sum };
 }
@@ -151,12 +158,16 @@ export function tool({ root = resolve(dirname(fileURLToPath(import.meta.url)), '
   // Never in git: what is prepared here is not public yet.
   const work = join(root, 'fdt', '.work');
   const planFile = join(work, 'plan.json');
+  // Every release that was ever signed, also when it was withdrawn since.
+  const historyFile = join(root, 'fdt', 'history.json');
 
   const publicKey = () => (existsSync(publicFile) ? readFileSync(publicFile, 'utf8') : stop('there is no key for the lists yet (fdt/list-key.pub.pem)'));
   const listFile = (channel) => join(site, `${channel}.txt`);
   /** The signed list as it lies here, or null. */
   const here = (channel) => { if (!existsSync(listFile(channel))) return null; try { return openList(readFileSync(listFile(channel)), publicKey(), channel); } catch (e) { return stop(`${channel}.txt: ${e.message}`); } };
   const releasesHere = () => ({ own: here('own')?.releases ?? [], customers: here('customers')?.releases ?? [] });
+  const history = () => (existsSync(historyFile) ? JSON.parse(readFileSync(historyFile, 'utf8')) : []);
+  const remembered = ({ id, parts }) => ({ id, parts: parts.map(({ part, version, sha256: sum }) => ({ part, version, sha256: sum })) });
   const plan = () => (existsSync(planFile) ? JSON.parse(readFileSync(planFile, 'utf8')) : []);
 
   /** What the lists hold once everything prepared is done. Changes nothing. */
@@ -167,10 +178,16 @@ export function tool({ root = resolve(dirname(fileURLToPath(import.meta.url)), '
       if (step.do === 'add') {
         checkRelease(step.release);
         const { id, parts } = step.release;
-        if ([...after.own, ...after.customers].some((r) => r.id === id)) stop(`there is already a release ${id}`);
-        for (const part of parts) for (const old of after.own.flatMap((r) => r.parts).filter((p) => p.part === part.part)) {
-          if (packed(old.version) > packed(part.version)) stop(`${PARTS[part.part].name} ${part.version} is older than ${old.version}, which is in the list. An FDT never goes back`);
-          if (old.version === part.version && old.sha256 !== part.sha256) stop(`the list already has another package with the version ${part.version} for the ${PARTS[part.part].name}`);
+        const given = [...history(), ...after.own, ...after.customers];
+        // A phone does not offer an id again that its FDT has had.
+        if (given.some((r) => r.id === id)) stop(`there is already a release ${id}, or there was one. Every release needs an id of its own`);
+        for (const part of parts) {
+          const olds = given.flatMap((r) => r.parts).filter((p) => p.part === part.part);
+          const name = PARTS[part.part].name;
+          if (olds.some((old) => old.version === part.version && old.sha256 !== part.sha256)) stop(`there is already another package with the version ${part.version} for the ${name}, or there was one. An FDT that has it would never get this one`);
+          // The very same package may come back: a good release after a bad one was withdrawn.
+          const newest = olds.reduce((most, old) => (packed(old.version) > packed(most) ? old.version : most), '0.0.0.0');
+          if (packed(newest) > packed(part.version) && !olds.some((old) => old.sha256 === part.sha256)) stop(`${name} ${part.version} is older than ${newest}, which was given out before. An FDT never goes back`);
         }
         after.own.unshift(step.release);
       } else if (step.do === 'promote') {
@@ -197,11 +214,16 @@ export function tool({ root = resolve(dirname(fileURLToPath(import.meta.url)), '
   function prepare(step) { const steps = [...plan(), step]; planned(steps); mkdirSync(work, { recursive: true }); writeFileSync(planFile, `${JSON.stringify(steps, null, 1)}\n`); }
 
   function add(folder) {
+    // One "git add" too many, and it would be public.
+    if (folder && existsSync(folder) && `${realpathSync(folder)}/`.startsWith(`${realpathSync(root)}/`)) stop('this folder lies in the repository, and the repository is public. Put the packages somewhere else');
     if (!folder || !existsSync(join(folder, 'release.json'))) stop('give the folder with the signed packages and release.json (fdt/README.md shows one)');
     let about;
     try { about = JSON.parse(readFileSync(join(folder, 'release.json'), 'utf8')); } catch (e) { stop(`release.json is not readable: ${e.message}`); }
     const packages = readdirSync(folder).filter((f) => f.endsWith('.mtfw')).map((name) => {
       const bytes = readFileSync(join(folder, name));
+      // Nothing in the package tells it, only the name that build.py gives it.
+      const other = /_(digital|synthetic)/.exec(name);
+      if (other) stop(`${name}: this is the "${other[1]}" build. A release is the ordinary one, with the analogue outputs`);
       try { return { bytes, is: readPackage(bytes, releaseKey) }; } catch (e) { return stop(`${name}: ${e.message}`); }
     });
     const unused = Object.keys(about.from ?? {}).filter((part) => !packages.some((p) => p.is.part === part));
@@ -284,6 +306,9 @@ export function tool({ root = resolve(dirname(fileURLToPath(import.meta.url)), '
     mkdirSync(join(site, 'files'), { recursive: true });
     for (const f of fresh) copyFileSync(join(work, f), join(site, f));
     for (const [channel, bytes] of lists) writeFileSync(listFile(channel), bytes);
+    const old = history();
+    const more = all.after.own.filter((r) => !old.some((o) => o.id === r.id)).map(remembered);
+    if (more.length) writeFileSync(historyFile, `${JSON.stringify([...old, ...more], null, 1)}\n`);
     for (const f of readdirSync(join(site, 'files'))) if (!files.includes(`files/${f}`)) rmSync(join(site, 'files', f));
     if (!keep) forget();
     return all;
@@ -315,6 +340,8 @@ export function tool({ root = resolve(dirname(fileURLToPath(import.meta.url)), '
       else if (!lstatSync(join(site, 'files', name)).isFile()) wrong.push(`files/${name}: is not a plain file`);
     }
     for (const release of lists.customers?.releases ?? []) if (!lists.own?.releases.some((r) => same(r, release))) wrong.push(`customers.txt: release ${release.id} is not the same in the list for our own FDTs`);
+    const past = history();
+    for (const release of lists.own?.releases ?? []) if (!past.some((r) => same(r, remembered(release)))) wrong.push(`history.json: release ${release.id} is missing or different`);
 
     if (mode !== 'offline') try {
       const now = { own: await liveList('own'), customers: await liveList('customers') };
@@ -351,7 +378,7 @@ export function tool({ root = resolve(dirname(fileURLToPath(import.meta.url)), '
     await check('live');
     const text = describe(all);
     forget();
-    message(`FDT updates: ${all.changed.map((c) => `list ${here(c).number} for ${CHANNELS[c]}`).join(', ')}`, `Merging this puts it live.\n\n\`\`\`\n${text}\n\`\`\``);
+    message(`FDT updates: ${all.changed.map((c) => `list ${here(c).number} for ${CHANNELS[c]}`).join(', ')}`, `Merging this puts it live.\n\nTo take something back, double click \`fdt/Release.command\` and choose "Withdraw". GitHub's "Revert" does not take it back: phones ignore a list with a lower number.\n\n\`\`\`\n${text}\n\`\`\``);
   }
   async function choose() {
     const { own, customers } = releasesHere();
@@ -374,8 +401,9 @@ let ended = false;
 async function askInTerminal(question, hidden) {
   const { stdin, stdout } = process;
   stdin.setEncoding('utf8');
-  stdout.write(question);
+  // Before the question: whoever types quickly would see the first letters otherwise.
   if (hidden && stdin.isTTY) stdin.setRawMode(true);
+  stdout.write(question);
   try {
     let line = '';
     for (;;) {

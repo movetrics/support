@@ -15,9 +15,13 @@ const release = pair();
 const foreign = pair();
 const PASS = randomBytes(12).toString('hex');
 
-/** A package like the real ones around an image of noise. */
-export function make(part, version, { key = release, number = 2, least = version, size = 3000 } = {}) {
+const BENCH = '9131023d8aebc3c7b39caa2d7458084a759018954b8bc20c6752d8494e550a90';
+const DEV = '147878011718bd2fe64f88dfe709a2450374a98b3c11a6942986fd918107966f';
+
+/** A package like the real ones around an image of noise. [knows]: the public keys that lie in the software. */
+export function make(part, version, { key = release, number = 2, least = version, size = 3000, knows = part === 'pads' ? [] : part === 'fdt' ? [release.hex] : [release.hex, BENCH] } = {}) {
   const image = randomBytes(size);
+  knows.forEach((k, i) => Buffer.from(k, 'hex').copy(image, 1001 + i * 32));
   const m = Buffer.alloc(72);
   [0x4d46544d, CODE[part], packed(version), packed(least), size].forEach((v, i) => m.writeUInt32LE(v, i * 4));
   createHash('sha512').update(image).digest().copy(m, 20, 0, 32);
@@ -46,11 +50,11 @@ async function place(t) {
   const keyFile = join(root, 'keys', 'list.pem');
   const it = tool({ root: join(root, 'repo'), keyFile, releaseKey: release.hex, live: `http://127.0.0.1:${server.address().port}`, say: (s) => said.push(s), ask: async () => answers.shift() ?? assert.fail('asked too often') });
   /** Prepares release [id]; [change] bends release.json or the packages. */
-  const add = (id, { parts = ['fdt', 'pads', 'bridge'], versions = VERSIONS, change = () => {}, packages = {} } = {}) => {
+  const add = (id, { parts = ['fdt', 'pads', 'bridge'], versions = VERSIONS, change = () => {}, packages = {}, names = {} } = {}) => {
     const folder = mkdtempSync(join(root, 'in-'));
     const about = { id, app: 1, minutes: 3, text: { en: 'Bluetooth becomes steadier.', de: 'Bluetooth wird stabiler.' }, from: Object.fromEntries(parts.map((p) => [p, structuredClone(FROM[p])])) };
     change(about);
-    for (const p of parts) writeFileSync(join(folder, `${p}.mtfw`), packages[p] ?? make(p, versions[p]));
+    for (const p of parts) writeFileSync(join(folder, `${names[p] ?? p}.mtfw`), packages[p] ?? make(p, versions[p]));
     writeFileSync(join(folder, 'release.json'), JSON.stringify(about));
     return it.add(folder);
   };
@@ -106,6 +110,24 @@ test('an older release stays for apps that are too old for the new one', async (
   assert.deepEqual(p.list('own').releases.map((r) => r.id), ['b', 'a']);
 });
 
+test('what was withdrawn is remembered: no id and no version twice, no way back', async (t) => {
+  const p = await place(t);
+  const good = p.add('good', { versions: older, change: lower, packages: { fdt: make('fdt', older.fdt), pads: make('pads', older.pads), bridge: make('bridge', older.bridge) } });
+  const kept = Object.fromEntries(good.parts.map((is) => [is.part, readFileSync(join(p.root, 'repo', 'fdt', '.work', is.file))])); await p.sign();
+  p.add('bad'); await p.sign(); p.it.withdraw('bad'); await p.sign(); await p.it.check('offline');
+  assert.deepEqual(p.list('own').releases, [], 'the older one went when the newer one came');
+  // An FDT that has the withdrawn one: its phone would never offer it the same id, and would take the same version for the one it has.
+  const next = { fdt: '1.2.9.0', pads: '2.9.9.0', bridge: '1.5.0.0' };
+  refuses(() => p.add('bad', { versions: next }), /or there was one\. Every release needs an id/);
+  refuses(() => p.add('repaired'), /another package with the version 1\.2\.8\.99/);
+  refuses(() => p.add('repaired', { versions: { ...next, bridge: '1.4.9.8' }, change: (r) => { r.from.bridge = [['1.4.1.0', '1.4.9.7']]; } }), /another package with the version 1\.4\.9\.8/);
+  refuses(() => p.add('repaired', { versions: { ...next, fdt: '1.2.8.97' }, change: (r) => { r.from.fdt = [['1.2.8.26', '1.2.8.96']]; } }), /1\.2\.8\.97 is older than 1\.2\.8\.99, which was given out before/);
+  p.add('repaired', { versions: next }); p.it.forget();
+  p.add('good-again', { versions: older, change: lower, packages: kept }); await p.sign(); await p.it.check('offline');
+  assert.deepEqual(JSON.parse(readFileSync(join(p.root, 'repo', 'fdt', 'history.json'))).map((r) => r.id), ['good', 'bad', 'good-again']);
+  const file = join(p.root, 'repo', 'fdt', 'history.json'); writeFileSync(file, '[]\n'); await refuses(async () => p.it.check('offline'), /history\.json: release good-again is missing/);
+});
+
 test('withdrawing for customers only, and not for our own FDTs alone', async (t) => {
   const p = await place(t);
   p.add('a'); await p.sign(); p.it.promote('a'); await p.sign();
@@ -125,6 +147,10 @@ test('add refuses packages that are not releases', async (t) => {
   const other = make('fdt', '1.2.8.99'); other[27 - 2] ^= 1; bad(other, /signature|oldest/);
   bad(make('fdt', '1.2.8.99').subarray(0, 100), /not a Movetrics package/); bad(randomBytes(500), /not a Movetrics package/);
   bad(make('fdt', '1.2.8.99', { size: 8 * 1024 * 1024 }), /larger than 8 MB/);
+  // A bench build takes software signed on the bench, for good; one that does not know our key can never take another release.
+  bad(make('fdt', '1.2.8.99', { knows: [release.hex, BENCH] }), /bench build/); bad(make('fdt', '1.2.8.99', { knows: [release.hex, DEV] }), /bench build/);
+  bad(make('fdt', '1.2.8.99', { knows: [] }), /could never take another release/); bad(make('bridge', '1.4.9.9', { knows: [BENCH] }), /could never take another release/);
+  for (const name of ['Movetrics_Discovery_App_1.2.8.99_digital', 'Movetrics_Discovery_App_1.2.8.99_synthetic2000']) refuses(() => p.add('x', { parts: ['fdt'], names: { fdt: name } }), /this is the "(digital|synthetic)" build/);
   assert.equal(p.it.describe(), 'Nothing is prepared.');
   // The real key is built in: without the tests' own nothing invented passes.
   assert.throws(() => readPackage(make('fdt', '1.2.8.99')), /does not fit the release key/);
@@ -149,8 +175,9 @@ test('add refuses a release.json with a mistake', async (t) => {
   bad((r) => { delete r.text.de; }, /"de"/); bad((r) => { r.text.en = 'a\nb'; }, /line break/); bad((r) => { r.text.en = 'a'.repeat(201); }, /200/);
   bad((r) => { r.from.pads = FROM.pads; }, /no such package/, { parts: ['fdt'] }); bad(() => {}, /one package for each part/, { parts: [] });
   refuses(() => p.it.add(join(p.root, 'nowhere')), /give the folder/);
+  mkdirSync(join(p.root, 'repo', 'in')); refuses(() => p.it.add(join(p.root, 'repo', 'in')), /the repository is public/); refuses(() => p.it.add(join(p.root, 'repo')), /the repository is public/);
   p.add('a'); refuses(() => p.add('a'), /already a release a/);
-  refuses(() => p.add('b', { versions: older, change: lower }), /An FDT never goes back/); refuses(() => p.add('b'), /already has another package/);
+  refuses(() => p.add('b', { versions: older, change: lower }), /An FDT never goes back/); refuses(() => p.add('b'), /already another package/);
   refuses(() => p.it.promote('a'), /not in the signed list for our own FDTs/);
 });
 
@@ -221,7 +248,7 @@ test('Release.command: the menu, and what it says before the passphrase', async 
   p.add('a'); p.answers.push(PASS); p.said.length = 0; await p.it.begin(); p.publish();
   assert.match(p.said[0], /For our own FDTs:\n {2}NEW\n {2}a: FDT 1\.2\.8\.99, plates 2\.9\.8\.99, Bluetooth part 1\.4\.9\.9\n.*FDT may replace 1\.2\.8\.26 to 1\.2\.8\.98/); assert.match(p.said[1], /3 new packages go along.*for good/);
   const message = () => readFileSync(join(p.root, 'repo', 'fdt', '.work', 'message.txt'), 'utf8');
-  assert.match(message(), /^FDT updates: list 1 for our own FDTs\n\nMerging this puts it live/);
+  assert.match(message(), /^FDT updates: list 1 for our own FDTs\n\nMerging this puts it live[^]*"Revert" does not take it back/);
   for (const answer of ['', '3', 'x', '0']) { p.answers.push(answer); await refuses(async () => p.it.begin(), /nothing was changed|not in the list/); }
   p.answers.push('1', PASS); await p.it.begin(); p.publish(); assert.match(message(), /^FDT updates: list 1 for customers/);
   p.answers.push('1', PASS); await p.it.begin(); assert.match(message(), /No update is offered any more\.\n {2}TAKEN OUT a/); assert.equal(p.list('customers').releases.length, 0); assert.equal(p.list('own').releases.length, 0);
