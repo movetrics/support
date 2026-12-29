@@ -5,7 +5,7 @@ sidebar:
   order: 2.5
 ---
 
-Movetrics Cloud and Capture, its measuring page, now calculate the jump height in a different way. The new number is usually lower, for one because landing with bent knees no longer adds to it. A lower number than before does not by itself mean that the person jumped lower. Compare only heights that were measured in the same way.
+Movetrics Cloud and Capture, its measuring page, now calculate the jump height in a different way. The new number is usually lower, partly because landing with bent knees no longer adds to it. A lower number than before does not by itself mean that the person jumped lower. Compare only heights that were measured in the same way.
 
 ## What has changed
 
