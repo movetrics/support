@@ -30,3 +30,9 @@
 /ai/*
   Access-Control-Allow-Origin: *
   Cache-Control: public, max-age=300
+
+# Updates for the FDT, read by the app. The name of a package holds its checksum, so it never changes; the lists keep the usual "ask again".
+/fdt/*
+  X-Robots-Tag: noindex
+/fdt/1/files/*
+  Cache-Control: public, max-age=31536000, immutable
