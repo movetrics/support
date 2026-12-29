@@ -74,7 +74,7 @@ Erscheint in den **Einstellungen** die Schaltfläche **Installieren**, legt sie 
 
 ## Mit der Kamera messen
 
-Einige Tests gehen auch mit der Kamera des Computers, mit oder ohne Platten: Capture zeigt dann die Bewegung, zum Beispiel Gelenkwinkel, jeweils mit ihrem geschätzten Fehler. Wählen Sie **Kamera einschalten**. Kein Bild und kein Video wird gespeichert oder gesendet. Dieser Browser behält, wo 33 Punkte des Körpers waren, die eingegebene Körpergröße und was daraus berechnet wurde. Diese Bewegungsdaten gehen nicht an die Cloud, und eine Aufnahme nur mit der Kamera bleibt in diesem Browser. Speichern Sie als Datei, was Sie brauchen.
+Einige Tests gehen auch mit der Kamera des Computers, mit oder ohne Platten: Capture zeigt dann die Bewegung, zum Beispiel Gelenkwinkel, jeweils mit ihrem geschätzten Fehler. Wählen Sie **Kamera einschalten**. Bilder werden nicht gesendet und nicht behalten, außer Sie schalten **Für einen Clip filmen** ein und die Person ist einverstanden: Dann bleibt der Film im offenen Fenster, bis Sie die nächste Person wählen oder die Seite schließen, und höchstens 30 Minuten nach dem letzten Sprung. Ein gespeicherter Clip ist eine Datei auf Ihrem Computer. Dieser Browser behält, wo 33 Punkte des Körpers waren, die eingegebene Körpergröße und was daraus berechnet wurde. Diese Bewegungsdaten gehen nicht an die Cloud, und eine Aufnahme nur mit der Kamera bleibt in diesem Browser. Speichern Sie als Datei, was Sie brauchen.
 
 ## Gut zu wissen
 

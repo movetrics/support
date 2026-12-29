@@ -74,7 +74,7 @@ Si en **Settings** aparece **Install** (instalar), con esa opción instalas Capt
 
 ## Mide con la cámara
 
-Algunas pruebas también funcionan con la cámara del ordenador, con o sin plataformas. En ese caso, Capture muestra el movimiento, por ejemplo los ángulos articulares, cada uno con su error estimado. Elige **Turn on the camera** (activar la cámara). No se guarda ni se envía ninguna imagen ni ningún vídeo. Este navegador guarda la posición de 33 puntos del cuerpo, la estatura que has introducido y lo que se ha calculado a partir de esos datos. Los datos de movimiento no se envían a Cloud, y las grabaciones hechas solo con la cámara se quedan en este navegador. Guarda como archivo lo que necesites.
+Algunas pruebas también funcionan con la cámara del ordenador, con o sin plataformas. En ese caso, Capture muestra el movimiento, por ejemplo los ángulos articulares, cada uno con su error estimado. Elige **Turn on the camera** (activar la cámara). Las imágenes no se envían ni se conservan, salvo que actives **Film for a clip** (grabar para un clip) y la persona esté de acuerdo: en ese caso, el vídeo permanece en la ventana abierta hasta que elijas a la siguiente persona o cierres la página, y como máximo 30 minutos después del último salto. El clip que guardes es un archivo en tu ordenador. Este navegador guarda la posición de 33 puntos del cuerpo, la estatura que has introducido y lo que se ha calculado a partir de esos datos. Los datos de movimiento no se envían a Cloud, y las grabaciones hechas solo con la cámara se quedan en este navegador. Guarda como archivo lo que necesites.
 
 ## Conviene saber
 
