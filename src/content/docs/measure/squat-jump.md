@@ -50,4 +50,4 @@ You should now see one saved Squat Jump trial with a steady hold at the start, n
 
 Explain the start depth and cue again, let the person recover, and repeat the whole examination, beginning with zeroing. A trial with a visible dip is not a squat jump: do not keep it as one.
 
-Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [A guided test does not move to the next step](/troubleshooting/measurement-wizard-does-not-advance/)
+Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [A guided test does not move to the next step](/troubleshooting/measurement-wizard-does-not-advance/) · [Why is my jump height lower than before?](/results/jump-height-lower-than-before/)

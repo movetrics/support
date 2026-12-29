@@ -50,4 +50,4 @@ Sie sehen jetzt einen gespeicherten Squat-Jump-Versuch mit einem ruhigen Halten 
 
 Erklären Sie Starttiefe und Anweisung noch einmal, lassen Sie die Person sich erholen und wiederholen Sie die ganze Untersuchung, angefangen beim Nullabgleich. Ein Versuch mit sichtbarem Absenken ist kein Squat-Jump: Behalten Sie ihn nicht als solchen.
 
-Siehe auch: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Ein geführter Test geht nicht zum nächsten Schritt](/de/troubleshooting/measurement-wizard-does-not-advance/)
+Siehe auch: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Ein geführter Test geht nicht zum nächsten Schritt](/de/troubleshooting/measurement-wizard-does-not-advance/) · [Warum ist meine Sprunghöhe niedriger als früher?](/de/results/jump-height-lower-than-before/)

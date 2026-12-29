@@ -14,7 +14,7 @@ For every countermovement jump, Movetrics Cloud finds the start of the movement,
 
 | Check | What it compares |
 |---|---|
-| Height from the push and from the time in the air | Two independent ways to the same jump height. A larger gap points to a start that was not still, a drifting zero, or a landing off the plate. |
+| Height from the push and from the time in the air | Two independent ways to the same jump height. A larger gap points to a start that was not still, a drifting zero, a landing off the plate, or a landing with bent knees. |
 | Standing still before the jump | How still the person stood while Cloud read the body weight. Every result depends on that weight. |
 | Force in the air | An empty plate should read zero. An offset shifts every force by the same amount. |
 | Body weight after landing | The same person should weigh the same before and after the jump. |
@@ -45,4 +45,4 @@ When Movetrics measures a recording better than it did when it was first analyse
 
 Compare a person's results over time only after you have updated the older ones. An update can change what a number means. For example, the peak force of a squat jump or drop jump is now the highest force before take-off; the landing force is a value of its own.
 
-Related: [Import files](/apps/cloud-import-files/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/) · [A result does not look right](/troubleshooting/result-looks-implausible/)
+Related: [Import files](/apps/cloud-import-files/) · [What results can and cannot tell you](/results/what-results-can-and-cannot-tell-you/) · [A result does not look right](/troubleshooting/result-looks-implausible/) · [Why is my jump height lower than before?](/results/jump-height-lower-than-before/)

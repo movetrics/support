@@ -14,7 +14,7 @@ En cada salto con contramovimiento (CMJ), Movetrics Cloud detecta por sí solo e
 
 | Comprobación | Qué compara |
 |---|---|
-| Height from the push and from the time in the air (altura según la propulsión y según el tiempo de vuelo) | Dos formas independientes de obtener la misma altura de salto. Si difieren mucho, puede que la persona no estuviera quieta al empezar, que el cero se haya ido desplazando o que haya aterrizado fuera de la plataforma de fuerza. |
+| Height from the push and from the time in the air (altura según la propulsión y según el tiempo de vuelo) | Dos formas independientes de obtener la misma altura de salto. Si difieren mucho, puede que la persona no estuviera quieta al empezar, que el cero se haya ido desplazando o que haya aterrizado fuera de la plataforma de fuerza o con las rodillas flexionadas. |
 | Standing still before the jump (quietud antes del salto) | Hasta qué punto estaba quieta la persona mientras Cloud leía su peso corporal. Todos los resultados dependen de ese peso. |
 | Force in the air (fuerza en el aire) | Sin nada encima, una plataforma debería marcar cero. Un offset desplaza todas las fuerzas en la misma cantidad. |
 | Body weight after landing (peso corporal tras el aterrizaje) | La misma persona debería pesar lo mismo antes y después del salto. |
@@ -45,4 +45,4 @@ Si Movetrics mide ahora una grabación mejor que cuando se analizó por primera 
 
 Antes de comparar los resultados de una persona a lo largo del tiempo, actualiza los anteriores. Una actualización puede cambiar lo que significa un valor. Por ejemplo, la fuerza máxima de un squat jump o un drop jump es ahora la fuerza más alta antes del despegue; la fuerza de aterrizaje es un valor aparte.
 
-Páginas relacionadas: [Importar archivos](/es/apps/cloud-import-files/) · [Qué dicen y qué no dicen los resultados de Movetrics](/es/results/what-results-can-and-cannot-tell-you/) · [Un resultado no parece correcto](/es/troubleshooting/result-looks-implausible/)
+Páginas relacionadas: [Importar archivos](/es/apps/cloud-import-files/) · [Qué dicen y qué no dicen los resultados de Movetrics](/es/results/what-results-can-and-cannot-tell-you/) · [Un resultado no parece correcto](/es/troubleshooting/result-looks-implausible/) · [¿Por qué mi altura de salto es menor que antes?](/es/results/jump-height-lower-than-before/)

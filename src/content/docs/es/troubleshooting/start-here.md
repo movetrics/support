@@ -19,6 +19,7 @@ Si no es ninguna de las cinco, busca en esta tabla lo que ves.
 | El peso corporal no es correcto o una plataforma no muestra nada | [El peso no parece correcto](/es/troubleshooting/displayed-weight-looks-wrong/) |
 | Las líneas se detienen, dan saltos o tienen huecos | [Huecos o saltos en los datos](/es/troubleshooting/gaps-in-the-data/) |
 | Un resultado o un informe no tiene sentido | [Un resultado no parece correcto](/es/troubleshooting/result-looks-implausible/) |
+| La altura de salto es menor que en resultados anteriores o que en una alfombra de salto | [¿Por qué mi altura de salto es menor que antes?](/es/results/jump-height-lower-than-before/) |
 | Una prueba de Studio no pasa al siguiente paso | [Una prueba guiada no pasa al siguiente paso](/es/troubleshooting/measurement-wizard-does-not-advance/) |
 | Studio muestra «Controller Disconnected» (controlador desconectado) | [Studio muestra «Controller Disconnected»](/es/troubleshooting/controller-disconnected/) |
 | Studio muestra «Controller not connected» (controlador no conectado) o «Measure features require registration and controller connected» (para medir hacen falta el registro y un controlador conectado) | [No se detecta el FDT](/es/troubleshooting/fdt-not-detected/#qué-muestra-studio-sin-un-fdt) |

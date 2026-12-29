@@ -19,6 +19,7 @@ If none of them helps, find what you see in this table.
 | The body weight is wrong, or one plate shows nothing | [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/) |
 | Lines stop, jump or have gaps | [Gaps or jumps in the data](/troubleshooting/gaps-in-the-data/) |
 | A result or a report does not make sense | [A result does not look right](/troubleshooting/result-looks-implausible/) |
+| The jump height is lower than in earlier results, or lower than on a jump mat | [Why is my jump height lower than before?](/results/jump-height-lower-than-before/) |
 | A Studio test does not move to the next step | [A guided test does not move to the next step](/troubleshooting/measurement-wizard-does-not-advance/) |
 | Studio says "Controller Disconnected" | [Studio says "Controller Disconnected"](/troubleshooting/controller-disconnected/) |
 | Studio shows "Controller not connected" or "Measure features require registration and controller connected" | [The FDT is not detected](/troubleshooting/fdt-not-detected/#what-studio-shows-without-an-fdt) |

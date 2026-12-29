@@ -225,6 +225,7 @@ No competitor names, no dates, no "próximamente", "varias plataformas" and neve
 | measure/video | Grabar vídeo junto a la curva de fuerza |
 | results/what-results-can-and-cannot-tell-you | Qué dicen y qué no dicen los resultados de Movetrics |
 | results/decide-whether-a-trial-is-usable | Decidir si un intento es válido |
+| results/jump-height-lower-than-before | ¿Por qué mi altura de salto es menor que antes? |
 | results/generate-and-save-a-report | Generar y guardar un informe |
 | results/report-layout | Entender el informe |
 | results/ai-text-review | Revisa el texto de la IA antes de compartirlo |
