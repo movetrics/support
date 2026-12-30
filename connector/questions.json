@@ -187,6 +187,9 @@
     {"set": "e", "q": "connect the FDT over bluetooth to my laptop in Chrome", "want": ["apps/cloud-live-capture", "hardware/bluetooth"]},
     {"set": "e", "q": "This browser cannot reach the plates", "want": ["troubleshooting/cloud-problems"]},
     {"set": "e", "q": "my browser recording is not in cloud", "want": ["troubleshooting/cloud-problems", "apps/cloud-live-capture"]},
+    {"set": "e", "q": "why is my jump height lower than before", "want": ["results/jump-height-lower-than-before"]},
+    {"set": "e", "q": "jump mat shows a higher jump than your plates", "want": ["results/jump-height-lower-than-before"]},
+    {"set": "e", "q": "warum ist die Sprunghöhe niedriger als früher", "want": ["results/jump-height-lower-than-before"]},
     {"set": "es", "q": "¿cuánto dura la batería del FDT?", "want": ["hardware/battery-and-charging"]},
     {"set": "es", "q": "cómo cargo el FDT", "want": ["hardware/battery-and-charging", "troubleshooting/fdt-does-not-switch-on-or-charge"]},
     {"set": "es", "q": "el ordenador no detecta el FDT", "want": ["troubleshooting/fdt-not-detected"]},
@@ -218,6 +221,7 @@
     {"set": "es", "q": "la altura del salto no parece correcta", "want": ["troubleshooting/result-looks-implausible", "apps/cloud-check-a-jump"]},
     {"set": "es", "q": "más de dos plataformas", "want": ["hardware/multiple-plates"]},
     {"set": "es", "q": "¿Cómo conecto las plataformas al FDT?", "want": ["hardware/connect-plates-and-fdt"]},
+    {"set": "es", "q": "por qué la altura de salto es menor que antes", "want": ["results/jump-height-lower-than-before"]},
     {"set": "b", "q": "How do I connect the plates to the FDT?", "want": ["hardware/connect-plates-and-fdt"]},
     {"set": "b", "q": "Wie schließe ich die Platten an das FDT an?", "want": ["hardware/connect-plates-and-fdt"]}
   ]

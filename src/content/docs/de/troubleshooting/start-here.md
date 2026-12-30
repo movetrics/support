@@ -19,6 +19,7 @@ Hilft keiner davon, suchen Sie in dieser Tabelle, was Sie sehen.
 | Das Körpergewicht stimmt nicht, oder eine Platte zeigt nichts an | [Das Gewicht sieht falsch aus](/de/troubleshooting/displayed-weight-looks-wrong/) |
 | Linien brechen ab, springen oder haben Lücken | [Lücken oder Sprünge in den Daten](/de/troubleshooting/gaps-in-the-data/) |
 | Ein Ergebnis oder ein Bericht ergibt keinen Sinn | [Ein Ergebnis sieht nicht richtig aus](/de/troubleshooting/result-looks-implausible/) |
+| Die Sprunghöhe ist niedriger als in früheren Ergebnissen oder als auf einer Sprungmatte | [Warum ist meine Sprunghöhe niedriger als früher?](/de/results/jump-height-lower-than-before/) |
 | Ein Test in Studio geht nicht zum nächsten Schritt | [Ein geführter Test geht nicht zum nächsten Schritt](/de/troubleshooting/measurement-wizard-does-not-advance/) |
 | Studio meldet „Controller Disconnected“ | [Studio meldet „Controller Disconnected“](/de/troubleshooting/controller-disconnected/) |
 | Studio zeigt „Controller not connected“ oder „Measure features require registration and controller connected“ | [Das FDT wird nicht erkannt](/de/troubleshooting/fdt-not-detected/#was-studio-ohne-fdt-zeigt) |

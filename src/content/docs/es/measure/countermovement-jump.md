@@ -67,4 +67,4 @@ Ahora tienes guardado un intento de CMJ con el Subject y la configuración corre
 
 Deja que la persona se recupere antes del siguiente intento y vuelve a comprobar la posición de las plataformas, la configuración, la puesta a cero, la consigna y el calzado. No uses un intento en el que la ejecución o la curva de fuerza no sean correctas.
 
-Relacionado: [Decidir si un intento es válido](/es/results/decide-whether-a-trial-is-usable/) · [El peso no parece correcto](/es/troubleshooting/displayed-weight-looks-wrong/)
+Relacionado: [Decidir si un intento es válido](/es/results/decide-whether-a-trial-is-usable/) · [El peso no parece correcto](/es/troubleshooting/displayed-weight-looks-wrong/) · [¿Por qué mi altura de salto es menor que antes?](/es/results/jump-height-lower-than-before/)

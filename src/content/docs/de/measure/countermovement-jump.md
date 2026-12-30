@@ -67,4 +67,4 @@ Sie sehen jetzt einen gespeicherten CMJ-Versuch unter dem richtigen Probanden un
 
 Lassen Sie die Person sich vor dem nächsten Versuch erholen und prüfen Sie Plattenposition, Konfiguration, Nullabgleich, Anweisung und Schuhe erneut. Verwenden Sie keinen Versuch, bei dem die Aufgabe oder die Kraftkurve nicht stimmt.
 
-Siehe auch: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Das Gewicht sieht falsch aus](/de/troubleshooting/displayed-weight-looks-wrong/)
+Siehe auch: [Entscheiden, ob ein Versuch verwendbar ist](/de/results/decide-whether-a-trial-is-usable/) · [Das Gewicht sieht falsch aus](/de/troubleshooting/displayed-weight-looks-wrong/) · [Warum ist meine Sprunghöhe niedriger als früher?](/de/results/jump-height-lower-than-before/)

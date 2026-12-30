@@ -50,4 +50,4 @@ Ahora tienes guardado un intento de Squat Jump con una posición inicial estable
 
 Vuelve a explicar la profundidad inicial y la consigna, deja que la persona se recupere y repite el examen completo desde la puesta a cero. Un intento con una flexión visible no es un squat jump: no lo conserves como tal.
 
-Relacionado: [Decidir si un intento es válido](/es/results/decide-whether-a-trial-is-usable/) · [Una prueba guiada no pasa al siguiente paso](/es/troubleshooting/measurement-wizard-does-not-advance/)
+Relacionado: [Decidir si un intento es válido](/es/results/decide-whether-a-trial-is-usable/) · [Una prueba guiada no pasa al siguiente paso](/es/troubleshooting/measurement-wizard-does-not-advance/) · [¿Por qué mi altura de salto es menor que antes?](/es/results/jump-height-lower-than-before/)

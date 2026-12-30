@@ -67,4 +67,4 @@ You should now see one saved CMJ trial under the right Subject and configuration
 
 Let the person recover before the next try, and check the plate position, configuration, zeroing, cue and footwear again. Do not use a trial in which the task or the force curve is wrong.
 
-Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/)
+Related: [Decide whether a trial is usable](/results/decide-whether-a-trial-is-usable/) · [The weight looks wrong](/troubleshooting/displayed-weight-looks-wrong/) · [Why is my jump height lower than before?](/results/jump-height-lower-than-before/)
