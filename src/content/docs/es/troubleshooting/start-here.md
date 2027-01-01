@@ -32,6 +32,7 @@ Si no es ninguna de las cinco, busca en esta tabla lo que ves.
 | Cloud no combina el C3D de tu sistema de cámaras o el resultado tiene avisos | [Añadir las plataformas al C3D de un sistema de cámaras](/es/results/combine-with-camera-c3d/#si-cloud-rechaza-la-toma) |
 | Cloud muestra **Look** (revísalo) junto a un salto, o un despegue o un aterrizaje está mal situado | [Revisar y corregir un salto en Cloud](/es/apps/cloud-check-a-jump/) |
 | Cloud muestra «Movetrics measures this better now.» (Movetrics ahora mide esto mejor) | [Actualiza resultados anteriores](/es/apps/cloud-check-a-jump/#actualiza-resultados-anteriores) |
+| Capture muestra «Bluetooth is off» (el Bluetooth está desactivado), pero está activado | [Bluetooth en Brave](/es/apps/cloud-live-capture/#bluetooth-en-brave-actívalo-una-vez) |
 | Capture muestra «This browser cannot reach the plates» (este navegador no puede conectarse a las plataformas), «The FDT is busy» (el FDT está ocupado) o «Readings are missing» (faltan lecturas) | [Medir en el navegador](/es/troubleshooting/cloud-problems/#medir-en-el-navegador) |
 | Una grabación hecha en el navegador no está en Cloud | [Medir en el navegador](/es/troubleshooting/cloud-problems/#medir-en-el-navegador) |
 | Problemas con Movetrics Cloud al iniciar sesión, al subir archivos o en el navegador | [Problemas con Movetrics Cloud](/es/troubleshooting/cloud-problems/) |

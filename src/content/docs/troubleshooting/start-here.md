@@ -32,6 +32,7 @@ If none of them helps, find what you see in this table.
 | Cloud does not combine your camera system's C3D, or the result has warnings | [Add your plates to a camera system's C3D](/results/combine-with-camera-c3d/#if-cloud-refuses-the-take) |
 | Cloud shows **Look** beside a jump, or a take-off or landing sits in the wrong place | [Check and correct a jump in Cloud](/apps/cloud-check-a-jump/) |
 | Cloud says "Movetrics measures this better now." | [Update older results](/apps/cloud-check-a-jump/#update-older-results) |
+| Capture says "Bluetooth is off", but it is on | [Bluetooth in Brave](/apps/cloud-live-capture/#bluetooth-in-brave-switch-it-on-once) |
 | Capture says "This browser cannot reach the plates", "The FDT is busy" or "Readings are missing" | [Measuring in the browser](/troubleshooting/cloud-problems/#measuring-in-the-browser) |
 | A recording made in the browser is not in Cloud | [Measuring in the browser](/troubleshooting/cloud-problems/#measuring-in-the-browser) |
 | Movetrics Cloud sign-in, upload or browser problems | [Movetrics Cloud problems](/troubleshooting/cloud-problems/) |

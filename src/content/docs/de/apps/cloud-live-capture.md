@@ -21,6 +21,17 @@ Keine Platten zur Hand? Wählen Sie **Ohne Platten ausprobieren**. Eine simulier
 
 Nehmen Sie das Kabel, wann immer es geht. Es ist die stabilste Verbindung und lädt das FDT.
 
+### Bluetooth in Brave: einmal einschalten
+
+Brave sperrt Bluetooth für Websites, bis Sie es erlauben. Capture meldet dann „Bluetooth ist aus“, auch wenn Bluetooth am Computer eingeschaltet ist. So schalten Sie es ein:
+
+1. Kopieren Sie `brave://flags/#brave-web-bluetooth-api` in die Adresszeile von Brave und drücken Sie die Eingabetaste.
+2. Stellen Sie den hervorgehobenen Eintrag **Web Bluetooth API** auf **Enabled** (aktiviert).
+3. Starten Sie Brave mit der Schaltfläche unten auf der Seite neu.
+4. Öffnen Sie Capture wieder und wählen Sie **Über Bluetooth verbinden**.
+
+In Chrome und Edge unter Windows oder auf dem Mac müssen Sie nichts einschalten.
+
 ## Capture einmal die Platten zeigen
 
 Legen Sie die Platten dorthin, wo Sie messen. Beim ersten Mal fragt Capture nach der Größe, **Groß** (35 × 60 cm) oder **Klein** (28 × 40 cm), und wie die Platten liegen. Bei zwei Platten wählen Sie zwischen:

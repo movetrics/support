@@ -124,6 +124,8 @@ Capture's articles are apps/cloud-live-capture and apps/cloud-second-screen. Lab
 
 ## Done
 
+- 1 Jan 2027 (Marius): Brave keeps Web Bluetooth off by default, and Capture then says "Bluetooth is off" although the Mac has it on. Steps in apps/cloud-live-capture, entries in troubleshooting/cloud-problems and start-here (EN + DE + ES). Checked against Brave's source (flag `brave-web-bluetooth-api`, off by default) and Google's documentation (Chrome: on by default on Mac and Windows, flag needed on Linux). When Capture's message names the cause itself, adjust the quoted words.
+
 - 29 Dec 2026: new article results/jump-height-lower-than-before (EN + DE + ES) for the jump height from the force (Cloud PR #267, live on beta). Checked with simulated recordings only, so it names no accuracy and no centimetres. Recheck after the first jumps on real plates.
 
 - 28 Dec 2026 (weekly update): **Capture** (Cloud PRs #168 to #201, live on beta): apps/cloud-live-capture rewritten (cable or Bluetooth, plate setup, guided tests, sending, offline, camera), new article apps/cloud-second-screen, Capture's messages in troubleshooting/cloud-problems, browsers now Chrome, Edge or Brave everywhere. Cloud results: older sway values and peak forces need "Update the result". EN + DE.

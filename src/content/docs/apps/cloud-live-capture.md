@@ -21,6 +21,17 @@ No plates at hand? Choose **Try it without plates**. A simulated person then sho
 
 Use the cable when you can. It is the steadiest connection, and it charges the FDT.
 
+### Bluetooth in Brave: switch it on once
+
+Brave keeps Bluetooth off for websites until you allow it. Capture then says "Bluetooth is off", even when Bluetooth is on in the computer. To switch it on:
+
+1. Copy `brave://flags/#brave-web-bluetooth-api` into Brave's address bar and press Enter.
+2. Set the highlighted entry, **Web Bluetooth API**, to **Enabled**.
+3. Restart Brave with the button at the bottom of the page.
+4. Open Capture again and choose **Connect over Bluetooth**.
+
+In Chrome and Edge on Windows or a Mac, there is nothing to switch on.
+
 ## Show Capture your plates, once
 
 Put the plates down where you will measure. The first time, Capture asks for their size, **Large** (35 × 60 cm) or **Small** (28 × 40 cm), and how they are placed. With two plates you choose from:
