@@ -97,6 +97,7 @@
     {"set": "b", "q": "exportar datos csv", "want": ["results/export-your-data", "apps/studio/export-import-delete"]},
     {"set": "c", "q": "I stepped on the plate before turning it on and now everything is negative", "want": ["hardware/zero-the-plates", "troubleshooting/displayed-weight-looks-wrong", "troubleshooting/empty-plates-show-force", "hardware/start-up-and-shut-down"]},
     {"set": "c", "q": "Bluetooth was working yesterday but today my phone does not see Movetrics-BLE", "want": ["troubleshooting/bluetooth-does-not-connect", "hardware/bluetooth"]},
+    {"set": "c", "q": "Capture says Bluetooth is off but it is on, I use Brave", "want": ["apps/cloud-live-capture", "troubleshooting/cloud-problems"]},
     {"set": "c", "q": "pair a second tablet", "want": ["hardware/bluetooth"]},
     {"set": "c", "q": "how do I reset the device", "want": ["hardware/start-up-and-shut-down", "hardware/fdt", "hardware/bluetooth"]},
     {"set": "c", "q": "one plate shows zero while someone stands on it", "want": ["troubleshooting/displayed-weight-looks-wrong"]},

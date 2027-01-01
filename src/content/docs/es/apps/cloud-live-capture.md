@@ -21,6 +21,17 @@ Entra en [beta.movetrics.com/capture](https://beta.movetrics.com/capture) o elig
 
 Siempre que puedas, usa el cable. Es la conexión más estable y, además, carga el FDT.
 
+### Bluetooth en Brave: actívalo una vez
+
+Brave bloquea el Bluetooth para los sitios web hasta que lo permitas. Capture muestra entonces «Bluetooth is off» (el Bluetooth está desactivado), aunque esté activado en el ordenador. Para activarlo:
+
+1. Copia `brave://flags/#brave-web-bluetooth-api` en la barra de direcciones de Brave y pulsa Intro.
+2. Pon la entrada resaltada, **Web Bluetooth API**, en **Enabled** (activado).
+3. Reinicia Brave con el botón de la parte inferior de la página.
+4. Vuelve a abrir Capture y elige **Connect over Bluetooth**.
+
+Chrome y Edge no necesitan este ajuste en Windows ni en un Mac. Si ahí también aparece «Bluetooth is off», consulta [Medir en el navegador](/es/troubleshooting/cloud-problems/#medir-en-el-navegador).
+
 ## Configura tus plataformas, solo la primera vez
 
 Pon las plataformas en el suelo, en el lugar donde vayas a medir. La primera vez, Capture te pregunta su tamaño, **Large** (grande, 35 × 60 cm) o **Small** (pequeña, 28 × 40 cm), y cómo están colocadas. Con dos plataformas puedes elegir entre:

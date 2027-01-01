@@ -25,6 +25,8 @@ Find your symptom below. Most Cloud problems are about sign-in, the connection t
 
 **"The FDT does not know this computer yet".** This is about Bluetooth. Press the FDT's reset button once and choose **Try now** within two minutes. If the computer asks about pairing, say yes.
 
+**"Bluetooth is off", but it is on.** In Brave, Bluetooth for websites is off until you allow it: [switch it on once](/apps/cloud-live-capture/#bluetooth-in-brave-switch-it-on-once). On a Mac, also open **System Settings > Privacy & Security > Bluetooth** and check that your browser is allowed. To measure straight away, use the cable.
+
 **The FDT is missing from the Bluetooth list.** Switch it on and go near it. While another device uses it over Bluetooth, it does not appear.
 
 **"The FDT finds no plate".** Check the cables between the FDT and the plates, then switch the FDT off and on with the plates empty.

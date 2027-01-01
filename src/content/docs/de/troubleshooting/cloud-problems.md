@@ -25,6 +25,8 @@ Suchen Sie unten Ihr Symptom. Die meisten Probleme mit Cloud betreffen die Anmel
 
 **„Das FDT kennt diesen Computer noch nicht“.** Das betrifft Bluetooth. Drücken Sie einmal die Reset-Taste des FDT und wählen Sie innerhalb von zwei Minuten **Jetzt versuchen**. Fragt der Computer, ob er koppeln soll, sagen Sie ja.
 
+**„Bluetooth ist aus“, obwohl es eingeschaltet ist.** In Brave ist Bluetooth für Websites gesperrt, bis Sie es erlauben: [einmal einschalten](/de/apps/cloud-live-capture/#bluetooth-in-brave-einmal-einschalten). Öffnen Sie auf dem Mac auch **Systemeinstellungen > Datenschutz & Sicherheit > Bluetooth** und prüfen Sie, ob Ihr Browser dort eingeschaltet ist. Um sofort zu messen, nehmen Sie das Kabel.
+
 **Das FDT fehlt in der Bluetooth-Liste.** Schalten Sie es ein und gehen Sie in seine Nähe. Solange ein anderes Gerät es über Bluetooth benutzt, erscheint es nicht.
 
 **„Das FDT findet keine Platte“.** Prüfen Sie die Kabel zwischen FDT und Platten und schalten Sie das FDT dann mit leeren Platten aus und wieder ein.
