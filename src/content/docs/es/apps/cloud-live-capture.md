@@ -23,14 +23,14 @@ Siempre que puedas, usa el cable. Es la conexión más estable y, además, carga
 
 ### Bluetooth en Brave: actívalo una vez
 
-Brave bloquea el Bluetooth para los sitios web hasta que lo permites. Capture muestra entonces «Bluetooth is off» (el Bluetooth está desactivado), aunque esté activado en el ordenador. Para activarlo:
+Brave bloquea el Bluetooth para los sitios web hasta que lo permitas. Capture muestra entonces «Bluetooth is off» (el Bluetooth está desactivado), aunque esté activado en el ordenador. Para activarlo:
 
 1. Copia `brave://flags/#brave-web-bluetooth-api` en la barra de direcciones de Brave y pulsa Intro.
 2. Pon la entrada resaltada, **Web Bluetooth API**, en **Enabled** (activado).
 3. Reinicia Brave con el botón de la parte inferior de la página.
 4. Vuelve a abrir Capture y elige **Connect over Bluetooth**.
 
-En Chrome y Edge, en Windows o en un Mac, no tienes que activar nada.
+Chrome y Edge no necesitan este ajuste en Windows ni en un Mac. Si ahí también aparece «Bluetooth is off», consulta [Medir en el navegador](/es/troubleshooting/cloud-problems/#medir-en-el-navegador).
 
 ## Configura tus plataformas, solo la primera vez
 

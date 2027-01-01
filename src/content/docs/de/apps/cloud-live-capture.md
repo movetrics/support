@@ -30,7 +30,7 @@ Brave sperrt Bluetooth für Websites, bis Sie es erlauben. Capture meldet dann �
 3. Starten Sie Brave mit der Schaltfläche unten auf der Seite neu.
 4. Öffnen Sie Capture wieder und wählen Sie **Über Bluetooth verbinden**.
 
-In Chrome und Edge unter Windows oder auf dem Mac müssen Sie nichts einschalten.
+Chrome und Edge brauchen diese Einstellung unter Windows und auf dem Mac nicht. Erscheint auch dort „Bluetooth ist aus“, lesen Sie [Messen im Browser](/de/troubleshooting/cloud-problems/#messen-im-browser).
 
 ## Capture einmal die Platten zeigen
 

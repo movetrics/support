@@ -25,7 +25,7 @@ Busca aquí lo que te ocurre. La mayoría de los problemas con Cloud tienen que 
 
 **«The FDT does not know this computer yet»** (el FDT aún no conoce este ordenador). Se refiere al Bluetooth. Pulsa una vez el botón de reset del FDT y elige **Try now** (probar ahora) antes de que pasen dos minutos. Si el ordenador te pide emparejar el dispositivo, acepta.
 
-**«Bluetooth is off»** (el Bluetooth está desactivado), **pero está activado.** En Brave, el Bluetooth para los sitios web está bloqueado hasta que lo permites: [actívalo una vez](/es/apps/cloud-live-capture/#bluetooth-en-brave-actívalo-una-vez). En un Mac, abre también **Ajustes del Sistema > Privacidad y seguridad > Bluetooth** y comprueba que tu navegador tiene permiso. Para medir enseguida, usa el cable.
+**«Bluetooth is off»** (el Bluetooth está desactivado), **pero está activado.** En Brave, el Bluetooth para los sitios web está bloqueado hasta que lo permitas: [actívalo una vez](/es/apps/cloud-live-capture/#bluetooth-en-brave-actívalo-una-vez). En un Mac, abre también **Ajustes del Sistema > Privacidad y seguridad > Bluetooth** y comprueba que tu navegador tiene permiso. Para medir enseguida, usa el cable.
 
 **El FDT no está en la lista de Bluetooth.** Enciéndelo y acércate. Mientras otro dispositivo lo use por Bluetooth, no aparecerá.
 

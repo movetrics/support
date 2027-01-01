@@ -23,14 +23,14 @@ Use the cable when you can. It is the steadiest connection, and it charges the F
 
 ### Bluetooth in Brave: switch it on once
 
-Brave keeps Bluetooth off for websites until you allow it. Capture then says "Bluetooth is off", even when Bluetooth is on in the computer. To switch it on:
+Brave keeps Bluetooth off for websites until you allow it. Capture then says "Bluetooth is off", even when Bluetooth is on for your computer. To switch it on:
 
 1. Copy `brave://flags/#brave-web-bluetooth-api` into Brave's address bar and press Enter.
 2. Set the highlighted entry, **Web Bluetooth API**, to **Enabled**.
 3. Restart Brave with the button at the bottom of the page.
 4. Open Capture again and choose **Connect over Bluetooth**.
 
-In Chrome and Edge on Windows or a Mac, there is nothing to switch on.
+Chrome and Edge on Windows or a Mac do not need this setting. If they also say "Bluetooth is off", see [Measuring in the browser](/troubleshooting/cloud-problems/#measuring-in-the-browser).
 
 ## Show Capture your plates, once
 
